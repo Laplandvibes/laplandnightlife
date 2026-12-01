@@ -219,7 +219,7 @@ export default function Home() {
           {/* Sarakemaara seuraa tapahtumien maaraa: osio nakyy jo kahdella
               tapahtumalla, ja kiintea kolmen sarakkeen ruudukko jatti silloin
               245-389 px tyhjaa oikealle (verkoston asetteluportti 12.9.2026). */}
-          <div className={`grid gap-4 ${events.length >= 3 ? 'sm:grid-cols-1 md:grid-cols-3' : 'sm:grid-cols-1 md:grid-cols-2'}`}>
+          <div className={`grid gap-4 ${events.length >= 3 ? 'md:grid-cols-2 lg:grid-cols-3 md:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2 md:max-lg:[&>*:last-child:nth-child(odd)]:justify-self-center md:max-lg:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_0.5rem)]' : 'md:grid-cols-2'}`}>
             {events.map((e) => (
               <Link
                 key={e.name}
