@@ -79,7 +79,9 @@ export default function PrimeTime() {
                 </div>
 
                 <div className="mt-auto">
-                  <p className="text-sm sm:text-base font-heading tracking-wide text-white mb-2" style={SHADOW}>{card.date}</p>
+                  {/* Oma tumma laatta (verkoston värilinja: pieni teksti valokuvan päällä): uudenvuoden ilotulituskuvan
+                      kipinät osuivat päivämäärän taakse, korttiteksti-portti 6.12.2026 pahin 2,72:1, 10 % alle 4,5:1. */}
+                  <p className="inline-block rounded-md bg-[rgba(15,23,42,0.82)] px-2 py-0.5 text-sm sm:text-base font-heading tracking-wide text-white mb-2">{card.date}</p>
                   {/* Kiintea rivimaara: ilman clampia otsikon 1 vs. 2 riviä siirsi
                       koko tekstilohkon eri korkeudelle naapurikorttiin nahden
                       (Vesa 9.9.: "tekstit ihan eri korkeudella"). */}
