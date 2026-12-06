@@ -10,7 +10,7 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "sync:shared": "node scripts/sync-shared.mjs",
-    "prebuild": "node scripts/sync-shared.mjs",
+    "prebuild": "node scripts/sync-shared.mjs && node scripts/assert-event-images.mjs",
     "predev": "node scripts/sync-shared.mjs"
   },
   "dependencies": {
