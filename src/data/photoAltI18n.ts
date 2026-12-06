@@ -715,4 +715,17 @@ export const PHOTO_ALT_I18N: Record<string, AltMap> = {
     ko: '7월 Inari 호숫가의 수상비행기와 호수 위로 낮게 뜬 해',
     'zh-CN': '七月，伊纳里湖岸边的水上飞机，太阳低悬在湖面上方',
   },
+  '/images/hero/koskikatu-night.webp': {
+    fi: 'Baarien terasseja Koskikadulla Rovaniemen keskustassa illalla',
+    sv: 'Barternas uteserveringar på Koskikatu i centrala Rovaniemi en kväll',
+    de: 'Barterrassen an der Koskikatu im Zentrum von Rovaniemi am Abend',
+    es: 'Terrazas de bares en la calle Koskikatu, en el centro de Rovaniemi, de noche',
+    fr: 'Terrasses de bars sur la rue Koskikatu, dans le centre de Rovaniemi, le soir',
+    it: 'Dehors dei bar sulla Koskikatu, nel centro di Rovaniemi, di sera',
+    nl: 'Terrassen van bars aan de Koskikatu in het centrum van Rovaniemi bij avond',
+    'pt-BR': 'Terraços de bares na rua Koskikatu, no centro de Rovaniemi, à noite',
+    ja: '夜のロヴァニエミ中心部、コスキカトゥ通りのバーのテラス',
+    ko: '밤의 Rovaniemi 중심가 Koskikatu 거리의 바 테라스',
+    'zh-CN': '夜晚罗瓦涅米市中心 Koskikatu 街上的酒吧露台',
+  },
 };

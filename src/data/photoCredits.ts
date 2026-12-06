@@ -137,6 +137,12 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     alt: "People walking on the Rotuaari pedestrian street in Oulu on a December night",
     taken: "29 December 2019", changes: "Pienennetty 4500×2814 → .webp 2560x1601, .avif 2560x1601; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
   },
+  "/images/hero/koskikatu-night.webp": {
+    author: "Hansjoerg Eberle", license: "CC BY 3.0", licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Rovaniemi,_Finland_-_panoramio_(15).jpg", title: "Rovaniemi, Finland - panoramio (15).jpg",
+    alt: "Bar terraces on Koskikatu in central Rovaniemi at night",
+    taken: "2 November 2015", changes: "Pienennetty 5184×3456 → .webp 2560x1707; ei rajausta, ei muita muutoksia.", fetched: '2026-12-06', cost: '0 €',
+  },
   "/images/hero/aurora-bars-neon.webp": {
     author: "YosemiteYamper", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Aurora_borealis,_Juoksenki.jpg", title: "Aurora borealis, Juoksenki.jpg",

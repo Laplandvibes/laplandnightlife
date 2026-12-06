@@ -38,7 +38,10 @@ export const IMG = {
   // Site hero — local file so index.html <link rel="preload"> matches the fetch.
   // Winter (Oct–Apr) default; summer hero is selected at runtime in Hero.tsx
   // via isSummerSeason() + heroHomeSeasonal().
-  heroHome: '/images/hero/aurora-bars-neon.webp',
+  // 6.12.2026 (Vesa: "etusivun hero osio aivan paaska"): entinen revontulikuva (Juoksenki) näytti sähkölinjat
+  // taivaan poikki ja oranssiksi valaistut puut, eikä siinä ollut yöelämää. Nyt Rovaniemen Koskikatu illalla:
+  // baarien terassit ja kävelykatu, se kierros, josta sivu kertoo. Kuvassa ei ole lunta (2.11.2015).
+  heroHome: '/images/hero/koskikatu-night.webp',
 
   // Prime-time cards
   primeWindow: '/images/drive/primeWindow.webp',
