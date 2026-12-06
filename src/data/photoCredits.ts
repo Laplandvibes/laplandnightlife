@@ -44,6 +44,12 @@ export type PhotoCredit = {
   changes: string;
   fetched: string;
   cost: '0 €';
+  /**
+   * Missä kuva on otettu, kun se EI ole kortin tai sivun nimeämä paikka (6.12.2026). Näkyy krediitin
+   * yläpuolella sivun kielellä ("Kuvassa: Tromssa, Norja"), jotta toisen paikan kuva ei esiinny
+   * kortin tapahtumapaikan kuvana (muistin _kuvavaihto OHJE §2 b). Puuttuva kieli = englanti.
+   */
+  pictured?: { en: string } & Partial<Record<'fi' | 'sv' | 'de' | 'es' | 'fr' | 'it' | 'nl' | 'pt-BR' | 'ja' | 'ko' | 'zh-CN', string>>;
 };
 
 export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
@@ -208,6 +214,12 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     sourceUrl: "https://commons.wikimedia.org/wiki/File:New_year_fireworks_Oulu_2008.JPG", title: "New year fireworks Oulu 2008.JPG",
     alt: "New Year's Eve fireworks in Oulu",
     taken: "31 December 2007", changes: "Pienennetty 2048×1797 → .webp 1600x1404; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
+    pictured: {
+      en: 'Pictured: Oulu, 31 December 2007', fi: 'Kuvassa: Oulu 31.12.2007', sv: 'På bilden: Uleåborg 31.12.2007',
+      de: 'Im Bild: Oulu, 31.12.2007', es: 'En la foto: Oulu, 31 de diciembre de 2007', 'pt-BR': 'Na foto: Oulu, 31 de dezembro de 2007',
+      fr: 'Sur la photo : Oulu, 31 décembre 2007', it: 'Nella foto: Oulu, 31 dicembre 2007', nl: 'Op de foto: Oulu, 31 december 2007',
+      ja: '撮影地：オウル（2007年12月31日）', ko: '촬영지: Oulu, 2007년 12월 31일', 'zh-CN': '拍摄地：奥卢，2007 年 12 月 31 日',
+    },
   },
   "/images/drive/iceCastle.webp": {
     author: "Estormiz", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -334,6 +346,62 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Vaaranlampi_20200620.jpg", title: "Vaaranlampi 20200620.jpg",
     alt: "Vaaranlampi pond in Rovaniemi on a June night",
     taken: "2020-06-20 23:10:33", changes: "Pienennetty 4128×3096 → .webp 1600x1200; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
+  },
+  // ── 6.12.2026: kalenterin kuvattomat tapahtumat (Vesa: "monet kuvat ei näy"). Haettu Commonsin
+  //    rajapinnasta, sha1 = rajapinnan sha1, claim.mjs check VAPAA + saman päivän sisarruudut katsottu.
+  "/images/drive/eventArcticRally.webp": {
+    author: "Vakie81", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Kimi-tunturi10-ss8-03.png", title: "Kimi-tunturi10-ss8-03.png",
+    alt: "A rally car on a snowy special stage at Arctic Lapland Rally 2010 near Rovaniemi",
+    taken: "30 January 2010", changes: "Pienennetty 1920×994 → .webp 1600x828; ei rajausta, ei muita muutoksia.", fetched: '2026-12-06', cost: '0 €',
+  },
+  "/images/drive/eventSamiDay.webp": {
+    author: "Kimberli Mäkäräinen", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Helsingin_p%C3%A4%C3%A4rautatieasema_saamelaisten_kansallisp%C3%A4iv%C3%A4n%C3%A4_2024.jpg", title: "Helsingin päärautatieasema saamelaisten kansallispäivänä 2024.jpg",
+    alt: "The Sámi flag flying above Helsinki Central Station on Sámi National Day 2024",
+    taken: "6 February 2024", changes: "Pienennetty 3000×4000 → .webp 1200x1600; ei rajausta, ei muita muutoksia.", fetched: '2026-12-06', cost: '0 €',
+    pictured: {
+      en: 'Pictured: Helsinki, 6 February 2024', fi: 'Kuvassa: Helsinki 6.2.2024', sv: 'På bilden: Helsingfors 6.2.2024',
+      de: 'Im Bild: Helsinki, 6.2.2024', es: 'En la foto: Helsinki, 6 de febrero de 2024', 'pt-BR': 'Na foto: Helsinque, 6 de fevereiro de 2024',
+      fr: 'Sur la photo : Helsinki, 6 février 2024', it: 'Nella foto: Helsinki, 6 febbraio 2024', nl: 'Op de foto: Helsinki, 6 februari 2024',
+      ja: '撮影地：ヘルシンキ（2024年2月6日）', ko: '촬영지: Helsinki, 2024년 2월 6일', 'zh-CN': '拍摄地：赫尔辛基，2024 年 2 月 6 日',
+    },
+  },
+  "/images/drive/eventPorocup.webp": {
+    author: "anjči from London, UK", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Reindeer_race,_Troms%C3%B8_Norway.jpg", title: "Reindeer race, Tromsø Norway.jpg",
+    alt: "A reindeer race on Sámi National Day 2011 in Tromsø, Norway",
+    taken: "6 February 2011", changes: "Muunnettu .webp-muotoon 1286x854 (alkuperäinen koko); ei rajausta, ei muita muutoksia.", fetched: '2026-12-06', cost: '0 €',
+    pictured: {
+      en: 'Pictured: Tromsø, Norway', fi: 'Kuvassa: Tromssa, Norja', sv: 'På bilden: Tromsø, Norge',
+      de: 'Im Bild: Tromsø, Norwegen', es: 'En la foto: Tromsø (Noruega)', 'pt-BR': 'Na foto: Tromsø, Noruega',
+      fr: 'Sur la photo : Tromsø, Norvège', it: 'Nella foto: Tromsø, Norvegia', nl: 'Op de foto: Tromsø, Noorwegen',
+      ja: '撮影地：ノルウェーのトロムソ', ko: '촬영지: 노르웨이 Tromsø', 'zh-CN': '拍摄地：挪威特罗姆瑟',
+    },
+  },
+  "/images/drive/eventKuninkuusajot.webp": {
+    author: "Skogsfrun", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Renkapp_talvatis.jpg", title: "Renkapp talvatis.jpg",
+    alt: "A reindeer race on frozen lake Talvatis at the Jokkmokk winter market in Sweden, 2017",
+    taken: "3 February 2017", changes: "Muunnettu .webp-muotoon 1000x727 (alkuperäinen koko); ei rajausta, ei muita muutoksia.", fetched: '2026-12-06', cost: '0 €',
+    pictured: {
+      en: 'Pictured: Jokkmokk, Sweden', fi: 'Kuvassa: Jokkmokk, Ruotsi', sv: 'På bilden: Jokkmokk',
+      de: 'Im Bild: Jokkmokk, Schweden', es: 'En la foto: Jokkmokk (Suecia)', 'pt-BR': 'Na foto: Jokkmokk, Suécia',
+      fr: 'Sur la photo : Jokkmokk, Suède', it: 'Nella foto: Jokkmokk, Svezia', nl: 'Op de foto: Jokkmokk, Zweden',
+      ja: '撮影地：スウェーデンのヨックモック', ko: '촬영지: 스웨덴 Jokkmokk', 'zh-CN': '拍摄地：瑞典约克莫克',
+    },
+  },
+  "/images/drive/eventOuluMusic.webp": {
+    author: "Estormiz", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Madetoja_Hall_Oulu_20110503.JPG", title: "Madetoja Hall Oulu 20110503.JPG",
+    alt: "The wooden ceiling and stage of Madetoja Hall in the Oulu Music Centre",
+    taken: "3 May 2011", changes: "Pienennetty 3900×2602 → .webp 1600x1067; ei rajausta, ei muita muutoksia.", fetched: '2026-12-06', cost: '0 €',
+  },
+  "/images/drive/eventInariviikot.webp": {
+    author: "VogelainenMikael", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Inari,_Finland_-_panoramio_(17).jpg", title: "Inari, Finland - panoramio (17).jpg",
+    alt: "A floatplane on the shore of Lake Inari in July, the sun low over the lake",
+    taken: "8 July 2014", changes: "Pienennetty 2816×2112 → .webp 1600x1200; ei rajausta, ei muita muutoksia.", fetched: '2026-12-06', cost: '0 €',
   },
 };
 

@@ -84,6 +84,14 @@ export const IMG = {
   eventRukaFis: '/images/drive/eventRukaFis.webp',
   eventChristmas: '/images/drive/eventChristmas.webp',
   eventNewYear: '/images/drive/eventNewYear.webp',
+  // 6.12.2026: kalenterin talven ja kesän 2027 tapahtumat (Wikimedia Commons, data/photoCredits.ts).
+  // Ulkomailla otetuissa kuvissa näkyvä "Kuvassa: …" -merkintä (photoCredits `pictured`).
+  eventArcticRally: '/images/drive/eventArcticRally.webp',
+  eventSamiDay: '/images/drive/eventSamiDay.webp',
+  eventPorocup: '/images/drive/eventPorocup.webp',
+  eventKuninkuusajot: '/images/drive/eventKuninkuusajot.webp',
+  eventOuluMusic: '/images/drive/eventOuluMusic.webp',
+  eventInariviikot: '/images/drive/eventInariviikot.webp',
   eventMidnightSun: '/images/drive/eventMidnightSun.webp',
   eventFilmFestival: '/images/drive/eventFilmFestival.webp',
   eventRockFestival: '/images/drive/eventRockFestival.webp',

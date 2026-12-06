@@ -7,7 +7,7 @@ import AffiliateCTA from '../components/AffiliateCTA';
 import { IMG } from '../data/images';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
-import { eventImage } from '../data/eventImages';
+import { eventImage, eventFocus } from '../data/eventImages';
 import ImageMark, { photoAlt } from '../components/PhotoCredit';
 import TicketmasterCard from '../components/TicketmasterCard';
 import {
@@ -130,8 +130,8 @@ export default function Events() {
                       {img && (
                         <div className="relative h-36 sm:h-40">
                           <div
-                            className="absolute inset-0 bg-cover bg-center"
-                            style={{ backgroundImage: `url(${img})` }}
+                            className="absolute inset-0 bg-cover"
+                            style={{ backgroundImage: `url(${img})`, backgroundPosition: eventFocus(e.id) }}
                             role="img"
                             aria-label={photoAlt(img, e.name, lang)}
                           />

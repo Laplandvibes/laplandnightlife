@@ -18,7 +18,7 @@ import { CITIES } from '../data/cities';
 import { localizeCity } from '../data/cityI18n';
 import { IMG } from '../data/images';
 import { upcomingEvents } from '../data/events';
-import { eventImage } from '../data/eventImages';
+import { eventImage, eventFocus } from '../data/eventImages';
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 
@@ -72,7 +72,7 @@ export default function Home() {
      syyskuussa 2/3 menneita eivatka voineet vanheta itsestaan; ne poistettiin
      copysta, kun kalenteriin tuli vuosi 2027. */
   const events = upcomingEvents(lang, 3, 3).map((e) => ({
-    name: e.name, when: e.date, desc: e.body, img: eventImage(e.id),
+    name: e.name, when: e.date, desc: e.body, img: eventImage(e.id), focus: eventFocus(e.id),
   }));
 
   const tips = [
@@ -228,8 +228,8 @@ export default function Home() {
               >
                 {e.img ? (
                   <div
-                    className="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700"
-                    style={{ backgroundImage: `url(${e.img})` }}
+                    className="absolute inset-0 bg-cover group-hover:scale-105 transition-transform duration-700"
+                    style={{ backgroundImage: `url(${e.img})`, backgroundPosition: e.focus }}
                   />
                 ) : (
                   <div className="absolute inset-0 bg-gradient-to-br from-night-light via-night to-night" />
@@ -246,7 +246,9 @@ export default function Home() {
                     {e.when}
                   </span>
                 </div>
-                <div className="relative mt-auto p-6 pt-0">
+                {/* pb-11: kuvakrediitti (oikea alakulma, kahdella rivillä kun "Kuvassa: …" on mukana)
+                    ei peitä kuvauksen viimeistä riviä (6.12.2026). */}
+                <div className="relative mt-auto p-6 pt-0 pb-11">
                   <h3 className="font-heading text-2xl text-white tracking-wide mb-2 group-hover:text-pink transition-colors" style={OVERLAY_SHADOW}>{e.name}</h3>
                   <p className="text-sm text-white/90 leading-relaxed line-clamp-4" style={OVERLAY_SHADOW}>{e.desc}</p>
                 </div>

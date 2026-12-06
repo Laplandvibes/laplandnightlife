@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { CalendarDays, ArrowRight } from 'lucide-react';
 import { upcomingEvents } from '../data/events';
-import { eventImage } from '../data/eventImages';
+import { eventImage, eventFocus } from '../data/eventImages';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 import ImageMark from './PhotoCredit';
@@ -49,8 +49,8 @@ export default function PrimeTime() {
             >
               {eventImage(card.id) ? (
                 <div
-                  className="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700"
-                  style={{ backgroundImage: `url(${eventImage(card.id)!})` }}
+                  className="absolute inset-0 bg-cover group-hover:scale-105 transition-transform duration-700"
+                  style={{ backgroundImage: `url(${eventImage(card.id)!})`, backgroundPosition: eventFocus(card.id) }}
                 />
               ) : (
                 /* Ei kuvaa talle tapahtumalle: tumma pohja, ei lainattua valokuvaa. */

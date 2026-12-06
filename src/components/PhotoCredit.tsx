@@ -91,6 +91,8 @@ export function PhotoCredit({ src, linked = true, className = '' }: { src?: stri
   const base = `absolute bottom-0 right-0 z-20 max-w-full whitespace-nowrap rounded-tl bg-black/75 px-1.5 py-[2px] text-[9px] sm:text-[10px] leading-tight text-white ${className}`;
   return (
     <span className={base} data-photo-credit="">
+      {/* Toisen paikan kuva kortin tapahtumalle: missä kuva on otettu, ennen tekijää (6.12.2026). */}
+      {c.pictured && <span className="block">{(lang !== 'en' && c.pictured[lang]) || c.pictured.en}</span>}
       {PHOTO[lang]}:{' '}
       {linked ? (
         <>
