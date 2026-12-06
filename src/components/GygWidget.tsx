@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
-import { ExternalLink } from 'lucide-react';
+import { ArrowUpRight, Clock, ExternalLink, MapPin } from 'lucide-react';
 import { useLang } from '../i18n/useLang';
 import AffiliateCTA from './AffiliateCTA';
+import { gygHref, gygIdOf } from '../shared/gyg/picks';
+import { nightPicks } from '../data/gygNightPicks';
 
 // Map the page language → GetYourGuide widget locale code, so the embedded tour
 // cards render in the visitor's language. Without this the GYG SDK geo-defaults
@@ -26,8 +28,6 @@ const SEE_ALL: Record<string, string> = {
   sv: 'Se alla upplevelser på GetYourGuide',
 };
 
-// Shown only when the embed is blocked (ad-block / tracking-protection) — turns
-// what was a bare empty box + link into an enticing image panel with a CTA.
 /** Näkymätön lähdemaininta ruudunlukijalle sivun kielellä (gate:a11y-nimet 24.10.2026). */
 const POWERED_BY: Record<string, string> = {
   en: 'Powered by GetYourGuide', fi: 'Palvelun tarjoaa GetYourGuide', sv: 'Tillhandahålls av GetYourGuide',
@@ -36,22 +36,13 @@ const POWERED_BY: Record<string, string> = {
   ja: 'GetYourGuide提供', ko: 'GetYourGuide 제공', 'zh-CN': '由 GetYourGuide 提供',
 };
 
-const FALLBACK_LEAD: Record<string, string> = {
-  en: 'Live prices and instant confirmation: open the bookable tours on GetYourGuide.',
-  fi: 'Live-hinnat ja välitön vahvistus: avaa varattavat retket GetYourGuidessa.',
-  de: 'Live-Preise und sofortige Bestätigung: buchbare Touren auf GetYourGuide öffnen.',
-  ja: 'リアルタイムの料金と即時確認：予約可能なツアーを GetYourGuide で開く。',
-  es: 'Precios en tiempo real y confirmación inmediata: abre las excursiones reservables en GetYourGuide.',
-  'pt-BR': 'Preços em tempo real e confirmação imediata: abra os passeios reserváveis no GetYourGuide.',
-  'zh-CN': '实时价格、即时确认，在 GetYourGuide 打开可预订的行程。',
-  ko: '실시간 가격과 즉시 확정: GetYourGuide에서 예약 가능한 투어를 확인하세요.',
-  fr: 'Prix en temps réel et confirmation immédiate : ouvrez les excursions réservables sur GetYourGuide.',
-  it: 'Prezzi in tempo reale e conferma immediata: apra le escursioni prenotabili su GetYourGuide.',
-  nl: 'Actuele prijzen en directe bevestiging: open de boekbare tours op GetYourGuide.',
-  sv: 'Aktuella priser och direkt bekräftelse: öppna de bokningsbara turerna på GetYourGuide.',
-};
 
-const SHADOW = { textShadow: '0 2px 4px rgba(0,0,0,0.85), 0 4px 10px rgba(0,0,0,0.7)' };
+/** Varapaneelin korttien napin teksti. */
+const CHECK: Record<string, string> = {
+  en: 'Check availability', fi: 'Katso saatavuus', de: 'Verfügbarkeit prüfen', ja: '空き状況を見る',
+  es: 'Ver disponibilidad', 'pt-BR': 'Ver disponibilidade', 'zh-CN': '查看可订日期', ko: '예약 가능 여부 확인',
+  fr: 'Voir les disponibilités', it: 'Vedi disponibilità', nl: 'Bekijk beschikbaarheid', sv: 'Se tillgänglighet',
+};
 
 interface GygWidgetProps {
   /** Query for the embedded widget only (its own API, data-gyg-q). Never sent to the Worker. */
@@ -75,8 +66,10 @@ interface GygWidgetProps {
   campaign?: string;
   /** Currency code shown on prices (default EUR). */
   currency?: string;
-  /** Background image for the ad-block fallback panel (on-theme per placement). */
-  fallbackImage?: string;
+  /** Kaupunkisivun tunniste (`rovaniemi`, `levi`, `saariselka`): varakortit ensin siltä paikkakunnalta. */
+  place?: string;
+  /** `summer` = kesäöiden sivu: varapaneelissa ei revontuliretkiä, vain linkki. */
+  topic?: 'night' | 'summer';
   /** true = alysta oma laatikko pois; widget on jo raamitetussa paneelissa.
    *  Ilman tata syntyy KAKSI raamia sisakkain ja ote nayttaa loysalta. */
   bare?: boolean;
@@ -84,12 +77,23 @@ interface GygWidgetProps {
 
 /**
  * GetYourGuide activities widget. Picked up by the Integration Analyzer
- * script in `index.html` (data-gyg-partner-id="VRMKD7N").
+ * script in `index.html` (data-gyg-partner-id="VRMKD7N"), which loads only
+ * after the visitor accepts cookies (consent-gated loader, 8.10.2026).
  *
- * Ad-block resilience: uBlock/Brave/ETP block widget.getyourguide.com, which
- * left the section as an empty bordered box with a bare link. If no iframe has
- * mounted shortly after render we treat the embed as blocked and swap in a
- * designed image panel + booking CTA instead (Vesa 2026-07-08).
+ * 🔴🔴 6.12.2026 (Vesa: *"getyourguide widget ei näy"*): the check used to give up
+ * after 12 s. A reader who accepted cookies later than that got the iframe
+ * loaded INSIDE a box already collapsed to 0 px, so the section stayed on the
+ * fallback for the whole page view (measured live: accept at 3 s = widget
+ * visible, accept at 15 s = iframe present, box `h-0`). Now a MutationObserver
+ * watches the box for the whole life of the component: whenever the iframe
+ * appears, the widget is shown.
+ *
+ * Without consent (or with an ad blocker) the embed never mounts. The fallback
+ * is then the same kind of bookable evening tours as plain cards through the
+ * Worker, not an empty photo panel: GetYourGuide's photos come only through
+ * the widget (the affiliate programme gives us links, not pictures), so the
+ * cards carry no image and no price (gygFreshPrice: prices older than 7 days
+ * are not shown).
  */
 export default function GygWidget({
   query,
@@ -97,39 +101,31 @@ export default function GygWidget({
   count = 6,
   campaign = 'laplandnightlife',
   currency = 'EUR',
-  fallbackImage = '/images/drive/pillarAuroraBars.webp',
+  place,
+  topic = 'night',
   bare = false,
 }: GygWidgetProps) {
   const ref = useRef<HTMLDivElement>(null);
   const lang = useLang();
   const [blocked, setBlocked] = useState(false);
+  const sidBase = campaign.replace(/[^a-z0-9_]/g, '_');
+  const picks = nightPicks(lang, place, topic).slice(0, Math.min(count, 4));
 
   useEffect(() => {
     const w = window as unknown as { GYG?: { trigger?: () => void } };
     if (typeof w.GYG?.trigger === 'function') w.GYG.trigger();
-    // Poll until the iframe mounts (slow loads mount well after 2.5 s) — a
-    // one-shot check left the fallback stuck on (Vesa 2026-07-12). Fallback
-    // stays only if the embed is truly blocked (ad-block etc.).
-    setBlocked(false);
-    let cancelled = false;
-    let waited = 0;
-    const FIRST_CHECK = 2500;
-    const STEP = 1000;
-    const MAX_WAIT = 12000;
-    const tick = (delay: number): ReturnType<typeof setTimeout> =>
-      setTimeout(() => {
-        if (cancelled) return;
-        waited += delay;
-        if (ref.current?.querySelector('iframe')) {
-          setBlocked(false);
-          return;
-        }
-        setBlocked(true);
-        if (waited < MAX_WAIT) tick(STEP);
-      }, delay);
-    const t = tick(FIRST_CHECK);
+    const box = ref.current;
+    if (!box) return;
+    const hasFrame = () => !!box.querySelector('iframe');
+    // The iframe can arrive at any time: on load (consent given earlier), seconds
+    // after the reader clicks "Accept", or never (declined, ad blocker).
+    const mo = new MutationObserver(() => { if (hasFrame()) setBlocked(false); });
+    mo.observe(box, { childList: true, subtree: true });
+    // After 2.5 s without an iframe, show the fallback; the observer above still
+    // swaps the widget in if it turns up later. State only changes in callbacks.
+    const t = setTimeout(() => setBlocked(!hasFrame()), 2500);
     return () => {
-      cancelled = true;
+      mo.disconnect();
       clearTimeout(t);
     };
   }, [query, lang]);
@@ -154,22 +150,53 @@ export default function GygWidget({
       </div>
 
       {blocked ? (
-        <div className="relative flex items-end overflow-hidden rounded-2xl border border-white/10 min-h-[240px]">
-          <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url(${fallbackImage})` }} />
-          {/* Tummennus vain tekstin alle: puhelimella teksti ja nappi vievät paneelin alaosan yli puolivälin,
-              joten liukuväri pysyy tummana 60 %:iin asti (korttiteksti-portti /fi/ 375 px: 2,65:1 ennen). */}
-          <div className="absolute inset-0 bg-gradient-to-t from-night from-20% via-night/85 via-[62%] to-transparent pointer-events-none" />
-          <div className="relative w-full p-6 sm:p-8">
-            <p className="text-sm text-white/90 leading-relaxed max-w-md mb-5" style={SHADOW}>
-              {FALLBACK_LEAD[lang] ?? FALLBACK_LEAD.en}
-            </p>
+        <div>
+          {picks.length > 0 && (
+            <ul className={`grid gap-3 sm:gap-4 ${picks.length >= 4 ? 'sm:grid-cols-2 lg:grid-cols-4' : picks.length === 3 ? 'sm:grid-cols-2 lg:grid-cols-3' : 'sm:grid-cols-2'}`}>
+              {picks.map((p) => (
+                <li key={p.path} className="flex">
+                  {/* Puhelimella rivi (paikka ja kesto, nimi, nuoli), jotta neljä retkeä mahtuu
+                      yhteen näytölliseen; tabletista ylöspäin kortti, jonka nappi on aina alareunassa. */}
+                  <a
+                    href={gygHref(p, lang, `${sidBase}_pick_${gygIdOf(p.path) ?? 'x'}`)}
+                    target="_blank"
+                    rel="sponsored nofollow noopener"
+                    className="lv-tap group flex w-full items-center gap-3 rounded-2xl border border-white/12 bg-white/[0.05] p-4 text-left no-underline transition-colors hover:border-white/30 hover:bg-white/[0.08] sm:flex-col sm:items-stretch sm:gap-0 sm:p-5"
+                  >
+                    <div className="flex min-w-0 flex-1 flex-col">
+                      <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-semibold uppercase tracking-wider text-white/70">
+                        <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
+                          <MapPin size={13} className="text-[#BAE6FD]" aria-hidden="true" />
+                          {p.place}
+                        </span>
+                        {p.duration && (
+                          <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
+                            <Clock size={13} className="text-[#BAE6FD]" aria-hidden="true" />
+                            {p.duration}
+                          </span>
+                        )}
+                      </div>
+                      {/* h3: japanin ja kiinan otsikko saa fraasirajat (shared/cjk), muuten 3時間-kortti katkesi ツ / アー. */}
+                      <h3 className="mt-1.5 font-body text-base font-bold leading-snug text-white normal-case tracking-normal [text-wrap:pretty] sm:mt-3 sm:mb-5">{p.title}</h3>
+                    </div>
+                    <span className="mt-auto hidden items-center justify-center gap-2 rounded-full bg-[#DB2777] px-4 py-2.5 text-sm font-bold text-white transition-colors group-hover:bg-[#BE185D] sm:inline-flex">
+                      {CHECK[lang] ?? CHECK.en}
+                      <ArrowUpRight size={15} aria-hidden="true" />
+                    </span>
+                    <ArrowUpRight size={20} className="shrink-0 text-[#BAE6FD] sm:hidden" aria-label={CHECK[lang] ?? CHECK.en} />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )}
+          <div className="mt-6 text-center">
             <AffiliateCTA
               partner="activities"
-              sid={`${campaign.replace(/[^a-z0-9_]/g, '_')}_fallback`}
+              sid={`${sidBase}_fallback`}
               destination={seeAllPath}
-              className="inline-flex items-center gap-2 bg-[#DB2777] hover:bg-[#BE185D] text-white font-bold px-6 py-3 rounded-xl text-xs sm:text-sm uppercase tracking-wider transition-colors"
+              className="lv-tap inline-flex items-center gap-1.5 text-sm font-semibold text-[#BAE6FD] hover:text-white transition-colors"
             >
-              {SEE_ALL[lang] ?? SEE_ALL.en} <ExternalLink size={14} />
+              {SEE_ALL[lang] ?? SEE_ALL.en} <ExternalLink size={14} aria-hidden="true" />
             </AffiliateCTA>
           </div>
         </div>
@@ -177,7 +204,7 @@ export default function GygWidget({
         <div className="mt-4 text-center">
           <AffiliateCTA
             partner="activities"
-            sid={`${campaign.replace(/[^a-z0-9_]/g, '_')}_see_all`}
+            sid={`${sidBase}_see_all`}
             destination={seeAllPath}
             className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.18em] font-bold text-white/70 hover:text-pink transition-colors"
           >

@@ -123,7 +123,7 @@ export default function Home() {
       <section className="relative py-16 sm:py-20 px-4 sm:px-6 lg:px-8 border-t border-white/5">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-10">
-            <Erotinrivi pino className="text-xs uppercase tracking-[0.25em] text-pink font-bold mb-3" osat={erotinOsat(c.tours.eyebrow)} />
+            <Erotinrivi pino className="text-xs uppercase tracking-[0.25em] text-pink font-bold mb-3 lg:justify-center" osat={erotinOsat(c.tours.eyebrow)} />
             <h2 className="font-heading text-4xl sm:text-5xl text-white tracking-wide mb-3">{c.tours.h}</h2>
             <p className="text-white/85 max-w-xl mx-auto max-lg:w-fit max-lg:text-left">{c.tours.body}</p>
           </div>

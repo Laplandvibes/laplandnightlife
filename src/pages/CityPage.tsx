@@ -266,7 +266,7 @@ export default function CityPage() {
               </div>
               <div className="px-5 pt-4 pb-5">
                 <p className="text-sm text-white/65 leading-relaxed mb-4">{c.gygBody}</p>
-                <GygWidget query={GYG_CITY_Q[city.slug] ?? city.name} seeAllPath={GYG_CITY_PATH[city.slug] ?? 'lapland-finland-l2652'} campaign={`city_${city.slug}`} count={4} bare />
+                <GygWidget query={GYG_CITY_Q[city.slug] ?? city.name} seeAllPath={GYG_CITY_PATH[city.slug] ?? 'lapland-finland-l2652'} campaign={`city_${city.slug}`} count={4} place={city.slug} bare />
               </div>
             </div>
           </aside>
