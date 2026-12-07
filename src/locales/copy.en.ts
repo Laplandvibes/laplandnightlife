@@ -39,9 +39,9 @@ const en = {
         scroll: 'Scroll to content',
       },
       tours: {
-        eyebrow: 'Bookable now · live availability',
+        eyebrow: 'Book online',
         h: "Tonight's and tomorrow's tours",
-        body: 'Aurora chasing, igloo dinners, snowmobile safaris. Real prices, instant confirmation, no fluff between you and the guide.',
+        body: 'Aurora tours, igloo dinners and snowmobile safaris. You book through GetYourGuide, where you\'ll see the price and availability before you pay.',
       },
       scenes: {
         h: 'There is no single "Lapland nightlife".',

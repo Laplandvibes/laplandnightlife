@@ -25,6 +25,7 @@ import { COPY } from '../locales/copy';
 import { AppPromoHero } from '../components/AppPromo';
 import ImageMark, { photoAlt } from '../components/PhotoCredit';
 import { Erotinrivi, erotinOsat } from '../shared/Erotin';
+import { fraasiLapset } from '../shared/cjk/otsikko';
 
 // Text-shadow for copy that sits over a photo (same recipe as PrimeTime).
 const OVERLAY_SHADOW = { textShadow: '0 2px 4px rgba(0,0,0,0.85), 0 4px 10px rgba(0,0,0,0.7)' };
@@ -125,7 +126,7 @@ export default function Home() {
           <div className="text-center mb-10">
             <Erotinrivi pino className="text-xs uppercase tracking-[0.25em] text-pink font-bold mb-3 lg:justify-center" osat={erotinOsat(c.tours.eyebrow)} />
             <h2 className="font-heading text-4xl sm:text-5xl text-white tracking-wide mb-3">{c.tours.h}</h2>
-            <p className="text-white/85 max-w-xl mx-auto max-lg:w-fit max-lg:text-left">{c.tours.body}</p>
+            <p className="text-white/85 max-w-xl mx-auto max-lg:w-fit max-lg:text-left [text-wrap:pretty] [&:has(>wbr)]:[word-break:keep-all] [&:lang(ko)]:[word-break:keep-all]">{fraasiLapset(c.tours.body)}</p>
           </div>
           <GygWidget query="Rovaniemi nightlife aurora" seeAllPath="rovaniemi-l2653" campaign="home_tours_top" count={6} />
         </div>

@@ -45,9 +45,9 @@ const fr = {
       scroll: 'Faire défiler',
     },
     tours: {
-      eyebrow: 'Réservable maintenant · disponibilités en direct',
+      eyebrow: 'Réservation en ligne',
       h: 'Les sorties de ce soir et de demain',
-      body: 'Chasse aux aurores, dîners en igloo, safaris en motoneige. Vrais prix, confirmation immédiate, rien entre vous et le guide.',
+      body: 'Sorties aurores boréales, dîners en igloo et safaris en motoneige. Vous réservez sur GetYourGuide, où le prix et les disponibilités s\'affichent avant le paiement.',
     },
     scenes: {
       h: 'Il n\'y a pas une seule « vie nocturne en Laponie ».',

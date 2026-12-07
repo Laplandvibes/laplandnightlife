@@ -45,9 +45,9 @@ const it = {
       scroll: 'Scorra per i contenuti',
     },
     tours: {
-      eyebrow: 'Prenotabile ora · disponibilità in tempo reale',
+      eyebrow: 'Prenotazione online',
       h: 'I tour di stasera e di domani',
-      body: 'Caccia all\'aurora, cene in igloo, safari in motoslitta. Prezzi reali, conferma immediata, nulla tra Lei e la guida.',
+      body: 'Tour dell\'aurora boreale, cene in igloo e safari in motoslitta. Si prenota su GetYourGuide, dove prezzo e disponibilità sono visibili prima del pagamento.',
     },
     scenes: {
       h: 'Non esiste una sola "vita notturna in Lapponia".',

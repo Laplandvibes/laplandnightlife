@@ -42,9 +42,9 @@ const ptBR = {
       scroll: 'Rolar para o conteúdo',
     },
     tours: {
-      eyebrow: 'Reservável agora · disponibilidade ao vivo',
+      eyebrow: 'Reserva online',
       h: 'Tours de hoje à noite e amanhã',
-      body: 'Caça à aurora, jantares no iglu, safáris de moto de neve. Preços reais, confirmação imediata, nada entre você e o guia.',
+      body: 'Passeios de aurora boreal, jantares em iglu e safáris de moto de neve. Você reserva pelo GetYourGuide, onde vê o preço e a disponibilidade antes de pagar.',
     },
     scenes: {
       h: 'Não existe uma única "vida noturna da Lapônia".',

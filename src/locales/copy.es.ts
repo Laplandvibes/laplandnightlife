@@ -42,9 +42,9 @@ const es = {
       scroll: 'Desplazarse al contenido',
     },
     tours: {
-      eyebrow: 'Reservable ahora · disponibilidad en vivo',
+      eyebrow: 'Reserva en línea',
       h: 'Tours de esta noche y mañana',
-      body: 'Caza de auroras, cenas en iglú, safaris en motonieve. Precios reales, confirmación inmediata, nada entre usted y el guía.',
+      body: 'Excursiones de auroras boreales, cenas en iglú y safaris en motonieve. La reserva se hace en GetYourGuide, donde verá el precio y la disponibilidad antes de pagar.',
     },
     scenes: {
       h: 'No existe una sola «vida nocturna laponesa».',

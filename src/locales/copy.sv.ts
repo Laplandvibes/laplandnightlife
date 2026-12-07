@@ -45,9 +45,9 @@ const sv = {
       scroll: 'Skrolla till innehållet',
     },
     tours: {
-      eyebrow: 'Bokningsbart nu · live-tillgänglighet',
+      eyebrow: 'Boka online',
       h: 'Turer för i kväll och i morgon',
-      body: 'Norrskensjakt, iglomiddagar, snöskotersafarier. Verkliga priser, direkt bekräftelse, inget brus mellan dig och guiden.',
+      body: 'Norrskensturer, iglomiddagar och snöskotersafarier. Du bokar via GetYourGuide, där du ser priset och lediga tider innan du betalar.',
     },
     scenes: {
       h: 'Det finns inte ett enda "Lapplands nattliv".',

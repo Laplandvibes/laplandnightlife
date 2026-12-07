@@ -40,9 +40,9 @@ const fi = {
         scroll: 'Vieritä alas',
       },
       tours: {
-        eyebrow: 'Varattavissa nyt · live-saatavuus',
+        eyebrow: 'Varaa verkossa',
         h: 'Tämän illan ja huomisen retket',
-        body: 'Revontulijahdit, iglu-illalliset, moottorikelkkasafarit. Oikeat hinnat, vahvistus heti, ei välikäsiä.',
+        body: 'Revontuliretket, igluillalliset ja moottorikelkkasafarit. Varaus tehdään GetYourGuidessa, jossa näet hinnan ja vapaat ajat ennen kuin maksat.',
       },
       scenes: {
         h: 'Lapin yöelämä ei ole yksi asia.',

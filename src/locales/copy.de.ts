@@ -40,9 +40,9 @@ const de = {
         scroll: 'Zum Inhalt scrollen',
       },
       tours: {
-        eyebrow: 'Jetzt buchbar · Live-Verfügbarkeit',
+        eyebrow: 'Online buchen',
         h: 'Touren für heute und morgen',
-        body: 'Polarlichtjagd, Iglu-Dinner, Schneemobil-Safaris. Echte Preise, sofortige Bestätigung, kein Schnickschnack zwischen Ihnen und dem Guide.',
+        body: 'Polarlichttouren, Iglu-Dinner und Schneemobilsafaris. Sie buchen über GetYourGuide und sehen dort Preis und Verfügbarkeit, bevor Sie bezahlen.',
       },
       scenes: {
         h: 'Ein einheitliches „Lappland-Nachtleben“ gibt es nicht.',

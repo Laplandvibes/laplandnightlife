@@ -45,9 +45,9 @@ const nl = {
       scroll: 'Scroll naar de inhoud',
     },
     tours: {
-      eyebrow: 'Nu te boeken · live beschikbaarheid',
+      eyebrow: 'Online boeken',
       h: 'Tours voor vanavond en morgen',
-      body: 'Noorderlicht-jachten, iglo-diners, sneeuwscooter-safari\'s. Echte prijzen, directe bevestiging, geen ruis tussen u en de gids.',
+      body: 'Noorderlichttochten, iglodiners en sneeuwscootersafari\'s. U boekt via GetYourGuide en ziet daar de prijs en beschikbaarheid voordat u betaalt.',
     },
     scenes: {
       h: 'Er is niet één "Lapland uitgaansleven".',
