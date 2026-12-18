@@ -211,7 +211,7 @@ export default function Events() {
             <h2 className="font-heading text-3xl sm:text-4xl text-white tracking-wide mb-2">{c.gygH}</h2>
             <p className="text-white/80 max-w-xl mx-auto max-lg:w-fit max-lg:text-left">{c.gygBody}</p>
           </div>
-          <GygWidget query="Lapland festivals tours" seeAllPath="lapland-finland-l2652" campaign="events_pillar" count={6} />
+          <GygWidget query="Lapland festivals tours" seeAllPath="lapland-finland-l2652/northern-lights-tc310" campaign="events_pillar" count={6} picksOnly />
         </div>
       </section>
 

@@ -73,6 +73,9 @@ interface GygWidgetProps {
   /** true = alysta oma laatikko pois; widget on jo raamitetussa paneelissa.
    *  Ilman tata syntyy KAKSI raamia sisakkain ja ote nayttaa loysalta. */
   bare?: boolean;
+  /** true = vain omat, käsin valitut kortit, ei upotusta. Upotus vaihtaa sisältöään itse: tapahtumasivulla se näytti 18.12.2026
+   *  karhujen katseluretken (t964455), joka ei sovi otsikkoon ja voi olla maksavan kumppanin (Bear Kuusamo) kilpailijan. */
+  picksOnly?: boolean;
 }
 
 /**
@@ -104,14 +107,17 @@ export default function GygWidget({
   place,
   topic = 'night',
   bare = false,
+  picksOnly = false,
 }: GygWidgetProps) {
   const ref = useRef<HTMLDivElement>(null);
   const lang = useLang();
-  const [blocked, setBlocked] = useState(false);
+  const [embedMissing, setBlocked] = useState(false);
+  const blocked = picksOnly || embedMissing;
   const sidBase = campaign.replace(/[^a-z0-9_]/g, '_');
   const picks = nightPicks(lang, place, topic).slice(0, Math.min(count, 4));
 
   useEffect(() => {
+    if (picksOnly) return;
     const w = window as unknown as { GYG?: { trigger?: () => void } };
     if (typeof w.GYG?.trigger === 'function') w.GYG.trigger();
     const box = ref.current;
@@ -128,12 +134,12 @@ export default function GygWidget({
       mo.disconnect();
       clearTimeout(t);
     };
-  }, [query, lang]);
+  }, [query, lang, picksOnly]);
 
   return (
     <div className={blocked || bare ? '' : 'bg-night-light/40 border border-cream/25 rounded-2xl p-4 sm:p-6'}>
       {/* Embed target — kept mounted (just hidden when blocked) so the SDK can populate it. */}
-      <div
+      {!picksOnly && <div
         ref={ref}
         className={blocked ? 'h-0 overflow-hidden' : ''}
         key={`gyg-${lang}-${query}`}
@@ -147,7 +153,7 @@ export default function GygWidget({
         data-gyg-q={query}
       >
         <span className="sr-only">{POWERED_BY[lang] ?? POWERED_BY.en}</span>
-      </div>
+      </div>}
 
       {blocked ? (
         <div>
