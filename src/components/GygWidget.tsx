@@ -158,16 +158,18 @@ export default function GygWidget({
       {blocked ? (
         <div>
           {picks.length > 0 && (
-            <ul className={`grid gap-3 sm:gap-4 ${picks.length >= 4 ? 'sm:grid-cols-2 lg:grid-cols-4' : picks.length === 3 ? 'sm:grid-cols-2 lg:grid-cols-3' : 'sm:grid-cols-2'}`}>
+            <ul className={`grid gap-3 sm:gap-4 ${bare ? 'sm:grid-cols-2 lg:grid-cols-1' : picks.length >= 4 ? 'sm:grid-cols-2 lg:grid-cols-4' : picks.length === 3 ? 'sm:grid-cols-2 lg:grid-cols-3' : 'sm:grid-cols-2'}`}>
               {picks.map((p) => (
                 <li key={p.path} className="flex">
                   {/* Puhelimella rivi (paikka ja kesto, nimi, nuoli), jotta neljä retkeä mahtuu
-                      yhteen näytölliseen; tabletista ylöspäin kortti, jonka nappi on aina alareunassa. */}
+                      yhteen näytölliseen; tabletista ylöspäin kortti, jonka nappi on aina alareunassa.
+                      Kaupunkisivun 340 px:n sivupalstassa (`bare`, lg) sama rivi kuin puhelimella: neljä palstaa
+                      rinnakkain hajotti nimet tavuiksi (löytyi 19.12.2026). */}
                   <a
                     href={gygHref(p, lang, `${sidBase}_pick_${gygIdOf(p.path) ?? 'x'}`)}
                     target="_blank"
                     rel="sponsored nofollow noopener"
-                    className="lv-tap group flex w-full items-center gap-3 rounded-2xl border border-white/12 bg-white/[0.05] p-4 text-left no-underline transition-colors hover:border-white/30 hover:bg-white/[0.08] sm:flex-col sm:items-stretch sm:gap-0 sm:p-5"
+                    className={`lv-tap group flex w-full items-center gap-3 rounded-2xl border border-white/12 bg-white/[0.05] p-4 text-left no-underline transition-colors hover:border-white/30 hover:bg-white/[0.08] sm:flex-col sm:items-stretch sm:gap-0 sm:p-5${bare ? ' lg:flex-row lg:items-center lg:gap-3 lg:p-4' : ''}`}
                   >
                     <div className="flex min-w-0 flex-1 flex-col">
                       <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-semibold uppercase tracking-wider text-white/70">
@@ -183,13 +185,13 @@ export default function GygWidget({
                         )}
                       </div>
                       {/* h3: japanin ja kiinan otsikko saa fraasirajat (shared/cjk), muuten 3時間-kortti katkesi ツ / アー. */}
-                      <h3 className="mt-1.5 font-body text-base font-bold leading-snug text-white normal-case tracking-normal [text-wrap:pretty] sm:mt-3 sm:mb-5">{p.title}</h3>
+                      <h3 className={`mt-1.5 font-body text-base font-bold leading-snug text-white normal-case tracking-normal [text-wrap:pretty] sm:mt-3 sm:mb-5${bare ? ' lg:mt-1.5 lg:mb-0' : ''}`}>{p.title}</h3>
                     </div>
-                    <span className="mt-auto hidden items-center justify-center gap-2 rounded-full bg-[#DB2777] px-4 py-2.5 text-sm font-bold text-white transition-colors group-hover:bg-[#BE185D] sm:inline-flex">
+                    <span className={`mt-auto hidden items-center justify-center gap-2 rounded-full bg-[#DB2777] px-4 py-2.5 text-sm font-bold text-white transition-colors group-hover:bg-[#BE185D] sm:inline-flex${bare ? ' lg:hidden' : ''}`}>
                       {CHECK[lang] ?? CHECK.en}
                       <ArrowUpRight size={15} aria-hidden="true" />
                     </span>
-                    <ArrowUpRight size={20} className="shrink-0 text-[#BAE6FD] sm:hidden" aria-label={CHECK[lang] ?? CHECK.en} />
+                    <ArrowUpRight size={20} className={`shrink-0 text-[#BAE6FD] sm:hidden${bare ? ' lg:block' : ''}`} aria-label={CHECK[lang] ?? CHECK.en} />
                   </a>
                 </li>
               ))}
