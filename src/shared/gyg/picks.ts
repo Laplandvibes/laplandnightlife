@@ -641,22 +641,21 @@ export const HUB_PICKS: GygPick[] = [
   {
     path: "rovaniemi-l2653/northern-lights-tour-guaranteed-viewing-unlimited-mileage-t492901",
     price: "198 €",
-    title: "Northern Lights Tour with Guaranteed Sightings",
-    // sv–pt-BR ja CJK samat kuin shared/resortHubs/levi.ts:n saman konseptin
-    // Levi-tuotteella t693623 (47426d9). fi sanoo "retki" eikä GYG:n "kierros",
-    // koska 8 tunnin revontulijahti ei ole kiertoajelu (natiivikatselmus 26.9.).
+    title: "Northern Lights Tour from Rovaniemi",
+    // 🔴 Oma neutraali nimi lähtöpaikan mukaan, ei GetYourGuiden "guaranteed sightings" (Hero 18.12.2026): revontulia ei voi taata, ja
+    // lukija pitäisi lausetta meidän lupauksenamme. Mahdollisen rahat takaisin -ehdon saa kertoa vain tuotesivulta tarkistettuna.
     titles: {
-      fi: "Revontuliretki, jolla revontulet taataan",
-      sv: "Norrskenstur med garanterat norrsken",
-      de: "Polarlicht-Tour mit Sichtungsgarantie",
-      es: "Excursión de aurora boreal con avistamiento garantizado",
-      fr: "Excursion aux aurores boréales avec observation garantie",
-      it: "Tour dell’aurora boreale con avvistamento garantito",
-      nl: "Noorderlichttocht met gegarandeerd noorderlicht",
-      "pt-BR": "Passeio de aurora boreal com avistamento garantido",
-      ja: "オーロラ鑑賞保証付きツアー",
-      ko: "오로라 관측 보장 투어",
-      "zh-CN": "北极光观赏之旅（保证看到）",
+      fi: "Revontuliretki Rovaniemeltä",
+      sv: "Norrskenstur från Rovaniemi",
+      de: "Polarlicht-Tour ab Rovaniemi",
+      es: "Excursión de aurora boreal desde Rovaniemi",
+      fr: "Excursion aux aurores boréales au départ de Rovaniemi",
+      it: "Tour dell’aurora boreale da Rovaniemi",
+      nl: "Noorderlichttocht vanuit Rovaniemi",
+      "pt-BR": "Passeio de aurora boreal saindo de Rovaniemi",
+      ja: "ロヴァニエミ発オーロラツアー",
+      ko: "로바니에미 출발 오로라 투어",
+      "zh-CN": "从罗瓦涅米出发的北极光之旅",
     },
     place: "Rovaniemi",
     duration: "8 h",

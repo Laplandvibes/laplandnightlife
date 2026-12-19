@@ -20,6 +20,9 @@ import { isSummerSeason } from './images';
 // Järjestys: neljä ensimmäistä ovat etusivun kortit (neljä eri retkeä, kolme paikkakuntaa).
 const NIGHT_IDS = ['492901', '192594', '600186', '805244', '762238', '693623'];
 
+/** Saman järjestäjän sama retki eri lähtöpaikoista: kortteihin vain toinen. */
+const SAME_TOUR = ['492901', '693623'];
+
 const ALL: GygPick[] = [...HUB_PICKS, ...ACTIVITIES_PICKS, ...WELLNESS_PICKS, ...VISIT_PICKS, ...CHRISTMAS_PICKS];
 
 const NIGHT: GygPick[] = NIGHT_IDS
@@ -44,8 +47,8 @@ export function nightPicks(lang: string, city?: string, topic: 'night' | 'summer
   const ordered = place
     ? [...rows.filter((r) => r.source.place === place), ...rows.filter((r) => r.source.place !== place)]
     : rows;
-  // Sama nimi kahdesti (Rovaniemen ja Levin "taattu revontuliretki") näyttää kaksoiskappaleelta:
-  // jälkimmäinen pois.
-  const seen = new Set<string>();
-  return ordered.filter((r) => (seen.has(r.title) ? false : (seen.add(r.title), true)));
+  // Sama retki kahdesta lähtöpaikasta (Rovaniemi t492901, Levi t693623) näyttää kaksoiskappaleelta: jälkimmäinen pois.
+  // Verrataan tunnisteita, koska nimet eroavat toisistaan lähtöpaikan mukaan (19.12.2026).
+  const own = ordered.find((r) => SAME_TOUR.some((id) => r.path.endsWith(`-t${id}`)));
+  return ordered.filter((r) => r === own || !SAME_TOUR.some((id) => r.path.endsWith(`-t${id}`)));
 }
