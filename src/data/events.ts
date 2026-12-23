@@ -99,22 +99,22 @@ const CALENDAR: CalendarEvent[] = [
     nl: { name: 'Ruka Nordic, opening van de wereldbeker', city: 'Ruka', body: 'Seizoensopening van de wereldbeker langlaufen, noordse combinatie en schansspringen, voor het 25e jaar. Het schansspringen loopt door tot in de avond (vrijdag 18:15, zaterdag 17:30), en in het stadion zijn meerdere bars.' },
     sv: { name: 'Ruka Nordic, världscuppremiär', city: 'Ruka', body: 'Världscuppremiär i längdskidåkning, nordisk kombination och backhoppning, för 25:e året. Backhoppningen pågår in på kvällen (fredag 18:15, lördag 17:30), och på stadion finns flera barer.' },
   } },
-  // levi.fi 22.12.2025: "Levi's traditional New Year's fireworks are organized near the front slope on New Year's Eve at
-  // midnight." rovaniemi.fi 30.12.2024: "Ilotulitus jokirannassa klo 24". ouka.fi 30.12.2025: "The city of Oulu does not
-  // organize a firework display." Vuoden 2026/27 ohjelmaa ei vielä julkaistu (16.10.2026).
+  // Luettu 23.12.2026: levi.fi/tapahtumat/uusi-vuosi-2026 (ilotulitus klo 24 eturinteillä), rovaniemi.fi 17.12.2026
+  // (ilotulitus klo 24, katselu Pohjanhovin rannassa), kemi.fi/tapahtumat/uusivuosi2026 (klo 21 Sisäsatama),
+  // laplandnorth.fi (Saariselkä klo 20). Vuosittain uusi tarkistus 17.–23.12.
   { id: 'new-year', start: '2026-12-31', t: {
-    en: { name: "New Year's Eve fireworks", city: 'Levi · Rovaniemi', body: "Levi's traditional fireworks go up at midnight by the Front Slopes, and Rovaniemi has held its city fireworks on the riverside at midnight. The City of Oulu does not organise a display." },
-    fi: { name: 'Uudenvuoden ilotulitukset', city: 'Levi · Rovaniemi', body: 'Levin perinteinen ilotulitus ammutaan keskiyöllä eturinteen lähellä, ja Rovaniemen kaupungin ilotulitus on ollut jokirannassa keskiyöllä. Oulun kaupunki ei järjestä ilotulitusta.' },
-    de: { name: 'Silvester-Feuerwerk', city: 'Levi · Rovaniemi', body: 'Das traditionelle Feuerwerk in Levi steigt um Mitternacht an den Front Slopes, und Rovaniemi hat sein städtisches Feuerwerk um Mitternacht am Flussufer gezündet. Die Stadt Oulu veranstaltet kein Feuerwerk.' },
-    ja: { name: '大晦日の花火', city: 'レヴィ · ロヴァニエミ', body: 'レヴィでは恒例の花火が真夜中にフロントスロープ近くで打ち上げられ、ロヴァニエミでは市の花火が真夜中に川岸で行われてきました。オウル市は花火を主催していません。' },
-    es: { name: 'Fuegos artificiales de Año Nuevo', city: 'Levi · Rovaniemi', body: 'Los fuegos artificiales tradicionales de Levi se lanzan a medianoche junto a las Front Slopes, y Rovaniemi ha celebrado sus fuegos artificiales municipales a medianoche junto al río. El Ayuntamiento de Oulu no organiza fuegos artificiales.' },
-    'pt-BR': { name: 'Fogos de Ano-Novo', city: 'Levi · Rovaniemi', body: 'Os fogos tradicionais de Levi sobem à meia-noite perto das Front Slopes, e Rovaniemi tem feito sua queima de fogos à meia-noite na beira do rio. A prefeitura de Oulu não organiza queima de fogos.' },
-    'zh-CN': { name: '跨年烟花', city: '莱维 · 罗瓦涅米', body: '莱维的传统烟花在午夜于正面雪坡附近燃放，罗瓦涅米市的烟花一直是午夜在河岸燃放。奥卢市不组织烟花表演。' },
-    ko: { name: '새해 전야 불꽃놀이', city: '레비 · 로바니에미', body: '레비의 전통 불꽃놀이는 자정에 프런트 슬로프 근처에서 열리고, 로바니에미는 시 불꽃놀이를 자정에 강변에서 열어 왔습니다. 오울루시는 불꽃놀이를 열지 않습니다.' },
-    fr: { name: "Feux d'artifice du Nouvel An", city: 'Levi · Rovaniemi', body: "Le feu d'artifice traditionnel de Levi est tiré à minuit près des Front Slopes, et Rovaniemi a tiré son feu d'artifice municipal à minuit au bord de la rivière. La ville d'Oulu n'organise pas de feu d'artifice." },
-    it: { name: "Fuochi d'artificio di Capodanno", city: 'Levi · Rovaniemi', body: "I fuochi tradizionali di Levi partono a mezzanotte vicino alle Front Slopes, e Rovaniemi ha fatto i fuochi cittadini a mezzanotte sulla riva del fiume. Il comune di Oulu non organizza fuochi d'artificio." },
-    nl: { name: 'Oudejaarsvuurwerk', city: 'Levi · Rovaniemi', body: 'Het traditionele vuurwerk van Levi gaat om middernacht de lucht in bij de Front Slopes, en Rovaniemi hield het stadsvuurwerk om middernacht aan de rivieroever. De stad Oulu organiseert geen vuurwerk.' },
-    sv: { name: 'Nyårsfyrverkerier', city: 'Levi · Rovaniemi', body: 'Levis traditionella fyrverkeri skjuts upp vid midnatt nära Front Slopes, och Rovaniemi har haft sitt stadsfyrverkeri vid midnatt på älvstranden. Oulu stad ordnar inget fyrverkeri.' },
+    en: { name: "New Year's Eve fireworks", city: 'Levi · Rovaniemi', body: 'Levi\'s fireworks go up at midnight on the Front Slopes, and the City of Rovaniemi fires its display at midnight by the Kemijoki river. Saariselkä has its fireworks at 20:00 and Kemi at 21:00.' },
+    fi: { name: 'Uudenvuoden ilotulitukset', city: 'Levi · Rovaniemi', body: 'Levin ilotulitus ammutaan keskiyöllä eturinteillä ja Rovaniemen kaupungin ilotulitus keskiyöllä Kemijoen rannassa. Saariselällä raketit nähdään jo klo 20:00 ja Kemissä klo 21:00.' },
+    de: { name: 'Silvester-Feuerwerk', city: 'Levi · Rovaniemi', body: 'In Levi steigt das Feuerwerk um Mitternacht an den Front Slopes, in Rovaniemi um Mitternacht am Fluss Kemijoki. In Saariselkä beginnt es schon um 20:00 Uhr, in Kemi um 21:00 Uhr.' },
+    ja: { name: '大晦日の花火', city: 'レヴィ · ロヴァニエミ', body: 'レヴィの花火は深夜0時にFront Slopes（正面ゲレンデ）で、ロヴァニエミ市の花火も深夜0時にケミ川の岸辺で上がります。サーリセルカは20:00、ケミは21:00と早めです。' },
+    es: { name: 'Fuegos artificiales de Año Nuevo', city: 'Levi · Rovaniemi', body: 'En Levi los fuegos se lanzan a medianoche en las Front Slopes, y en Rovaniemi a medianoche junto al río Kemijoki. En Saariselkä son ya a las 20:00 y en Kemi a las 21:00.' },
+    'pt-BR': { name: 'Fogos de Ano-Novo', city: 'Levi · Rovaniemi', body: 'Em Levi a queima de fogos é à meia-noite nas Front Slopes, e em Rovaniemi, à meia-noite na beira do rio Kemijoki. Em Saariselkä é já às 20:00 e em Kemi às 21:00.' },
+    'zh-CN': { name: '跨年烟花', city: '莱维 · 罗瓦涅米', body: '莱维的烟花午夜在 Front Slopes（正面雪坡）燃放，罗瓦涅米市的烟花午夜在凯米河畔燃放。萨利色尔卡 20:00 就有烟花，凯米是 21:00。' },
+    ko: { name: '새해 전야 불꽃놀이', city: '레비 · 로바니에미', body: '레비의 불꽃놀이는 자정에 Front Slopes(정면 슬로프)에서, 로바니에미시의 불꽃놀이는 자정에 케미강 강변에서 열립니다. 사리셀카는 20:00, 케미는 21:00로 더 이릅니다.' },
+    fr: { name: "Feux d'artifice du Nouvel An", city: 'Levi · Rovaniemi', body: 'À Levi, le feu d\'artifice est tiré à minuit sur les Front Slopes, et à Rovaniemi à minuit au bord du Kemijoki. À Saariselkä, il commence dès 20 h et à Kemi à 21 h.' },
+    it: { name: "Fuochi d'artificio di Capodanno", city: 'Levi · Rovaniemi', body: 'A Levi i fuochi partono a mezzanotte sulle Front Slopes, a Rovaniemi a mezzanotte sulla riva del fiume Kemijoki. A Saariselkä sono già alle 20:00 e a Kemi alle 21:00.' },
+    nl: { name: 'Oudejaarsvuurwerk', city: 'Levi · Rovaniemi', body: 'Het vuurwerk van Levi gaat om middernacht af op de Front Slopes, dat van de stad Rovaniemi om middernacht aan de rivier de Kemijoki. In Saariselkä begint het al om 20:00 en in Kemi om 21:00.' },
+    sv: { name: 'Nyårsfyrverkerier', city: 'Levi · Rovaniemi', body: 'Levis fyrverkeri skjuts upp vid midnatt på Front Slopes, och Rovaniemi stads fyrverkeri vid midnatt vid älven Kemijoki. I Saariselkä är det redan 20:00 och i Kemi 21:00.' },
   } },
   // skabmagovat.fi: "Inari, Aanaar, Finland 28.1.-31.1.2027"; paikat Siida, Sajos, Lumiteatteri; 2026 Skábmaklubba
   // K-18 pe ja la Sajoksessa (16.10.2026).

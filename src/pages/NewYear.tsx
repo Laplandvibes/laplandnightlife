@@ -11,21 +11,24 @@ import { COPY } from '../locales/copy';
 /* Uudenvuodenaatto Lapissa (16.10.2026). Kysynta OpenSEO 16.10.: it "capodanno in
    lapponia" 390/kk, de "silvester lappland" 260, en-UK "new year in lapland" 170,
    fr 140, nl 110, es 70 (memory/_liiketoiminta/02-LaplandVibes/SEO/LAPLANDNIGHTLIFE-AUDIT-20261016.md).
-   Jokainen fakta on copyssa lahteen vuoden kanssa; lahteet: side-session-notes
-   uusivuosi-rovaniemi-oulu.md, uusivuosi-keskukset.md, uusivuosi-kaytanto.md.
-   🔴 Vuoden 2026 ohjelmat julkaistaan yleensa 17.–30.12.: paivita kortit silloin
-   ja vaihda copyn `checked`-rivi. */
+   Jokainen fakta on copyssa lahteen ja lukupaivan kanssa.
+   PAIVITETTY 23.12.2026 jarjestajien omista ohjelmista (12 paikkakuntaa, 12 kielta).
+   🔴 Joka vuosi 17.–23.12.: lue ohjelmat, pelastuslaitoksen kiellot (pelastustoimi.fi/lappi) ja
+   Alkon 1.1. ajat uudelleen, paivita kortit ja vaihda copyn `checked`-rivi. */
 
 // Kortin jarjestys + kaupunkisivu, jolle kortti linkittaa (null = ei omaa sivua).
 const TOWNS: { id: string; slug: string | null }[] = [
   { id: 'rovaniemi', slug: 'rovaniemi' },
   { id: 'levi', slug: 'levi' },
+  { id: 'kittila', slug: 'kittila' },
   { id: 'yllas', slug: 'yllas' },
   { id: 'pyha', slug: 'pyha-luosto' },
   { id: 'ruka', slug: 'ruka' },
   { id: 'saariselka', slug: 'saariselka' },
   { id: 'kemi', slug: 'kemi' },
   { id: 'tornio', slug: null },
+  { id: 'posio', slug: null },
+  { id: 'muonio', slug: 'muonio' },
   { id: 'oulu', slug: 'oulu' },
 ];
 
