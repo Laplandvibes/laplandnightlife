@@ -157,7 +157,7 @@ const sv = {
     },
     gygEyebrow: 'Bokningsbart nu',
     gygH: 'Kombinera festivalen med en tur',
-    gygBody: 'Norrskensjakter mellan konserter, hundspannssafarier, samisk kulturdag i Inari.',
+    gygBody: 'Kvällsturer på jakt efter norrsken från Rovaniemi, Levi och Saariselkä. Säsongen går från slutet av augusti till början av april.',
     ctaH: 'Planera resan kring datumet',
     ctaBody: 'Under festivalhelger går sängarna fort: boka boendet när du köper biljetten.',
     ctaBtn: 'Sök hotell efter datum →',

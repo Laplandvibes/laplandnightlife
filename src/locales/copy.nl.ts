@@ -157,7 +157,7 @@ const nl = {
     },
     gygEyebrow: 'Nu te boeken',
     gygH: 'Combineer het festival met een tour',
-    gygBody: 'Noorderlichtjachten tussen optredens, husky-safari\'s, Sámi-cultuurdag in Inari.',
+    gygBody: 'Avondtours op zoek naar het noorderlicht vanuit Rovaniemi, Levi en Saariselkä. Het seizoen loopt van eind augustus tot begin april.',
     ctaH: 'Plan de reis rond de datum',
     ctaBody: 'Op festivalweekends zijn de bedden snel weg: boek uw verblijf wanneer u uw ticket koopt.',
     ctaBtn: 'Hotels zoeken op datum →',

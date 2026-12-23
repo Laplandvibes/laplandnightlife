@@ -157,7 +157,7 @@ const it = {
     },
     gygEyebrow: 'Prenotabile ora',
     gygH: 'Unisci festival ed escursione',
-    gygBody: 'Caccia all\'aurora nelle notti del festival, safari husky tra uno spettacolo e l\'altro, giornata culturale sámi a Inari.',
+    gygBody: 'Escursioni serali a caccia di aurora boreale da Rovaniemi, Levi e Saariselkä. La stagione va da fine agosto a inizio aprile.',
     ctaH: 'Pianifichi il viaggio sulla data',
     ctaBody: "Nei weekend di festival i letti finiscono presto: prenoti l'alloggio quando compra il biglietto.",
     ctaBtn: 'Cerchi hotel per data →',

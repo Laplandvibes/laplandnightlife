@@ -146,7 +146,7 @@ const fi = {
       },
       gygEyebrow: 'Varattavissa nyt',
       gygH: 'Yhdistä festivaali retken kanssa',
-      gygBody: 'Revontulijahdit festivaali-iltoina, husky-safarit keikkojen välissä, Inarin saamelaiskulttuuripäivä.',
+      gygBody: 'Revontuliretkiä iltaisin Rovaniemeltä, Leviltä ja Saariselältä. Kausi kestää elokuun lopusta huhtikuun alkuun.',
       ctaH: 'Suunnittele matka päivämäärän ympärille',
       ctaBody: 'Festivaaliviikonloppuina sängyt menevät nopeasti: varaa majoitus samalla kun ostat lipun.',
       ctaBtn: 'Etsi hotelleja päivämäärän mukaan →',

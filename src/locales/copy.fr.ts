@@ -157,7 +157,7 @@ const fr = {
     },
     gygEyebrow: 'Réservable maintenant',
     gygH: 'Associez le festival à une excursion',
-    gygBody: 'Chasses aux aurores entre deux concerts, safaris en traîneau de huskies, journée culturelle sámi à Inari.',
+    gygBody: 'Sorties en soirée à la recherche des aurores boréales, au départ de Rovaniemi, Levi et Saariselkä. La saison va de fin août à début avril.',
     ctaH: 'Calez le voyage sur la date',
     ctaBody: 'Les week-ends de festival, les lits partent vite : réservez votre hébergement en achetant votre billet.',
     ctaBtn: 'Chercher des hôtels par date →',

@@ -145,7 +145,7 @@ const en = {
       },
       gygEyebrow: 'Bookable now',
       gygH: 'Combine the festival with a tour',
-      gygBody: 'Aurora hunts during festival nights, husky safaris between shows, the Sámi cultural day in Inari.',
+      gygBody: 'Evening northern lights tours from Rovaniemi, Levi and Saariselkä. The season runs from late August to early April.',
       ctaH: 'Plan the trip around the date',
       ctaBody: 'On festival weekends the beds go fast: book your stay when you buy the ticket.',
       ctaBtn: 'Search hotels by date →',

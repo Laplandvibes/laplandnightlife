@@ -146,7 +146,7 @@ const de = {
       },
       gygEyebrow: 'Jetzt buchbar',
       gygH: 'Das Festival mit einer Tour verbinden',
-      gygBody: 'Polarlichtjagd an Festivalabenden, Husky-Safaris zwischen den Shows, der samische Kulturtag in Inari.',
+      gygBody: 'Abendliche Polarlichttouren ab Rovaniemi, Levi und Saariselkä. Die Saison dauert von Ende August bis Anfang April.',
       ctaH: 'Die Reise um das Datum planen',
       ctaBody: 'An Festivalwochenenden sind die Betten schnell weg: Buchen Sie die Unterkunft, wenn Sie das Ticket kaufen.',
       ctaBtn: 'Hotels nach Datum suchen →',
