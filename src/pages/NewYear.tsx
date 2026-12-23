@@ -5,7 +5,7 @@ import PillarHero from '../components/PillarHero';
 import GygWidget from '../components/GygWidget';
 import AffiliateCTA from '../components/AffiliateCTA';
 import { IMG } from '../data/images';
-import { useLang, useLocalePath } from '../i18n/useLang';
+import { LANG_PREFIX, useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 
 /* Uudenvuodenaatto Lapissa (16.10.2026). Kysynta OpenSEO 16.10.: it "capodanno in
@@ -39,6 +39,8 @@ export default function NewYear() {
   const to = useLocalePath();
   const c = COPY[lang].newYear;
   const path = to('/new-year');
+  // Hubin uudenvuoden juttu lukijan omalla kielellä: paikkakunnat lapsiperheille, rauhaa kaipaaville ja rajalle (23.12.2026).
+  const article = `https://laplandvibes.com/${LANG_PREFIX[lang] ? `${LANG_PREFIX[lang]}/` : ''}blog/new-year-in-lapland/`;
   const townCopy = c.towns as Record<string, Town | undefined>;
 
   const towns = TOWNS.flatMap((t) => {
@@ -77,6 +79,10 @@ export default function NewYear() {
 
       <section className="px-4 sm:px-6 lg:px-8 pt-10">
         <p className="max-w-3xl mx-auto text-sm text-white/80 border-l-2 border-neon-yellow/60 pl-4">{c.checked}</p>
+        <p className="max-w-3xl mx-auto mt-5 text-base text-white/85">
+          {c.articleLead}{' '}
+          <a href={article} target="_blank" rel="noopener" className="text-pink hover:text-pink-dark underline underline-offset-4">{c.articleLink}</a>
+        </p>
       </section>
 
       {/* Ilotulitukset paikkakunnittain */}

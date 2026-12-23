@@ -275,6 +275,8 @@ const fi = {
       heroIntro: 'Kaupungit ja hiihtokeskukset ovat julkaisseet uudenvuoden ohjelmansa. Täältä näet, missä ja mihin aikaan ilotulitus ammutaan, mistä sitä kannattaa katsoa, kauanko baarit saavat anniskella ja mikä on auki uudenvuodenpäivänä.',
       heroAlt: 'Uudenvuoden ilotulitus lumisessa Oulussa 31.12.2007',
       checked: 'Ohjelmat, juhlat, ilotulituskiellot, Alkon aukiolot ja yöjunat on tarkistettu 23.12.2026 järjestäjien omista lähteistä. Tuuli tai kova pakkanen voi vielä muuttaa ulkoilmatapahtumaa, joten katso järjestäjän tiedote ennen lähtöä.',
+      articleLead: 'Etsitkö rauhallisempaa iltaa tai ohjelmaa lapsille?',
+      articleLink: 'Vertaa paikkakuntia uudenvuoden jutussamme',
       fwEyebrow: 'Keskiyö paikkakunnittain',
       fwH: 'Missä ilotulitus ammutaan',
       fwBody: 'Kaupunkien ja hiihtokeskusten ilotulitukset, aika ja paikka järjestäjän omasta tiedotteesta. Omien rakettien ampuminen on kielletty Levin keskustassa ja eturinteillä, Kemin Sauvosaaressa ja Tornion Suensaaressa, joten lue paikkakunnan ohje ensin.',

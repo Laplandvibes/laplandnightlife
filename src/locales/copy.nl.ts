@@ -317,6 +317,8 @@ const nl = {
     heroIntro: 'De steden en skigebieden hebben hun programma voor oudejaarsavond bekendgemaakt. Hier ziet u waar en hoe laat het vuurwerk afgaat, waar u het best kunt staan, tot hoe laat bars mogen schenken en wat er op nieuwjaarsdag open is.',
     heroAlt: 'Oudejaarsvuurwerk boven het besneeuwde Oulu, 31 december 2007',
     checked: 'Programma\'s, feesten, vuurwerkverboden, de openingstijden van Alko en de nachttreinen zijn op 23 december 2026 gecontroleerd bij de organisatoren zelf. Door wind of strenge vorst kan een evenement buiten nog wijzigen, dus lees de aankondiging van de organisator voordat u op pad gaat.',
+    articleLead: 'Zoekt u een rustigere avond of iets voor de kinderen?',
+    articleLink: 'Vergelijk de plaatsen in ons artikel over oud en nieuw',
     fwEyebrow: 'Middernacht, plaats voor plaats',
     fwH: 'Waar het vuurwerk afgaat',
     fwBody: 'Vuurwerk van steden en skigebieden, met tijd en plaats uit de eigen aankondiging van de organisator. Eigen vuurwerk is verboden in het dorpscentrum van Levi en op de Front Slopes, op Sauvosaari in Kemi en op Suensaari in Tornio. Lees dus eerst wat er per plaats geldt voordat u zelf vuurwerk meeneemt.',

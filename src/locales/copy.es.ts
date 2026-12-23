@@ -277,6 +277,8 @@ const es = {
     heroIntro: 'Las ciudades y las estaciones de esquí ya han publicado su programa de Nochevieja. Aquí verá dónde y a qué hora se lanzan los fuegos, dónde colocarse, hasta qué hora pueden servir los bares y qué abre el día de Año Nuevo.',
     heroAlt: 'Fuegos artificiales de Año Nuevo sobre la nieve en Oulu, 31 de diciembre de 2007',
     checked: 'Los programas, las fiestas, las prohibiciones de fuegos, los horarios de Alko y los trenes nocturnos se comprobaron el 23 de diciembre de 2026 en las fuentes de los propios organizadores. El viento o un frío muy intenso aún pueden cambiar un acto al aire libre, así que consulte el aviso del organizador antes de salir.',
+    articleLead: '¿Busca una noche más tranquila o algo para los niños?',
+    articleLink: 'Compare los lugares en nuestro artículo sobre la Nochevieja',
     fwEyebrow: 'Medianoche, localidad por localidad',
     fwH: 'Dónde se lanzan los fuegos',
     fwBody: 'Espectáculos de ciudades y estaciones de esquí, con hora y lugar tomados del aviso del propio organizador. Los fuegos particulares están prohibidos en el centro del pueblo de Levi y en las Front Slopes, en Sauvosaari (Kemi) y en Suensaari (Tornio), así que lea la ficha de cada lugar antes de llevar los suyos.',

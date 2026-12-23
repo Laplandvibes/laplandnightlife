@@ -277,6 +277,8 @@ const ptBR = {
     heroIntro: 'As cidades e as estações de esqui já divulgaram a programação de Réveillon. Aqui você vê onde e a que horas são os fogos, de onde assistir, até que horas os bares podem servir e o que abre no dia de Ano-Novo.',
     heroAlt: 'Fogos de Ano-Novo sobre a neve em Oulu, 31 de dezembro de 2007',
     checked: 'Programações, festas, proibições de fogos, horários da Alko e trens noturnos foram conferidos em 23 de dezembro de 2026 nas fontes dos próprios organizadores. Vento ou frio intenso ainda podem mudar um evento ao ar livre, então veja o aviso do organizador antes de sair.',
+    articleLead: 'Está procurando uma noite mais tranquila ou algo para as crianças?',
+    articleLink: 'Compare os lugares no nosso artigo sobre o Réveillon',
     fwEyebrow: 'Meia-noite, cidade por cidade',
     fwH: 'Onde é a queima de fogos',
     fwBody: 'Queimas de fogos de cidades e estações de esqui, com horário e local tirados do aviso do próprio organizador. Fogos particulares são proibidos no centro da vila de Levi e nas Front Slopes, em Sauvosaari (Kemi) e em Suensaari (Tornio), então veja as regras de cada lugar antes de levar os seus.',

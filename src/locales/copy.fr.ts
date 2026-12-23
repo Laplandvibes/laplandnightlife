@@ -317,6 +317,8 @@ const fr = {
     heroIntro: 'Les villes et les stations ont publié leur programme du Nouvel An. Vous trouverez ici où et à quelle heure sont tirés les feux d\'artifice, où vous placer, jusqu\'à quelle heure les bars peuvent servir et ce qui est ouvert le jour de l\'An.',
     heroAlt: 'Feu d\'artifice du Nouvel An au-dessus de la neige à Oulu, le 31 décembre 2007',
     checked: 'Les programmes, les fêtes, les interdictions de feux d\'artifice, les horaires d\'Alko et les trains de nuit ont été vérifiés le 23 décembre 2026 auprès des organisateurs eux-mêmes. Le vent ou un grand froid peuvent encore modifier un événement en plein air. Consultez donc l\'annonce de l\'organisateur avant de partir.',
+    articleLead: 'Vous cherchez une soirée plus calme ou un programme pour les enfants ?',
+    articleLink: 'Comparez les lieux dans notre article sur le Nouvel An',
     fwEyebrow: 'Minuit, ville par ville',
     fwH: 'Où sont tirés les feux d\'artifice',
     fwBody: 'Les feux des villes et des stations, avec l\'heure et le lieu repris de l\'annonce de l\'organisateur. Les feux d\'artifice privés sont interdits dans le centre du village de Levi et sur les Front Slopes, sur Sauvosaari à Kemi et sur Suensaari à Tornio. Lisez la fiche avant d\'apporter les vôtres.',

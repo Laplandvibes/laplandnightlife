@@ -274,6 +274,8 @@ const en = {
       heroIntro: 'The towns and ski resorts have published their New Year\'s Eve programmes. Here you can see where and when the fireworks go up, where to stand, how late the bars may serve and what is open on New Year\'s Day.',
       heroAlt: 'New Year fireworks over snow in Oulu, 31 December 2007',
       checked: 'Programmes, parties, firework bans, Alko hours and night trains were checked on 23 December 2026 from the organisers\' own sources. Wind or hard frost can still change an outdoor event, so look at the organiser\'s notice before you set out.',
+      articleLead: 'Looking for a quieter evening or something for the children?',
+      articleLink: 'Compare the towns in our New Year guide',
       fwEyebrow: 'Midnight, town by town',
       fwH: 'Where the fireworks go up',
       fwBody: 'Town and resort displays, with time and place from the organiser\'s own notice. Your own fireworks are banned in Levi village centre and on the Front Slopes, on Sauvosaari in Kemi and on Suensaari in Tornio, so check what applies in each place before you bring any.',

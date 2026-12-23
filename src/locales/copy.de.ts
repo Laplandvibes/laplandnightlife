@@ -275,6 +275,8 @@ const de = {
       heroIntro: 'Die Städte und Skigebiete haben ihr Silvesterprogramm veröffentlicht. Hier sehen Sie, wo und wann das Feuerwerk steigt, wo Sie am besten stehen, wie lange Bars ausschenken dürfen und was an Neujahr geöffnet hat.',
       heroAlt: 'Silvesterfeuerwerk über dem verschneiten Oulu am 31. Dezember 2007',
       checked: 'Programme, Partys, Feuerwerksverbote, die Öffnungszeiten von Alko und die Nachtzüge wurden am 23. Dezember 2026 anhand der Angaben der Veranstalter geprüft. Wind oder strenger Frost können eine Veranstaltung im Freien noch ändern. Lesen Sie deshalb vor dem Aufbruch die Mitteilung des Veranstalters.',
+      articleLead: 'Suchen Sie einen ruhigeren Abend oder etwas für Kinder?',
+      articleLink: 'Vergleichen Sie die Orte in unserem Beitrag zu Silvester',
       fwEyebrow: 'Mitternacht, Ort für Ort',
       fwH: 'Wo das Feuerwerk steigt',
       fwBody: 'Feuerwerke der Städte und Skigebiete, Zeit und Ort aus der Mitteilung des Veranstalters. Eigenes Feuerwerk ist im Ortszentrum von Levi und an den Front Slopes, auf Sauvosaari in Kemi und auf Suensaari in Tornio verboten. Lesen Sie deshalb den Eintrag zum jeweiligen Ort, bevor Sie eigenes mitbringen.',

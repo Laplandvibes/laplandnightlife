@@ -317,6 +317,8 @@ const it = {
     heroIntro: 'Le città e le stazioni sciistiche hanno pubblicato il programma di Capodanno. Qui trova dove e a che ora partono i fuochi, da dove guardarli, fino a che ora possono servire i bar e cosa è aperto il giorno di Capodanno.',
     heroAlt: 'Fuochi di Capodanno sulla neve a Oulu, 31 dicembre 2007',
     checked: 'Programmi, feste, divieti di fuochi, orari di Alko e treni notturni sono stati verificati il 23 dicembre 2026 nelle fonti degli organizzatori. Il vento o un gelo intenso possono ancora cambiare un evento all\'aperto, quindi legga l\'avviso dell\'organizzatore prima di partire.',
+    articleLead: 'Cerca una serata più tranquilla o qualcosa per i bambini?',
+    articleLink: 'Confronti le località nel nostro articolo sul Capodanno',
     fwEyebrow: 'Mezzanotte, località per località',
     fwH: 'Dove partono i fuochi d\'artificio',
     fwBody: 'Gli spettacoli di città e stazioni sciistiche, con orario e luogo presi dall\'avviso dell\'organizzatore. I fuochi privati sono vietati nel centro del villaggio di Levi e sulle Front Slopes, a Sauvosaari (Kemi) e a Suensaari (Tornio), quindi legga la scheda prima di portare i suoi.',

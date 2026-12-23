@@ -317,6 +317,8 @@ const sv = {
     heroIntro: 'Städerna och skidorterna har publicerat sina nyårsprogram. Här ser du var och när fyrverkerierna skjuts upp, var du ska stå, hur länge barerna får servera och vad som har öppet på nyårsdagen.',
     heroAlt: 'Nyårsfyrverkeri över ett snöigt Oulu, 31 december 2007',
     checked: 'Program, fester, fyrverkeriförbud, Alkos öppettider och nattågen kontrollerades den 23 december 2026 mot arrangörernas egna källor. Blåst eller sträng kyla kan fortfarande ändra ett utomhusevenemang, så läs arrangörens meddelande innan du ger dig av.',
+    articleLead: 'Letar du efter en lugnare kväll eller något för barnen?',
+    articleLink: 'Jämför orterna i vår nyårsartikel',
     fwEyebrow: 'Midnatt, ort för ort',
     fwH: 'Var fyrverkerierna skjuts upp',
     fwBody: 'Fyrverkerier i städer och skidorter, med tid och plats från arrangörens eget meddelande. Egna fyrverkerier är förbjudna i Levis bycentrum och på Front Slopes, på Sauvosaari i Kemi och på Suensaari i Torneå, så läs vad som gäller på orten innan du tar med egna.',
