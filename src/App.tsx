@@ -2,7 +2,8 @@ import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import React, { useEffect, useReducer, lazy, Suspense, type ReactNode } from 'react';
 import Navbar from './components/Navbar';
 import SharedFooter from './components/Footer';
-import SharedCookieBanner from './shared/CookieBanner';
+import Evastelippu from './shared/evasteet/Evastelippu';
+import { EVASTEET } from './evasteasetukset';
 import NewsletterPopup from './components/NewsletterPopup';
 const Home = lazy(() => import('./pages/Home'))
 const Cities = lazy(() => import('./pages/Cities'))
@@ -99,7 +100,6 @@ function FooterWithLocale() {
 }
 
 function AppLayout() {
-  const lang = useLang();
   return (
     <div className="min-h-screen bg-night text-white">
       <ScrollToTop />
@@ -150,7 +150,7 @@ function AppLayout() {
       </CreditsProvider>
       <FooterWithLocale />
       </CopyGate>
-      <SharedCookieBanner consentKey="laplandnightlife_cookie_consent" lang={lang} />
+      <Evastelippu asetukset={EVASTEET} />
       <NewsletterPopup />
     </div>
   );
