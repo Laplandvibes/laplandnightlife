@@ -1,0 +1,32 @@
+[
+ {
+  "nimi": "nyt",
+  "osoite": "/fi/",
+  "leveydet": [
+   390,
+   1280,
+   2560
+  ],
+  "taysi": true
+ },
+ {
+  "nimi": "ennen",
+  "osoite": "https://laplandnightlife.com/fi/?w=qa",
+  "leveydet": [
+   390,
+   1280,
+   2560
+  ],
+  "css": "a[href*=\"go/makia\"]"
+ },
+ {
+  "nimi": "en",
+  "osoite": "/",
+  "vainMittari": true,
+  "leveydet": [
+   390,
+   1280,
+   2560
+  ]
+ }
+]
