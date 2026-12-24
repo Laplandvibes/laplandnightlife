@@ -156,8 +156,8 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Kolari / Muonio',
     blurb: '핀란드에서 손꼽히는 규모의 스키 구역.',
     pageTagline: '핀란드에서 손꼽히는 규모의 스키 구역.',
-    intro: '윌래스에는 62개의 슬로프가 두 마을, 애캐슬롬폴로(북)와 윌래스야르비(남)에 나뉘어 있습니다. 슬로프로는 이어져 있지만 차로는 20분 거리입니다. 저녁이 더 활기찬 쪽은 애캐슬롬폴로이며, 이 지역의 나이트클럽 Pirtukellari도 Lapland Hotels Äkäshotelli의 Pirtukirkko 지하에 있습니다. 메가클럽은 없습니다. 레비보다 조용하고, 어른스럽고, 커플이 많습니다. 팔라스-윌래스툰투리 국립공원은 핀란드에서 세 번째로 큽니다.',
-    metaDescription: '핀란드에서 손꼽히는 규모의 스키 구역. 윌래스에는 62개의 슬로프가 두 마을, 애캐슬롬폴로(북)와 윌래스야르비(남)에 나뉘어 있습니다.',
+    intro: '윌래스에는 63개의 슬로프가 두 마을, 애캐슬롬폴로(북)와 윌래스야르비(남)에 나뉘어 있습니다. 슬로프로는 이어져 있지만 차로는 20분 거리입니다. 저녁이 더 활기찬 쪽은 애캐슬롬폴로이며, 이 지역의 나이트클럽 Pirtukellari도 Lapland Hotels Äkäshotelli의 Pirtukirkko 지하에 있습니다. 메가클럽은 없습니다. 레비보다 조용하고, 어른스럽고, 커플이 많습니다. 팔라스-윌래스툰투리 국립공원은 핀란드에서 세 번째로 큽니다.',
+    metaDescription: '핀란드에서 손꼽히는 규모의 스키 구역. 윌래스에는 63개의 슬로프가 두 마을, 애캐슬롬폴로(북)와 윌래스야르비(남)에 나뉘어 있습니다.',
     venues: {
       'Pirtukellari Night Club': { type: '나이트클럽', note: '애캐슬롬폴로 Lapland Hotels Äkäshotelli의 Pirtukirkko 지하. 정해진 영업시간이 공개되지 않았으니 호텔에 확인하세요.' },
       'Taiga Pub': { type: '펍', note: '맥주 라인업이 바뀌고, 어떤 밤에는 라이브 음악이 있습니다.' },

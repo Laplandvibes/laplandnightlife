@@ -163,7 +163,7 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Yksi Suomen suurimmista hiihtoalueista.',
     pageTagline: 'Yksi Suomen suurimmista hiihtoalueista.',
     seoTitle: 'Ylläksen baarit ja after ski: Äkäslompolo ja Ylläsjärvi',
-    intro: 'Ylläksellä on 62 rinnettä kahden kylän, Äkäslompolon (pohjoinen) ja Ylläsjärven (etelä), kesken; kyliä yhdistävät rinteet mutta erottaa 20 minuutin ajomatka. Äkäslompolossa on vilkkaampi iltaelämä ja alueen yökerho, Pirtukellari, Lapland Hotels Äkäshotellin Pirtukirkon kellarissa. Megaklubia ei ole. Hiljaisempi, aikuisempi ja pariskuntavetoisempi kuin Levi. Pallas-Yllästunturin kansallispuisto on Suomen kolmanneksi suurin.',
+    intro: 'Ylläksellä on 63 rinnettä kahden kylän, Äkäslompolon (pohjoinen) ja Ylläsjärven (etelä), kesken; kyliä yhdistävät rinteet mutta erottaa 20 minuutin ajomatka. Äkäslompolossa on vilkkaampi iltaelämä ja alueen yökerho, Pirtukellari, Lapland Hotels Äkäshotellin Pirtukirkon kellarissa. Megaklubia ei ole. Hiljaisempi, aikuisempi ja pariskuntavetoisempi kuin Levi. Pallas-Yllästunturin kansallispuisto on Suomen kolmanneksi suurin.',
     metaDescription: 'Ylläksen illanvietto jakautuu kahteen kylään, joiden välillä on 20 minuutin ajomatka. Äkäslompolossa on yökerho Pirtukellari, ravintola Otso on molemmissa.',
     venues: {
       'Pirtukellari Night Club': { type: 'Yökerho', note: 'Pirtukirkon kellarissa Lapland Hotels Äkäshotellissa, Äkäslompolossa. Kiinteitä aukioloaikoja ei ole julkaistu: tarkista hotellista.' },

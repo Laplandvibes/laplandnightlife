@@ -163,8 +163,8 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Kolari / Muonio',
     blurb: '芬兰规模最大的滑雪区之一。',
     pageTagline: '芬兰规模最大的滑雪区之一。',
-    intro: '于拉斯有62条雪道，分属两个村子，北边的阿卡斯隆波洛（Äkäslompolo）和南边的于拉斯耶尔维（Ylläsjärvi），雪道相连，开车却要20分钟。晚上更热闹的是阿卡斯隆波洛，这一带的夜店 Pirtukellari 也在这里，位于 Lapland Hotels Äkäshotelli 的 Pirtukirkko 地下。没有大型夜店。比莱维更安静、更成熟、情侣更多。帕拉斯-于拉斯通图里国家公园是芬兰第三大国家公园。',
-    metaDescription: '于拉斯有62条雪道，分属两个村子，北边的阿卡斯隆波洛（Äkäslompolo）和南边的于拉斯耶尔维（Ylläsjärvi），雪道相连，开车却要20分钟。',
+    intro: '于拉斯有63条雪道，分属两个村子，北边的阿卡斯隆波洛（Äkäslompolo）和南边的于拉斯耶尔维（Ylläsjärvi），雪道相连，开车却要20分钟。晚上更热闹的是阿卡斯隆波洛，这一带的夜店 Pirtukellari 也在这里，位于 Lapland Hotels Äkäshotelli 的 Pirtukirkko 地下。没有大型夜店。比莱维更安静、更成熟、情侣更多。帕拉斯-于拉斯通图里国家公园是芬兰第三大国家公园。',
+    metaDescription: '于拉斯有63条雪道，分属两个村子，北边的阿卡斯隆波洛（Äkäslompolo）和南边的于拉斯耶尔维（Ylläsjärvi），雪道相连，开车却要20分钟。',
     venues: {
       'Pirtukellari Night Club': { type: '夜店', note: '位于阿卡斯隆波洛 Lapland Hotels Äkäshotelli 的 Pirtukirkko 地下。未公布固定营业时间，请向酒店确认。' },
       'Taiga Pub': { type: '酒馆', note: '啤酒选择经常更换，部分晚上有现场音乐。' },

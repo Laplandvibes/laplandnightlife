@@ -156,8 +156,8 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Kolari / Muonio',
     blurb: 'Ett av Finlands största skidområden.',
     pageTagline: 'Ett av Finlands största skidområden.',
-    intro: 'Ylläs har 62 nedfarter, fördelade på två byar, Äkäslompolo (norr) och Ylläsjärvi (söder), sammanbundna via backarna men åtskilda av 20 minuters bilväg. Äkäslompolo har den livligaste kvällsscenen och områdets nattklubb, Pirtukellari, i källaren under Pirtukirkko på Lapland Hotels Äkäshotelli. Ingen megaklubb. Lugnare, äldre, fler par än Levi. Nationalparken Pallas-Yllästunturi är Finlands tredje största.',
-    metaDescription: 'Ylläs har 62 nedfarter, fördelade på två byar, Äkäslompolo (norr) och Ylläsjärvi (söder), sammanbundna via backarna men åtskilda av 20 minuters bilväg.',
+    intro: 'Ylläs har 63 nedfarter, fördelade på två byar, Äkäslompolo (norr) och Ylläsjärvi (söder), sammanbundna via backarna men åtskilda av 20 minuters bilväg. Äkäslompolo har den livligaste kvällsscenen och områdets nattklubb, Pirtukellari, i källaren under Pirtukirkko på Lapland Hotels Äkäshotelli. Ingen megaklubb. Lugnare, äldre, fler par än Levi. Nationalparken Pallas-Yllästunturi är Finlands tredje största.',
+    metaDescription: 'Ylläs har 63 nedfarter, fördelade på två byar, Äkäslompolo (norr) och Ylläsjärvi (söder), sammanbundna via backarna men åtskilda av 20 minuters bilväg.',
     venues: {
       'Pirtukellari Night Club': { type: 'Nattklubb', note: 'I källaren under Pirtukirkko på Lapland Hotels Äkäshotelli, Äkäslompolo. Inga fasta öppettider publicerade: kolla med hotellet.' },
       'Taiga Pub': { type: 'Pub', note: 'Skiftande ölutbud och livemusik vissa kvällar.' },

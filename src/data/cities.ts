@@ -273,8 +273,8 @@ export const CITIES: City[] = [
     blurb: 'One of Finland\'s biggest ski areas.',
     img: '/images/card/city-yllas.webp',
     pageTagline: 'One of Finland\'s biggest ski areas.',
-    intro: 'Ylläs has 62 slopes split between two villages, Äkäslompolo (north) and Ylläsjärvi (south), connected by ski runs but separated by a 20-minute drive. Äkäslompolo has the livelier evening scene and the area\'s night club, Pirtukellari, in the basement of Pirtukirkko at Lapland Hotels Äkäshotelli. No mega-club. Quieter, older, more couples than Levi. Pallas-Yllästunturi National Park is the third-biggest in Finland.',
-    metaDescription: 'Ylläs has 62 slopes split between two villages, Äkäslompolo (north) and Ylläsjärvi (south), connected by ski runs but separated by a 20-minute drive.',
+    intro: 'Ylläs has 63 slopes split between two villages, Äkäslompolo (north) and Ylläsjärvi (south), connected by ski runs but separated by a 20-minute drive. Äkäslompolo has the livelier evening scene and the area\'s night club, Pirtukellari, in the basement of Pirtukirkko at Lapland Hotels Äkäshotelli. No mega-club. Quieter, older, more couples than Levi. Pallas-Yllästunturi National Park is the third-biggest in Finland.',
+    metaDescription: 'Ylläs has 63 slopes split between two villages, Äkäslompolo (north) and Ylläsjärvi (south), connected by ski runs but separated by a 20-minute drive.',
     venues: [
       { name: 'Pirtukellari Night Club', type: 'Nightclub', note: 'In the basement of Pirtukirkko at Lapland Hotels Äkäshotelli, Äkäslompolo. No fixed hours published: check with the hotel.' },
       { name: 'Taiga Pub', type: 'Pub', note: 'Changing beer selection and live music on some nights.' },

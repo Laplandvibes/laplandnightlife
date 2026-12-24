@@ -156,8 +156,8 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Kolari / Muonio',
     blurb: 'Eines der größten Skigebiete Finnlands.',
     pageTagline: 'Eines der größten Skigebiete Finnlands.',
-    intro: 'Ylläs hat 62 Pisten, verteilt auf zwei Dörfer, Äkäslompolo (Nord) und Ylläsjärvi (Süd), die durch Abfahrten verbunden, aber 20 Fahrminuten voneinander entfernt sind. Äkäslompolo hat das lebhaftere Abendleben und den Nachtclub der Gegend, das Pirtukellari im Keller des Pirtukirkko im Lapland Hotels Äkäshotelli. Kein Mega-Club. Ruhiger, älter, mehr Paare als Levi. Der Nationalpark Pallas-Yllästunturi ist der drittgrößte Finnlands.',
-    metaDescription: 'Ylläs hat 62 Pisten in zwei Dörfern, Äkäslompolo (Nord) und Ylläsjärvi (Süd), die durch Abfahrten verbunden, aber 20 Fahrminuten voneinander entfernt sind.',
+    intro: 'Ylläs hat 63 Pisten, verteilt auf zwei Dörfer, Äkäslompolo (Nord) und Ylläsjärvi (Süd), die durch Abfahrten verbunden, aber 20 Fahrminuten voneinander entfernt sind. Äkäslompolo hat das lebhaftere Abendleben und den Nachtclub der Gegend, das Pirtukellari im Keller des Pirtukirkko im Lapland Hotels Äkäshotelli. Kein Mega-Club. Ruhiger, älter, mehr Paare als Levi. Der Nationalpark Pallas-Yllästunturi ist der drittgrößte Finnlands.',
+    metaDescription: 'Ylläs hat 63 Pisten in zwei Dörfern, Äkäslompolo (Nord) und Ylläsjärvi (Süd), die durch Abfahrten verbunden, aber 20 Fahrminuten voneinander entfernt sind.',
     venues: {
       'Pirtukellari Night Club': { type: 'Nachtclub', note: 'Im Keller des Pirtukirkko im Lapland Hotels Äkäshotelli, Äkäslompolo. Feste Öffnungszeiten sind nicht veröffentlicht: beim Hotel nachfragen.' },
       'Taiga Pub': { type: 'Pub', note: 'Wechselnde Bierauswahl und an manchen Abenden Livemusik.' },

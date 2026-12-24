@@ -156,8 +156,8 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Kolari / Muonio',
     blurb: 'Uma das maiores áreas de esqui da Finlândia.',
     pageTagline: 'Uma das maiores áreas de esqui da Finlândia.',
-    intro: 'Ylläs tem 62 pistas divididas entre dois vilarejos, Äkäslompolo (norte) e Ylläsjärvi (sul), conectados pelas pistas, mas separados por 20 minutos de carro. Äkäslompolo tem a cena noturna mais animada e a balada da região, o Pirtukellari, no porão do Pirtukirkko, no Lapland Hotels Äkäshotelli. Sem megaclube. Mais calmo, mais adulto, mais casais que Levi. O Parque Nacional Pallas-Yllästunturi é o terceiro maior da Finlândia.',
-    metaDescription: 'Ylläs tem 62 pistas divididas entre dois vilarejos, Äkäslompolo (norte) e Ylläsjärvi (sul), conectados pelas pistas, mas separados por 20 minutos de carro.',
+    intro: 'Ylläs tem 63 pistas divididas entre dois vilarejos, Äkäslompolo (norte) e Ylläsjärvi (sul), conectados pelas pistas, mas separados por 20 minutos de carro. Äkäslompolo tem a cena noturna mais animada e a balada da região, o Pirtukellari, no porão do Pirtukirkko, no Lapland Hotels Äkäshotelli. Sem megaclube. Mais calmo, mais adulto, mais casais que Levi. O Parque Nacional Pallas-Yllästunturi é o terceiro maior da Finlândia.',
+    metaDescription: 'Ylläs tem 63 pistas divididas entre dois vilarejos, Äkäslompolo (norte) e Ylläsjärvi (sul), conectados pelas pistas, mas separados por 20 minutos de carro.',
     venues: {
       'Pirtukellari Night Club': { type: 'Balada', note: 'No porão do Pirtukirkko, no Lapland Hotels Äkäshotelli, em Äkäslompolo. Sem horário fixo publicado: confirme com o hotel.' },
       'Taiga Pub': { type: 'Pub', note: 'Seleção de cervejas que muda e música ao vivo em algumas noites.' },

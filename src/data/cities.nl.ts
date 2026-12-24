@@ -156,8 +156,8 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Kolari / Muonio',
     blurb: 'Een van de grootste skigebieden van Finland.',
     pageTagline: 'Een van de grootste skigebieden van Finland.',
-    intro: 'Ylläs heeft 62 pistes, verdeeld over twee dorpen, Äkäslompolo (noord) en Ylläsjärvi (zuid), verbonden via de pistes maar gescheiden door 20 minuten rijden. Äkäslompolo heeft de levendigste avondscene en de nachtclub van de streek, Pirtukellari, in de kelder van Pirtukirkko in Lapland Hotels Äkäshotelli. Geen megaclub. Rustiger, ouder, meer stellen dan Levi. Nationaal park Pallas-Yllästunturi is het op twee na grootste van Finland.',
-    metaDescription: 'Ylläs heeft 62 pistes, verdeeld over twee dorpen, Äkäslompolo (noord) en Ylläsjärvi (zuid), verbonden via de pistes maar gescheiden door 20 minuten rijden.',
+    intro: 'Ylläs heeft 63 pistes, verdeeld over twee dorpen, Äkäslompolo (noord) en Ylläsjärvi (zuid), verbonden via de pistes maar gescheiden door 20 minuten rijden. Äkäslompolo heeft de levendigste avondscene en de nachtclub van de streek, Pirtukellari, in de kelder van Pirtukirkko in Lapland Hotels Äkäshotelli. Geen megaclub. Rustiger, ouder, meer stellen dan Levi. Nationaal park Pallas-Yllästunturi is het op twee na grootste van Finland.',
+    metaDescription: 'Ylläs heeft 63 pistes, verdeeld over twee dorpen, Äkäslompolo (noord) en Ylläsjärvi (zuid), verbonden via de pistes maar gescheiden door 20 minuten rijden.',
     venues: {
       'Pirtukellari Night Club': { type: 'Nachtclub', note: 'In de kelder van Pirtukirkko in Lapland Hotels Äkäshotelli, Äkäslompolo. Geen vaste openingstijden gepubliceerd: vraag het na bij het hotel.' },
       'Taiga Pub': { type: 'Pub', note: 'Wisselend bieraanbod en op sommige avonden livemuziek.' },

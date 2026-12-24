@@ -156,8 +156,8 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Kolari / Muonio',
     blurb: 'Una delle aree sciistiche più grandi della Finlandia.',
     pageTagline: 'Una delle aree sciistiche più grandi della Finlandia.',
-    intro: 'Ylläs ha 62 piste divise tra due villaggi, Äkäslompolo (nord) e Ylläsjärvi (sud), collegati dalle piste ma separati da 20 minuti di auto. Äkäslompolo ha la scena serale più vivace e la discoteca della zona, il Pirtukellari, nel seminterrato del Pirtukirkko al Lapland Hotels Äkäshotelli. Nessun mega-club. Più tranquillo, più adulto, più coppie rispetto a Levi. Il Parco nazionale Pallas-Yllästunturi è il terzo più grande della Finlandia.',
-    metaDescription: 'Ylläs ha 62 piste divise tra due villaggi, Äkäslompolo (nord) e Ylläsjärvi (sud), collegati dalle piste ma separati da 20 minuti di auto.',
+    intro: 'Ylläs ha 63 piste divise tra due villaggi, Äkäslompolo (nord) e Ylläsjärvi (sud), collegati dalle piste ma separati da 20 minuti di auto. Äkäslompolo ha la scena serale più vivace e la discoteca della zona, il Pirtukellari, nel seminterrato del Pirtukirkko al Lapland Hotels Äkäshotelli. Nessun mega-club. Più tranquillo, più adulto, più coppie rispetto a Levi. Il Parco nazionale Pallas-Yllästunturi è il terzo più grande della Finlandia.',
+    metaDescription: 'Ylläs ha 63 piste divise tra due villaggi, Äkäslompolo (nord) e Ylläsjärvi (sud), collegati dalle piste ma separati da 20 minuti di auto.',
     venues: {
       'Pirtukellari Night Club': { type: 'Discoteca', note: "Nel seminterrato del Pirtukirkko al Lapland Hotels Äkäshotelli, Äkäslompolo. Nessun orario fisso pubblicato: chieda all'hotel." },
       'Taiga Pub': { type: 'Pub', note: 'Selezione di birre che cambia e musica dal vivo in alcune serate.' },
