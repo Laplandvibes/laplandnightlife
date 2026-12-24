@@ -1,4 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useLocation } from 'react-router-dom';
 import { creditFor, photoKey, type PhotoCredit as Credit } from '../data/photoCredits';
 import { PHOTO_ALT_I18N } from '../data/photoAltI18n';
 import { useLang, type Lang } from '../i18n/useLang';
@@ -132,15 +133,19 @@ export function photoAlt(src: string | null | undefined, fallback: string, lang?
 }
 
 /** Sivun lopun kuvaluettelo: tämän sivun valokuvat linkkeineen (tiedostosivu + lisenssi). */
-export function PhotoCreditList() {
+/** Etusivulla luettelo on uutiskirjekortin yläpuolella, koska kortin sininen jatkuu suoraan alaosaan. Muilla sivuilla se on sivun lopussa (App.tsx). */
+const ETUSIVU = /^\/(?:(?:fi|de|ja|es|br|cn|kr|fr|it|nl|sv)\/?)?$/;
+
+export function PhotoCreditList({ etusivulla = false }: { etusivulla?: boolean }) {
+  const { pathname } = useLocation();
   const lang = useLang();
   const reg = useContext(CreditsCtx);
   const credits = (reg?.keys ?? []).map((k) => creditFor(k)).filter((c): c is Credit => !!c);
-  if (!credits.length) return null;
+  if (!credits.length || ETUSIVU.test(pathname) !== etusivulla) return null;
   const seen = new Set<string>();
   const uniq = credits.filter((c) => (seen.has(c.sourceUrl) ? false : (seen.add(c.sourceUrl), true)));
   return (
-    <section aria-labelledby="photo-credits-h" className="bg-night px-4 sm:px-6 lg:px-8 py-10 border-t border-white/10">
+    <section aria-labelledby="photo-credits-h" className={`bg-night px-4 sm:px-6 lg:px-8 pt-10 ${etusivulla ? 'pb-28' : 'pb-10'} border-t border-white/10`}>
       <div className="max-w-5xl mx-auto">
         <h2 id="photo-credits-h" className="font-heading text-2xl text-white tracking-wide mb-2 text-center lg:text-left">{LIST_TITLE[lang]}</h2>
         <p className="text-white/80 text-base leading-relaxed mb-4">{LIST_LEAD[lang]}</p>

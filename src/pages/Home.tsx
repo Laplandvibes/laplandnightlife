@@ -23,7 +23,7 @@ import { useLang, useLocalePath, type Lang } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 
 import { AppPromoHero } from '../components/AppPromo';
-import ImageMark, { photoAlt } from '../components/PhotoCredit';
+import ImageMark, { photoAlt, PhotoCreditList } from '../components/PhotoCredit';
 import { Erotinrivi, erotinOsat } from '../shared/Erotin';
 import { fraasiLapset } from '../shared/cjk/otsikko';
 
@@ -294,6 +294,7 @@ export default function Home() {
 
       <FAQ />
 
+      <PhotoCreditList etusivulla />
       <Newsletter />
     </>
   );
