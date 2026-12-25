@@ -127,7 +127,8 @@ export function kello(min: number, lang: Lang, sulkee = false): string {
   const h = min === 1440 && sulkee && lang !== 'en' ? 24 : Math.floor(min / 60) % 24;
   return lang === 'fi' ? `${h}.${kaksi(min % 60)}` : `${kaksi(h)}:${kaksi(min % 60)}`;
 }
-export const vali = ([a, b]: number[], lang: Lang): string => `${kello(a, lang)}–${kello(b, lang, true)}`;
+/** Aikaväli, joka ei katkea ajatusviivan kohdalta (U+2060). */
+export const vali = ([a, b]: number[], lang: Lang): string => `${kello(a, lang)}\u2060–\u2060${kello(b, lang, true)}`;
 
 /** "Saaristonkatu 12, 90100 Oulu": osoite ilman maata. */
 export const lyhytOsoite = (osoite?: string): string | undefined => osoite?.replace(/,\s*Finland$/i, '').trim() || undefined;
