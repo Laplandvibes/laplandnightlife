@@ -323,8 +323,8 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Östra Lappland',
     blurb: 'Mitt ute i ingenstans. Finlands lugnaste skidort.',
     pageTagline: 'Mitt ute i ingenstans.',
-    intro: '3 300 invånare och en skidort med 15 backar. Byns slogan är bokstavligen "In the Middle of Nowhere", och det är menat som en komplimang. Senast öppet har Majan Pubi på Ravintola Sallan Maja: fredagar 22–04, lördagar 22–02 och ibland till 04. Utanför vintern: tystnad. Den skämtsamma kampanjen "Salla 2032" för vinter-OS satte byn på kartan, men själva scenen förändrades inte. Kom inte för klubbarna.',
-    metaDescription: 'I Salla går man ut på restaurangen Sallan Maja, med karaoke och brädspel på helgerna. Kommunen har 3 300 invånare och en skidort.',
+    intro: 'Omkring 3 200 invånare och en skidort med 15 backar. Byns slogan är bokstavligen "In the Middle of Nowhere", och det är menat som en komplimang. Senast öppet har Majan Pubi på Ravintola Sallan Maja: fredagar 22–04, lördagar 22–02 och ibland till 04. Utanför vintern: tystnad. Den skämtsamma kampanjen "Salla 2032" för vinter-OS satte byn på kartan, men själva scenen förändrades inte. Kom inte för klubbarna.',
+    metaDescription: 'I Salla går man ut på restaurangen Sallan Maja. I puben Majan Pubi sjunger man karaoke och spelar brädspel långt in på småtimmarna.',
     venues: {
       'Ravintola Sallan Maja': { type: 'Restaurang + pub', note: 'Majan Pubi har karaoke och brädspel: öppet fre 22–04 och lör 22–02 (ibland till 04), 18-årsgräns från 22:00.' },
       'Salla Wilderness Park': { type: 'Dagställe', note: 'Lunch + dagcafé för besökare till parken.' },
@@ -336,7 +336,7 @@ const overlay: Record<string, CityOverlay> = {
       'Kandidaturen "Salla 2032" var en skämtsam klimatkampanj, passande för byns humor.',
     ],
     quickFacts: {
-      'Population': { label: 'Invånare', value: '3 300' },
+      'Population': { label: 'Invånare', value: '3 159' },
       'Closest airport': { label: 'Närmaste flygplats', value: 'KAO · 1 h 30' },
       'Last call': { label: 'Sista beställning', value: '04:00 fre (Majan Pubi)' },
       'Best season': { label: 'Bästa säsong', value: 'dec–apr (skidåkning · OS-bud 2032)' },

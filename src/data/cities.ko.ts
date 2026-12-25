@@ -323,8 +323,8 @@ const overlay: Record<string, CityOverlay> = {
     region: '라플란드 동부',
     blurb: '한복판의 아무것도 없는 곳. 핀란드에서 가장 조용한 스키 리조트.',
     pageTagline: '한복판의 아무것도 없는 곳.',
-    intro: '인구 3,300명, 스키장에는 슬로프가 15면 있습니다. 마을 슬로건은 말 그대로 "In the Middle of Nowhere"(아무것도 없는 곳 한가운데)이며, 칭찬의 뜻으로 쓴 말입니다. 가장 늦게까지 여는 곳은 Ravintola Sallan Maja의 Majan Pubi로, 금요일 22–04시, 토요일 22–02시, 가끔은 04시까지 엽니다. 겨울이 아니면 고요합니다. 위트 있는 "Salla 2032" 동계대회 캠페인이 마을을 지도에 올렸지만, 실제 밤 문화는 변하지 않았습니다. 클럽을 위해 오지는 마세요.',
-    metaDescription: '살라의 저녁은 레스토랑 Sallan Maja에서 보냅니다. 주말에는 노래방과 보드게임을 즐길 수 있습니다. 인구는 3,300명입니다.',
+    intro: '인구 약 3,200명, 스키장에는 슬로프가 15면 있습니다. 마을 슬로건은 말 그대로 "In the Middle of Nowhere"(아무것도 없는 곳 한가운데)이며, 칭찬의 뜻으로 쓴 말입니다. 가장 늦게까지 여는 곳은 Ravintola Sallan Maja의 Majan Pubi로, 금요일 22–04시, 토요일 22–02시, 가끔은 04시까지 엽니다. 겨울이 아니면 고요합니다. 위트 있는 "Salla 2032" 동계대회 캠페인이 마을을 지도에 올렸지만, 실제 밤 문화는 변하지 않았습니다. 클럽을 위해 오지는 마세요.',
+    metaDescription: '살라의 저녁은 레스토랑 Sallan Maja에서 보냅니다. 이곳의 Majan Pubi에서는 새벽까지 노래방과 보드게임을 즐길 수 있습니다.',
     venues: {
       'Ravintola Sallan Maja': { type: '레스토랑 + 펍', note: 'Majan Pubi에서는 가라오케와 보드게임을 즐길 수 있습니다. 금 22–04시, 토 22–02시(가끔 04시까지) 영업, 22:00부터 18세 이상만 입장.' },
       'Salla Wilderness Park': { type: '주간 매장', note: '공원 방문객을 위한 점심 + 낮 시간 카페.' },
@@ -336,7 +336,7 @@ const overlay: Record<string, CityOverlay> = {
       '"Salla 2032" 유치전은 위트 있는 기후 캠페인이었습니다. 마을 특유의 유머와 꼭 맞습니다.',
     ],
     quickFacts: {
-      'Population': { label: '인구', value: '3,300' },
+      'Population': { label: '인구', value: '3,159' },
       'Closest airport': { label: '가장 가까운 공항', value: 'KAO · 1시간 30분' },
       'Last call': { label: '라스트 콜', value: '04:00 금 (Majan Pubi)' },
       'Best season': { label: '최적 시즌', value: '12월~4월 (스키 · 2032 올림픽 유치)' },

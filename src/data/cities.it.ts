@@ -323,8 +323,8 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Lapponia Orientale',
     blurb: 'In mezzo al nulla. La stazione sciistica più tranquilla della Finlandia.',
     pageTagline: 'In mezzo al nulla.',
-    intro: '3.300 abitanti e una stazione sciistica con 15 piste. Lo slogan del paese è letteralmente "In the Middle of Nowhere", ed è inteso come un complimento. Gli orari più tardi sono quelli del Majan Pubi del Ravintola Sallan Maja: il venerdì 22–04, il sabato 22–02 e a volte fino alle 04. Fuori dall\'inverno: silenzio. L\'ironica campagna "Salla 2032" per i Giochi invernali ha messo il paese sulla mappa, ma la scena vera non è cambiata. Non venga per i club.',
-    metaDescription: 'A Salla la serata si passa al ristorante Sallan Maja, con karaoke e giochi da tavolo nel fine settimana. Il comune ha 3300 abitanti.',
+    intro: 'Circa 3.200 abitanti e una stazione sciistica con 15 piste. Lo slogan del paese è letteralmente "In the Middle of Nowhere", ed è inteso come un complimento. Gli orari più tardi sono quelli del Majan Pubi del Ravintola Sallan Maja: il venerdì 22–04, il sabato 22–02 e a volte fino alle 04. Fuori dall\'inverno: silenzio. L\'ironica campagna "Salla 2032" per i Giochi invernali ha messo il paese sulla mappa, ma la scena vera non è cambiata. Non venga per i club.',
+    metaDescription: 'A Salla la serata si passa al ristorante Sallan Maja. Nel suo pub, il Majan Pubi, karaoke e giochi da tavolo fino a notte fonda.',
     venues: {
       'Ravintola Sallan Maja': { type: 'Ristorante + pub', note: 'Il suo Majan Pubi offre karaoke e giochi da tavolo: aperto ven 22–04 e sab 22–02 (a volte fino alle 04), vietato ai minori di 18 anni dalle 22:00.' },
       'Salla Wilderness Park': { type: 'Locale diurno', note: 'Pranzo e caffè diurno per i visitatori del parco.' },
@@ -336,7 +336,7 @@ const overlay: Record<string, CityOverlay> = {
       'La candidatura "Salla 2032" era una campagna climatica ironica, in linea con l\'umorismo del paese.',
     ],
     quickFacts: {
-      'Population': { label: 'Popolazione', value: '3.300' },
+      'Population': { label: 'Popolazione', value: '3.159' },
       'Closest airport': { label: 'Aeroporto più vicino', value: 'KAO · 1h30' },
       'Last call': { label: 'Ultimo giro', value: '04:00 ven (Majan Pubi)' },
       'Best season': { label: 'Stagione migliore', value: 'dic–apr (sci · candidatura Olimpiadi 2032)' },

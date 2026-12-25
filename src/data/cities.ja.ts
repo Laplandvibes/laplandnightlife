@@ -336,8 +336,8 @@ const overlay: Record<string, CityOverlay> = {
     region: '東ラップランド',
     blurb: '何もないど真ん中。フィンランドで最も静かなスキーリゾート。',
     pageTagline: '何もないど真ん中。',
-    intro: '人口3,300人、スキー場にはコースが15本あります。町のスローガンは文字どおり「In the Middle of Nowhere」（何もない場所のど真ん中）、しかも褒め言葉のつもりです。最も遅くまで開いているのはRavintola Sallan MajaのMajan Pubiで、金曜は22〜04時、土曜は22〜02時、ときには04時まで。冬以外は静寂です。ユーモアを効かせた「Salla 2032」冬季大会キャンペーンで町は有名になりましたが、シーン自体は変わっていません。クラブ目当てでは来ないでください。',
-    metaDescription: 'サッラの夜はレストランSallan Majaへ。週末はカラオケやボードゲームを楽しめます。人口3,300人のスキーリゾートの町です。',
+    intro: '人口約3,200人、スキー場にはコースが15本あります。町のスローガンは文字どおり「In the Middle of Nowhere」（何もない場所のど真ん中）、しかも褒め言葉のつもりです。最も遅くまで開いているのはRavintola Sallan MajaのMajan Pubiで、金曜は22〜04時、土曜は22〜02時、ときには04時まで。冬以外は静寂です。ユーモアを効かせた「Salla 2032」冬季大会キャンペーンで町は有名になりましたが、シーン自体は変わっていません。クラブ目当てでは来ないでください。',
+    metaDescription: 'スキーリゾートのある町サッラの夜は、レストランSallan Majaへ。併設のMajan Pubiでは、夜更けまでカラオケやボードゲームを楽しめます。',
     venues: {
       'Ravintola Sallan Maja': { type: 'レストラン＋パブ', note: 'Majan Pubiではカラオケとボードゲーム。営業は金22〜04時、土22〜02時（ときに04時まで）、22:00以降は18歳以上のみ。' },
       'Salla Wilderness Park': { type: '昼間の会場', note: '公園の来訪者向けのランチと昼間のカフェ。' },
@@ -349,7 +349,7 @@ const overlay: Record<string, CityOverlay> = {
       '「Salla 2032」はユーモアを効かせた気候キャンペーンでした。この町のユーモアそのものです。',
     ],
     quickFacts: {
-      'Population': { label: '人口', value: '3 300' },
+      'Population': { label: '人口', value: '3 159' },
       'Closest airport': { label: '最寄り空港', value: 'KAO · 1時間30分' },
       'Last call': { label: 'ラストオーダー', value: '04:00 金（Majan Pubi）' },
       'Best season': { label: 'ベストシーズン', value: '12〜4月（スキー · 2032年五輪招致）' },

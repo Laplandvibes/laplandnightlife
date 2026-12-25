@@ -323,8 +323,8 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Oost-Lapland',
     blurb: 'Middenin het niets. Het rustigste skiresort van Finland.',
     pageTagline: 'Middenin het niets.',
-    intro: '3.300 inwoners en een skigebied met 15 pistes. De slogan van het dorp is letterlijk "In the Middle of Nowhere", en dat is als compliment bedoeld. Het langst open is Majan Pubi van Ravintola Sallan Maja: op vrijdag 22–04, op zaterdag 22–02 en soms tot 04. Buiten de winter: stilte. De knipogende "Salla 2032"-campagne voor de Winterspelen zette het dorp op de kaart, maar de scene zelf veranderde niet. Kom niet voor de clubs.',
-    metaDescription: 'In Salla gaat u ’s avonds naar restaurant Sallan Maja, met karaoke en bordspellen in het weekend. De gemeente telt 3300 inwoners.',
+    intro: 'Ongeveer 3.200 inwoners en een skigebied met 15 pistes. De slogan van het dorp is letterlijk "In the Middle of Nowhere", en dat is als compliment bedoeld. Het langst open is Majan Pubi van Ravintola Sallan Maja: op vrijdag 22–04, op zaterdag 22–02 en soms tot 04. Buiten de winter: stilte. De knipogende "Salla 2032"-campagne voor de Winterspelen zette het dorp op de kaart, maar de scene zelf veranderde niet. Kom niet voor de clubs.',
+    metaDescription: 'In Salla gaat u ’s avonds naar restaurant Sallan Maja. In de pub, Majan Pubi, zijn er karaoke en bordspellen tot in de kleine uurtjes.',
     venues: {
       'Ravintola Sallan Maja': { type: 'Restaurant + pub', note: 'Majan Pubi heeft karaoke en bordspellen: open vr 22–04 en za 22–02 (soms tot 04), vanaf 22:00 alleen 18+.' },
       'Salla Wilderness Park': { type: 'Daglocatie', note: 'Lunch + dagcafé voor bezoekers van het park.' },
@@ -336,7 +336,7 @@ const overlay: Record<string, CityOverlay> = {
       'De "Salla 2032"-kandidatuur was een knipogende klimaatcampagne, passend bij de humor van het dorp.',
     ],
     quickFacts: {
-      'Population': { label: 'Inwoners', value: '3.300' },
+      'Population': { label: 'Inwoners', value: '3.159' },
       'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'KAO · 1u30' },
       'Last call': { label: 'Laatste ronde', value: '04:00 vr (Majan Pubi)' },
       'Best season': { label: 'Beste seizoen', value: 'dec–apr (skiën · bid Spelen 2032)' },

@@ -323,8 +323,8 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Laponie orientale',
     blurb: 'Au milieu de nulle part. La station de ski la plus tranquille de Finlande.',
     pageTagline: 'Au milieu de nulle part.',
-    intro: "3 300 habitants et une station de ski de 15 pistes. Le slogan du bourg est littéralement « In the Middle of Nowhere », et c'est un compliment assumé. Les horaires les plus tardifs sont ceux du Majan Pubi, au Ravintola Sallan Maja : le vendredi de 22:00 à 04:00, le samedi de 22:00 à 02:00 et parfois jusqu'à 04:00. Hors hiver : le silence. La campagne au second degré « Salla 2032 » pour les Jeux d'hiver a mis le bourg sur la carte, mais la scène n'a pas changé. Ne venez pas pour les clubs.",
-    metaDescription: 'À Salla, la soirée se passe au restaurant Sallan Maja, avec karaoké et jeux de société le week-end. La commune compte 3 300 habitants.',
+    intro: "Environ 3 200 habitants et une station de ski de 15 pistes. Le slogan du bourg est littéralement « In the Middle of Nowhere », et c'est un compliment assumé. Les horaires les plus tardifs sont ceux du Majan Pubi, au Ravintola Sallan Maja : le vendredi de 22:00 à 04:00, le samedi de 22:00 à 02:00 et parfois jusqu'à 04:00. Hors hiver : le silence. La campagne au second degré « Salla 2032 » pour les Jeux d'hiver a mis le bourg sur la carte, mais la scène n'a pas changé. Ne venez pas pour les clubs.",
+    metaDescription: 'À Salla, la soirée se passe au restaurant Sallan Maja. Dans son pub, le Majan Pubi, karaoké et jeux de société jusqu’au petit matin.',
     venues: {
       'Ravintola Sallan Maja': { type: 'Restaurant + pub', note: "Son Majan Pubi propose karaoké et jeux de société : ouvert le vendredi 22–04 et le samedi 22–02 (parfois jusqu'à 04), interdit aux moins de 18 ans dès 22:00." },
       'Salla Wilderness Park': { type: 'Lieu de jour', note: 'Déjeuner + café de jour pour les visiteurs du parc.' },
@@ -336,7 +336,7 @@ const overlay: Record<string, CityOverlay> = {
       'La candidature « Salla 2032 » était une campagne climatique au second degré, fidèle à l\'humour du bourg.',
     ],
     quickFacts: {
-      'Population': { label: 'Population', value: '3 300' },
+      'Population': { label: 'Population', value: '3 159' },
       'Closest airport': { label: 'Aéroport le plus proche', value: 'KAO · 1h30' },
       'Last call': { label: 'Dernier service', value: '04:00 ven. (Majan Pubi)' },
       'Best season': { label: 'Meilleure saison', value: 'Déc–Avr (ski · candidature JO 2032)' },
