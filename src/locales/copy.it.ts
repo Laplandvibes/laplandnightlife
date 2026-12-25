@@ -218,7 +218,7 @@ const it = {
     t2L: 'Ora dorata', t2Body: 'La luce vira a un caldo color pesca e resta così. I fotografi smettono di inseguirla.',
     t3L: 'Il sole tocca l\'orizzonte', t3Body: 'Non scende. Aleggia. I bar sono aperti. La sauna si scalda.',
     t4L: 'Luce rosa', t4Body: 'Il cielo diventa rosa salmone. I locali vanno a fare il bagno. Ai viaggiatori finiscono le schede di memoria.',
-    t5L: 'Il sole risale', t5Body: 'Non è mai tramontato. La campana del bar suona. Il lago è uno specchio.',
+    t5L: 'Il sole risale', t5Body: 'Non è mai tramontato. Il lago è uno specchio.',
     csEyebrow: 'Tre città · tre scene',
     csH: 'Il sole di mezzanotte città per città',
     cs1City: 'Oulu', cs1When: 'Fine luglio – agosto', cs1Body: "Concerti all'aperto a Kuusisaari, le finali mondiali di air guitar e il jazz delle notti d'estate all'Elojazz. La scena estiva rivaleggia con l'inverno e con Helsinki.",

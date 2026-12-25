@@ -205,7 +205,7 @@ const de = {
       t2L: 'Goldene Stunde', t2Body: 'Das Licht wird pfirsichwarm und bleibt so. Fotografen hören auf zu jagen.',
       t3L: 'Sonne berührt den Horizont', t3Body: 'Sie geht nicht darunter. Sie schwebt. Die Bars sind offen. Die Sauna heizt auf.',
       t4L: 'Rosa Licht', t4Body: 'Der Himmel wird lachsrosa. Die Einheimischen gehen schwimmen. Den Reisenden geht die Speicherkarte aus.',
-      t5L: 'Sonne geht wieder auf', t5Body: 'Sie ist nie untergegangen. Die Bar schlägt die Glocke. Der See ist glatt wie Glas.',
+      t5L: 'Sonne geht wieder auf', t5Body: 'Sie ist nie untergegangen. Der See ist glatt wie Glas.',
       csEyebrow: 'Drei Städte · drei Szenen',
       csH: 'Mitternachtssonne nach Stadt',
       cs1City: 'Oulu', cs1When: 'Ende Juli – August', cs1Body: 'Open-Air-Konzerte auf Kuusisaari, die Luftgitarren-WM und Sommernachtsjazz beim Elojazz. Die Sommerszene kann mit dem Winter und mit Helsinki mithalten.',

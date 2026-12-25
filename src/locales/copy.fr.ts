@@ -218,7 +218,7 @@ const fr = {
     t2L: 'Heure dorée', t2Body: 'La lumière vire au pêche chaud et reste ainsi. Les photographes cessent de courir.',
     t3L: 'Le soleil touche l\'horizon', t3Body: 'Il ne descend pas. Il plane. Les bars sont ouverts. Le sauna chauffe.',
     t4L: 'Lumière rose', t4Body: 'Le ciel devient rose saumon. Les locaux vont nager. Les voyageurs manquent de cartes mémoire.',
-    t5L: 'Le soleil remonte', t5Body: 'Le soleil ne s\'est pas couché. La cloche du bar sonne. Le lac est de verre.',
+    t5L: 'Le soleil remonte', t5Body: 'Le soleil ne s\'est pas couché. Le lac est de verre.',
     csEyebrow: 'Trois villes · trois scènes',
     csH: 'Le soleil de minuit, ville par ville',
     cs1City: 'Oulu', cs1When: 'Fin juillet – août', cs1Body: "Concerts en plein air à Kuusisaari, les finales mondiales d'air guitar et le jazz des nuits d'été à l'Elojazz. La scène estivale rivalise avec l'hiver et avec Helsinki.",

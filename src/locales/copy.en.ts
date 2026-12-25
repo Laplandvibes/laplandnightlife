@@ -204,7 +204,7 @@ const en = {
       t2L: 'Golden hour', t2Body: 'Light goes peachy-warm and stays that way. Photographers stop chasing.',
       t3L: 'Sun touches horizon', t3Body: "Doesn't go below. Hovers. Bars are open. Sauna heats up.",
       t4L: 'Pink light', t4Body: 'Sky goes salmon-pink. Locals go for a swim. Travellers run out of memory cards.',
-      t5L: 'Sun rising again', t5Body: 'It never set. The bar bell rings. The lake is glass.',
+      t5L: 'Sun rising again', t5Body: 'It never set. The lake is glass.',
       csEyebrow: 'Three cities · three scenes',
       csH: 'Midnight sun by city',
       cs1City: 'Oulu', cs1When: 'Late July – August', cs1Body: 'Kuusisaari outdoor concerts, the Air Guitar world finals and summer-night jazz at Elojazz. The summer scene rivals winter and rivals Helsinki.',

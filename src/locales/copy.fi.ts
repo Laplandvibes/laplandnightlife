@@ -205,7 +205,7 @@ const fi = {
       t2L: 'Kultainen tunti', t2Body: 'Valo muuttuu persikkalämpimäksi ja pysyy sellaisena. Valokuvaajien ei tarvitse kiirehtiä.',
       t3L: 'Aurinko koskee horisonttia', t3Body: 'Se ei mene alle vaan jää roikkumaan. Baarit ovat auki. Sauna lämpiää.',
       t4L: 'Vaaleanpunainen valo', t4Body: 'Taivas muuttuu lohenpunaiseksi. Paikalliset menevät uimaan. Matkailijoiden muistikortit täyttyvät.',
-      t5L: 'Aurinko nousee uudelleen', t5Body: 'Aurinko ei koskaan laskenutkaan. Baarissa soi viimeinen tilaus. Järvi on peilityyni.',
+      t5L: 'Aurinko nousee uudelleen', t5Body: 'Aurinko ei koskaan laskenutkaan. Järvi on peilityyni.',
       csEyebrow: 'Kolme kaupunkia · kolme skeneä',
       csH: 'Keskiyön aurinko kaupungeittain',
       cs1City: 'Oulu', cs1When: 'Heinäkuun loppu – elokuu', cs1Body: 'Kuusisaaren ulkoilmakonsertit, ilmakitaransoiton MM-finaalit ja kesäyön jazz Elojazzeilla. Kesän skene kilpailee talven ja Helsingin kanssa.',

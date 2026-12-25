@@ -218,7 +218,7 @@ const sv = {
     t2L: 'Gyllene timme', t2Body: 'Ljuset blir persikovarmt och förblir så. Fotografer slutar jaga.',
     t3L: 'Solen når horisonten', t3Body: 'Den går inte under. Den dröjer kvar. Barerna är öppna. Bastun värms upp.',
     t4L: 'Rosa ljus', t4Body: 'Himlen blir laxrosa. Lokalborna tar ett dopp. Resenärer får slut på minneskort.',
-    t5L: 'Solen går upp igen', t5Body: 'Den gick aldrig ner. Barklockan ringer. Sjön är blank som glas.',
+    t5L: 'Solen går upp igen', t5Body: 'Den gick aldrig ner. Sjön är blank som glas.',
     csEyebrow: 'Tre städer · tre scener',
     csH: 'Midnattssol stad för stad',
     cs1City: 'Oulu', cs1When: 'Slutet av juli – augusti', cs1Body: 'Utomhuskonserter på Kuusisaari, VM-finalerna i luftgitarr och sommarnattsjazz på Elojazz. Sommarscenen mäter sig med vintern och med Helsingfors.',

@@ -207,7 +207,7 @@ const ptBR = {
     t2L: 'Hora dourada', t2Body: 'A luz fica pêssego morna e fica assim. Fotógrafos param de correr atrás.',
     t3L: 'O sol toca o horizonte', t3Body: 'Não se põe. Paira. Os bares estão abertos. A sauna esquenta.',
     t4L: 'Luz rosa', t4Body: 'O céu fica rosa salmão. Os locais vão nadar. Os viajantes estouram o cartão de memória.',
-    t5L: 'O sol nasce de novo', t5Body: 'Nunca se pôs. O sino do bar toca. O lago vira vidro.',
+    t5L: 'O sol nasce de novo', t5Body: 'Nunca se pôs. O lago vira vidro.',
     csEyebrow: 'Três cidades · três cenas',
     csH: 'Sol da meia-noite por cidade',
     cs1City: 'Oulu', cs1When: 'Fim de julho – agosto', cs1Body: 'Shows ao ar livre em Kuusisaari, as finais do mundial de air guitar e jazz das noites de verão no Elojazz. A cena de verão rivaliza com o inverno e com Helsinque.',

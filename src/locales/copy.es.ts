@@ -207,7 +207,7 @@ const es = {
     t2L: 'Hora dorada', t2Body: 'La luz se vuelve melocotón y se queda así. Los fotógrafos dejan de perseguirla.',
     t3L: 'El sol toca el horizonte', t3Body: 'No se pone. Flota. Los bares siguen abiertos. La sauna se calienta.',
     t4L: 'Luz rosa', t4Body: 'El cielo se vuelve rosa salmón. Los locales se van a nadar. Los viajeros agotan tarjetas de memoria.',
-    t5L: 'El sol vuelve a salir', t5Body: 'Nunca se puso. Suena la campana del bar. El lago está como cristal.',
+    t5L: 'El sol vuelve a salir', t5Body: 'Nunca se puso. El lago está como cristal.',
     csEyebrow: 'Tres ciudades · tres escenas',
     csH: 'Sol de medianoche por ciudad',
     cs1City: 'Oulu', cs1When: 'Finales de julio – agosto', cs1Body: 'Conciertos al aire libre en Kuusisaari, las finales mundiales de air guitar y jazz de las noches de verano en el Elojazz. La escena de verano compite con el invierno y con Helsinki.',

@@ -218,7 +218,7 @@ const nl = {
     t2L: 'Gulden uur', t2Body: 'Het licht wordt perzik-warm en blijft zo. Fotografen stoppen met jagen.',
     t3L: 'De zon raakt de horizon', t3Body: 'Hij gaat niet onder. Hij blijft hangen. De bars zijn open. De sauna warmt op.',
     t4L: 'Roze licht', t4Body: 'De hemel kleurt zalmroze. Locals gaan zwemmen. Reizigers raken geheugenkaartjes kwijt.',
-    t5L: 'De zon komt weer op', t5Body: 'Hij is nooit ondergegaan. De bel van de bar klinkt. Het meer is glad als glas.',
+    t5L: 'De zon komt weer op', t5Body: 'Hij is nooit ondergegaan. Het meer is glad als glas.',
     csEyebrow: 'Drie steden · drie scenes',
     csH: 'Middernachtzon per stad',
     cs1City: 'Oulu', cs1When: 'Eind juli – augustus', cs1Body: 'Openluchtconcerten op Kuusisaari, de WK-finales luchtgitaar en zomernachtjazz op Elojazz. De zomerscene kan zich meten met de winter en met Helsinki.',
