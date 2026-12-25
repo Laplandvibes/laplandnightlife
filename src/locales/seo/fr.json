@@ -36,10 +36,10 @@
   "h2": {
    "retket": "Les excursions de ce soir à Rovaniemi",
    "baarit": "Bars et clubs à Rovaniemi",
-   "tieto": "Le carnet",
-   "oppaat": "Rovaniemi la nuit, par thème",
-   "verkosto": "Plus de Rovaniemi dans le réseau LaplandVibes",
-   "lahella": "Combinez Rovaniemi avec une autre soirée",
+   "tieto": "Bon à savoir",
+   "oppaat": "Plus d’idées pour vos soirées à Rovaniemi",
+   "verkosto": "En savoir plus sur Rovaniemi",
+   "lahella": "Autres lieux où sortir le soir",
    "majoitus": "Dormir à Rovaniemi",
    "kuvat": "Crédits photo"
   }
@@ -49,39 +49,39 @@
   "description": "De la salle de 1 700 places du Hullu Poro à l'igloo-bar au toit de verre de Saariselkä. Bars, clubs et événements dans 14 localités du Nord finlandais.",
   "h1": "Nuits de Laponie",
   "h2": {
-   "sovellus": "Une petite faim ? Les adresses proches en poche.",
-   "kausi": "Ne ratez pas la fenêtre de la saison.",
+   "sovellus": "Une petite faim ? Les adresses proches en poche",
+   "kausi": "Ne ratez pas la fenêtre de la saison",
    "retket": "Les sorties de ce soir et de demain",
-   "skenet": "Il n'y a pas une seule « vie nocturne en Laponie ».",
-   "varaus": "Réservez le lit avant le bar.",
+   "skenet": "Quel genre de soirée cherchez-vous ?",
+   "varaus": "Réservez l’hôtel avant la soirée",
    "yhteys": "Réglez vos données mobiles avant que la nuit commence",
    "airalo": "Arrivez en Laponie avec déjà de la data sur le téléphone. Airalo est une eSIM que vous installez avant le vol.",
    "paikat": "La vie nocturne en Laponie, ville par ville",
-   "tapahtumat": "Les nuits qui comptent",
-   "vinkit": "Bon à savoir avant de sortir.",
-   "ukk": "Les questions que tout le monde pose.",
-   "uutiskirje": "Ne manquez plus une seule nuit.",
+   "tapahtumat": "Prochains événements",
+   "vinkit": "Bon à savoir avant de sortir",
+   "ukk": "Questions fréquentes",
+   "uutiskirje": "Ne manquez plus une seule nuit",
    "kuvat": "Crédits photo"
   }
  },
  "/city/levi": {
   "title": "Bars et vie nocturne à Levi",
-  "description": "Hullu Poro Areena compte 1 700 places sur deux niveaux, dix bars et une grande piste de danse. L'après-ski se passe aussi à l'Ihku, au pied des pistes.",
+  "description": "Hullu Poro Areena compte 1 700 places sur deux niveaux, dix bars et une grande piste de danse. L'après-ski se passe au V'inkkari, au pied des pistes.",
   "h1": "Vie nocturne à Levi",
   "h2": {
    "retket": "Les excursions de ce soir à Levi",
    "baarit": "Bars et clubs à Levi",
-   "tieto": "Le carnet",
-   "oppaat": "Levi la nuit, par thème",
-   "verkosto": "Plus de Levi dans le réseau LaplandVibes",
-   "lahella": "Combinez Levi avec une autre soirée",
+   "tieto": "Bon à savoir",
+   "oppaat": "Plus d’idées pour vos soirées à Levi",
+   "verkosto": "En savoir plus sur Levi",
+   "lahella": "Autres lieux où sortir le soir",
    "majoitus": "Dormir à Levi",
    "kuvat": "Crédits photo"
   }
  },
  "/cities": {
   "title": "Vie nocturne en Laponie et dans le Nord, ville par ville",
-  "description": "Quatorze localités et cinq façons de sortir, des rues piétonnes de Rotuaari à Oulu jusqu’à la station de ski de Salla. Avec le dernier service de chaque ville.",
+  "description": "Quatorze localités et cinq façons de sortir, des rues piétonnes de Rotuaari à Oulu jusqu’à la station de ski de Salla. Avec le bar ouvert le plus tard.",
   "h1": "Vie nocturne en Laponie et dans le Nord, ville par ville",
   "h2": {
    "lista": "Comment lire cette liste",
@@ -110,10 +110,10 @@
   "h2": {
    "retket": "Les excursions de ce soir à Ylläs",
    "baarit": "Bars et clubs à Ylläs",
-   "tieto": "Le carnet",
-   "oppaat": "Ylläs la nuit, par thème",
-   "verkosto": "Plus de Ylläs dans le réseau LaplandVibes",
-   "lahella": "Combinez Ylläs avec une autre soirée",
+   "tieto": "Bon à savoir",
+   "oppaat": "Plus d’idées pour vos soirées à Ylläs",
+   "verkosto": "En savoir plus sur Ylläs",
+   "lahella": "Autres lieux où sortir le soir",
    "majoitus": "Dormir à Ylläs",
    "kuvat": "Crédits photo"
   }
@@ -123,8 +123,8 @@
   "description": "Sept conseils pour sortir. Service jusqu’à 4 h au plus tard, taxis, rite du salmiakki et quatre lois finlandaises.",
   "h1": "Conseils et règles locales pour sortir en Laponie",
   "h2": {
-   "seitseman": "Sept choses bonnes à savoir.",
-   "lait": "La Finlande est stricte. Très stricte.",
+   "seitseman": "Sept choses bonnes à savoir",
+   "lait": "Les lois finlandaises en bref",
    "kuvat": "Crédits photo"
   }
  },
@@ -135,10 +135,10 @@
   "h2": {
    "retket": "Les excursions de ce soir à Ruka",
    "baarit": "Bars et clubs à Ruka",
-   "tieto": "Le carnet",
-   "oppaat": "Ruka la nuit, par thème",
-   "verkosto": "Plus de Ruka dans le réseau LaplandVibes",
-   "lahella": "Combinez Ruka avec une autre soirée",
+   "tieto": "Bon à savoir",
+   "oppaat": "Plus d’idées pour vos soirées à Ruka",
+   "verkosto": "En savoir plus sur Ruka",
+   "lahella": "Autres lieux où sortir le soir",
    "majoitus": "Dormir à Ruka",
    "kuvat": "Crédits photo"
   }
@@ -150,25 +150,25 @@
   "h2": {
    "retket": "Les excursions de ce soir à Saariselkä",
    "baarit": "Bars et clubs à Saariselkä",
-   "tieto": "Le carnet",
-   "oppaat": "Saariselkä la nuit, par thème",
-   "verkosto": "Plus de Saariselkä dans le réseau LaplandVibes",
-   "lahella": "Combinez Saariselkä avec une autre soirée",
+   "tieto": "Bon à savoir",
+   "oppaat": "Plus d’idées pour vos soirées à Saariselkä",
+   "verkosto": "En savoir plus sur Saariselkä",
+   "lahella": "Autres lieux où sortir le soir",
    "majoitus": "Dormir à Saariselkä",
    "kuvat": "Crédits photo"
   }
  },
  "/city/oulu": {
   "title": "Vie nocturne à Oulu. Rotuaari, bars et clubs",
-  "description": "218 000 habitants, une scène club étudiante et la rue piétonne Rotuaari, où la plupart des adresses sont à deux pas.",
+  "description": "217 000 habitants, une scène club étudiante et la rue piétonne Rotuaari, où la plupart des adresses sont à deux pas.",
   "h1": "Vie nocturne à Oulu",
   "h2": {
    "retket": "Les excursions de ce soir à Oulu",
    "baarit": "Bars et clubs à Oulu",
-   "tieto": "Le carnet",
-   "oppaat": "Oulu la nuit, par thème",
-   "verkosto": "Plus de Oulu dans le réseau LaplandVibes",
-   "lahella": "Combinez Oulu avec une autre soirée",
+   "tieto": "Bon à savoir",
+   "oppaat": "Plus d’idées pour vos soirées à Oulu",
+   "verkosto": "En savoir plus sur Oulu",
+   "lahella": "Autres lieux où sortir le soir",
    "majoitus": "Dormir à Oulu",
    "kuvat": "Crédits photo"
   }
@@ -193,15 +193,15 @@
  },
  "/city/kittila": {
   "title": "Vie nocturne à Kittilä. Les bars du bourg",
-  "description": "Kittilä est le chef-lieu de la commune. 6 500 habitants, l'aéroport et les gens qui font tourner Levi, à 18 km.",
+  "description": "Kittilä est le chef-lieu de la commune. Environ 7 000 habitants, l'aéroport et les gens qui font tourner Levi, à 20 km.",
   "h1": "Vie nocturne à Kittilä",
   "h2": {
    "retket": "Les excursions de ce soir à Kittilä",
    "baarit": "Bars et clubs à Kittilä",
-   "tieto": "Le carnet",
-   "oppaat": "Kittilä la nuit, par thème",
-   "verkosto": "Plus de Kittilä dans le réseau LaplandVibes",
-   "lahella": "Combinez Kittilä avec une autre soirée",
+   "tieto": "Bon à savoir",
+   "oppaat": "Plus d’idées pour vos soirées à Kittilä",
+   "verkosto": "En savoir plus sur Kittilä",
+   "lahella": "Autres lieux où sortir le soir",
    "majoitus": "Dormir à Kittilä",
    "kuvat": "Crédits photo"
   }
@@ -211,10 +211,10 @@
   "description": "Nuits d’été sans coucher de soleil. Saunas au bord du lac à minuit, terrasses dans la nuit claire et festivals, de la semaine du cinéma de Sodankylä à Qstock.",
   "h1": "Nuits d’été en Laponie",
   "h2": {
-   "kello": "De 18 h à 5 h, le même ciel.",
+   "kello": "Une nuit d’été heure par heure",
    "paikat": "Le soleil de minuit, ville par ville",
    "tapahtumat": "Les temps forts de l'été",
-   "viisi": "Cinq choses à minuit en juin.",
+   "viisi": "Cinq choses à minuit en juin",
    "retket": "Activités d'été à minuit",
    "kuvat": "Crédits photo"
   }
@@ -226,10 +226,10 @@
   "h2": {
    "retket": "Les excursions de ce soir à Ivalo",
    "baarit": "Bars et clubs à Ivalo",
-   "tieto": "Le carnet",
-   "oppaat": "Ivalo la nuit, par thème",
-   "verkosto": "Plus de Ivalo dans le réseau LaplandVibes",
-   "lahella": "Combinez Ivalo avec une autre soirée",
+   "tieto": "Bon à savoir",
+   "oppaat": "Plus d’idées pour vos soirées à Ivalo",
+   "verkosto": "En savoir plus sur Ivalo",
+   "lahella": "Autres lieux où sortir le soir",
    "majoitus": "Dormir à Ivalo",
    "kuvat": "Crédits photo"
   }
@@ -241,10 +241,10 @@
   "h2": {
    "retket": "Les excursions de ce soir à Kemi",
    "baarit": "Bars et clubs à Kemi",
-   "tieto": "Le carnet",
-   "oppaat": "Kemi la nuit, par thème",
-   "verkosto": "Plus de Kemi dans le réseau LaplandVibes",
-   "lahella": "Combinez Kemi avec une autre soirée",
+   "tieto": "Bon à savoir",
+   "oppaat": "Plus d’idées pour vos soirées à Kemi",
+   "verkosto": "En savoir plus sur Kemi",
+   "lahella": "Autres lieux où sortir le soir",
    "majoitus": "Dormir à Kemi",
    "kuvat": "Crédits photo"
   }
@@ -256,10 +256,10 @@
   "h2": {
    "retket": "Les excursions de ce soir à Sodankylä",
    "baarit": "Bars et clubs à Sodankylä",
-   "tieto": "Le carnet",
-   "oppaat": "Sodankylä la nuit, par thème",
-   "verkosto": "Plus de Sodankylä dans le réseau LaplandVibes",
-   "lahella": "Combinez Sodankylä avec une autre soirée",
+   "tieto": "Bon à savoir",
+   "oppaat": "Plus d’idées pour vos soirées à Sodankylä",
+   "verkosto": "En savoir plus sur Sodankylä",
+   "lahella": "Autres lieux où sortir le soir",
    "majoitus": "Dormir à Sodankylä",
    "kuvat": "Crédits photo"
   }
@@ -269,13 +269,13 @@
   "description": "Luosto a la discothèque Karhu et le bar du Santa’s Hotel Aurora, Pyhä le SportBar Pyhä. Les deux monts sont à 35 km l’un de l’autre, dans le même parc national.",
   "h1": "Vie nocturne à Pyhä et Luosto",
   "h2": {
-   "retket": "Les excursions de ce soir à Pyhä & Luosto",
+   "retket": "Les excursions de ce soir à Pyhä et Luosto",
    "baarit": "Bars et clubs à Pyhä et Luosto",
-   "tieto": "Le carnet",
-   "oppaat": "Pyhä & Luosto la nuit, par thème",
-   "verkosto": "Plus de Pyhä & Luosto dans le réseau LaplandVibes",
-   "lahella": "Combinez Pyhä & Luosto avec une autre soirée",
-   "majoitus": "Dormir à Pyhä & Luosto",
+   "tieto": "Bon à savoir",
+   "oppaat": "Plus d’idées pour vos soirées à Pyhä et Luosto",
+   "verkosto": "En savoir plus sur Pyhä et Luosto",
+   "lahella": "Autres lieux où sortir le soir",
+   "majoitus": "Dormir à Pyhä et Luosto",
    "kuvat": "Crédits photo"
   }
  },
@@ -286,10 +286,10 @@
   "h2": {
    "retket": "Les excursions de ce soir à Inari",
    "baarit": "Bars et clubs à Inari",
-   "tieto": "Le carnet",
-   "oppaat": "Inari la nuit, par thème",
-   "verkosto": "Plus de Inari dans le réseau LaplandVibes",
-   "lahella": "Combinez Inari avec une autre soirée",
+   "tieto": "Bon à savoir",
+   "oppaat": "Plus d’idées pour vos soirées à Inari",
+   "verkosto": "En savoir plus sur Inari",
+   "lahella": "Autres lieux où sortir le soir",
    "majoitus": "Dormir à Inari",
    "kuvat": "Crédits photo"
   }
@@ -301,10 +301,10 @@
   "h2": {
    "retket": "Les excursions de ce soir à Salla",
    "baarit": "Bars et clubs à Salla",
-   "tieto": "Le carnet",
-   "oppaat": "Salla la nuit, par thème",
-   "verkosto": "Plus de Salla dans le réseau LaplandVibes",
-   "lahella": "Combinez Salla avec une autre soirée",
+   "tieto": "Bon à savoir",
+   "oppaat": "Plus d’idées pour vos soirées à Salla",
+   "verkosto": "En savoir plus sur Salla",
+   "lahella": "Autres lieux où sortir le soir",
    "majoitus": "Dormir à Salla",
    "kuvat": "Crédits photo"
   }
@@ -328,10 +328,10 @@
   "h2": {
    "retket": "Les excursions de ce soir à Muonio",
    "baarit": "Bars et clubs à Muonio",
-   "tieto": "Le carnet",
-   "oppaat": "Muonio la nuit, par thème",
-   "verkosto": "Plus de Muonio dans le réseau LaplandVibes",
-   "lahella": "Combinez Muonio avec une autre soirée",
+   "tieto": "Bon à savoir",
+   "oppaat": "Plus d’idées pour vos soirées à Muonio",
+   "verkosto": "En savoir plus sur Muonio",
+   "lahella": "Autres lieux où sortir le soir",
    "majoitus": "Dormir à Muonio",
    "kuvat": "Crédits photo"
   }

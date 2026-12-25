@@ -55,7 +55,7 @@ export default function Events() {
         <div className="ev-sisus yo-jako">
           {PENDING.length > 0 && (
             <div className="sk-paneeli">
-              <h2>{h2.odottaa ?? c.pendingH}</h2>
+              <h2>{h2.odottaa}</h2>
               <p className="text-[16.5px] leading-relaxed">{c.pendingBody}</p>
               <ul className="sk-pallot mt-4">
                 {PENDING.map((p) => (
@@ -68,7 +68,7 @@ export default function Events() {
             </div>
           )}
           <div className="sk-paneeli flex flex-col items-start">
-            <h2>{h2.liput ?? c.ticketsH}</h2>
+            <h2>{h2.liput}</h2>
             <p className="text-[16.5px] leading-relaxed">{c.ticketsBody}</p>
             <a href="https://go.laplandvibes.com/go/ticketmaster?sid=events_tickets_fi" target="_blank" rel="sponsored nofollow noopener" className="ev-nappi mt-5">
               {ilmanNuolta(c.ticketsCta)}<Nuoli suunta="ulos" />
@@ -79,12 +79,12 @@ export default function Events() {
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.retket ?? c.gygH} johdanto={c.gygBody} />
+          <OsionOtsikko otsikko={h2.retket} johdanto={c.gygBody} />
           <GygWidget query="Lapland festivals tours" seeAllPath="lapland-finland-l2652/northern-lights-tc310" campaign="events_pillar" count={6} picksOnly />
         </div>
       </section>
 
-      <Kehotus otsikko={h2.majoitus ?? c.ctaH} teksti={c.ctaBody}>
+      <Kehotus otsikko={h2.majoitus} teksti={c.ctaBody}>
         <AffiliateCTA partner="hotels" sid="events_cta" destination="Lapland" className="ev-nappi ev-nappi--teko">{ilmanNuolta(c.ctaBtn)}<Nuoli suunta="ulos" /></AffiliateCTA>
       </Kehotus>
 

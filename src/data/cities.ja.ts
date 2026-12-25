@@ -11,7 +11,7 @@ const overlay: Record<string, CityOverlay> = {
       'St Michael': { type: 'アイリッシュパブ', note: 'Rotuaariの近くにあり、生演奏やカバーバンドのライブがあります。' },
       "Hemingway's": { type: 'バー', note: 'Kirkkokatuにあり、クラフトビールを出しています。' },
       'Kaarlenholvi': { type: 'ナイトバー', note: '古い石造りの建物にあるナイトバーです。週末はディスコがあり、下の階にはJumpru Pubがあります。' },
-      '45 Special': { type: 'ナイトクラブ', note: '学生に人気のロッククラブです。水曜から土曜まで営業しています。' },
+      '45 Special': { type: 'ナイトクラブ', note: '学生に人気のロッククラブです。火曜から土曜まで営業し、金曜と土曜は04:30まで開いています。' },
     },
     knowList: [
       'Rotuaariに車は入れません。どのバーにも歩いて行けます。',
@@ -22,7 +22,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '人口', value: '217,469' },
       'Closest airport': { label: '最寄り空港', value: 'OUL · 15分' },
-      'Last call': { label: 'ラストオーダー', value: '01:30 · 最長04:00' },
       'Best season': { label: 'ベストシーズン', value: '一年中' },
     },
   },
@@ -50,7 +49,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '人口', value: '66,191' },
       'Closest airport': { label: '最寄り空港', value: 'RVN · 10分' },
-      'Last call': { label: 'ラストオーダー', value: '04:00（Roy Club）' },
       'Best season': { label: 'ベストシーズン', value: '9月〜3月とクリスマスの時期' },
     },
   },
@@ -59,22 +57,22 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Kittilä自治体',
     blurb: 'Hullu Poro Areenaは1,700人を収容します。',
     pageTagline: 'スロープのすぐ隣で踊れます。',
-    intro: 'Hullu Poro Areenaは1,700人を収容し、10のバーがあります。ライブのある夜に営業します。スロープのふもとにはIhkuがあり、スキーブーツのまま踊れます。Panorama Sky Barからはフェルが見えます。いちばんにぎわうのは、2月から4月までの冬休みの時期です。夏と秋は、週の前半に閉まる店が多くあります。',
+    intro: 'Hullu Poro Areenaは1,700人を収容し、10のバーがあります。ライブのある夜に営業します。スロープのふもとにはV\'inkkariがあり、スキーブーツのまま踊れます。Ihkuでは毎晩カラオケができます。Panorama Sky Barからはフェルが見えます。いちばんにぎわうのは、2月から4月までの冬休みの時期です。夏と秋は、週の前半に閉まる店が多くあります。',
     venues: {
-      'Panorama Sky Bar': { type: '展望バー', note: 'ゴンドラの山頂駅にあるホテルのバーです。窓からフェルが見えます。' },
+      'Panorama Sky Bar': { type: '展望バー', note: 'Hotel Levi Panoramaの最上階にあるバーです。窓から村とフェルが見えます。冬は夜に営業します。' },
       'Hullu Poro Areena': { type: 'ナイトクラブ', note: '1,700人を収容し、10のバーがあります。ライブのある夜に営業します。入場は18歳以上です。' },
-      'Ihku': { type: 'アプレスキー', note: 'スロープのふもとにあるログキャビンです。スキーブーツのまま踊れます。' },
+      'Ihku': { type: 'カラオケバー・ナイトクラブ', note: 'カラオケは毎晩21:00から。ナイトクラブは木曜から土曜まで営業します。入場は22歳からです。' },
+      "V'inkkari": { type: 'アフタースキーバー', note: 'ゲレンデの下にあるバーです。スキーシーズンにはバンドが演奏し、スキーブーツのまま踊れます。' },
     },
     knowList: [
       'スキーシーズン以外は、多くのバーが閉まっています。出かける前に営業時間を確認してください。',
       'アルペンスキーのワールドカップは11月です。この時期の部屋は早めに予約してください。',
       'Hullu Poro Areenaは毎晩開いているわけではないので、ライブの予定を前もって確認してください。',
-      'Ihkuにはスキーブーツのまま入れます。ほかの店では先に聞いてください。',
+      "V'inkkariではスキーブーツのまま踊れます。ほかの店では先に聞いてください。",
     ],
     quickFacts: {
-      'Beds in resort': { label: 'リゾートの宿泊ベッド数', value: '24 000' },
-      'Closest airport': { label: '最寄り空港', value: 'KTT · 18 km' },
-      'Last call': { label: 'ラストオーダー', value: '03:30' },
+      'Beds in resort': { label: 'リゾートの宿泊ベッド数', value: '24 000' },
+      'Closest airport': { label: '最寄り空港', value: 'KTT · 15 km' },
       'Best season': { label: 'ベストシーズン', value: '11月〜4月' },
     },
   },
@@ -97,9 +95,8 @@ const overlay: Record<string, CityOverlay> = {
       'オーロラが見えたときに起こしてもらえるか、ホテルに聞いてください。',
     ],
     quickFacts: {
-      'Beds in village': { label: '村の宿泊ベッド数', value: '7 500' },
-      'Closest airport': { label: '最寄り空港', value: 'IVL、25 km' },
-      'Last call': { label: '最も遅い閉店時刻', value: '03:00 金・土（Panimo、冬）' },
+      'Beds in village': { label: '村の宿泊ベッド数', value: '7 500' },
+      'Closest airport': { label: '最寄り空港', value: 'IVL、25 km' },
       'Best season': { label: 'ベストシーズン', value: '9月〜4月' },
     },
   },
@@ -124,7 +121,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '自治体の人口', value: '7,244' },
       'Closest airport': { label: '最寄り空港', value: 'IVL、約45分' },
-      'Last call': { label: 'ラストオーダー', value: '23:00（Aanaar）' },
       'Best season': { label: 'ベストシーズン', value: 'フェスティバルのある1月と8月' },
     },
   },
@@ -135,7 +131,7 @@ const overlay: Record<string, CityOverlay> = {
     pageTagline: '海辺にアイスバーがあります。',
     intro: 'ケミでは、アイスバーを訪れたり、砕氷船のクルーズに参加したりできます。アイスバーは、一年中開いている屋内のスノーワールドの中にありますが、夜になる前に閉まります。砕氷船Sampoは冬に運航し、船内にバーがあります。夜は、中心部のHotel Merihoviが開いています。',
     venues: {
-      'SnowCastle Ice Bar': { type: 'アイスバー', note: 'スノーワールドの中にあるアイスバーです。室温は約−5 °Cです。昼間に営業しています。' },
+      'SnowCastle Ice Bar': { type: 'アイスバー', note: 'スノーワールドの中にあるアイスバーです。室温は約−5 °Cです。昼間に営業しています。' },
       'Sampo Icebreaker': { type: '船内のバー', note: 'バーはクルーズの間ずっと開いています。船は冬に運航します。' },
       'Hotel Merihovi': { type: 'ホテルバー', note: 'ロビーバー、テラス、レストランが同じ建物にあります。' },
     },
@@ -148,7 +144,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '人口', value: '19,339' },
       'Closest airport': { label: '最寄り空港', value: 'KEM、5分' },
-      'Last call': { label: 'ラストオーダー', value: '02:00' },
       'Best season': { label: 'ベストシーズン', value: '1月〜4月' },
     },
   },
@@ -170,9 +165,8 @@ const overlay: Record<string, CityOverlay> = {
       '国立公園は村のはずれから始まり、オーロラを見るのに十分な暗さです。',
     ],
     quickFacts: {
-      'Beds in resort': { label: 'リゾートの宿泊ベッド数', value: '23 000' },
+      'Beds in resort': { label: 'リゾートの宿泊ベッド数', value: '23 000' },
       'Closest airport': { label: '最寄り空港', value: 'KTT · 50分' },
-      'Last call': { label: 'ラストオーダー', value: '02:00' },
       'Best season': { label: 'ベストシーズン', value: '11月〜4月' },
     },
   },
@@ -192,13 +186,12 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       'ワールドカップは11月末です。この時期の部屋は早めに予約してください。',
       'バーがいちばん遅くまで開いているのはスキーシーズンです。それ以外の時期は、営業時間を確認してください。',
-      'クーサモ空港からルカまでは27 km、約30分です。',
+      'クーサモ空港からルカまでは27 km、約30分です。',
       'ルカはクーサモにあり、ラップランド県には含まれません。',
     ],
     quickFacts: {
-      'Beds in resort': { label: 'リゾートの宿泊ベッド数', value: '15 000' },
+      'Beds in resort': { label: 'リゾートの宿泊ベッド数', value: '15 000' },
       'Closest airport': { label: '最寄り空港', value: 'KAO · 30分' },
-      'Last call': { label: 'ラストオーダー', value: '03:00（シーズン中）' },
       'Best season': { label: 'ベストシーズン', value: '11月〜4月' },
     },
   },
@@ -220,9 +213,8 @@ const overlay: Record<string, CityOverlay> = {
       'Karhuがいちばん遅くまで開いているのは、春のダンスの夜です。営業時間はホテルに聞いてください。',
     ],
     quickFacts: {
-      'Beds in two villages': { label: '二つの村の宿泊ベッド数', value: '5 000' },
+      'Beds in two villages': { label: '二つの村の宿泊ベッド数', value: '5 000' },
       'Closest airport': { label: '最寄り空港', value: 'RVN · 1時間30分 · またはKTT · 2時間30分' },
-      'Last call': { label: 'ラストオーダー', value: '04:00（Karhu、春）' },
       'Best season': { label: 'ベストシーズン', value: '12月〜4月' },
     },
   },
@@ -246,7 +238,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '人口', value: '8,095' },
       'Closest airport': { label: '最寄り空港', value: 'RVN · 1時間45分' },
-      'Last call': { label: 'ラストオーダー', value: '01:00 ／ フェスティバル中は04:00' },
       'Best season': { label: 'ベストシーズン', value: '映画祭のある6月' },
     },
   },
@@ -268,7 +259,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '自治体の人口', value: '6,973' },
       'Closest airport': { label: '最寄り空港', value: 'KTT · 5分' },
-      'Last call': { label: 'ラストオーダー', value: '02:00' },
       'Best season': { label: 'ベストシーズン', value: '一年中' },
     },
   },
@@ -289,9 +279,8 @@ const overlay: Record<string, CityOverlay> = {
       'タクシーはホテルのフロントで予約してください。',
     ],
     quickFacts: {
-      'Population': { label: '人口', value: '4 000' },
+      'Population': { label: '人口', value: '4 000' },
       'Closest airport': { label: '最寄り空港', value: 'IVL · 5分' },
-      'Last call': { label: 'ラストオーダー', value: '02:00 ／ 週末は03:00' },
       'Best season': { label: 'ベストシーズン', value: '9月〜3月' },
     },
   },
@@ -314,7 +303,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '人口', value: '2,323' },
       'Closest airport': { label: '最寄り空港', value: 'KTT · 1時間15分' },
-      'Last call': { label: 'ラストオーダー', value: '23:00 ／ 週末は01:00' },
       'Best season': { label: 'ベストシーズン', value: '9月〜3月' },
     },
   },
@@ -331,13 +319,12 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       '最寄りの空港はクーサモにあります。',
       'ロシアとの国境は閉鎖されています。許可なく国境地帯に入ることはできません。国境地帯は黄色い標識で示されています。',
-      'Majan Pubiがいちばん遅くまで開いているのは金曜です。出かける前に営業時間を確認してください。',
+      'Majan Pubiの営業時間は変わることがあります。出かける前に確認してください。',
       'サッラは冗談で2032年の夏季大会に立候補しました。地球温暖化について話してもらうことが目的でした。',
     ],
     quickFacts: {
       'Population': { label: '人口', value: '約3,200' },
       'Closest airport': { label: '最寄り空港', value: 'KAO · 1時間30分' },
-      'Last call': { label: 'ラストオーダー', value: '04:00 金（Majan Pubi）' },
       'Best season': { label: 'ベストシーズン', value: '12月〜4月' },
     },
   },

@@ -34,13 +34,13 @@
   "description": "一座城，两种节奏。周末游客在科斯基卡图（Koskikatu）一带的酒吧门口排队，工作日的夜晚则安静下来，只属于本地人。",
   "h1": "罗瓦涅米夜生活",
   "h2": {
-   "retket": "Rovaniemi今晚的行程",
+   "retket": "罗瓦涅米今晚的行程",
    "baarit": "罗瓦涅米的酒吧与夜店",
-   "tieto": "编辑情报",
-   "oppaat": "Rovaniemi的夜，按主题",
-   "verkosto": "在 LaplandVibes 网络里发现更多关于Rovaniemi的内容",
-   "lahella": "把Rovaniemi与另一晚搭配",
-   "majoitus": "在Rovaniemi住宿",
+   "tieto": "实用信息",
+   "oppaat": "罗瓦涅米夜晚的更多玩法",
+   "verkosto": "更多关于罗瓦涅米的信息",
+   "lahella": "其他适合夜晚外出的地方",
+   "majoitus": "在罗瓦涅米住宿",
    "kuvat": "图片来源"
   }
  },
@@ -49,42 +49,42 @@
   "description": "从Hullu Poro可容纳1,700人的舞池，到萨利色尔卡的玻璃屋顶冰屋吧。芬兰北部14座城镇的酒吧、夜店与活动指南。",
   "h1": "拉普兰夜生活",
   "h2": {
-   "sovellus": "刚到就饿了？附近的餐馆都在手机里。",
-   "kausi": "不要错过季节窗口。",
+   "sovellus": "刚到就饿了？附近的餐馆都在手机里",
+   "kausi": "不要错过季节窗口",
    "retket": "今晚和明天的行程",
-   "skenet": "不存在单一的\"拉普兰夜生活\"。",
-   "varaus": "先订床位，再订酒吧。",
+   "skenet": "您想过怎样的夜晚？",
+   "varaus": "出门前先订好酒店",
    "yhteys": "夜生活开始前，先把流量准备好",
    "airalo": "落地拉普兰，手机就已经有网。Airalo 是出发前就能装好的 eSIM。",
    "paikat": "拉普兰各地夜生活",
-   "tapahtumat": "不容错过的夜晚",
-   "vinkit": "出门前值得知道的事。",
-   "ukk": "大家都在问的问题",
-   "uutiskirje": "不错过任何一个夜晚。",
+   "tapahtumat": "近期活动",
+   "vinkit": "出门前先了解",
+   "ukk": "常见问题",
+   "uutiskirje": "不错过任何一个夜晚",
    "kuvat": "图片来源"
   }
  },
  "/city/levi": {
   "title": "莱维夜生活与滑雪后派对，Hullu Poro Areena 和 Ihku",
-  "description": "Hullu Poro Areena 两层楼可容纳 1,700 位客人，设有十个吧台和一个大舞池。在雪道旁的 Ihku 也能享受滑雪后派对。",
+  "description": "Hullu Poro Areena 两层楼可容纳 1,700 位客人，设有十个吧台和一个大舞池。在雪道旁的 V'inkkari 能享受滑雪后派对。",
   "h1": "莱维夜生活",
   "h2": {
-   "retket": "Levi今晚的行程",
+   "retket": "莱维今晚的行程",
    "baarit": "莱维的酒吧与夜店",
-   "tieto": "编辑情报",
-   "oppaat": "Levi的夜，按主题",
-   "verkosto": "在 LaplandVibes 网络里发现更多关于Levi的内容",
-   "lahella": "把Levi与另一晚搭配",
-   "majoitus": "在Levi住宿",
+   "tieto": "实用信息",
+   "oppaat": "莱维夜晚的更多玩法",
+   "verkosto": "更多关于莱维的信息",
+   "lahella": "其他适合夜晚外出的地方",
+   "majoitus": "在莱维住宿",
    "kuvat": "图片来源"
   }
  },
  "/cities": {
   "title": "拉普兰与芬兰北部夜生活，按城镇查看",
-  "description": "拉普兰与芬兰北部的夜生活，从奥卢的罗图阿里步行街到萨拉的滑雪场，共十四座城镇、五种夜晚。每个地方都列出最后点单时间和最佳季节。",
+  "description": "拉普兰与芬兰北部的夜生活，从奥卢的罗图阿里步行街到萨拉的滑雪场，共十四座城镇、五种夜晚。每个地方都列出营业最晚的酒吧。",
   "h1": "拉普兰与芬兰北部夜生活，按城镇查看",
   "h2": {
-   "lista": "这份名单怎么读",
+   "lista": "如何阅读这份列表",
    "kuvat": "图片来源"
   }
  },
@@ -108,13 +108,13 @@
   "description": "于拉斯有63条雪道，分属两个村子，北边的阿卡斯隆波洛（Äkäslompolo）和南边的于拉斯耶尔维（Ylläsjärvi），雪道相连，开车却要20分钟。",
   "h1": "于拉斯夜生活",
   "h2": {
-   "retket": "Ylläs今晚的行程",
+   "retket": "于拉斯今晚的行程",
    "baarit": "于拉斯的酒吧与夜店",
-   "tieto": "编辑情报",
-   "oppaat": "Ylläs的夜，按主题",
-   "verkosto": "在 LaplandVibes 网络里发现更多关于Ylläs的内容",
-   "lahella": "把Ylläs与另一晚搭配",
-   "majoitus": "在Ylläs住宿",
+   "tieto": "实用信息",
+   "oppaat": "于拉斯夜晚的更多玩法",
+   "verkosto": "更多关于于拉斯的信息",
+   "lahella": "其他适合夜晚外出的地方",
+   "majoitus": "在于拉斯住宿",
    "kuvat": "图片来源"
   }
  },
@@ -123,8 +123,8 @@
   "description": "区分本地人和游客的七个习惯。酒类最晚供应到 04:00、要存下的出租车号码、咸甘草糖仪式，以及四条芬兰法律。",
   "h1": "拉普兰夜生活贴士与本地规则",
   "h2": {
-   "seitseman": "值得知道的七件事。",
-   "lait": "芬兰很严格。非常严格。",
+   "seitseman": "值得知道的七件事",
+   "lait": "芬兰法律要点",
    "kuvat": "图片来源"
   }
  },
@@ -133,13 +133,13 @@
   "description": "鲁卡严格说属于库萨莫，严格说不算拉普兰，但滑雪的人不在乎，它是芬兰最热闹的雪场之一，11月开板周最为喧腾。雪道下的 Zone 是滑雪后的中心，Piste 和 Colorado Bar 接力撑起夜晚。",
   "h1": "鲁卡夜生活",
   "h2": {
-   "retket": "Ruka今晚的行程",
+   "retket": "鲁卡今晚的行程",
    "baarit": "鲁卡的酒吧与夜店",
-   "tieto": "编辑情报",
-   "oppaat": "Ruka的夜，按主题",
-   "verkosto": "在 LaplandVibes 网络里发现更多关于Ruka的内容",
-   "lahella": "把Ruka与另一晚搭配",
-   "majoitus": "在Ruka住宿",
+   "tieto": "实用信息",
+   "oppaat": "鲁卡夜晚的更多玩法",
+   "verkosto": "更多关于鲁卡的信息",
+   "lahella": "其他适合夜晚外出的地方",
+   "majoitus": "在鲁卡住宿",
    "kuvat": "图片来源"
   }
  },
@@ -148,13 +148,13 @@
   "description": "萨利色尔卡的夜晚。Kakslauttanen 的玻璃屋顶 Igloo Bar、Local Pub Panimo、Riekonlinna 酒店酒吧，以及 Teerenpesä 的酒馆和夜店。",
   "h1": "萨利色尔卡夜生活",
   "h2": {
-   "retket": "Saariselkä今晚的行程",
+   "retket": "萨利色尔卡今晚的行程",
    "baarit": "萨利色尔卡的酒吧与夜店",
-   "tieto": "编辑情报",
-   "oppaat": "Saariselkä的夜，按主题",
-   "verkosto": "在 LaplandVibes 网络里发现更多关于Saariselkä的内容",
-   "lahella": "把Saariselkä与另一晚搭配",
-   "majoitus": "在Saariselkä住宿",
+   "tieto": "实用信息",
+   "oppaat": "萨利色尔卡夜晚的更多玩法",
+   "verkosto": "更多关于萨利色尔卡的信息",
+   "lahella": "其他适合夜晚外出的地方",
+   "majoitus": "在萨利色尔卡住宿",
    "kuvat": "图片来源"
   }
  },
@@ -163,13 +163,13 @@
   "description": "21.8万人口、由学生撑起的俱乐部场景，以及步行街罗图阿里（Rotuaari），城里大多数好去处都在一小段步行范围内。",
   "h1": "奥卢夜生活",
   "h2": {
-   "retket": "Oulu今晚的行程",
+   "retket": "奥卢今晚的行程",
    "baarit": "奥卢的酒吧与夜店",
-   "tieto": "编辑情报",
-   "oppaat": "Oulu的夜，按主题",
-   "verkosto": "在 LaplandVibes 网络里发现更多关于Oulu的内容",
-   "lahella": "把Oulu与另一晚搭配",
-   "majoitus": "在Oulu住宿",
+   "tieto": "实用信息",
+   "oppaat": "奥卢夜晚的更多玩法",
+   "verkosto": "更多关于奥卢的信息",
+   "lahella": "其他适合夜晚外出的地方",
+   "majoitus": "在奥卢住宿",
    "kuvat": "图片来源"
   }
  },
@@ -193,15 +193,15 @@
  },
  "/city/kittila": {
   "title": "基蒂莱夜生活，镇中心的酒吧",
-  "description": "基蒂莱是市镇中心，有6500名居民和一座机场，18公里外莱维的许多从业者就住在这里。夜生活规模小而本地化，有一家酒店酒吧和几间村酒馆。",
+  "description": "基蒂莱是市镇中心，全市约7000名居民，有一座机场，20公里外莱维的许多从业者就住在这里。夜生活规模小而本地化，有一家酒店酒吧和几间村酒馆。",
   "h1": "基蒂莱夜生活",
   "h2": {
    "retket": "基蒂莱今晚的行程",
    "baarit": "基蒂莱的酒吧与夜店",
-   "tieto": "编辑情报",
-   "oppaat": "基蒂莱的夜，按主题",
-   "verkosto": "在 LaplandVibes 网络里发现更多关于基蒂莱的内容",
-   "lahella": "把基蒂莱与另一晚搭配",
+   "tieto": "实用信息",
+   "oppaat": "基蒂莱夜晚的更多玩法",
+   "verkosto": "更多关于基蒂莱的信息",
+   "lahella": "其他适合夜晚外出的地方",
    "majoitus": "在基蒂莱住宿",
    "kuvat": "图片来源"
   }
@@ -211,10 +211,10 @@
   "description": "太阳不落的拉普兰夏夜。午夜的湖畔桑拿、明亮夜色中的露台，以及从索丹屈莱电影周到Qstock的各个节庆活动。",
   "h1": "拉普兰的夏夜",
   "h2": {
-   "kello": "从 18:00 到 05:00，同一片天空。",
+   "kello": "夏夜的每个时段",
    "paikat": "逐城感受午夜阳光",
    "tapahtumat": "夏季焦点",
-   "viisi": "6 月午夜的五件事。",
+   "viisi": "6 月午夜的五件事",
    "retket": "午夜里的夏季活动",
    "kuvat": "图片来源"
   }
@@ -224,13 +224,13 @@
   "description": "最北的机场，夜生活只有酒店酒吧。Ivalo 是芬兰最北的机场，也是通往 Inari、Saariselkä 和萨米故土的门户。",
   "h1": "伊瓦洛夜生活",
   "h2": {
-   "retket": "Ivalo今晚的行程",
+   "retket": "伊瓦洛今晚的行程",
    "baarit": "伊瓦洛的酒吧与夜店",
-   "tieto": "编辑情报",
-   "oppaat": "Ivalo的夜，按主题",
-   "verkosto": "在 LaplandVibes 网络里发现更多关于Ivalo的内容",
-   "lahella": "把Ivalo与另一晚搭配",
-   "majoitus": "在Ivalo住宿",
+   "tieto": "实用信息",
+   "oppaat": "伊瓦洛夜晚的更多玩法",
+   "verkosto": "更多关于伊瓦洛的信息",
+   "lahella": "其他适合夜晚外出的地方",
+   "majoitus": "在伊瓦洛住宿",
    "kuvat": "图片来源"
   }
  },
@@ -239,13 +239,13 @@
   "description": "凯米是赫尔辛基铁路与拉普兰之间的门户，也有自己的一张王牌。自 1996 年起，雪堡园区（SnowCastle Area）每年冬天都用雪建造新东西。",
   "h1": "凯米夜生活",
   "h2": {
-   "retket": "Kemi今晚的行程",
+   "retket": "凯米今晚的行程",
    "baarit": "凯米的酒吧与夜店",
-   "tieto": "编辑情报",
-   "oppaat": "Kemi的夜，按主题",
-   "verkosto": "在 LaplandVibes 网络里发现更多关于Kemi的内容",
-   "lahella": "把Kemi与另一晚搭配",
-   "majoitus": "在Kemi住宿",
+   "tieto": "实用信息",
+   "oppaat": "凯米夜晚的更多玩法",
+   "verkosto": "更多关于凯米的信息",
+   "lahella": "其他适合夜晚外出的地方",
+   "majoitus": "在凯米住宿",
    "kuvat": "图片来源"
   }
  },
@@ -254,13 +254,13 @@
   "description": "索丹屈莱是基蒂宁河畔的村庄。每年 6 月中旬，这里会变成世界上最超现实的电影节现场。午夜阳光电影节连续五天昼夜放映，没人睡觉，因为太阳不落。",
   "h1": "索丹屈莱夜生活",
   "h2": {
-   "retket": "Sodankylä今晚的行程",
+   "retket": "索丹屈莱今晚的行程",
    "baarit": "索丹屈莱的酒吧与夜店",
-   "tieto": "编辑情报",
-   "oppaat": "Sodankylä的夜，按主题",
-   "verkosto": "在 LaplandVibes 网络里发现更多关于Sodankylä的内容",
-   "lahella": "把Sodankylä与另一晚搭配",
-   "majoitus": "在Sodankylä住宿",
+   "tieto": "实用信息",
+   "oppaat": "索丹屈莱夜晚的更多玩法",
+   "verkosto": "更多关于索丹屈莱的信息",
+   "lahella": "其他适合夜晚外出的地方",
+   "majoitus": "在索丹屈莱住宿",
    "kuvat": "图片来源"
   }
  },
@@ -269,13 +269,13 @@
   "description": "卢奥斯托有夜店Karhu和Santa’s Hotel Aurora的大堂酒吧，皮哈有SportBar Pyhä。两座山同在一个国家公园内，相距35公里。",
   "h1": "皮哈与卢奥斯托夜生活",
   "h2": {
-   "retket": "Pyhä & Luosto今晚的行程",
+   "retket": "皮哈与卢奥斯托今晚的行程",
    "baarit": "皮哈与卢奥斯托的酒吧与夜店",
-   "tieto": "编辑情报",
-   "oppaat": "Pyhä & Luosto的夜，按主题",
-   "verkosto": "在 LaplandVibes 网络里发现更多关于Pyhä & Luosto的内容",
-   "lahella": "把Pyhä & Luosto与另一晚搭配",
-   "majoitus": "在Pyhä & Luosto住宿",
+   "tieto": "实用信息",
+   "oppaat": "皮哈与卢奥斯托夜晚的更多玩法",
+   "verkosto": "更多关于皮哈与卢奥斯托的信息",
+   "lahella": "其他适合夜晚外出的地方",
+   "majoitus": "在皮哈与卢奥斯托住宿",
    "kuvat": "图片来源"
   }
  },
@@ -284,13 +284,13 @@
   "description": "Inari 是萨米议会（Sajos）的文化所在地，也是 Siida 的所在地，这座博物馆会把你对萨普米（Sápmi）一无所知的一切讲清楚。",
   "h1": "伊纳里夜生活",
   "h2": {
-   "retket": "Inari今晚的行程",
+   "retket": "伊纳里今晚的行程",
    "baarit": "伊纳里的酒吧与夜店",
-   "tieto": "编辑情报",
-   "oppaat": "Inari的夜，按主题",
-   "verkosto": "在 LaplandVibes 网络里发现更多关于Inari的内容",
-   "lahella": "把Inari与另一晚搭配",
-   "majoitus": "在Inari住宿",
+   "tieto": "实用信息",
+   "oppaat": "伊纳里夜晚的更多玩法",
+   "verkosto": "更多关于伊纳里的信息",
+   "lahella": "其他适合夜晚外出的地方",
+   "majoitus": "在伊纳里住宿",
    "kuvat": "图片来源"
   }
  },
@@ -299,13 +299,13 @@
   "description": "在滑雪小镇萨拉，晚上的去处是Sallan Maja餐厅。餐厅里的Majan Pubi酒吧可以唱卡拉OK、玩桌游，一直营业到凌晨。",
   "h1": "萨拉夜生活",
   "h2": {
-   "retket": "Salla今晚的行程",
+   "retket": "萨拉今晚的行程",
    "baarit": "萨拉的酒吧与夜店",
-   "tieto": "编辑情报",
-   "oppaat": "Salla的夜，按主题",
-   "verkosto": "在 LaplandVibes 网络里发现更多关于Salla的内容",
-   "lahella": "把Salla与另一晚搭配",
-   "majoitus": "在Salla住宿",
+   "tieto": "实用信息",
+   "oppaat": "萨拉夜晚的更多玩法",
+   "verkosto": "更多关于萨拉的信息",
+   "lahella": "其他适合夜晚外出的地方",
+   "majoitus": "在萨拉住宿",
    "kuvat": "图片来源"
   }
  },
@@ -326,13 +326,13 @@
   "description": "国家公园门户。穆奥尼奥有2300名居民，是帕拉斯-于拉斯通图里国家公园（1020平方公里，芬兰第三大）的门户之一。",
   "h1": "穆奥尼奥夜生活",
   "h2": {
-   "retket": "Muonio今晚的行程",
+   "retket": "穆奥尼奥今晚的行程",
    "baarit": "穆奥尼奥的酒吧与夜店",
-   "tieto": "编辑情报",
-   "oppaat": "Muonio的夜，按主题",
-   "verkosto": "在 LaplandVibes 网络里发现更多关于Muonio的内容",
-   "lahella": "把Muonio与另一晚搭配",
-   "majoitus": "在Muonio住宿",
+   "tieto": "实用信息",
+   "oppaat": "穆奥尼奥夜晚的更多玩法",
+   "verkosto": "更多关于穆奥尼奥的信息",
+   "lahella": "其他适合夜晚外出的地方",
+   "majoitus": "在穆奥尼奥住宿",
    "kuvat": "图片来源"
   }
  },

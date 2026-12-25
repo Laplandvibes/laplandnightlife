@@ -5,7 +5,7 @@
   "h1": "Uusivuosi Lapissa",
   "h2": {
    "ilotulitus": "Missä ilotulitus ammutaan",
-   "baarit": "Anniskelu saa jatkua klo 03:00 asti",
+   "baarit": "Anniskelu saa jatkua klo 3.00 asti",
    "pimea": "Pimeää jo iltapäivällä, ja kylmää",
    "saannot": "Säännöt omille ilotulitteille",
    "auki": "Mitä on auki uudenvuodenpäivänä",
@@ -36,10 +36,10 @@
   "h2": {
    "retket": "Tämän illan retket Rovaniemellä",
    "baarit": "Baarit ja yökerhot Rovaniemellä",
-   "tieto": "Paikallinen tieto",
-   "oppaat": "Rovaniemi yöllä, teemoittain",
-   "verkosto": "Lisää Rovaniemi LaplandVibes-verkostossa",
-   "lahella": "Yhdistä Rovaniemi toisen illan kanssa",
+   "tieto": "Hyvä tietää",
+   "oppaat": "Lisää iltoihin Rovaniemellä",
+   "verkosto": "Lisää Rovaniemestä",
+   "lahella": "Muita paikkoja illanviettoon",
    "majoitus": "Yöpyminen Rovaniemellä",
    "kuvat": "Kuvat ja lisenssit"
   }
@@ -49,42 +49,42 @@
   "description": "Hullu Poron 1 700 hengen tanssilattialta Saariselän lasikattoiseen iglubaariin. Baarit, klubit ja tapahtumat 14 pohjoisen paikkakunnalla.",
   "h1": "Lapin yöelämä",
   "h2": {
-   "sovellus": "Nälkä perillä? Lähimmät ravintolat taskussa.",
-   "kausi": "Älä missaa kauden ikkunaa.",
+   "sovellus": "Nälkä perillä? Lähimmät ravintolat taskussa",
+   "kausi": "Älä missaa kauden ikkunaa",
    "retket": "Tämän illan ja huomisen retket",
-   "skenet": "Lapin yöelämä ei ole yksi asia.",
-   "varaus": "Varaa sänky ennen baaria.",
+   "skenet": "Millaista iltaa etsit?",
+   "varaus": "Varaa hotelli ennen iltaa",
    "yhteys": "Hoida netti kuntoon ennen kuin ilta alkaa",
    "airalo": "Saavu Lappiin niin, että netti on jo puhelimessa. Airalo on eSIM, jonka asennat valmiiksi ennen lentoa.",
    "paikat": "Lapin yöelämä paikkakunnittain",
-   "tapahtumat": "Illat, joilla on merkitystä",
-   "vinkit": "Hyvä tietää ennen iltaa.",
-   "ukk": "Kysymykset, jotka kaikki kysyvät.",
-   "uutiskirje": "Älä missaa ainuttakaan iltaa.",
+   "tapahtumat": "Tulevat tapahtumat",
+   "vinkit": "Hyvä tietää ennen iltaa",
+   "ukk": "Usein kysyttyä",
+   "uutiskirje": "Älä missaa ainuttakaan iltaa",
    "kuvat": "Kuvat ja lisenssit"
   }
  },
  "/city/levi": {
   "title": "Levin yöelämä ja after ski, Hullu Poro Areena ja Ihku",
-  "description": "Hullu Poro Areenassa on tilaa 1 700 hengelle kahdessa kerroksessa ja kymmenen baaria. After skille mennään myös Ihkuun rinteen juurelle.",
+  "description": "Hullu Poro Areenassa on tilaa 1 700 hengelle kahdessa kerroksessa ja kymmenen baaria. After ski on V'inkkarissa rinteen juurella.",
   "h1": "Levin yöelämä",
   "h2": {
    "retket": "Tämän illan retket Levillä",
    "baarit": "Baarit ja yökerhot Levillä",
-   "tieto": "Paikallinen tieto",
-   "oppaat": "Levi yöllä, teemoittain",
-   "verkosto": "Lisää Levi LaplandVibes-verkostossa",
-   "lahella": "Yhdistä Levi toisen illan kanssa",
+   "tieto": "Hyvä tietää",
+   "oppaat": "Lisää iltoihin Levillä",
+   "verkosto": "Lisää Levistä",
+   "lahella": "Muita paikkoja illanviettoon",
    "majoitus": "Yöpyminen Levillä",
    "kuvat": "Kuvat ja lisenssit"
   }
  },
  "/cities": {
   "title": "Yöelämä Lapissa ja pohjoisessa kaupungeittain",
-  "description": "Neljätoista paikkakuntaa ja viisi erilaista iltaa Oulun Rotuaarin kävelykaduilta Sallan hiihtokeskukseen. Katso, milloin anniskelu loppuu ja milloin on paras kausi.",
+  "description": "Neljätoista paikkakuntaa ja viisi erilaista iltaa Oulun Rotuaarin kävelykaduilta Sallan hiihtokeskukseen. Katso, missä baari on auki pisimpään.",
   "h1": "Yöelämä Lapissa ja pohjoisessa kaupungeittain",
   "h2": {
-   "lista": "Miten tätä listaa luetaan",
+   "lista": "Näin luet listaa",
    "kuvat": "Kuvat ja lisenssit"
   }
  },
@@ -110,10 +110,10 @@
   "h2": {
    "retket": "Tämän illan retket Ylläksellä",
    "baarit": "Baarit ja yökerhot Ylläksellä",
-   "tieto": "Paikallinen tieto",
-   "oppaat": "Ylläs yöllä, teemoittain",
-   "verkosto": "Lisää Ylläs LaplandVibes-verkostossa",
-   "lahella": "Yhdistä Ylläs toisen illan kanssa",
+   "tieto": "Hyvä tietää",
+   "oppaat": "Lisää iltoihin Ylläksellä",
+   "verkosto": "Lisää Ylläksestä",
+   "lahella": "Muita paikkoja illanviettoon",
    "majoitus": "Yöpyminen Ylläksellä",
    "kuvat": "Kuvat ja lisenssit"
   }
@@ -123,8 +123,8 @@
   "description": "Seitsemän tapaa, jotka erottavat paikallisen turistista. Anniskelu enintään klo 4 asti, tallennettava taksinumero, salmiakkirituaali ja neljä Suomen lakia.",
   "h1": "Vinkit ja paikalliset säännöt Lapin iltaan",
   "h2": {
-   "seitseman": "Seitsemän asiaa, jotka kannattaa tietää.",
-   "lait": "Suomi on tiukka. Hyvin tiukka.",
+   "seitseman": "Seitsemän asiaa, jotka kannattaa tietää",
+   "lait": "Suomen lait lyhyesti",
    "kuvat": "Kuvat ja lisenssit"
   }
  },
@@ -135,10 +135,10 @@
   "h2": {
    "retket": "Tämän illan retket Rukalla",
    "baarit": "Baarit ja yökerhot Rukalla",
-   "tieto": "Paikallinen tieto",
-   "oppaat": "Ruka yöllä, teemoittain",
-   "verkosto": "Lisää Ruka LaplandVibes-verkostossa",
-   "lahella": "Yhdistä Ruka toisen illan kanssa",
+   "tieto": "Hyvä tietää",
+   "oppaat": "Lisää iltoihin Rukalla",
+   "verkosto": "Lisää Rukasta",
+   "lahella": "Muita paikkoja illanviettoon",
    "majoitus": "Yöpyminen Rukalla",
    "kuvat": "Kuvat ja lisenssit"
   }
@@ -150,25 +150,25 @@
   "h2": {
    "retket": "Tämän illan retket Saariselällä",
    "baarit": "Baarit ja yökerhot Saariselällä",
-   "tieto": "Paikallinen tieto",
-   "oppaat": "Saariselkä yöllä, teemoittain",
-   "verkosto": "Lisää Saariselkä LaplandVibes-verkostossa",
-   "lahella": "Yhdistä Saariselkä toisen illan kanssa",
+   "tieto": "Hyvä tietää",
+   "oppaat": "Lisää iltoihin Saariselällä",
+   "verkosto": "Lisää Saariselästä",
+   "lahella": "Muita paikkoja illanviettoon",
    "majoitus": "Yöpyminen Saariselällä",
    "kuvat": "Kuvat ja lisenssit"
   }
  },
  "/city/oulu": {
   "title": "Oulun yöelämä. Rotuaari ja yökerhot",
-  "description": "218 000 asukasta, opiskelijavetoinen klubiskene ja Rotuaarin kävelykatu, jonka varrelta löytyy valtaosa kaupungin menopaikoista lyhyen kävelyn säteellä.",
+  "description": "217 000 asukasta, opiskelijavetoinen klubiskene ja Rotuaarin kävelykatu, jonka varrelta löytyy valtaosa kaupungin menopaikoista lyhyen kävelyn säteellä.",
   "h1": "Oulun yöelämä",
   "h2": {
    "retket": "Tämän illan retket Oulussa",
    "baarit": "Baarit ja yökerhot Oulussa",
-   "tieto": "Paikallinen tieto",
-   "oppaat": "Oulu yöllä, teemoittain",
-   "verkosto": "Lisää Oulu LaplandVibes-verkostossa",
-   "lahella": "Yhdistä Oulu toisen illan kanssa",
+   "tieto": "Hyvä tietää",
+   "oppaat": "Lisää iltoihin Oulussa",
+   "verkosto": "Lisää Oulusta",
+   "lahella": "Muita paikkoja illanviettoon",
    "majoitus": "Yöpyminen Oulussa",
    "kuvat": "Kuvat ja lisenssit"
   }
@@ -193,15 +193,15 @@
  },
  "/city/kittila": {
   "title": "Kittilän yöelämä. Kirkonkylän baarit",
-  "description": "Kittilän kirkonkylä on kuntakeskus. 6 500 asukasta, lentokenttä ja väki, joka pyörittää Leviä 18 kilometrin päässä. Iltaa istutaan Hotelli Kittilän baarissa.",
+  "description": "Kittilän kirkonkylä on kuntakeskus. Kunnassa on noin 7 000 asukasta. Levi on 20 kilometrin päässä. Iltaa istutaan Hotelli Kittilän baarissa.",
   "h1": "Kittilän yöelämä",
   "h2": {
    "retket": "Tämän illan retket Kittilässä",
    "baarit": "Baarit ja yökerhot Kittilässä",
-   "tieto": "Paikallinen tieto",
-   "oppaat": "Kittilä yöllä, teemoittain",
-   "verkosto": "Lisää Kittilä LaplandVibes-verkostossa",
-   "lahella": "Yhdistä Kittilä toisen illan kanssa",
+   "tieto": "Hyvä tietää",
+   "oppaat": "Lisää iltoihin Kittilässä",
+   "verkosto": "Lisää Kittilästä",
+   "lahella": "Muita paikkoja illanviettoon",
    "majoitus": "Yöpyminen Kittilässä",
    "kuvat": "Kuvat ja lisenssit"
   }
@@ -211,10 +211,10 @@
   "description": "Kesäyöt, jolloin aurinko ei laske. Järvisaunat keskiyöllä, terassit valoisassa yössä ja festivaalit Sodankylän elokuvaviikosta Qstockiin.",
   "h1": "Kesäillat Lapissa",
   "h2": {
-   "kello": "Kello 18:00 tai 05:00. Sama taivas.",
+   "kello": "Kesäyö tunti tunnilta",
    "paikat": "Keskiyön aurinko kaupungeittain",
    "tapahtumat": "Kesän kohokohdat",
-   "viisi": "Viisi asiaa keskiyöllä kesäkuussa.",
+   "viisi": "Viisi asiaa keskiyöllä kesäkuussa",
    "retket": "Kesäaktiviteetit keskiyöllä",
    "kuvat": "Kuvat ja lisenssit"
   }
@@ -226,10 +226,10 @@
   "h2": {
    "retket": "Tämän illan retket Ivalossa",
    "baarit": "Baarit ja yökerhot Ivalossa",
-   "tieto": "Paikallinen tieto",
-   "oppaat": "Ivalo yöllä, teemoittain",
-   "verkosto": "Lisää Ivalo LaplandVibes-verkostossa",
-   "lahella": "Yhdistä Ivalo toisen illan kanssa",
+   "tieto": "Hyvä tietää",
+   "oppaat": "Lisää iltoihin Ivalossa",
+   "verkosto": "Lisää Ivalosta",
+   "lahella": "Muita paikkoja illanviettoon",
    "majoitus": "Yöpyminen Ivalossa",
    "kuvat": "Kuvat ja lisenssit"
   }
@@ -241,10 +241,10 @@
   "h2": {
    "retket": "Tämän illan retket Kemissä",
    "baarit": "Baarit ja yökerhot Kemissä",
-   "tieto": "Paikallinen tieto",
-   "oppaat": "Kemi yöllä, teemoittain",
-   "verkosto": "Lisää Kemi LaplandVibes-verkostossa",
-   "lahella": "Yhdistä Kemi toisen illan kanssa",
+   "tieto": "Hyvä tietää",
+   "oppaat": "Lisää iltoihin Kemissä",
+   "verkosto": "Lisää Kemistä",
+   "lahella": "Muita paikkoja illanviettoon",
    "majoitus": "Yöpyminen Kemissä",
    "kuvat": "Kuvat ja lisenssit"
   }
@@ -256,10 +256,10 @@
   "h2": {
    "retket": "Tämän illan retket Sodankylässä",
    "baarit": "Baarit ja yökerhot Sodankylässä",
-   "tieto": "Paikallinen tieto",
-   "oppaat": "Sodankylä yöllä, teemoittain",
-   "verkosto": "Lisää Sodankylä LaplandVibes-verkostossa",
-   "lahella": "Yhdistä Sodankylä toisen illan kanssa",
+   "tieto": "Hyvä tietää",
+   "oppaat": "Lisää iltoihin Sodankylässä",
+   "verkosto": "Lisää Sodankylästä",
+   "lahella": "Muita paikkoja illanviettoon",
    "majoitus": "Yöpyminen Sodankylässä",
    "kuvat": "Kuvat ja lisenssit"
   }
@@ -271,10 +271,10 @@
   "h2": {
    "retket": "Tämän illan retket Pyhällä ja Luostolla",
    "baarit": "Baarit ja yökerhot Pyhällä ja Luostolla",
-   "tieto": "Paikallinen tieto",
-   "oppaat": "Pyhä & Luosto yöllä, teemoittain",
-   "verkosto": "Lisää Pyhä & Luosto LaplandVibes-verkostossa",
-   "lahella": "Yhdistä Pyhä & Luosto toisen illan kanssa",
+   "tieto": "Hyvä tietää",
+   "oppaat": "Lisää iltoihin Pyhällä ja Luostolla",
+   "verkosto": "Lisää Pyhästä ja Luostosta",
+   "lahella": "Muita paikkoja illanviettoon",
    "majoitus": "Yöpyminen Pyhällä ja Luostolla",
    "kuvat": "Kuvat ja lisenssit"
   }
@@ -286,10 +286,10 @@
   "h2": {
    "retket": "Tämän illan retket Inarissa",
    "baarit": "Baarit ja yökerhot Inarissa",
-   "tieto": "Paikallinen tieto",
-   "oppaat": "Inari yöllä, teemoittain",
-   "verkosto": "Lisää Inari LaplandVibes-verkostossa",
-   "lahella": "Yhdistä Inari toisen illan kanssa",
+   "tieto": "Hyvä tietää",
+   "oppaat": "Lisää iltoihin Inarissa",
+   "verkosto": "Lisää Inarista",
+   "lahella": "Muita paikkoja illanviettoon",
    "majoitus": "Yöpyminen Inarissa",
    "kuvat": "Kuvat ja lisenssit"
   }
@@ -301,10 +301,10 @@
   "h2": {
    "retket": "Tämän illan retket Sallassa",
    "baarit": "Baarit ja yökerhot Sallassa",
-   "tieto": "Paikallinen tieto",
-   "oppaat": "Salla yöllä, teemoittain",
-   "verkosto": "Lisää Salla LaplandVibes-verkostossa",
-   "lahella": "Yhdistä Salla toisen illan kanssa",
+   "tieto": "Hyvä tietää",
+   "oppaat": "Lisää iltoihin Sallassa",
+   "verkosto": "Lisää Sallasta",
+   "lahella": "Muita paikkoja illanviettoon",
    "majoitus": "Yöpyminen Sallassa",
    "kuvat": "Kuvat ja lisenssit"
   }
@@ -328,10 +328,10 @@
   "h2": {
    "retket": "Tämän illan retket Muoniossa",
    "baarit": "Baarit ja yökerhot Muoniossa",
-   "tieto": "Paikallinen tieto",
-   "oppaat": "Muonio yöllä, teemoittain",
-   "verkosto": "Lisää Muonio LaplandVibes-verkostossa",
-   "lahella": "Yhdistä Muonio toisen illan kanssa",
+   "tieto": "Hyvä tietää",
+   "oppaat": "Lisää iltoihin Muoniossa",
+   "verkosto": "Lisää Muoniosta",
+   "lahella": "Muita paikkoja illanviettoon",
    "majoitus": "Yöpyminen Muoniossa",
    "kuvat": "Kuvat ja lisenssit"
   }

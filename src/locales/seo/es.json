@@ -34,12 +34,12 @@
   "description": "Dos velocidades en una misma ciudad. Los fines de semana son de los turistas, con colas en la puerta, y las noches de diario, tranquilas, de los locales.",
   "h1": "Vida nocturna en Rovaniemi",
   "h2": {
-   "retket": "Tours de esta noche en Rovaniemi",
+   "retket": "Excursiones de esta noche en Rovaniemi",
    "baarit": "Bares y discotecas en Rovaniemi",
-   "tieto": "Información editorial",
-   "oppaat": "Rovaniemi de noche, por tema",
-   "verkosto": "Más de Rovaniemi en la red LaplandVibes",
-   "lahella": "Combine Rovaniemi con otra noche",
+   "tieto": "Conviene saber",
+   "oppaat": "Más para sus noches en Rovaniemi",
+   "verkosto": "Más sobre Rovaniemi",
+   "lahella": "Otros lugares para salir de noche",
    "majoitus": "Alojarse en Rovaniemi",
    "kuvat": "Créditos fotográficos"
   }
@@ -49,39 +49,39 @@
   "description": "De la pista para 1.700 personas de Hullu Poro al bar iglú con techo de cristal de Saariselkä. Bares, discotecas y eventos en 14 localidades del norte.",
   "h1": "La noche en Laponia",
   "h2": {
-   "sovellus": "¿Llega con hambre? Restaurantes cercanos a mano.",
-   "kausi": "No pierda la ventana de temporada.",
+   "sovellus": "¿Llega con hambre? Restaurantes cercanos a mano",
+   "kausi": "No pierda la ventana de temporada",
    "retket": "Tours de esta noche y mañana",
-   "skenet": "No existe una sola «vida nocturna laponesa».",
-   "varaus": "Reserve la cama antes que el bar.",
+   "skenet": "¿Qué tipo de noche busca?",
+   "varaus": "Reserve el hotel antes de salir",
    "yhteys": "Resuelva sus datos antes de que empiece la noche",
    "airalo": "Llega a Laponia con datos ya en el móvil. Airalo es una eSIM que configuras antes del vuelo.",
    "paikat": "Vida nocturna de Laponia por localidad",
-   "tapahtumat": "Las noches que importan",
-   "vinkit": "Lo que conviene saber antes de salir.",
-   "ukk": "Las preguntas que todos hacen.",
-   "uutiskirje": "No se pierda una sola noche.",
+   "tapahtumat": "Próximos eventos",
+   "vinkit": "Conviene saber antes de salir",
+   "ukk": "Preguntas frecuentes",
+   "uutiskirje": "No se pierda una sola noche",
    "kuvat": "Créditos fotográficos"
   }
  },
  "/city/levi": {
   "title": "Bares y vida nocturna en Levi",
-  "description": "Hullu Poro Areena tiene aforo para 1.700 personas en dos plantas, diez barras y una gran pista de baile. También hay après-ski en Ihku a pie de pista.",
+  "description": "Hullu Poro Areena tiene aforo para 1.700 personas en dos plantas, diez barras y una gran pista de baile. Hay après-ski en V'inkkari a pie de pista.",
   "h1": "Vida nocturna en Levi",
   "h2": {
-   "retket": "Tours de esta noche en Levi",
+   "retket": "Excursiones de esta noche en Levi",
    "baarit": "Bares y discotecas en Levi",
-   "tieto": "Información editorial",
-   "oppaat": "Levi de noche, por tema",
-   "verkosto": "Más de Levi en la red LaplandVibes",
-   "lahella": "Combine Levi con otra noche",
+   "tieto": "Conviene saber",
+   "oppaat": "Más para sus noches en Levi",
+   "verkosto": "Más sobre Levi",
+   "lahella": "Otros lugares para salir de noche",
    "majoitus": "Alojarse en Levi",
    "kuvat": "Créditos fotográficos"
   }
  },
  "/cities": {
   "title": "Vida nocturna en Laponia y el norte, ciudad a ciudad",
-  "description": "Catorce localidades y cinco tipos de noche, de las calles peatonales de Rotuaari en Oulu a la estación de esquí de Salla. Con el último servicio de cada una.",
+  "description": "Catorce localidades y cinco tipos de noche, de las calles peatonales de Rotuaari en Oulu a la estación de esquí de Salla. Con el bar que cierra más tarde.",
   "h1": "Vida nocturna en Laponia y el norte, ciudad a ciudad",
   "h2": {
    "lista": "Cómo leer esta lista",
@@ -108,12 +108,12 @@
   "description": "Ylläs tiene 63 pistas repartidas entre dos pueblos, Äkäslompolo (norte) y Ylläsjärvi (sur), unidos por las pistas pero separados por 20 minutos en coche.",
   "h1": "Vida nocturna en Ylläs",
   "h2": {
-   "retket": "Tours de esta noche en Ylläs",
+   "retket": "Excursiones de esta noche en Ylläs",
    "baarit": "Bares y discotecas en Ylläs",
-   "tieto": "Información editorial",
-   "oppaat": "Ylläs de noche, por tema",
-   "verkosto": "Más de Ylläs en la red LaplandVibes",
-   "lahella": "Combine Ylläs con otra noche",
+   "tieto": "Conviene saber",
+   "oppaat": "Más para sus noches en Ylläs",
+   "verkosto": "Más sobre Ylläs",
+   "lahella": "Otros lugares para salir de noche",
    "majoitus": "Alojarse en Ylläs",
    "kuvat": "Créditos fotográficos"
   }
@@ -123,8 +123,8 @@
   "description": "Siete consejos para salir. Servicio hasta las 04:00 como máximo, taxis, el ritual del salmiakki y cuatro leyes finlandesas.",
   "h1": "Consejos y reglas locales para salir en Laponia",
   "h2": {
-   "seitseman": "Siete cosas que conviene saber.",
-   "lait": "Finlandia es estricta. Muy estricta.",
+   "seitseman": "Siete cosas que conviene saber",
+   "lait": "Las leyes finlandesas en breve",
    "kuvat": "Créditos fotográficos"
   }
  },
@@ -133,12 +133,12 @@
   "description": "Ruka pertenece a Kuusamo, no a Laponia, pero a los esquiadores les da igual. Es una de las estaciones de esquí más concurridas de Finlandia.",
   "h1": "Vida nocturna en Ruka",
   "h2": {
-   "retket": "Tours de esta noche en Ruka",
+   "retket": "Excursiones de esta noche en Ruka",
    "baarit": "Bares y discotecas en Ruka",
-   "tieto": "Información editorial",
-   "oppaat": "Ruka de noche, por tema",
-   "verkosto": "Más de Ruka en la red LaplandVibes",
-   "lahella": "Combine Ruka con otra noche",
+   "tieto": "Conviene saber",
+   "oppaat": "Más para sus noches en Ruka",
+   "verkosto": "Más sobre Ruka",
+   "lahella": "Otros lugares para salir de noche",
    "majoitus": "Alojarse en Ruka",
    "kuvat": "Créditos fotográficos"
   }
@@ -148,27 +148,27 @@
   "description": "Noches en Saariselkä. El Igloo Bar con techo de cristal de Kakslauttanen, el Local Pub Panimo, el bar del hotel Riekonlinna y el pub y discoteca Teerenpesä.",
   "h1": "Vida nocturna en Saariselkä",
   "h2": {
-   "retket": "Tours de esta noche en Saariselkä",
+   "retket": "Excursiones de esta noche en Saariselkä",
    "baarit": "Bares y discotecas en Saariselkä",
-   "tieto": "Información editorial",
-   "oppaat": "Saariselkä de noche, por tema",
-   "verkosto": "Más de Saariselkä en la red LaplandVibes",
-   "lahella": "Combine Saariselkä con otra noche",
+   "tieto": "Conviene saber",
+   "oppaat": "Más para sus noches en Saariselkä",
+   "verkosto": "Más sobre Saariselkä",
+   "lahella": "Otros lugares para salir de noche",
    "majoitus": "Alojarse en Saariselkä",
    "kuvat": "Créditos fotográficos"
   }
  },
  "/city/oulu": {
   "title": "Vida nocturna en Oulu. Rotuaari, bares y discotecas",
-  "description": "218 000 habitantes, una escena de clubes estudiantil y la calle peatonal Rotuaari, que concentra la mayoría de los locales.",
+  "description": "217 000 habitantes, una escena de clubes estudiantil y la calle peatonal Rotuaari, que concentra la mayoría de los locales.",
   "h1": "Vida nocturna en Oulu",
   "h2": {
-   "retket": "Tours de esta noche en Oulu",
+   "retket": "Excursiones de esta noche en Oulu",
    "baarit": "Bares y discotecas en Oulu",
-   "tieto": "Información editorial",
-   "oppaat": "Oulu de noche, por tema",
-   "verkosto": "Más de Oulu en la red LaplandVibes",
-   "lahella": "Combine Oulu con otra noche",
+   "tieto": "Conviene saber",
+   "oppaat": "Más para sus noches en Oulu",
+   "verkosto": "Más sobre Oulu",
+   "lahella": "Otros lugares para salir de noche",
    "majoitus": "Alojarse en Oulu",
    "kuvat": "Créditos fotográficos"
   }
@@ -193,15 +193,15 @@
  },
  "/city/kittila": {
   "title": "Vida nocturna en Kittilä. Bares del pueblo",
-  "description": "Kittilä es la capital del municipio. 6500 habitantes, el aeropuerto y la gente que hace funcionar Levi, a 18 km.",
+  "description": "Kittilä es la capital del municipio. Unos 7000 habitantes, el aeropuerto y la gente que hace funcionar Levi, a 20 km.",
   "h1": "Vida nocturna en Kittilä",
   "h2": {
-   "retket": "Tours de esta noche en Kittilä",
+   "retket": "Excursiones de esta noche en Kittilä",
    "baarit": "Bares y discotecas en Kittilä",
-   "tieto": "Información editorial",
-   "oppaat": "Kittilä de noche, por tema",
-   "verkosto": "Más de Kittilä en la red LaplandVibes",
-   "lahella": "Combine Kittilä con otra noche",
+   "tieto": "Conviene saber",
+   "oppaat": "Más para sus noches en Kittilä",
+   "verkosto": "Más sobre Kittilä",
+   "lahella": "Otros lugares para salir de noche",
    "majoitus": "Alojarse en Kittilä",
    "kuvat": "Créditos fotográficos"
   }
@@ -211,10 +211,10 @@
   "description": "Noches de verano sin puesta de sol. Saunas junto al lago a medianoche, terrazas en la noche clara y festivales, de la semana de cine de Sodankylä a Qstock.",
   "h1": "Noches de verano en Laponia",
   "h2": {
-   "kello": "De las 18:00 a las 05:00, el mismo cielo.",
+   "kello": "Una noche de verano hora a hora",
    "paikat": "Sol de medianoche por ciudad",
    "tapahtumat": "Lo mejor del verano",
-   "viisi": "Cinco cosas a medianoche en junio.",
+   "viisi": "Cinco cosas a medianoche en junio",
    "retket": "Actividades de verano a medianoche",
    "kuvat": "Créditos fotográficos"
   }
@@ -224,12 +224,12 @@
   "description": "Ivalo es el aeropuerto más al norte de Finlandia y la puerta de entrada a Inari, Saariselkä y la Tierra Natal Sami.",
   "h1": "Vida nocturna en Ivalo",
   "h2": {
-   "retket": "Tours de esta noche en Ivalo",
+   "retket": "Excursiones de esta noche en Ivalo",
    "baarit": "Bares y discotecas en Ivalo",
-   "tieto": "Información editorial",
-   "oppaat": "Ivalo de noche, por tema",
-   "verkosto": "Más de Ivalo en la red LaplandVibes",
-   "lahella": "Combine Ivalo con otra noche",
+   "tieto": "Conviene saber",
+   "oppaat": "Más para sus noches en Ivalo",
+   "verkosto": "Más sobre Ivalo",
+   "lahella": "Otros lugares para salir de noche",
    "majoitus": "Alojarse en Ivalo",
    "kuvat": "Créditos fotográficos"
   }
@@ -239,12 +239,12 @@
   "description": "Kemi es la puerta entre el tren de Helsinki y Laponia, con un as en la manga. El SnowCastle, donde cada invierno desde 1996 se construye algo con nieve.",
   "h1": "Vida nocturna en Kemi",
   "h2": {
-   "retket": "Tours de esta noche en Kemi",
+   "retket": "Excursiones de esta noche en Kemi",
    "baarit": "Bares y discotecas en Kemi",
-   "tieto": "Información editorial",
-   "oppaat": "Kemi de noche, por tema",
-   "verkosto": "Más de Kemi en la red LaplandVibes",
-   "lahella": "Combine Kemi con otra noche",
+   "tieto": "Conviene saber",
+   "oppaat": "Más para sus noches en Kemi",
+   "verkosto": "Más sobre Kemi",
+   "lahella": "Otros lugares para salir de noche",
    "majoitus": "Alojarse en Kemi",
    "kuvat": "Créditos fotográficos"
   }
@@ -254,12 +254,12 @@
   "description": "Una vez al año, a mediados de junio, Sodankylä acoge el festival de cine más surrealista del mundo. Cinco días de proyecciones a todas horas.",
   "h1": "Vida nocturna en Sodankylä",
   "h2": {
-   "retket": "Tours de esta noche en Sodankylä",
+   "retket": "Excursiones de esta noche en Sodankylä",
    "baarit": "Bares y discotecas en Sodankylä",
-   "tieto": "Información editorial",
-   "oppaat": "Sodankylä de noche, por tema",
-   "verkosto": "Más de Sodankylä en la red LaplandVibes",
-   "lahella": "Combine Sodankylä con otra noche",
+   "tieto": "Conviene saber",
+   "oppaat": "Más para sus noches en Sodankylä",
+   "verkosto": "Más sobre Sodankylä",
+   "lahella": "Otros lugares para salir de noche",
    "majoitus": "Alojarse en Sodankylä",
    "kuvat": "Créditos fotográficos"
   }
@@ -269,13 +269,13 @@
   "description": "Luosto tiene la discoteca Karhu y el bar del Santa’s Hotel Aurora, y Pyhä, el SportBar Pyhä. Los dos montes están a 35 km, en el mismo parque nacional.",
   "h1": "Vida nocturna en Pyhä y Luosto",
   "h2": {
-   "retket": "Tours de esta noche en Pyhä & Luosto",
+   "retket": "Excursiones de esta noche en Pyhä y Luosto",
    "baarit": "Bares y discotecas en Pyhä y Luosto",
-   "tieto": "Información editorial",
-   "oppaat": "Pyhä & Luosto de noche, por tema",
-   "verkosto": "Más de Pyhä & Luosto en la red LaplandVibes",
-   "lahella": "Combine Pyhä & Luosto con otra noche",
-   "majoitus": "Alojarse en Pyhä & Luosto",
+   "tieto": "Conviene saber",
+   "oppaat": "Más para sus noches en Pyhä y Luosto",
+   "verkosto": "Más sobre Pyhä y Luosto",
+   "lahella": "Otros lugares para salir de noche",
+   "majoitus": "Alojarse en Pyhä y Luosto",
    "kuvat": "Créditos fotográficos"
   }
  },
@@ -284,12 +284,12 @@
   "description": "Inari es la sede cultural del parlamento sami (Sajos) y alberga Siida, el museo que le explica todo lo que no sabía sobre Sápmi.",
   "h1": "Vida nocturna en Inari",
   "h2": {
-   "retket": "Tours de esta noche en Inari",
+   "retket": "Excursiones de esta noche en Inari",
    "baarit": "Bares y discotecas en Inari",
-   "tieto": "Información editorial",
-   "oppaat": "Inari de noche, por tema",
-   "verkosto": "Más de Inari en la red LaplandVibes",
-   "lahella": "Combine Inari con otra noche",
+   "tieto": "Conviene saber",
+   "oppaat": "Más para sus noches en Inari",
+   "verkosto": "Más sobre Inari",
+   "lahella": "Otros lugares para salir de noche",
    "majoitus": "Alojarse en Inari",
    "kuvat": "Créditos fotográficos"
   }
@@ -299,12 +299,12 @@
   "description": "En Salla, el plan de la noche es el restaurante Sallan Maja. En su pub, Majan Pubi, hay karaoke y juegos de mesa hasta la madrugada.",
   "h1": "Vida nocturna en Salla",
   "h2": {
-   "retket": "Tours de esta noche en Salla",
+   "retket": "Excursiones de esta noche en Salla",
    "baarit": "Bares y discotecas en Salla",
-   "tieto": "Información editorial",
-   "oppaat": "Salla de noche, por tema",
-   "verkosto": "Más de Salla en la red LaplandVibes",
-   "lahella": "Combine Salla con otra noche",
+   "tieto": "Conviene saber",
+   "oppaat": "Más para sus noches en Salla",
+   "verkosto": "Más sobre Salla",
+   "lahella": "Otros lugares para salir de noche",
    "majoitus": "Alojarse en Salla",
    "kuvat": "Créditos fotográficos"
   }
@@ -326,12 +326,12 @@
   "description": "Muonio tiene 2 300 habitantes y es una de las puertas del Parque Nacional Pallas-Yllästunturi (1 020 km², el tercero más grande de Finlandia).",
   "h1": "Vida nocturna en Muonio",
   "h2": {
-   "retket": "Tours de esta noche en Muonio",
+   "retket": "Excursiones de esta noche en Muonio",
    "baarit": "Bares y discotecas en Muonio",
-   "tieto": "Información editorial",
-   "oppaat": "Muonio de noche, por tema",
-   "verkosto": "Más de Muonio en la red LaplandVibes",
-   "lahella": "Combine Muonio con otra noche",
+   "tieto": "Conviene saber",
+   "oppaat": "Más para sus noches en Muonio",
+   "verkosto": "Más sobre Muonio",
+   "lahella": "Otros lugares para salir de noche",
    "majoitus": "Alojarse en Muonio",
    "kuvat": "Créditos fotográficos"
   }

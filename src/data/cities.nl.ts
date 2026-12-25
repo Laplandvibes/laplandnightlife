@@ -10,7 +10,7 @@ const overlay: Record<string, CityOverlay> = {
       'St Michael': { type: 'Ierse pub', note: 'Livemuziek en coverbands vlak bij Rotuaari.' },
       "Hemingway's": { type: 'Bar', note: 'Craft beer op Kirkkokatu.' },
       'Kaarlenholvi': { type: 'Nachtbar', note: 'Nachtbar in een oud stenen gebouw. In het weekend is er disco, en beneden zit Jumpru Pub.' },
-      '45 Special': { type: 'Nachtclub', note: 'Rockclub en favoriet bij studenten. Open van woensdag tot en met zaterdag.' },
+      '45 Special': { type: 'Nachtclub', note: 'Rockclub en favoriet bij studenten. Open van dinsdag tot en met zaterdag, op vrijdag en zaterdag tot 04:30.' },
     },
     knowList: [
       'Rotuaari is autovrij en de bars liggen op loopafstand.',
@@ -20,8 +20,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Population': { label: 'Inwoners', value: '217.469' },
-      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'OUL · 15 min' },
-      'Last call': { label: 'Laatste ronde', value: '01:30 · max. 04:00' },
+      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'OUL · 15 min' },
       'Best season': { label: 'Beste seizoen', value: 'Het hele jaar' },
     },
   },
@@ -42,13 +41,12 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       'Koskikatu en de voetgangersstraat liggen naast elkaar. Tussen de bars hebt u geen taxi nodig.',
       'Roy Club is elke nacht open van 22:00 tot 04:30 uur en stopt om 04:00 uur met schenken.',
-      'Het nummer van Taksi Rovaniemi is 0600 14000. Ook Uber rijdt in de stad.',
+      'Het nummer van Taksi Rovaniemi is 0600 14000. Ook Uber rijdt in de stad.',
       'Wilt u het noorderlicht zien, bekijk dan de verwachting voordat u naar een club gaat.',
     ],
     quickFacts: {
       'Population': { label: 'Inwoners', value: '66.191' },
-      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'RVN · 10 min' },
-      'Last call': { label: 'Laatste ronde', value: '04:00 (Roy Club)' },
+      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'RVN · 10 min' },
       'Best season': { label: 'Beste seizoen', value: 'September tot en met maart en de kersttijd' },
     },
   },
@@ -56,22 +54,22 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Gemeente Kittilä',
     blurb: 'In Hullu Poro Areena passen 1.700 mensen.',
     pageTagline: 'Dansen naast de pistes.',
-    intro: 'In Hullu Poro Areena passen 1.700 mensen en er zijn tien bars. De club is open op concertavonden. Onder aan de piste ligt Ihku, waar u op skischoenen kunt dansen. Vanuit Panorama Sky Bar kijkt u uit op het fjäll. Het drukst is het in de wintervakanties, van februari tot en met april. In de zomer en de herfst zijn veel zaken aan het begin van de week dicht.',
+    intro: 'In Hullu Poro Areena passen 1.700 mensen en er zijn tien bars. De club is open op concertavonden. Onder aan de piste ligt V\'inkkari, waar u op skischoenen kunt dansen. In Ihku is er elke avond karaoke. Vanuit Panorama Sky Bar kijkt u uit op het fjäll. Het drukst is het in de wintervakanties, van februari tot en met april. In de zomer en de herfst zijn veel zaken aan het begin van de week dicht.',
     venues: {
-      'Panorama Sky Bar': { type: 'Uitzichtbar', note: 'Bar in het hotel bij het bergstation van de gondellift. Door de ramen ziet u het fjäll.' },
+      'Panorama Sky Bar': { type: 'Uitzichtbar', note: 'Bar op de bovenste verdieping van Hotel Levi Panorama. Door de ramen ziet u het dorp en de fjälls. In de winter ’s avonds open.' },
       'Hullu Poro Areena': { type: 'Nachtclub', note: 'Plaats voor 1.700 mensen, tien bars. Open op concertavonden. De minimumleeftijd is 18 jaar.' },
-      'Ihku': { type: 'Après-ski', note: 'Blokhut onder aan de piste. U mag er op skischoenen dansen.' },
+      'Ihku': { type: 'Karaokebar en nachtclub', note: 'Elke avond karaoke vanaf 21:00. De nachtclub is open van donderdag tot en met zaterdag. De minimumleeftijd is 22 jaar.' },
+      "V'inkkari": { type: 'Après-skibar', note: 'Bar onder aan de pistes. In het skiseizoen spelen er bands, en u mag er dansen op skischoenen.' },
     },
     knowList: [
       'Buiten het skiseizoen zijn veel bars dicht. Controleer de openingstijden voordat u gaat.',
       'De wereldbeker alpineskiën is in november. Boek voor die dagen op tijd een kamer.',
       'Bekijk vooraf welke concerten er in Hullu Poro Areena zijn, want de club is niet elke avond open.',
-      'In Ihku mag u op skischoenen naar binnen. Vraag het op andere plekken eerst.',
+      "Bij V'inkkari mag u op skischoenen dansen. Vraag het op andere plekken eerst.",
     ],
     quickFacts: {
       'Beds in resort': { label: 'Bedden in het resort', value: '24.000' },
-      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'KTT · 18 km' },
-      'Last call': { label: 'Laatste ronde', value: '03:30' },
+      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'KTT · 15 km' },
       'Best season': { label: 'Beste seizoen', value: 'November tot en met april' },
     },
   },
@@ -89,13 +87,12 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       'In de winter is er in Teerenpesä elke avond disco tot 01:30 uur.',
       'Bel Kakslauttanen voordat u gaat en vraag of u de Igloo Bar kunt bezoeken.',
-      'Van de luchthaven van Ivalo is het 25 km naar Saariselkä.',
+      'Van de luchthaven van Ivalo is het 25 km naar Saariselkä.',
       'Vraag bij uw hotel of gasten worden gewekt als het noorderlicht te zien is.',
     ],
     quickFacts: {
       'Beds in village': { label: 'Bedden in het dorp', value: '7.500' },
-      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'IVL, 25 km' },
-      'Last call': { label: 'Het langst open', value: '03:00 vr en za (Panimo, in de winter)' },
+      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'IVL, 25 km' },
       'Best season': { label: 'Beste seizoen', value: 'September tot en met april' },
     },
   },
@@ -118,8 +115,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Population': { label: 'Inwoners van de gemeente', value: '7.244' },
-      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'IVL, ongeveer 45 min' },
-      'Last call': { label: 'Laatste ronde', value: '23:00 (Aanaar)' },
+      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'IVL, ongeveer 45 min' },
       'Best season': { label: 'Beste seizoen', value: 'Januari en augustus, als er festivals zijn' },
     },
   },
@@ -129,7 +125,7 @@ const overlay: Record<string, CityOverlay> = {
     pageTagline: 'Een ijsbar aan zee.',
     intro: 'In Kemi kunt u een ijsbar bezoeken en een cruise maken met een ijsbreker. De ijsbar ligt binnen in een sneeuwwereld die het hele jaar open is, maar hij sluit voor de avond. IJsbreker Sampo vaart in de winter en heeft een bar aan boord. ’s Avonds is in het centrum Hotel Merihovi open.',
     venues: {
-      'SnowCastle Ice Bar': { type: 'IJsbar', note: 'IJsbar in de sneeuwwereld. Het is er ongeveer −5 °C. Overdag open.' },
+      'SnowCastle Ice Bar': { type: 'IJsbar', note: 'IJsbar in de sneeuwwereld. Het is er ongeveer −5 °C. Overdag open.' },
       'Sampo Icebreaker': { type: 'Bar aan boord', note: 'De bar is tijdens de hele cruise open. Het schip vaart in de winter.' },
       'Hotel Merihovi': { type: 'Hotelbar', note: 'Lobbybar, terras en restaurant in één gebouw.' },
     },
@@ -141,8 +137,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Population': { label: 'Inwoners', value: '19.339' },
-      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'KEM, 5 min' },
-      'Last call': { label: 'Laatste ronde', value: '02:00' },
+      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'KEM, 5 min' },
       'Best season': { label: 'Beste seizoen', value: 'Januari tot en met april' },
     },
   },
@@ -164,8 +159,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Beds in resort': { label: 'Bedden in het resort', value: '23.000' },
-      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'KTT · 50 min' },
-      'Last call': { label: 'Laatste ronde', value: '02:00' },
+      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'KTT · 50 min' },
       'Best season': { label: 'Beste seizoen', value: 'November tot en met april' },
     },
   },
@@ -184,13 +178,12 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       'De wereldbeker is eind november. Boek voor die dagen op tijd een kamer.',
       'In het skiseizoen zijn de bars het langst open. Controleer in de rest van het jaar de openingstijden.',
-      'Van de luchthaven van Kuusamo naar Ruka is het 27 km, ongeveer 30 minuten.',
+      'Van de luchthaven van Kuusamo naar Ruka is het 27 km, ongeveer 30 minuten.',
       'Ruka ligt in Kuusamo en hoort niet bij de regio Lapland.',
     ],
     quickFacts: {
       'Beds in resort': { label: 'Bedden in het resort', value: '15.000' },
-      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'KAO · 30 min' },
-      'Last call': { label: 'Laatste ronde', value: '03:00 (in het seizoen)' },
+      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'KAO · 30 min' },
       'Best season': { label: 'Beste seizoen', value: 'November tot en met april' },
     },
   },
@@ -213,7 +206,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Beds in two villages': { label: 'Bedden in twee dorpen', value: '5.000' },
       'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'RVN · 1u30 · of KTT · 2u30' },
-      'Last call': { label: 'Laatste ronde', value: '04:00 (Karhu, voorjaar)' },
       'Best season': { label: 'Beste seizoen', value: 'December tot en met april' },
     },
   },
@@ -236,7 +228,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: 'Inwoners', value: '8.095' },
       'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'RVN · 1u45' },
-      'Last call': { label: 'Laatste ronde', value: '01:00 / 04:00 tijdens festival' },
       'Best season': { label: 'Beste seizoen', value: 'Juni, als het filmfestival er is' },
     },
   },
@@ -257,8 +248,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Population': { label: 'Inwoners van de gemeente', value: '6.973' },
-      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'KTT · 5 min' },
-      'Last call': { label: 'Laatste ronde', value: '02:00' },
+      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'KTT · 5 min' },
       'Best season': { label: 'Beste seizoen', value: 'Het hele jaar' },
     },
   },
@@ -279,8 +269,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Population': { label: 'Inwoners', value: '4.000' },
-      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'IVL · 5 min' },
-      'Last call': { label: 'Laatste ronde', value: '02:00 / 03:00 in het weekend' },
+      'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'IVL · 5 min' },
       'Best season': { label: 'Beste seizoen', value: 'September tot en met maart' },
     },
   },
@@ -302,7 +291,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: 'Inwoners', value: '2.323' },
       'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'KTT · 1u15' },
-      'Last call': { label: 'Laatste ronde', value: '23:00 / 01:00 in het weekend' },
       'Best season': { label: 'Beste seizoen', value: 'September tot en met maart' },
     },
   },
@@ -318,13 +306,12 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       'De dichtstbijzijnde luchthaven is in Kuusamo.',
       'De grens met Rusland is dicht. U mag de grenszone niet in zonder vergunning. De zone is met gele borden aangegeven.',
-      'Majan Pubi is op vrijdag het langst open. Controleer de openingstijden voordat u gaat.',
+      'De openingstijden van Majan Pubi wisselen. Controleer ze voordat u gaat.',
       'Voor de grap stelde Salla zich kandidaat voor de Zomerspelen van 2032. Het doel was om over de opwarming van de aarde te praten.',
     ],
     quickFacts: {
       'Population': { label: 'Inwoners', value: 'ongeveer 3.200' },
       'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'KAO · 1u30' },
-      'Last call': { label: 'Laatste ronde', value: '04:00 vr (Majan Pubi)' },
       'Best season': { label: 'Beste seizoen', value: 'December tot en met april' },
     },
   },

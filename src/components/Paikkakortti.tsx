@@ -1,7 +1,8 @@
-import { illanTila, lyhytOsoite, paikanTiedot, vali, type Tilannekuva } from '../lib/aukiolot';
+import { illanTila, karttalinkki, onAukiNyt, paikanOsoite, paikanRivi, vali, type Tilannekuva } from '../lib/aukiolot';
 import { useLang, type Lang } from '../i18n/useLang';
 import { kielikoodi, useUudet } from '../locales/uusi';
-import { openNowFromSnapshot } from '../shared/openNow/openNow';
+import { PAIKKAKUVAT } from '../data/images';
+import Kuva from './Kuva';
 import { Nuoli } from './evOsat';
 
 /** Ruudunlukijalle kokonainen lause arviosta. */
@@ -21,8 +22,8 @@ const LABEL: Record<Lang, (r: string, n: string) => string> = {
 };
 
 /**
- * Paikkakortti (hyväksytty malli, sääntö 107): tyyppi ja auki-tila ylhäällä, nimi, Googlen arvio, kuvaus, rivit ja nappi.
- * Aukiolo, arvio ja osoite näkyvät vain paikalla, jonka Google-tunnus on varma. Muista ei väitetä mitään.
+ * Paikkakortti (hyväksytty malli, sääntö 107): kuva, tyyppi ja auki-tila, nimi, Googlen arvio, kuvaus, rivit ja nappi.
+ * Aukiolo ja arvio näkyvät vain, kun paikka on tunnistettu varmasti tai aika on sen omalta sivulta. Muista ei väitetä mitään.
  * Juhlapyhänä auki-merkkiä ei näytetä, ellei paikka ole ilmoittanut aikaa juuri sille päivälle.
  */
 export default function Paikkakortti({ slug, paikka, kuva, nyt }: {
@@ -33,24 +34,25 @@ export default function Paikkakortti({ slug, paikka, kuva, nyt }: {
 }) {
   const lang = useLang();
   const t = useUudet();
-  const google = paikanTiedot(slug, paikka.name);
-  const rivi = kuva.places[google?.placeId ?? ''];
-  const tila = illanTila(rivi, kuva, nyt);
-  const aukiNyt = tila !== null && tila.laji !== 'pyha' && openNowFromSnapshot(rivi, kuva, nyt) === true;
-  const osoite = lyhytOsoite(google?.address);
+  const rivi = paikanRivi(slug, paikka.name, kuva);
+  const tila = illanTila(slug, paikka.name, kuva, nyt);
+  const osoite = paikanOsoite(slug, paikka.name);
+  const kartta = karttalinkki(slug, paikka.name);
+  const valokuva = PAIKKAKUVAT[`${slug}|${paikka.name}`];
   const luku = (n: number, desimaalit = 0) => n.toLocaleString(kielikoodi(lang), { minimumFractionDigits: desimaalit, maximumFractionDigits: desimaalit });
+  const ajat = tila?.jaksot.map((j) => vali(j, lang)).join(', ');
 
   const aika = !tila ? null
-    : tila.laji === 'aina' ? t.aukiAina
-      : tila.jaksot.length === 0 ? (tila.laji === 'pyha' ? t.tarkista : t.kiinniTanaan)
-        : tila.laji === 'pyha' ? t.tavallisesti.replace('{a}', tila.jaksot.map(vali).join(', '))
-          : tila.jaksot.map(vali).join(', ');
+    : !ajat ? (tila.laji === 'pyha' ? t.tarkista : t.kiinniTanaan)
+      : tila.laji === 'pyha' ? t.tavallisesti.replace('{a}', ajat)
+        : ajat;
 
   return (
-    <article className="yo-kortti">
+    <article className={valokuva ? 'yo-kortti yo-kortti--kuva' : 'yo-kortti'}>
+      {valokuva && <div className="yo-kortti-kuva"><Kuva src={valokuva} sizes="(min-width: 1200px) 470px, (min-width: 700px) 50vw, 100vw" /></div>}
       <div className="yo-kortti-yla">
         <span>{paikka.type}</span>
-        {tila?.laji === 'pyha' ? <span className="yo-tila yo-tila--pyha">{t.pyha}</span> : aukiNyt && <span className="yo-tila yo-tila--auki">{t.aukiNyt}</span>}
+        {tila?.laji === 'pyha' ? <span className="yo-tila yo-tila--pyha">{t.pyha}</span> : onAukiNyt(tila, nyt) && <span className="yo-tila yo-tila--auki">{t.aukiNyt}</span>}
       </div>
       <h3>{paikka.name}</h3>
       {rivi?.r && rivi.rc ? (
@@ -66,11 +68,9 @@ export default function Paikkakortti({ slug, paikka, kuva, nyt }: {
           {osoite && <div><dt>{t.osoite}</dt><dd translate="no">{osoite}</dd></div>}
         </dl>
       )}
-      {google?.mapsUri && (
-        <div className="yo-kortti-nappi">
-          <a href={google.mapsUri} target="_blank" rel="noopener" className="ev-nappi ev-nappi--toinen" aria-label={`${t.reitti}: ${paikka.name}`}>{t.reitti}<Nuoli suunta="ulos" /></a>
-        </div>
-      )}
+      <div className="yo-kortti-nappi">
+        <a href={kartta.href} target="_blank" rel="noopener" className="ev-nappi ev-nappi--toinen" aria-label={`${kartta.haku ? t.kartalta : t.reitti}, ${paikka.name}`}>{kartta.haku ? t.kartalta : t.reitti}<Nuoli suunta="ulos" /></a>
+      </div>
     </article>
   );
 }

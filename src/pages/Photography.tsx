@@ -24,7 +24,7 @@ export default function Photography() {
 
       <section className="ev-osio" style={{ ...taustat('jaa', 'jaa'), paddingTop: 0 }}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.asetukset ?? c.cheatH} />
+          <OsionOtsikko otsikko={h2.asetukset} />
           <Tietokortit
             palstat={4}
             rivit={[
@@ -39,7 +39,7 @@ export default function Photography() {
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.paikat ?? c.venuesH} />
+          <OsionOtsikko otsikko={h2.paikat} />
           <Tietokortit
             palstat={3}
             rivit={[
@@ -57,7 +57,7 @@ export default function Photography() {
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
           <div className="sk-paneeli">
-            <h2>{h2.tavat ?? c.ethicsH}</h2>
+            <h2>{h2.tavat}</h2>
             <ul className="sk-pallot lg:grid-cols-2 lg:gap-x-12">
               <li><b>{c.e1L}</b> {c.e1}</li>
               <li><b>{c.e2L}</b> {c.e2}</li>
@@ -70,8 +70,8 @@ export default function Photography() {
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.retket ?? c.gygH} johdanto={c.gygBody} />
-          <GygWidget query="Lapland photography aurora tour" seeAllPath="lapland-finland-l2652/northern-lights-tc310" campaign="photography_pillar" count={6} />
+          <OsionOtsikko otsikko={h2.retket} johdanto={c.gygBody} />
+          <GygWidget query="Lapland photography aurora tour" seeAllPath="lapland-finland-l2652/northern-lights-tc310" campaign="photography_pillar" count={6} topic="kuvaus" />
         </div>
       </section>
     </div>

@@ -75,10 +75,14 @@ export function PhotoCreditList({ etusivulla = false }: { etusivulla?: boolean }
                   <a href={c.sourceUrl} target="_blank" rel="noopener" translate="no">{c.title.replace(/\.\w+$/, '')}</a>
                   {vali}
                   <span translate="no">{c.author}</span>
-                  {vali}
-                  {c.licenseUrl
-                    ? <a href={c.licenseUrl} target="_blank" rel="license noopener" translate="no">{c.license}</a>
-                    : <span translate="no">{c.license}</span>}
+                  {c.license && (
+                    <>
+                      {vali}
+                      {c.licenseUrl
+                        ? <a href={c.licenseUrl} target="_blank" rel="license noopener" translate="no">{c.license}</a>
+                        : <span translate="no">{c.license}</span>}
+                    </>
+                  )}
                 </li>
               ))}
             </ul>

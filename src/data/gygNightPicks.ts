@@ -1,54 +1,92 @@
 import {
-  HUB_PICKS, ACTIVITIES_PICKS, WELLNESS_PICKS, VISIT_PICKS, CHRISTMAS_PICKS,
+  HUB_PICKS, ACTIVITIES_PICKS, WELLNESS_PICKS, VISIT_PICKS, CHRISTMAS_PICKS, TOURS_PICKS, HUSKY_PICKS, DINING_PICKS, NATURE_PICKS,
   localizePicks, type GygPick, type LocalizedGygPick,
 } from '../shared/gyg/picks';
 import { isSummerSeason } from './images';
 
 /**
- * Iltaretket, jotka GetYourGuide-osio näyttää kortteina, kun GetYourGuiden oma
- * widget ei lataudu (lukija ei ole hyväksynyt evästeitä tai mainosesto estää sen).
+ * Retket, jotka GetYourGuide-osio näyttää kortteina, kun GetYourGuiden oma upotus ei lataudu (lukija ei ole hyväksynyt
+ * evästeitä tai mainosesto estää sen).
  *
- * Rivejä ei kirjoiteta käsin: ne poimitaan tunnisteella verkoston tarkistetuista
- * listoista (`shared/gyg/picks.ts`, jokainen polku avattu selaimessa), joten
- * otsikot ovat valmiiksi 12 kielellä ja kuolleeksi mitattu tuote putoaa pois
- * (`localizePicks` → `gygAvailable`). Kaikki kuusi ovat iltaan ajoittuvia
- * revontuliretkiä, eli sopivat yöelämäsivuston "tämän illan retkiin".
+ * Rivejä ei kirjoiteta käsin: ne poimitaan tunnisteella verkoston listoista (`shared/gyg/picks.ts`, jokainen polku avattu
+ * selaimessa), joten otsikot ovat valmiiksi 12 kielellä ja kuolleeksi mitattu tuote putoaa pois (`localizePicks`).
  *
- * Kesällä (touko–heinäkuu, `isSummerSeason`) revontuliretkiä ei ajeta, joten
- * kortteja ei näytetä: osioon jää pelkkä linkki GetYourGuideen.
+ * Kortit vastaavat osion johdantoa (25.12.2026): etusivulla revontulia, illallinen ja moottorikelkka, yökerhosivulla revontulia,
+ * moottorikelkka ja koiravaljakko, kuvaussivulla kuvausretki ensin. Ennen joka sivulla olivat samat neljä revontuliretkeä.
+ *
+ * Kesällä (touko–heinäkuu) näitä retkiä ei ajeta, joten kortteja ei näytetä. Lumiretket (kelkka, koirat, poro) vain
+ * joulukuusta huhtikuuhun, muulloin tilalla ovat revontuliretket.
  */
-// Järjestys: neljä ensimmäistä ovat etusivun kortit (neljä eri retkeä, kolme paikkakuntaa).
-const NIGHT_IDS = ['492901', '192594', '600186', '805244', '762238', '693623'];
+export type RetkiAihe = 'night' | 'etusivu' | 'klubit' | 'kuvaus' | 'juhla' | 'summer';
 
-/** Saman järjestäjän sama retki eri lähtöpaikoista: kortteihin vain toinen. */
-const SAME_TOUR = ['492901', '693623'];
-
-const ALL: GygPick[] = [...HUB_PICKS, ...ACTIVITIES_PICKS, ...WELLNESS_PICKS, ...VISIT_PICKS, ...CHRISTMAS_PICKS];
-
-const NIGHT: GygPick[] = NIGHT_IDS
-  .map((id) => ALL.find((p) => p.path.endsWith(`-t${id}`)))
-  .filter((p): p is GygPick => !!p);
-
-/** Kaupunkisivun tunniste → poiminnan `place`. */
-const PLACE_BY_CITY: Record<string, string> = {
-  rovaniemi: 'Rovaniemi',
-  levi: 'Levi',
-  saariselka: 'Saariselkä',
+const AIHEET: Record<Exclude<RetkiAihe, 'summer'>, string[]> = {
+  night: ['492901', '192594', '600186', '805244', '762238', '693623'],
+  etusivu: ['492901', '672688', '407158', '805244', '600186', '192594'],
+  klubit: ['600186', '407158', '654057', '192594', '492901', '805244'],
+  kuvaus: ['762238', '492901', '600186', '805244', '192594'],
+  juhla: ['834694', '192594', '407158', '672688', '600186', '492901'],
 };
 
-/**
- * Lukijan kielellä näytettävät iltaretket. Kaupunkisivulla saman paikkakunnan
- * retket ensin, muut perään. `topic: 'summer'` (kesäöiden sivu) = ei kortteja.
- */
-export function nightPicks(lang: string, city?: string, topic: 'night' | 'summer' = 'night'): LocalizedGygPick[] {
-  if (topic === 'summer' || isSummerSeason()) return [];
-  const rows = localizePicks(NIGHT, lang);
-  const place = city ? PLACE_BY_CITY[city] : undefined;
-  const ordered = place
-    ? [...rows.filter((r) => r.source.place === place), ...rows.filter((r) => r.source.place !== place)]
-    : rows;
-  // Sama retki kahdesta lähtöpaikasta (Rovaniemi t492901, Levi t693623) näyttää kaksoiskappaleelta: jälkimmäinen pois.
-  // Verrataan tunnisteita, koska nimet eroavat toisistaan lähtöpaikan mukaan (19.12.2026).
-  const own = ordered.find((r) => SAME_TOUR.some((id) => r.path.endsWith(`-t${id}`)));
-  return ordered.filter((r) => r === own || !SAME_TOUR.some((id) => r.path.endsWith(`-t${id}`)));
+/** Retket, jotka tarvitsevat lunta. */
+const LUMI = new Set(['407158', '654057', '805244']);
+
+/** Saman järjestäjän sama retki eri lähtöpaikoista: kortteihin vain toinen. */
+const SAMA_RETKI = ['492901', '693623'];
+
+const KAIKKI: GygPick[] = [
+  ...HUB_PICKS, ...ACTIVITIES_PICKS, ...WELLNESS_PICKS, ...VISIT_PICKS, ...CHRISTMAS_PICKS, ...TOURS_PICKS, ...HUSKY_PICKS, ...DINING_PICKS, ...NATURE_PICKS,
+];
+/** Neljän retken nimi puuttuu yhteisestä listasta muilla kielillä kuin englanniksi. Käännös sanoo saman kuin englannin nimi, ei enempää. */
+const NIMET: Record<string, GygPick['titles']> = {
+  407158: {
+    fi: 'Revontuliretki moottorikelkalla', sv: 'Norrskensjakt med snöskoter', de: 'Polarlichtjagd mit dem Schneemobil', es: 'Caza de auroras en moto de nieve', fr: 'Chasse aux aurores en motoneige', it: 'Caccia all’aurora in motoslitta',
+    nl: 'Noorderlichtjacht per sneeuwscooter', 'pt-BR': 'Caça à aurora de moto de neve', ja: 'スノーモービルで行くオーロラハンティング', ko: '스노우모빌 오로라 헌팅', 'zh-CN': '雪地摩托追极光',
+  },
+  672688: {
+    fi: 'Yksityinen illallinen lasi-iglussa revontulten alla', sv: 'Privat middag i glasigloo under norrskenet', de: 'Privates Abendessen im Glasiglu unter dem Polarlicht', es: 'Cena privada en iglú de cristal bajo la aurora boreal', fr: 'Dîner privé en igloo de verre sous les aurores boréales', it: 'Cena privata in igloo di vetro sotto l’aurora boreale',
+    nl: 'Privédiner in een glazen iglo onder het noorderlicht', 'pt-BR': 'Jantar privativo em iglu de vidro sob a aurora boreal', ja: 'オーロラの下、ガラスイグルーでの貸切ディナー', ko: '오로라 아래 유리 이글루 프라이빗 디너', 'zh-CN': '极光下的玻璃冰屋私人晚餐',
+  },
+  834694: {
+    fi: 'Illallinen erämaassa, keittiömestarin ilta', sv: 'Middag i vildmarken, kockens kväll', de: 'Abendessen in der Wildnis, Abend des Küchenchefs', es: 'Cena en plena naturaleza, velada especial del chef', fr: 'Dîner en pleine nature, soirée du chef', it: 'Cena nella natura selvaggia, serata dello chef',
+    nl: 'Diner in de wildernis, avond van de chef-kok', 'pt-BR': 'Jantar na natureza selvagem, noite especial do chef', ja: '大自然の中のディナー、シェフの特別な夜', ko: '야생에서의 저녁 식사, 셰프의 특별한 저녁', 'zh-CN': '野外晚餐，主厨特别之夜',
+  },
+  1205230: {
+    fi: 'Kolmen ruokalajin villiruokaillallinen Kuusamossa', sv: 'Trerättersmiddag på vild mat i Kuusamo', de: 'Drei-Gänge-Menü mit Wildkost aus Kuusamo', es: 'Cena de tres platos con alimentos silvestres de Kuusamo', fr: 'Dîner de trois plats, produits sauvages de Kuusamo', it: 'Cena di tre portate con ingredienti selvatici di Kuusamo',
+    nl: 'Driegangendiner met wild voedsel uit Kuusamo', 'pt-BR': 'Jantar de três pratos com ingredientes silvestres de Kuusamo', ja: 'クーサモの野生の食材を使った3コースディナー', ko: '쿠사모 야생 식재료 3코스 저녁 식사', 'zh-CN': '库萨莫野生食材三道菜晚餐',
+  },
+};
+
+const tunniste = (p: GygPick): string => /-t(\d+)$/.exec(p.path)?.[1] ?? '';
+const HAKU = new Map(KAIKKI.map((p) => { const id = tunniste(p); return [id, NIMET[id] ? { ...p, titles: { ...NIMET[id], ...p.titles } } : p]; }));
+
+/** Paikkakuntasivun illat: oman paikkakunnan retket ensin, sitten lähimmät. */
+const PAIKAT: Record<string, string[]> = {
+  rovaniemi: ['492901', '192594', '672688', '540471'],
+  levi: ['600186', '407158', '675809', '693623'],
+  kittila: ['600186', '407158', '675809', '693623'],
+  yllas: ['600186', '693623', '675809', '407158'],
+  muonio: ['600186', '693623', '407158', '675809'],
+  saariselka: ['762238', '805244', '834694', '492901'],
+  ivalo: ['762238', '805244', '834694', '492901'],
+  inari: ['762238', '834694', '805244', '492901'],
+  ruka: ['1205230', '1167518', '492901', '192594'],
+  salla: ['1205230', '1167518', '492901', '192594'],
+};
+
+const talvella = (): boolean => {
+  const kk = new Date().getMonth() + 1;
+  return kk === 12 || kk <= 4;
+};
+
+/** Lukijan kielellä näytettävät retket. `summer` (kesäiltojen sivu) = ei kortteja, vain linkki. */
+export function nightPicks(lang: string, city?: string, aihe: RetkiAihe = 'night'): LocalizedGygPick[] {
+  if (aihe === 'summer' || isSummerSeason()) return [];
+  const talvi = talvella();
+  const jarjestys = [...new Set([...((city && PAIKAT[city]) || []), ...AIHEET[aihe], ...AIHEET.night])];
+  const rivit = localizePicks(
+    jarjestys.filter((id) => talvi || !LUMI.has(id)).map((id) => HAKU.get(id)).filter((p): p is GygPick => !!p),
+    lang,
+  );
+  const oma = rivit.find((r) => SAMA_RETKI.some((id) => r.path.endsWith(`-t${id}`)));
+  return rivit.filter((r) => r === oma || !SAMA_RETKI.some((id) => r.path.endsWith(`-t${id}`)));
 }

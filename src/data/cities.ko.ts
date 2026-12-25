@@ -2,6 +2,7 @@ import type { CityOverlay } from './cityI18n';
 
 const overlay: Record<string, CityOverlay> = {
   oulu: {
+    name: '오울루',
     region: '북오스트로보트니아',
     blurb: '일 년 내내 바와 나이트클럽이 가장 많은 곳입니다.',
     pageTagline: 'Rotuaari 주변에 바가 있습니다.',
@@ -10,7 +11,7 @@ const overlay: Record<string, CityOverlay> = {
       'St Michael': { type: '아이리시 펍', note: 'Rotuaari 근처에서 라이브 음악과 커버 밴드 공연을 들을 수 있습니다.' },
       "Hemingway's": { type: '바', note: 'Kirkkokatu에서 크래프트 맥주를 냅니다.' },
       'Kaarlenholvi': { type: '나이트 바', note: '오래된 석조 건물에 있는 나이트 바입니다. 주말에는 디스코가 열리고, 아래층에는 Jumpru Pub이 있습니다.' },
-      '45 Special': { type: '나이트클럽', note: '학생들에게 인기 있는 록 클럽입니다. 수요일부터 토요일까지 엽니다.' },
+      '45 Special': { type: '나이트클럽', note: '학생들에게 인기 있는 록 클럽입니다. 화요일부터 토요일까지 열며, 금요일과 토요일은 04:30까지 영업합니다.' },
     },
     knowList: [
       'Rotuaari에는 차가 다니지 않고, 바는 걸어갈 수 있는 거리에 있습니다.',
@@ -21,11 +22,11 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '인구', value: '217,469' },
       'Closest airport': { label: '가장 가까운 공항', value: 'OUL · 15분' },
-      'Last call': { label: '라스트 콜', value: '01:30 · 최대 04:00' },
       'Best season': { label: '최적 시즌', value: '일 년 내내' },
     },
   },
   rovaniemi: {
+    name: '로바니에미',
     region: '라플란드',
     blurb: '시내 중심의 바와 매일 밤 여는 나이트클럽이 있습니다.',
     pageTagline: '모두 걸어갈 수 있는 거리에 있습니다.',
@@ -48,34 +49,35 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '인구', value: '66,191' },
       'Closest airport': { label: '가장 가까운 공항', value: 'RVN · 10분' },
-      'Last call': { label: '라스트 콜', value: '04:00 (Roy Club)' },
       'Best season': { label: '최적 시즌', value: '9월~3월과 크리스마스 시기' },
     },
   },
   levi: {
+    name: '레비',
     region: 'Kittilä 지자체',
     blurb: 'Hullu Poro Areena는 1,700명을 수용합니다.',
     pageTagline: '슬로프 옆에서 춤출 수 있습니다.',
-    intro: 'Hullu Poro Areena는 1,700명을 수용하고 바가 열 개 있습니다. 공연이 있는 밤에 문을 엽니다. 슬로프 아래에는 스키 부츠를 신고 춤출 수 있는 Ihku가 있습니다. Panorama Sky Bar에서는 펠이 보입니다. 2월부터 4월까지 겨울 휴가철에 가장 붐빕니다. 여름과 가을에는 주 초반에 문을 닫는 곳이 많습니다.',
+    intro: 'Hullu Poro Areena는 1,700명을 수용하고 바가 열 개 있습니다. 공연이 있는 밤에 문을 엽니다. 슬로프 아래에는 스키 부츠를 신고 춤출 수 있는 V\'inkkari가 있습니다. Ihku에서는 매일 밤 노래방을 즐길 수 있습니다. Panorama Sky Bar에서는 펠이 보입니다. 2월부터 4월까지 겨울 휴가철에 가장 붐빕니다. 여름과 가을에는 주 초반에 문을 닫는 곳이 많습니다.',
     venues: {
-      'Panorama Sky Bar': { type: '전망 바', note: '곤돌라 상부 역의 호텔에 있는 바입니다. 창밖으로 펠이 보입니다.' },
+      'Panorama Sky Bar': { type: '전망 바', note: 'Hotel Levi Panorama 맨 위층에 있는 바입니다. 창밖으로 마을과 펠이 보입니다. 겨울에는 저녁에 엽니다.' },
       'Hullu Poro Areena': { type: '나이트클럽', note: '1,700명을 수용하고 바가 열 개 있습니다. 공연이 있는 밤에 엽니다. 18세 이상만 입장할 수 있습니다.' },
-      'Ihku': { type: '애프터스키', note: '슬로프 아래에 있는 통나무집입니다. 스키 부츠를 신고 춤춰도 됩니다.' },
+      'Ihku': { type: '노래방 바 겸 나이트클럽', note: '매일 밤 21:00부터 노래방을 엽니다. 나이트클럽은 목요일부터 토요일까지 문을 엽니다. 만 22세부터 입장할 수 있습니다.' },
+      "V'inkkari": { type: '애프터 스키 바', note: '슬로프 아래에 있는 바입니다. 스키 시즌에는 밴드가 연주하며, 스키 부츠를 신고 춤출 수 있습니다.' },
     },
     knowList: [
       '스키 시즌이 아닐 때는 문을 닫는 바가 많습니다. 가기 전에 영업시간을 확인하세요.',
       '알파인 스키 월드컵은 11월에 열립니다. 그때는 객실을 일찍 예약하세요.',
       'Hullu Poro Areena는 매일 저녁 여는 곳이 아니니 공연 일정을 미리 확인하세요.',
-      'Ihku에는 스키 부츠를 신고 들어갈 수 있습니다. 다른 곳에서는 먼저 물어보세요.',
+      "V'inkkari에서는 스키 부츠를 신고 춤춰도 됩니다. 다른 곳에서는 먼저 물어보세요.",
     ],
     quickFacts: {
       'Beds in resort': { label: '리조트 객실 침대 수', value: '24,000' },
-      'Closest airport': { label: '가장 가까운 공항', value: 'KTT · 18km' },
-      'Last call': { label: '라스트 콜', value: '03:30' },
+      'Closest airport': { label: '가장 가까운 공항', value: 'KTT · 15km' },
       'Best season': { label: '최적 시즌', value: '11월~4월' },
     },
   },
   saariselka: {
+    name: '사리셀카',
     region: 'Inari 지자체',
     blurb: 'Igloo Bar, Local Pub Panimo, Teerenpesä 나이트클럽이 있습니다.',
     pageTagline: '펍과 나이트클럽이 있는 작은 마을입니다.',
@@ -95,11 +97,11 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Beds in village': { label: '마을 객실 침대 수', value: '7,500' },
       'Closest airport': { label: '가장 가까운 공항', value: 'IVL, 25km' },
-      'Last call': { label: '가장 늦은 영업', value: '03:00 금, 토 (Panimo, 겨울)' },
       'Best season': { label: '최적 시즌', value: '9월~4월' },
     },
   },
   inari: {
+    name: '이나리',
     region: 'Inari 지자체',
     blurb: '사미 문화, 페스티벌, 호텔 바가 있습니다.',
     pageTagline: '페스티벌과 조용한 저녁이 있습니다.',
@@ -119,11 +121,11 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '지자체 인구', value: '7,244' },
       'Closest airport': { label: '가장 가까운 공항', value: 'IVL, 약 45분' },
-      'Last call': { label: '라스트 콜', value: '23:00 (Aanaar)' },
       'Best season': { label: '최적 시즌', value: '페스티벌이 열리는 1월과 8월' },
     },
   },
   kemi: {
+    name: '케미',
     region: '바다 라플란드',
     blurb: '아이스 바, 쇄빙선 Sampo, Hotel Merihovi의 바가 있습니다.',
     pageTagline: '바닷가에 있는 아이스 바입니다.',
@@ -142,11 +144,11 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '인구', value: '19,339' },
       'Closest airport': { label: '가장 가까운 공항', value: 'KEM, 5분' },
-      'Last call': { label: '라스트 콜', value: '02:00' },
       'Best season': { label: '최적 시즌', value: '1월~4월' },
     },
   },
   yllas: {
+    name: '윌래스',
     region: 'Kolari / Muonio',
     blurb: '펠 양쪽에 마을이 하나씩 있고, 애캐슬롬폴로에 나이트클럽이 있습니다.',
     pageTagline: '레비보다 조용합니다.',
@@ -165,11 +167,11 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Beds in resort': { label: '리조트 객실 침대 수', value: '23,000' },
       'Closest airport': { label: '가장 가까운 공항', value: 'KTT · 50분' },
-      'Last call': { label: '라스트 콜', value: '02:00' },
       'Best season': { label: '최적 시즌', value: '11월~4월' },
     },
   },
   ruka: {
+    name: '루카',
     region: '핀란드 북동부',
     blurb: '라플란드 경계와 가까운 쿠사모의 스키 리조트입니다.',
     pageTagline: '슬로프 옆에 바가 있습니다.',
@@ -190,11 +192,11 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Beds in resort': { label: '리조트 객실 침대 수', value: '15,000' },
       'Closest airport': { label: '가장 가까운 공항', value: 'KAO · 30분' },
-      'Last call': { label: '라스트 콜', value: '03:00 (시즌 중)' },
       'Best season': { label: '최적 시즌', value: '11월~4월' },
     },
   },
   'pyha-luosto': {
+    name: '퓌해와 루오스토',
     region: 'Pelkosenniemi / Sodankylä',
     blurb: '작은 펠 두 개와 나이트클럽 하나가 있습니다.',
     pageTagline: '저녁이 조용하고, Karhu에서 춤출 수 있습니다.',
@@ -213,11 +215,11 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Beds in two villages': { label: '두 마을 객실 침대 수', value: '5,000' },
       'Closest airport': { label: '가장 가까운 공항', value: 'RVN · 1시간 30분 · 또는 KTT · 2시간 30분' },
-      'Last call': { label: '라스트 콜', value: '04:00 (Karhu, 봄)' },
       'Best season': { label: '최적 시즌', value: '12월~4월' },
     },
   },
   sodankyla: {
+    name: '소단퀼래',
     region: '라플란드 중부',
     blurb: '6월에는 영화제가 열리고, 다른 때는 펍이 두어 곳 있습니다.',
     pageTagline: '미드나이트 선 영화제.',
@@ -236,12 +238,11 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '인구', value: '8,095' },
       'Closest airport': { label: '가장 가까운 공항', value: 'RVN · 1시간 45분' },
-      'Last call': { label: '라스트 콜', value: '01:00 / 축제 중 04:00' },
       'Best season': { label: '최적 시즌', value: '영화제가 열리는 6월' },
     },
   },
   kittila: {
-    name: 'Kittilä 마을',
+    name: '키틸래 마을',
     region: 'Kittilä 지자체',
     blurb: '레비 근처의 조용한 마을입니다.',
     pageTagline: '레비 근처에서 보내는 조용한 저녁입니다.',
@@ -258,11 +259,11 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '지자체 인구', value: '6,973' },
       'Closest airport': { label: '가장 가까운 공항', value: 'KTT · 5분' },
-      'Last call': { label: '라스트 콜', value: '02:00' },
       'Best season': { label: '최적 시즌', value: '일 년 내내' },
     },
   },
   ivalo: {
+    name: '이발로',
     region: 'Inari 지자체',
     blurb: 'Kultahippu의 펍과 Hotel Ivalo의 로비 바가 있습니다.',
     pageTagline: '펍과 호텔 바가 있습니다.',
@@ -280,11 +281,11 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '인구', value: '4,000' },
       'Closest airport': { label: '가장 가까운 공항', value: 'IVL · 5분' },
-      'Last call': { label: '라스트 콜', value: '02:00 / 주말 03:00' },
       'Best season': { label: '최적 시즌', value: '9월~3월' },
     },
   },
   muonio: {
+    name: '무오니오',
     region: '라플란드 서부',
     blurb: '국립공원 근처에 호텔 바가 있습니다.',
     pageTagline: '펠 근처에서 보내는 조용한 저녁입니다.',
@@ -302,11 +303,11 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '인구', value: '2,323' },
       'Closest airport': { label: '가장 가까운 공항', value: 'KTT · 1시간 15분' },
-      'Last call': { label: '라스트 콜', value: '23:00 / 주말 01:00' },
       'Best season': { label: '최적 시즌', value: '9월~3월' },
     },
   },
   salla: {
+    name: '살라',
     region: '라플란드 동부',
     blurb: '작은 스키 리조트와 노래방이 있는 펍이 있습니다.',
     pageTagline: '아무것도 없는 곳 한가운데의 노래방입니다.',
@@ -318,13 +319,12 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       '가장 가까운 공항은 쿠사모에 있습니다.',
       '러시아 국경은 닫혀 있습니다. 허가 없이 국경 구역에 들어갈 수 없습니다. 구역은 노란색 표지판으로 표시되어 있습니다.',
-      'Majan Pubi는 금요일에 가장 늦게까지 엽니다. 가기 전에 영업시간을 확인하세요.',
+      'Majan Pubi의 영업시간은 바뀔 수 있습니다. 가기 전에 확인하세요.',
       '살라는 농담 삼아 2032년 하계 대회 유치에 나섰습니다. 지구 온난화를 이야기하려는 것이 목적이었습니다.',
     ],
     quickFacts: {
       'Population': { label: '인구', value: '약 3,200' },
       'Closest airport': { label: '가장 가까운 공항', value: 'KAO · 1시간 30분' },
-      'Last call': { label: '라스트 콜', value: '04:00 금 (Majan Pubi)' },
       'Best season': { label: '최적 시즌', value: '12월~4월' },
     },
   },

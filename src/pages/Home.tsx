@@ -95,16 +95,16 @@ export default function Home() {
 
       <section className="ev-osio" style={taustat('lumi', 'jaa')}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.paikat} johdanto={COPY[lang].cities.heroBody}>
-            <Link to={to('/cities')} className="ev-nappi ev-nappi--toinen">{ilmanNuolta(c.cities.all)}<Nuoli /></Link>
-          </OsionOtsikko>
-          <ul className="ev-ruudukko ev-laatat">
+          <OsionOtsikko otsikko={h2.paikat} johdanto={COPY[lang].cities.heroBody} />
+          {/* Puhelimella kahdeksan ensimmäistä ja nappi luetteloon, tietokoneella kaikki 14. */}
+          <ul className="ev-ruudukko ev-laatat ev-laatat--kaikki yo-kahdeksan">
             {CITIES.map((city, i) => (
               <li key={city.slug} className={i < 2 ? 'ev-leve' : undefined}>
                 <CityCard city={localizeCity(city, lang)} leve={i < 2} />
               </li>
             ))}
           </ul>
+          <Link to={to('/cities')} className="ev-nappi ev-nappi--toinen yo-kahdeksan-nappi">{ilmanNuolta(c.cities.all)}<Nuoli /></Link>
         </div>
       </section>
 
@@ -114,7 +114,7 @@ export default function Home() {
             <OsionOtsikko otsikko={h2.tapahtumat}>
               <Link to={to('/events')} className="ev-nappi ev-nappi--toinen">{ilmanNuolta(c.events.full)}<Nuoli /></Link>
             </OsionOtsikko>
-            <div className="ev-kortit ev-kortit--3 ev-kortit--rivit">
+            <div className="ev-kortit ev-kortit--3 ev-kortit--rivit sk-lyhyt">
               {tapahtumat.map((e) => <EventCard key={e.id} tapahtuma={e} linkki={to(e.id === 'new-year' ? '/new-year' : '/events')} />)}
             </div>
           </div>
@@ -124,7 +124,7 @@ export default function Home() {
       <section className="ev-osio" style={taustat('lumi', 'jaa')}>
         <div className="ev-sisus">
           <OsionOtsikko otsikko={h2.retket} johdanto={c.tours.body} />
-          <GygWidget query="Rovaniemi nightlife aurora" seeAllPath="rovaniemi-l2653" campaign="home_tours_top" count={6} kuva={IMG.pillarPhotography} />
+          <GygWidget query="Rovaniemi nightlife aurora" seeAllPath="rovaniemi-l2653" campaign="home_tours_top" count={6} topic="etusivu" kuva={IMG.retket} />
         </div>
       </section>
 
@@ -155,7 +155,7 @@ export default function Home() {
         <div className="ev-sisus">
           <OsionOtsikko otsikko={h2.yhteys} />
           <AiraloAd sid="home_connectivity" otsikko={h2.airalo} />
-          <div className="mt-10">
+          <div className="mt-10 empty:hidden">
             <ProductRail partner={makiaRail} snapshot={makiaPicks} lang={lang as RailLang} sid="home_helsinki_wear" variant="light" />
           </div>
         </div>

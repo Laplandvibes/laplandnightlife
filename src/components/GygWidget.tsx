@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { nightPicks } from '../data/gygNightPicks';
+import { nightPicks, type RetkiAihe } from '../data/gygNightPicks';
 import { useLang } from '../i18n/useLang';
 import { gygHref, gygIdOf } from '../shared/gyg/picks';
 import AffiliateCTA from './AffiliateCTA';
@@ -48,11 +48,9 @@ interface GygWidgetProps {
   currency?: string;
   /** Kaupunkisivun tunniste: retket ensin siltä paikkakunnalta. */
   place?: string;
-  /** `summer` = kesäiltojen sivu: ei revontuliretkiä, vain linkki. */
-  topic?: 'night' | 'summer';
-  /** Kapea palsta: retket allekkain ilman kuvaa. */
-  kapea?: boolean;
-  /** Vain omat, käsin valitut retket, ei upotusta (tapahtumasivu, ks. 18.12.2026). */
+  /** Mitä retkiä kortteihin valitaan. `summer` = kesäiltojen sivu: ei kortteja, vain linkki. */
+  topic?: RetkiAihe;
+  /** Vain oma retkilista, ei upotusta (tapahtumasivu, 18.12.2026). */
   picksOnly?: boolean;
   /** Kuva retkilistan vieressä leveässä paneelissa. */
   kuva?: string;
@@ -64,7 +62,7 @@ interface GygWidgetProps {
  * sen kehys on saanut korkeuden. Jos upotus ei tule, lista ja linkit toimivat ennallaan saman seurannan kautta.
  */
 export default function GygWidget({
-  query, seeAllPath, count = 6, campaign = 'laplandnightlife', currency = 'EUR', place, topic = 'night', kapea = false, picksOnly = false, kuva,
+  query, seeAllPath, count = 6, campaign = 'laplandnightlife', currency = 'EUR', place, topic = 'night', picksOnly = false, kuva,
 }: GygWidgetProps) {
   const ref = useRef<HTMLDivElement>(null);
   const lang = useLang();
@@ -93,7 +91,7 @@ export default function GygWidget({
   );
 
   const lista = retket.length > 0 && (
-    <ul className={`yo-retket${kapea || kuva ? '' : ' yo-retket--leve'}`}>
+    <ul className={`yo-retket${kuva ? '' : ' yo-retket--leve'}`}>
       {retket.map((p) => (
         <li key={p.path}>
           <a href={gygHref(p, lang, `${sidBase}_pick_${gygIdOf(p.path) ?? 'x'}`)} target="_blank" rel="sponsored nofollow noopener" className="yo-retki">

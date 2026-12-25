@@ -71,14 +71,14 @@ const CALENDAR: CalendarEvent[] = [
   // "Saariselän tori", järjestäjä "Inarin kunta", "Ailu Valle will perform at the anniversary year's closing event" (16.10.2026).
   { id: 'saariselka-christmas', start: '2026-11-21', t: {
     en: { name: 'Saariselkä Christmas Festival', city: 'Saariselkä', body: "Inari municipality closes its 150th anniversary year on the Saariselkä square, from 10:00 to 23:00, with Ailu Valle performing." },
-    fi: { name: 'Saariselän joulufestivaali', city: 'Saariselkä', body: 'Inarin kunta päättää 150-vuotisjuhlavuotensa Saariselän torilla klo 10–23, ja esiintymässä on Ailu Valle.' },
-    de: { name: 'Weihnachtsfestival Saariselkä', city: 'Saariselkä', body: 'Die Gemeinde Inari beschließt ihr 150-jähriges Jubiläumsjahr auf dem Marktplatz von Saariselkä, von 10:00 bis 23:00 Uhr, mit einem Auftritt von Ailu Valle.' },
+    fi: { name: 'Saariselän joulufestivaali', city: 'Saariselkä', body: 'Inarin kunta päättää 150-vuotisjuhlavuotensa Saariselän torilla klo 10–23, ja esiintymässä on Ailu Valle.' },
+    de: { name: 'Weihnachtsfestival Saariselkä', city: 'Saariselkä', body: 'Die Gemeinde Inari beschließt ihr 150-jähriges Jubiläumsjahr auf dem Marktplatz von Saariselkä, von 10:00 bis 23:00 Uhr, mit einem Auftritt von Ailu Valle.' },
     ja: { name: 'サーリセルカ・クリスマスフェスティバル', city: 'サーリセルカ', body: 'イナリ自治体の150周年の締めくくりとして、サーリセルカの広場で10:00〜23:00に開催。Ailu Valleが出演します。' },
     es: { name: 'Festival de Navidad de Saariselkä', city: 'Saariselkä', body: 'El municipio de Inari cierra su año del 150.º aniversario en la plaza de Saariselkä, de 10:00 a 23:00, con actuación de Ailu Valle.' },
     'pt-BR': { name: 'Festival de Natal de Saariselkä', city: 'Saariselkä', body: 'O município de Inari encerra o ano do seu 150º aniversário na praça de Saariselkä, das 10:00 às 23:00, com show de Ailu Valle.' },
     'zh-CN': { name: 'Saariselkä 圣诞庆典', city: 'Saariselkä', body: '伊纳里市在 Saariselkä 广场为建市 150 周年画上句号，10:00 至 23:00，Ailu Valle 登台演出。' },
     ko: { name: '사리셀카 크리스마스 페스티벌', city: '사리셀카', body: '이나리 지자체가 150주년 기념의 해를 사리셀카 광장에서 마무리합니다. 10:00–23:00, Ailu Valle가 공연합니다.' },
-    fr: { name: 'Festival de Noël de Saariselkä', city: 'Saariselkä', body: "La commune d'Inari clôt l'année de ses 150 ans sur la place de Saariselkä, de 10 h à 23 h, avec un concert d'Ailu Valle." },
+    fr: { name: 'Festival de Noël de Saariselkä', city: 'Saariselkä', body: "La commune d'Inari clôt l'année de ses 150 ans sur la place de Saariselkä, de 10 h à 23 h, avec un concert d'Ailu Valle." },
     it: { name: 'Festival di Natale di Saariselkä', city: 'Saariselkä', body: 'Il comune di Inari chiude il suo anno del 150º anniversario sulla piazza di Saariselkä, dalle 10:00 alle 23:00, con Ailu Valle sul palco.' },
     nl: { name: 'Kerstfestival Saariselkä', city: 'Saariselkä', body: 'De gemeente Inari sluit haar 150-jarige jubileumjaar af op het plein van Saariselkä, van 10:00 tot 23:00, met een optreden van Ailu Valle.' },
     sv: { name: 'Julfestivalen i Saariselkä', city: 'Saariselkä', body: 'Inari kommun avslutar sitt 150-årsjubileum på torget i Saariselkä, 10:00–23:00, och Ailu Valle uppträder.' },
@@ -103,18 +103,18 @@ const CALENDAR: CalendarEvent[] = [
   // (ilotulitus klo 24, katselu Pohjanhovin rannassa), kemi.fi/tapahtumat/uusivuosi2026 (klo 21 Sisäsatama),
   // laplandnorth.fi (Saariselkä klo 20). Vuosittain uusi tarkistus 17.–23.12.
   { id: 'new-year', start: '2026-12-31', t: {
-    en: { name: "New Year's Eve fireworks", city: 'Levi · Rovaniemi', body: 'Levi\'s fireworks go up at midnight on the Front Slopes, and the City of Rovaniemi fires its display at midnight by the Kemijoki river. Saariselkä has its fireworks at 20:00 and Kemi at 21:00.' },
-    fi: { name: 'Uudenvuoden ilotulitukset', city: 'Levi · Rovaniemi', body: 'Levin ilotulitus ammutaan keskiyöllä eturinteillä ja Rovaniemen kaupungin ilotulitus keskiyöllä Kemijoen rannassa. Saariselällä raketit nähdään jo klo 20:00 ja Kemissä klo 21:00.' },
-    de: { name: 'Silvester-Feuerwerk', city: 'Levi · Rovaniemi', body: 'In Levi steigt das Feuerwerk um Mitternacht an den Front Slopes, in Rovaniemi um Mitternacht am Fluss Kemijoki. In Saariselkä beginnt es schon um 20:00 Uhr, in Kemi um 21:00 Uhr.' },
-    ja: { name: '大晦日の花火', city: 'レヴィ · ロヴァニエミ', body: 'レヴィの花火は深夜0時にFront Slopes（正面ゲレンデ）で、ロヴァニエミ市の花火も深夜0時にケミ川の岸辺で上がります。サーリセルカは20:00、ケミは21:00と早めです。' },
-    es: { name: 'Fuegos artificiales de Año Nuevo', city: 'Levi · Rovaniemi', body: 'En Levi los fuegos se lanzan a medianoche en las Front Slopes, y en Rovaniemi a medianoche junto al río Kemijoki. En Saariselkä son ya a las 20:00 y en Kemi a las 21:00.' },
-    'pt-BR': { name: 'Fogos de Ano-Novo', city: 'Levi · Rovaniemi', body: 'Em Levi a queima de fogos é à meia-noite nas Front Slopes, e em Rovaniemi, à meia-noite na beira do rio Kemijoki. Em Saariselkä é já às 20:00 e em Kemi às 21:00.' },
-    'zh-CN': { name: '跨年烟花', city: '莱维 · 罗瓦涅米', body: '莱维的烟花午夜在 Front Slopes（正面雪坡）燃放，罗瓦涅米市的烟花午夜在凯米河畔燃放。萨利色尔卡 20:00 就有烟花，凯米是 21:00。' },
-    ko: { name: '새해 전야 불꽃놀이', city: '레비 · 로바니에미', body: '레비의 불꽃놀이는 자정에 Front Slopes(정면 슬로프)에서, 로바니에미시의 불꽃놀이는 자정에 케미강 강변에서 열립니다. 사리셀카는 20:00, 케미는 21:00로 더 이릅니다.' },
-    fr: { name: "Feux d'artifice du Nouvel An", city: 'Levi · Rovaniemi', body: 'À Levi, le feu d\'artifice est tiré à minuit sur les Front Slopes, et à Rovaniemi à minuit au bord du Kemijoki. À Saariselkä, il commence dès 20 h et à Kemi à 21 h.' },
-    it: { name: "Fuochi d'artificio di Capodanno", city: 'Levi · Rovaniemi', body: 'A Levi i fuochi partono a mezzanotte sulle Front Slopes, a Rovaniemi a mezzanotte sulla riva del fiume Kemijoki. A Saariselkä sono già alle 20:00 e a Kemi alle 21:00.' },
-    nl: { name: 'Oudejaarsvuurwerk', city: 'Levi · Rovaniemi', body: 'Het vuurwerk van Levi gaat om middernacht af op de Front Slopes, dat van de stad Rovaniemi om middernacht aan de rivier de Kemijoki. In Saariselkä begint het al om 20:00 en in Kemi om 21:00.' },
-    sv: { name: 'Nyårsfyrverkerier', city: 'Levi · Rovaniemi', body: 'Levis fyrverkeri skjuts upp vid midnatt på Front Slopes, och Rovaniemi stads fyrverkeri vid midnatt vid älven Kemijoki. I Saariselkä är det redan 20:00 och i Kemi 21:00.' },
+    en: { name: "New Year's Eve fireworks", city: 'Levi and Rovaniemi', body: 'Levi\'s fireworks go up at midnight on the Front Slopes, and the City of Rovaniemi fires its display at midnight by the Kemijoki river. Saariselkä has its fireworks at 20:00 and Kemi at 21:00.' },
+    fi: { name: 'Uudenvuoden ilotulitukset', city: 'Levi ja Rovaniemi', body: 'Levin ilotulitus ammutaan keskiyöllä eturinteillä ja Rovaniemen kaupungin ilotulitus keskiyöllä Kemijoen rannassa. Saariselällä raketit nähdään jo klo 20.00 ja Kemissä klo 21.00.' },
+    de: { name: 'Silvester-Feuerwerk', city: 'Levi und Rovaniemi', body: 'In Levi steigt das Feuerwerk um Mitternacht an den Front Slopes, in Rovaniemi um Mitternacht am Fluss Kemijoki. In Saariselkä beginnt es schon um 20:00 Uhr, in Kemi um 21:00 Uhr.' },
+    ja: { name: '大晦日の花火', city: 'レヴィ、ロヴァニエミ', body: 'レヴィの花火は深夜0時にFront Slopes（正面ゲレンデ）で、ロヴァニエミ市の花火も深夜0時にケミ川の岸辺で上がります。サーリセルカは20:00、ケミは21:00と早めです。' },
+    es: { name: 'Fuegos artificiales de Año Nuevo', city: 'Levi y Rovaniemi', body: 'En Levi los fuegos se lanzan a medianoche en las Front Slopes, y en Rovaniemi a medianoche junto al río Kemijoki. En Saariselkä son ya a las 20:00 y en Kemi a las 21:00.' },
+    'pt-BR': { name: 'Fogos de Ano-Novo', city: 'Levi e Rovaniemi', body: 'Em Levi a queima de fogos é à meia-noite nas Front Slopes, e em Rovaniemi, à meia-noite na beira do rio Kemijoki. Em Saariselkä é já às 20:00 e em Kemi às 21:00.' },
+    'zh-CN': { name: '跨年烟花', city: '莱维、罗瓦涅米', body: '莱维的烟花午夜在 Front Slopes（正面雪坡）燃放，罗瓦涅米市的烟花午夜在凯米河畔燃放。萨利色尔卡 20:00 就有烟花，凯米是 21:00。' },
+    ko: { name: '새해 전야 불꽃놀이', city: '레비, 로바니에미', body: '레비의 불꽃놀이는 자정에 Front Slopes(정면 슬로프)에서, 로바니에미시의 불꽃놀이는 자정에 케미강 강변에서 열립니다. 사리셀카는 20:00, 케미는 21:00로 더 이릅니다.' },
+    fr: { name: "Feux d'artifice du Nouvel An", city: 'Levi et Rovaniemi', body: 'À Levi, le feu d\'artifice est tiré à minuit sur les Front Slopes, et à Rovaniemi à minuit au bord du Kemijoki. À Saariselkä, il commence dès 20 h et à Kemi à 21 h.' },
+    it: { name: "Fuochi d'artificio di Capodanno", city: 'Levi e Rovaniemi', body: 'A Levi i fuochi partono a mezzanotte sulle Front Slopes, a Rovaniemi a mezzanotte sulla riva del fiume Kemijoki. A Saariselkä sono già alle 20:00 e a Kemi alle 21:00.' },
+    nl: { name: 'Oudejaarsvuurwerk', city: 'Levi en Rovaniemi', body: 'Het vuurwerk van Levi gaat om middernacht af op de Front Slopes, dat van de stad Rovaniemi om middernacht aan de rivier de Kemijoki. In Saariselkä begint het al om 20:00 en in Kemi om 21:00.' },
+    sv: { name: 'Nyårsfyrverkerier', city: 'Levi och Rovaniemi', body: 'Levis fyrverkeri skjuts upp vid midnatt på Front Slopes, och Rovaniemi stads fyrverkeri vid midnatt vid älven Kemijoki. I Saariselkä är det redan 20:00 och i Kemi 21:00.' },
   } },
   // skabmagovat.fi: "Inari, Aanaar, Finland 28.1.-31.1.2027"; paikat Siida, Sajos, Lumiteatteri; 2026 Skábmaklubba
   // K-18 pe ja la Sajoksessa (16.10.2026).
@@ -192,7 +192,7 @@ const CALENDAR: CalendarEvent[] = [
     fr: { name: "Festival de musique d'Oulu", city: 'Oulu', body: "Onze jours de concerts à Oulu. En 2027, le concert d’ouverture a lieu à la salle Madetoja." },
     it: { name: 'Festival musicale di Oulu', city: 'Oulu', body: "Undici giorni di concerti a Oulu. Nel 2027 il concerto di apertura è nella sala Madetoja." },
     nl: { name: 'Muziekfestival Oulu', city: 'Oulu', body: 'Elf dagen concerten in Oulu. In 2027 is het openingsconcert in de Madetojazaal.' },
-    sv: { name: 'Musikfestspelen i Oulu', city: 'Oulu', body: 'Elva dagar med konserter i Oulu. År 2027 hålls invigningskonserten i Madetojasalen.' },
+    sv: { name: 'Musikfestspelen i Uleåborg', city: 'Uleåborg', body: 'Elva dagar med konserter i Uleåborg. År 2027 hålls invigningskonserten i Madetojasalen.' },
   } },
   // porokilpailijat.fi: "porokuninkuusajot inari 20.-21.3.2027 Järjestäjä: Suomen Porokilpailijat ry"; visitinari.fi: "ajetaan
   // joka kevättalvi Inarijärven jäällä Lomakylä Inarin rannassa" (16.10.2026).
@@ -230,13 +230,13 @@ const CALENDAR: CalendarEvent[] = [
   { id: 'msff', start: '2027-06-16', end: '2027-06-20', t: {
     en: { name: 'Midnight Sun Film Festival', city: 'Sodankylä', body: 'Five days of films day and night, even at 03:00. You watch them in a cinema, a tent and a school.' },
     fi: { name: 'Sodankylän elokuvajuhlat', city: 'Sodankylä', body: 'Viisi päivää elokuvia yötä päivää, myös kello kolme yöllä. Elokuvia katsotaan elokuvateatterissa, teltassa ja koululla.' },
-    de: { name: 'Midnight Sun Film Festival', city: 'Sodankylä', body: 'Fünf Tage lang laufen Filme Tag und Nacht, auch um 03:00 Uhr. Gezeigt werden sie im Kino, im Zelt und in der Schule.' },
+    de: { name: 'Midnight Sun Film Festival', city: 'Sodankylä', body: 'Fünf Tage lang laufen Filme Tag und Nacht, auch um 03:00 Uhr. Gezeigt werden sie im Kino, im Zelt und in der Schule.' },
     ja: { name: 'ミッドナイトサン映画祭', city: 'ソダンキュラ', body: '5日間、昼も夜も映画を上映し、午前3時の回もあります。会場は映画館、テント、学校です。' },
     es: { name: 'Midnight Sun Film Festival', city: 'Sodankylä', body: 'Cinco días de cine, de día y de noche, también a las 3 de la madrugada. Las películas se ven en un cine, en una carpa y en una escuela.' },
     'pt-BR': { name: 'Midnight Sun Film Festival', city: 'Sodankylä', body: 'Cinco dias de filmes, dia e noite, inclusive às 3 da manhã. As sessões são em um cinema, em uma tenda e em uma escola.' },
     'zh-CN': { name: '午夜阳光电影节', city: '索丹屈莱', body: '五天里昼夜放映电影，凌晨 3 点也有场次。放映地点是电影院、帐篷和学校。' },
     ko: { name: '백야 영화제', city: '소단퀼래', body: '5일 동안 밤낮없이 영화를 상영하며, 새벽 3시 회차도 있습니다. 영화관과 텐트, 학교에서 볼 수 있습니다.' },
-    fr: { name: 'Midnight Sun Film Festival', city: 'Sodankylä', body: "Cinq jours de films, jour et nuit, même à 3 h du matin. Les projections ont lieu au cinéma, sous une tente et à l’école." },
+    fr: { name: 'Midnight Sun Film Festival', city: 'Sodankylä', body: "Cinq jours de films, jour et nuit, même à 3 h du matin. Les projections ont lieu au cinéma, sous une tente et à l’école." },
     it: { name: 'Midnight Sun Film Festival', city: 'Sodankylä', body: "Cinque giorni di film, di giorno e di notte, anche alle 3 di notte. I film si vedono in un cinema, in un tendone e in una scuola." },
     nl: { name: 'Midnight Sun Film Festival', city: 'Sodankylä', body: 'Vijf dagen films, dag en nacht, ook om drie uur ’s nachts. De films draaien in een bioscoop, een tent en een school.' },
     sv: { name: 'Midnight Sun Film Festival', city: 'Sodankylä', body: 'Fem dagar med film dygnet runt, även klockan tre på natten. Filmerna visas på en biograf, i ett tält och i en skola.' },
@@ -286,7 +286,7 @@ const CALENDAR: CalendarEvent[] = [
     fr: { name: 'Festival Qstock', city: 'Oulu', body: 'Un festival de rock de deux jours sur les îles d’Oulu, fin juillet. Il était complet en 2026, achetez donc votre billet à temps.' },
     it: { name: 'Festival Qstock', city: 'Oulu', body: 'Festival rock di due giorni sulle isole di Oulu, a fine luglio. Nel 2026 i biglietti sono andati esauriti, quindi compri il suo per tempo.' },
     nl: { name: 'Qstock Festival', city: 'Oulu', body: 'Een tweedaags rockfestival op de eilanden van Oulu, eind juli. In 2026 was het uitverkocht, dus koop op tijd een kaartje.' },
-    sv: { name: 'Qstock Festival', city: 'Oulu', body: 'En tvådagars rockfestival på öarna i Oulu i slutet av juli. År 2026 blev den utsåld, så köp biljett i god tid.' },
+    sv: { name: 'Qstock Festival', city: 'Uleåborg', body: 'En tvådagars rockfestival på öarna i Uleåborg i slutet av juli. År 2026 blev den utsåld, så köp biljett i god tid.' },
   } },
   // simerock.com: "Simerock 25V. ROVANIEMELLÄ 13.-14.8.2027"; Tiketti: "Ounaspaviljonki, Rovaniemi"; uutinen 4.2.2026:
   // "Lapin suurin tapahtuma, Simerock" (16.10.2026).
@@ -334,7 +334,7 @@ const CALENDAR: CalendarEvent[] = [
     fr: { name: 'Air Guitar World Championships', city: 'Oulu', body: "Le titre de champion du monde d’air guitar se joue à Oulu en août. En 2026, la finale était gratuite et sans limite d’âge." },
     it: { name: 'Campionati mondiali di air guitar', city: 'Oulu', body: "Il titolo mondiale di air guitar si decide a Oulu ad agosto. Nel 2026 la finale era gratuita e senza limiti di età." },
     nl: { name: 'Air Guitar World Championships', city: 'Oulu', body: 'In augustus wordt in Oulu het wereldkampioenschap luchtgitaar beslist. In 2026 was de finale gratis en was er geen leeftijdsgrens.' },
-    sv: { name: 'Air Guitar World Championships', city: 'Oulu', body: 'Världsmästerskapet i luftgitarr avgörs i Oulu i augusti. År 2026 var det fri entré till finalen och ingen åldersgräns.' },
+    sv: { name: 'Air Guitar World Championships', city: 'Uleåborg', body: 'Världsmästerskapet i luftgitarr avgörs i Uleåborg i augusti. År 2026 var det fri entré till finalen och ingen åldersgräns.' },
   } },
 ];
 

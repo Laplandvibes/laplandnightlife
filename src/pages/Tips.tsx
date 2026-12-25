@@ -22,8 +22,8 @@ export default function Tips() {
 
       <section className="ev-osio" style={{ ...taustat('jaa', 'jaa'), paddingTop: 0 }}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.seitseman ?? c.sevenH} />
-          <div className="yo-seitseman">
+          <OsionOtsikko otsikko={h2.seitseman} />
+          <div>
             <LinkkiRivit
               palstat={4}
               rivit={[
@@ -42,7 +42,7 @@ export default function Tips() {
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.lait ?? c.readH} />
+          <OsionOtsikko otsikko={h2.lait} />
           <Tietokortit
             palstat={4}
             rivit={[

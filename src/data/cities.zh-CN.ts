@@ -11,7 +11,7 @@ const overlay: Record<string, CityOverlay> = {
       'St Michael': { type: '爱尔兰酒馆', note: '在 Rotuaari 附近，有现场音乐和翻唱乐队。' },
       "Hemingway's": { type: '酒吧', note: '在 Kirkkokatu，供应精酿啤酒。' },
       'Kaarlenholvi': { type: '夜店酒吧', note: '老石楼里的夜间酒吧。周末有迪斯科，楼下是 Jumpru Pub。' },
-      '45 Special': { type: '夜店', note: '很受学生欢迎的摇滚俱乐部。周三至周六营业。' },
+      '45 Special': { type: '夜店', note: '很受学生欢迎的摇滚俱乐部。周二至周六营业，周五和周六营业到 04:30。' },
     },
     knowList: [
       'Rotuaari 不通汽车，各家酒吧步行可到。',
@@ -22,7 +22,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '人口', value: '217,469' },
       'Closest airport': { label: '最近机场', value: 'OUL · 15 分钟' },
-      'Last call': { label: '最后点单', value: '01:30 · 最晚 04:00' },
       'Best season': { label: '最佳季节', value: '全年' },
     },
   },
@@ -44,13 +43,12 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       'Koskikatu 和步行街紧挨着。酒吧之间往来不需要出租车。',
       'Roy Club 每晚 22:00–04:30 营业，04:00 停止售酒。',
-      'Taksi Rovaniemi 的电话是 0600 14000。市内也可以用 Uber。',
+      'Taksi Rovaniemi 的电话是 0600 14000。市内也可以用 Uber。',
       '想看极光的话，去夜店之前请先查看预报。',
     ],
     quickFacts: {
       'Population': { label: '人口', value: '66,191' },
       'Closest airport': { label: '最近机场', value: 'RVN · 10 分钟' },
-      'Last call': { label: '最后点单', value: '04:00（Roy Club）' },
       'Best season': { label: '最佳季节', value: '9 月至 3 月，以及圣诞节期间' },
     },
   },
@@ -59,22 +57,22 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Kittilä 市镇',
     blurb: 'Hullu Poro Areena 可容纳 1,700 人。',
     pageTagline: '在雪道旁跳舞。',
-    intro: 'Hullu Poro Areena 可容纳 1,700 人，有 10 个酒吧。演出之夜营业。雪道脚下是 Ihku，可以穿着滑雪靴跳舞。从 Panorama Sky Bar 能看到山丘。2 月到 4 月的冬季假期最热闹。夏天和秋天，很多地方在一周的前几天不营业。',
+    intro: 'Hullu Poro Areena 可容纳 1,700 人，有 10 个酒吧。演出之夜营业。雪道脚下是 V\'inkkari，可以穿着滑雪靴跳舞。Ihku 每晚都有卡拉OK。从 Panorama Sky Bar 能看到山丘。2 月到 4 月的冬季假期最热闹。夏天和秋天，很多地方在一周的前几天不营业。',
     venues: {
-      'Panorama Sky Bar': { type: '观景酒吧', note: '酒吧在缆车山顶站的酒店里。从窗户能看到山丘。' },
+      'Panorama Sky Bar': { type: '观景酒吧', note: 'Hotel Levi Panorama 顶楼的酒吧。从窗户能看到村子和山丘。冬天晚上营业。' },
       'Hullu Poro Areena': { type: '夜店', note: '可容纳 1,700 人，有 10 个酒吧。演出之夜营业。年满 18 岁才能入场。' },
-      'Ihku': { type: '滑雪后酒吧', note: '雪道脚下的原木小屋。可以穿着滑雪靴跳舞。' },
+      'Ihku': { type: '卡拉OK酒吧兼夜店', note: '每晚 21:00 起有卡拉OK。夜店周四至周六营业。须年满 22 岁。' },
+      "V'inkkari": { type: '雪后酒吧', note: '雪道脚下的酒吧。滑雪季有乐队演出，可以穿着滑雪靴跳舞。' },
     },
     knowList: [
       '滑雪季以外，很多酒吧不营业。出发前请先确认营业时间。',
       '高山滑雪世界杯在 11 月举行。这段时间请尽早订房。',
       '请提前查看 Hullu Poro Areena 的演出安排，因为它不是每晚都营业。',
-      '可以穿滑雪靴进 Ihku。去其他地方请先询问。',
+      "在 V'inkkari 可以穿着滑雪靴跳舞。去其他地方请先询问。",
     ],
     quickFacts: {
       'Beds in resort': { label: '度假区床位', value: '2.4 万' },
-      'Closest airport': { label: '最近机场', value: 'KTT · 18 公里' },
-      'Last call': { label: '最后点单', value: '03:30' },
+      'Closest airport': { label: '最近机场', value: 'KTT · 15 公里' },
       'Best season': { label: '最佳季节', value: '11 月至 4 月' },
     },
   },
@@ -97,9 +95,8 @@ const overlay: Record<string, CityOverlay> = {
       '请询问酒店，出现极光时会不会叫醒客人。',
     ],
     quickFacts: {
-      'Beds in village': { label: '村内床位', value: '7 500' },
+      'Beds in village': { label: '村内床位', value: '7 500' },
       'Closest airport': { label: '最近机场', value: 'IVL，25 公里' },
-      'Last call': { label: '最晚营业到', value: '周五、周六 03:00（Panimo，冬季）' },
       'Best season': { label: '最佳季节', value: '9 月至 4 月' },
     },
   },
@@ -124,7 +121,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '市镇人口', value: '7,244' },
       'Closest airport': { label: '最近机场', value: 'IVL，约 45 分钟' },
-      'Last call': { label: '最后点单', value: '23:00（Aanaar）' },
       'Best season': { label: '最佳季节', value: '1 月和 8 月，有节庆活动' },
     },
   },
@@ -135,7 +131,7 @@ const overlay: Record<string, CityOverlay> = {
     pageTagline: '海边的冰吧。',
     intro: '在凯米可以去冰吧，也可以坐破冰船出海。冰吧在室内冰雪世界里，那里全年开放，但冰吧在傍晚前就关门。Sampo 破冰船冬天出航，船上有酒吧。晚上，市中心的 Hotel Merihovi 营业。',
     venues: {
-      'SnowCastle Ice Bar': { type: '冰吧', note: '冰雪世界里的冰吧。里面约 −5 °C。白天营业。' },
+      'SnowCastle Ice Bar': { type: '冰吧', note: '冰雪世界里的冰吧。里面约 −5 °C。白天营业。' },
       'Sampo Icebreaker': { type: '船上的酒吧', note: '整个航程中酒吧都营业。船在冬天出航。' },
       'Hotel Merihovi': { type: '酒店酒吧', note: '大堂酒吧、露台和餐厅在同一栋楼里。' },
     },
@@ -148,12 +144,11 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '人口', value: '19,339' },
       'Closest airport': { label: '最近机场', value: 'KEM，5 分钟' },
-      'Last call': { label: '最后点单', value: '02:00' },
       'Best season': { label: '最佳季节', value: '1 月至 4 月' },
     },
   },
   yllas: {
-    name: '于莱斯',
+    name: '于拉斯',
     region: 'Kolari / Muonio',
     blurb: '山丘两侧各有一个村子，阿卡斯隆波洛有一家夜店。',
     pageTagline: '比莱维安静。',
@@ -172,7 +167,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Beds in resort': { label: '度假区床位', value: '2.3 万' },
       'Closest airport': { label: '最近机场', value: 'KTT · 50 分钟' },
-      'Last call': { label: '最后点单', value: '02:00' },
       'Best season': { label: '最佳季节', value: '11 月至 4 月' },
     },
   },
@@ -198,7 +192,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Beds in resort': { label: '度假区床位', value: '1.5 万' },
       'Closest airport': { label: '最近机场', value: 'KAO · 30 分钟' },
-      'Last call': { label: '最后点单', value: '03:00（旺季）' },
       'Best season': { label: '最佳季节', value: '11 月至 4 月' },
     },
   },
@@ -220,9 +213,8 @@ const overlay: Record<string, CityOverlay> = {
       'Karhu 在春天的舞会之夜营业到最晚。营业时间请询问酒店。',
     ],
     quickFacts: {
-      'Beds in two villages': { label: '两村床位', value: '5 000' },
+      'Beds in two villages': { label: '两村床位', value: '5 000' },
       'Closest airport': { label: '最近机场', value: 'RVN · 1 小时 30 分 · 或 KTT · 2 小时 30 分' },
-      'Last call': { label: '最后点单', value: '04:00（Karhu，春季）' },
       'Best season': { label: '最佳季节', value: '12 月至 4 月' },
     },
   },
@@ -244,9 +236,8 @@ const overlay: Record<string, CityOverlay> = {
       '酒吧一般关门较早。电影节期间营业得更晚。',
     ],
     quickFacts: {
-      'Population': { label: '人口', value: '8 095' },
+      'Population': { label: '人口', value: '8 095' },
       'Closest airport': { label: '最近机场', value: 'RVN · 1 小时 45 分' },
-      'Last call': { label: '最后点单', value: '01:00 / 电影节期间 04:00' },
       'Best season': { label: '最佳季节', value: '6 月，有电影节' },
     },
   },
@@ -268,7 +259,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '市镇人口', value: '6,973' },
       'Closest airport': { label: '最近机场', value: 'KTT · 5 分钟' },
-      'Last call': { label: '最后点单', value: '02:00' },
       'Best season': { label: '最佳季节', value: '全年' },
     },
   },
@@ -289,9 +279,8 @@ const overlay: Record<string, CityOverlay> = {
       '请在酒店前台预订出租车。',
     ],
     quickFacts: {
-      'Population': { label: '人口', value: '4 000' },
+      'Population': { label: '人口', value: '4 000' },
       'Closest airport': { label: '最近机场', value: 'IVL · 5 分钟' },
-      'Last call': { label: '最后点单', value: '02:00 / 周末 03:00' },
       'Best season': { label: '最佳季节', value: '9 月至 3 月' },
     },
   },
@@ -314,7 +303,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: '人口', value: '2,323' },
       'Closest airport': { label: '最近机场', value: 'KTT · 1 小时 15 分' },
-      'Last call': { label: '最后点单', value: '23:00 / 周末 01:00' },
       'Best season': { label: '最佳季节', value: '9 月至 3 月' },
     },
   },
@@ -331,13 +319,12 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       '最近的机场在库萨莫。',
       '与俄罗斯的边境已关闭。未经许可不得进入边境区。边境区有黄色标志。',
-      'Majan Pubi 周五营业到最晚。出发前请先确认营业时间。',
+      'Majan Pubi 的营业时间会变动。出发前请先确认。',
       '萨拉曾开玩笑地申办 2032 年夏季运动会，目的是让大家谈论全球变暖。',
     ],
     quickFacts: {
       'Population': { label: '人口', value: '约3,200' },
       'Closest airport': { label: '最近机场', value: 'KAO · 1 小时 30 分' },
-      'Last call': { label: '最后点单', value: '04:00 周五（Majan Pubi）' },
       'Best season': { label: '最佳季节', value: '12 月至 4 月' },
     },
   },

@@ -57,6 +57,7 @@ body { background: #F1F6FC; color: #0F172A; font-family: var(--font-body); font-
   .sk-hero--iso .sk-hero-kuva img { object-position: 50% 58%; }
   /* Pehmeä tummennus vain tekstin alla, kuvan oikea puoli on puhdas. */
   .sk-hero--iso .sk-hero-kuva::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(4 20 48 / .86) 0%, rgb(4 20 48 / .74) 28%, rgb(4 20 48 / .36) 52%, rgb(4 20 48 / .06) 74%, transparent 100%); }
+  .sk-hero--iso .ev-sisus { position: relative; z-index: 1; } /* kuva ei peitä iltakorttia eikä nappeja */
   .sk-hero--iso .sk-levy { justify-content: flex-end; gap: 20px; min-height: 0; margin: 0; padding: 0; color: #fff; }
   .sk-hero--iso .sk-levy h1 { font-size: clamp(54px, 5.4vw, 82px); line-height: 1.02; color: #fff; }
   .sk-hero--iso .sk-levy-johdanto { max-width: 44ch; font-size: 19px; color: #F1F6FC; }
@@ -79,12 +80,11 @@ body { background: #F1F6FC; color: #0F172A; font-family: var(--font-body); font-
   .sk-hero--iso { position: static; min-height: 860px; background: transparent; overflow: visible; }
   .sk-hero--iso .sk-hero-kuva {
     position: absolute; inset: 0 0 auto 0; height: 1120px; z-index: 0;
-    -webkit-mask-image: linear-gradient(#000 0%, #000 70%, rgb(0 0 0 / .5) 82%, rgb(0 0 0 / .2) 92%, transparent 100%);
-    mask-image: linear-gradient(#000 0%, #000 70%, rgb(0 0 0 / .5) 82%, rgb(0 0 0 / .2) 92%, transparent 100%);
+    -webkit-mask-image: linear-gradient(#000 0%, #000 60%, rgb(0 0 0 / .5) 72%, rgb(0 0 0 / .18) 82%, transparent 93%);
+    mask-image: linear-gradient(#000 0%, #000 60%, rgb(0 0 0 / .5) 72%, rgb(0 0 0 / .18) 82%, transparent 93%);
   }
   .sk-hero--iso .sk-hero-kuva img { object-position: 50% 52%; }
   .sk-hero--iso .sk-hero-kuva::after { -webkit-mask-image: linear-gradient(#000 62%, transparent 78%); mask-image: linear-gradient(#000 62%, transparent 78%); }
-  .sk-hero--iso .ev-sisus { position: relative; z-index: 1; }
   .sk-hero--iso .sk-levy { gap: 24px; }
   .sk-hero--iso .sk-levy h1 { font-size: clamp(80px, 3.7vw, 94px); }
   .sk-hero--iso .sk-levy-johdanto { font-size: clamp(19px, .45vw + 11px, 22px); }
@@ -246,8 +246,8 @@ html:lang(ja) { line-break: strict; }
 @media (max-width: 639.98px) { html:lang(ja) .sk-levy h1 { font-size: clamp(26px, 7.5vw, 34px); line-height: 1.18; letter-spacing: 0; } }
 html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; }
 
-.sk-kumppanit { max-width: 880px; margin-bottom: 14px; }
-.sk-kumppanit p { font-size: 13.5px; line-height: 1.55; color: #334155; }
+.sk-kumppanit { margin-bottom: 14px; }
+.sk-kumppanit p { font-size: 13.5px; line-height: 1.55; text-wrap: pretty; color: #334155; }
 
 /* Yksittäisen tekstilinkin napautusala vähintään 42 px ilman, että rivi kasvaa (SAANNOT 68). */
 @media (max-width: 1023.98px) {
@@ -255,12 +255,8 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
   a.ev-linkki::after, a.sk-linkki.inline-flex::after { content: ''; position: absolute; inset: -10px -6px; }
 }
 
-/* Pitkä korttilista puhelimella: neljä ensimmäistä ja nappi (PitkaLista.tsx, SAANNOT 53). */
-.sk-naytakaikki { display: none; }
-@media (max-width: 639.98px) {
-  .sk-lyhyt > :nth-child(n + 5) { display: none; }
-  .sk-naytakaikki { display: flex; width: 100%; margin-top: 16px; }
-}
+/* Etusivun tapahtumat puhelimella: neljä ensimmäistä, loput kalenterissa (SAANNOT 53). */
+@media (max-width: 639.98px) { .sk-lyhyt > :nth-child(n + 5) { display: none; } }
 
 @media (max-width: 639.98px) {
   :root { --ev-vali: 52px; }
@@ -280,7 +276,7 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 .yo-paikat button[aria-pressed="true"] { border-color: #002F6C; background: #002F6C; color: #fff; }
 .yo-ilta :is(button, input, a):focus-visible { outline: 3px solid var(--ev-pinkki); outline-offset: 2px; }
 .yo-kello { display: flex; align-items: center; gap: 12px; padding: 12px var(--r) 0; }
-.yo-kello output { min-width: 3.1em; font-size: 34px; font-weight: 780; line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.yo-kello output { min-width: 3.1em; font-size: 34px; font-weight: 780; line-height: 1; letter-spacing: -.03em; }
 .yo-kello > span { font-size: 15.5px; font-weight: 700; color: #04633F; }
 .yo-kello > .yo-pyha { padding: 5px 11px; border-radius: 10px; background: #FFF1CC; font-size: 14.5px; line-height: 1.3; color: #5C3A00; }
 .yo-kello > button { min-height: 40px; margin-left: auto; padding: 6px 14px; border: 1.5px solid #002F6C; border-radius: 999px; background: #fff; font: 700 14.5px/1 var(--font-body); color: #002F6C; cursor: pointer; }
@@ -292,11 +288,11 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 .yo-liuku input::-moz-range-track { height: 28px; background: none; }
 .yo-liuku input::-webkit-slider-thumb { -webkit-appearance: none; box-sizing: border-box; width: 28px; height: 28px; border: 4px solid #fff; border-radius: 50%; background: #DB2777; box-shadow: 0 1px 3px rgb(15 23 42 / .35), 0 6px 14px -6px rgb(131 24 67 / .8); }
 .yo-liuku input::-moz-range-thumb { box-sizing: border-box; width: 28px; height: 28px; border: 4px solid #fff; border-radius: 50%; background: #DB2777; box-shadow: 0 1px 3px rgb(15 23 42 / .35), 0 6px 14px -6px rgb(131 24 67 / .8); }
-.yo-asteikko { display: flex; justify-content: space-between; margin-top: -7px; font-size: 13.5px; font-weight: 600; color: #475569; font-variant-numeric: tabular-nums; }
+.yo-asteikko { display: flex; justify-content: space-between; margin-top: -7px; font-size: 13.5px; font-weight: 600; color: #475569; }
 .yo-rivit { display: grid; gap: 10px; padding: 12px var(--r) 14px; margin: 0; list-style: none; }
 .yo-rivit > li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; align-items: baseline; }
 .yo-nimi { overflow: hidden; font-size: 16px; font-weight: 700; line-height: 1.25; text-overflow: ellipsis; color: #334155; }
-.yo-aika { font-size: 15px; font-weight: 600; line-height: 1.25; text-align: right; color: #334155; font-variant-numeric: tabular-nums; }
+.yo-aika { font-size: 15px; font-weight: 600; line-height: 1.25; text-align: right; color: #334155; }
 .yo-auki .yo-nimi, .yo-auki .yo-aika { color: #0F172A; }
 .yo-auki .yo-aika { font-weight: 750; }
 .yo-jana { position: relative; grid-column: 1 / -1; height: 10px; border-radius: 6px; background: #E4EDF8; }
@@ -338,16 +334,26 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 .yo-kortti-nappi .ev-nappi { width: 100%; }
 .yo-lahde { margin-top: 14px; font-size: 14px; line-height: 1.45; color: #334155; }
 
-/* Yksin jäävä paikkakortti täyttää rivin. */
+/* Paikan oma kuva kortin yläreunassa. */
+.yo-kortti-kuva { position: relative; aspect-ratio: 8 / 5; overflow: hidden; background: #C9D8E8; }
+.yo-kortti-kuva img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* Pitkä "Tavallisesti" tai "Suljettu" jakautuu kahdelle riville, eikä leikkaudu. */
+.yo-tiedot dd { overflow-wrap: anywhere; text-wrap: pretty; }
+
+/* Yksin jäävä paikkakortti täyttää rivin: tiedot ja nappi oikealla, joten kortti pysyy matalana. */
 @media (min-width: 700px) and (max-width: 1199.98px) { .yo-kortit > :last-child:nth-child(odd):not(:first-child) { grid-column: 1 / -1; } }
 @media (min-width: 1200px) {
-  .yo-kortit:not(.yo-kortit--4, .yo-kortit--2) > :last-child:nth-child(3n + 1):not(:first-child) { grid-column: 1 / -1; }
-  .yo-kortit:not(.yo-kortit--4, .yo-kortit--2) > :last-child:nth-child(3n + 2) { grid-column: span 2; }
+  .yo-kortit:not(.yo-kortit--4, .yo-kortit--2) > :last-child:nth-child(3n + 1):not(:first-child), .yo-kortit--4 > :last-child:nth-child(4n + 1):not(:first-child) { grid-column: 1 / -1; }
+  .yo-kortit:not(.yo-kortit--4, .yo-kortit--2) > :last-child:nth-child(3n + 2), .yo-kortit--4 > :last-child:nth-child(4n + 3) { grid-column: span 2; }
+  .yo-kortit:not(.yo-kortit--4, .yo-kortit--2) > :last-child:nth-child(3n + 1):not(:first-child, .yo-kortti--teksti) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 460px); grid-template-rows: auto auto auto 1fr auto; column-gap: 30px; padding-bottom: 4px; }
+  .yo-kortit:not(.yo-kortit--4, .yo-kortit--2) > :last-child:nth-child(3n + 1):not(:first-child, .yo-kortti--teksti) > * { grid-column: 1; }
+  .yo-kortit:not(.yo-kortit--4, .yo-kortit--2) > :last-child:nth-child(3n + 1):not(:first-child, .yo-kortti--teksti) > .yo-tiedot { grid-column: 2; grid-row: 1 / span 4; margin: 12px 18px 0 0; border-top: 0; }
+  .yo-kortit:not(.yo-kortit--4, .yo-kortit--2) > :last-child:nth-child(3n + 1):not(:first-child, .yo-kortti--teksti) > .yo-kortti-nappi { grid-column: 2; grid-row: 5; padding-left: 0; }
 }
 
 /* ── Tieto ja retket rinnakkain ── */
 .yo-jako { display: grid; gap: 20px; align-items: stretch; }
-@media (min-width: 1024px) { .yo-jako { grid-template-columns: repeat(2, minmax(0, 1fr)); } .yo-jako--retket { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); } }
+@media (min-width: 1024px) { .yo-jako { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .yo-jako > * { min-width: 0; }
 .sk-paneeli h2 { font-size: clamp(25px, 21px + 1vw, 36px); font-weight: 750; line-height: 1.12; letter-spacing: -.026em; }
 .sk-paneeli h2 + * { margin-top: 14px; }
@@ -364,7 +370,18 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 /* ── Linkkirivit (muut sivustomme, vinkit) ── */
 .yo-linkit { display: grid; gap: 10px; }
 @media (min-width: 700px) { .yo-linkit { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
-@media (min-width: 1200px) { .yo-linkit--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } .yo-linkit--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* Rivit ovat aina täysiä: viimeinen vajaa rivi jaetaan tasan (5 = 3 + 2, 7 = 4 + 3). */
+@media (min-width: 1200px) {
+  .yo-linkit--3 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .yo-linkit--3 > * { grid-column: span 2; }
+  .yo-linkit--3:has(> :last-child:nth-child(4)) > *, .yo-linkit--3 > :nth-last-child(2):nth-child(3n + 1), .yo-linkit--3 > :last-child:nth-child(3n + 2) { grid-column: span 3; }
+  .yo-linkit--3 > :last-child:nth-child(3n + 1):not(:nth-child(4)) { grid-column: 1 / -1; }
+  .yo-linkit--4 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .yo-linkit--4 > * { grid-column: span 3; }
+  .yo-linkit--4 > :nth-last-child(3):nth-child(4n + 1), .yo-linkit--4 > :nth-last-child(2):nth-child(4n + 2), .yo-linkit--4 > :last-child:nth-child(4n + 3) { grid-column: span 4; }
+  .yo-linkit--4 > :nth-last-child(2):nth-child(4n + 1), .yo-linkit--4 > :last-child:nth-child(4n + 2) { grid-column: span 6; }
+  .yo-linkit--4 > :last-child:nth-child(4n + 1) { grid-column: 1 / -1; }
+}
 .yo-linkki { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; padding: 16px 18px; border: 1px solid var(--ev-reunaviiva); border-radius: 18px; background: #fff; box-shadow: var(--ev-varjo); text-align: left; transition: transform .18s ease, border-color .18s ease; }
 .yo-linkki:hover { transform: translateY(-2px); border-color: #7F9CBF; }
 .yo-linkki h3 { font-size: 17.5px; font-weight: 720; line-height: 1.28; letter-spacing: -.012em; }
@@ -388,7 +405,7 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
   .yo-taulu tbody tr:first-child { padding-top: 0; border-top: 0; }
   .yo-taulu th, .yo-taulu td { padding: 0; border: 0; }
   .yo-taulu tbody th { margin-bottom: 4px; font-size: 18px; }
-  .yo-taulu td { display: grid; grid-template-columns: 124px minmax(0, 1fr); gap: 12px; padding: 3px 0; font-size: 15.5px; }
+  .yo-taulu td { display: grid; grid-template-columns: minmax(0, 142px) minmax(0, 1fr); gap: 10px; padding: 3px 0; font-size: 15px; }
   .yo-taulu td::before { content: attr(data-nimi); color: #334155; }
 }
 
@@ -424,8 +441,6 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 .yo-tieto > div .sk-pieni { font-size: 15px; line-height: 1.5; color: #334155; }
 .yo-tieto-ala { padding-top: 12px; margin-top: auto; }
 @media (min-width: 700px) and (max-width: 1199.98px) { .yo-linkit > :last-child:nth-child(odd):not(:first-child) { grid-column: 1 / -1; } }
-/* Seitsemän vinkkiä neljässä palstassa: ensimmäinen on kahden palstan levyinen, joten rivit ovat täysiä. */
-@media (min-width: 1200px) { .yo-seitseman .yo-linkit > :first-child { grid-column: span 2; } }
 
 /* ── Kortit, joiden otsikko on H2 ── */
 :is(.ev-kortti-sisus, .ev-kortti-teksti) h2 { font-family: var(--font-body); font-weight: 700; font-size: 19px; line-height: 1.25; letter-spacing: -.012em; color: var(--ev-muste); }
@@ -438,7 +453,7 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 /* ── Kellorivit: kesäyö tunti tunnilta ── */
 .yo-kellorivit { display: grid; margin: 18px 0 0; padding: 0; list-style: none; }
 .yo-kellorivit > li { display: grid; grid-template-columns: 78px minmax(0, 1fr); gap: 4px 16px; padding: 16px 0; border-top: 1px solid #DBE6F2; }
-.yo-kellorivit b { font-size: 21px; font-weight: 780; line-height: 1.2; letter-spacing: -.02em; color: #BE185D; font-variant-numeric: tabular-nums; }
+.yo-kellorivit b { font-size: 21px; font-weight: 780; line-height: 1.2; letter-spacing: -.02em; color: #BE185D; }
 .yo-kellorivit h3 { font-size: 18.5px; font-weight: 720; line-height: 1.26; letter-spacing: -.014em; }
 .yo-kellorivit p { margin-top: 5px; font-size: 16.5px; line-height: 1.55; }
 @media (min-width: 1024px) { .yo-kellorivit > li { grid-template-columns: 110px 300px minmax(0, 1fr); align-items: baseline; } .yo-kellorivit > li > div { display: contents; } .yo-kellorivit b { font-size: 24px; } .yo-kellorivit p { margin-top: 0; } }
@@ -480,3 +495,37 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 .sk-paneeli h2 + .yo-taulu { margin-top: 20px; }
 .sk-paneeli h2 + .sk-pallot { margin-top: 18px; }
 .sk-levy-johdanto strong { font-weight: 750; }
+
+/* ── Etusivun paikkakunnat puhelimella: kahdeksan ensimmäistä ja nappi luetteloon ── */
+.yo-kahdeksan-nappi { display: none; }
+@media (max-width: 639.98px) {
+  .yo-kahdeksan > li:nth-child(n + 9) { display: none; }
+  .yo-kahdeksan-nappi { display: flex; width: 100%; margin-top: 16px; }
+}
+
+/* Kuva täyttää paneelin koko korkeuden myös picture-elementin sisällä. */
+.ev-jako-kuva img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* ── Paikkakunnan pikatiedot: nimi ylhäällä ja arvo alla, neljä saman levyistä ruutua ── */
+.sk-luvut--ruudut { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.sk-luvut--ruudut > div { flex-direction: column; justify-content: flex-start; gap: 3px; padding: 13px 16px 15px; }
+.sk-luvut--ruudut dt { font-size: 15px; }
+.sk-luvut--ruudut dd { font-size: 17.5px; line-height: 1.32; white-space: normal; text-align: left; text-wrap: balance; }
+.sk-luvut--arvot > div { flex-direction: column-reverse; justify-content: flex-end; }
+.sk-luvut--arvot dd { font-size: 26px; line-height: 1.15; letter-spacing: -.02em; }
+@media (min-width: 1024px) { .sk-luvut--ruudut { grid-template-columns: repeat(4, minmax(0, 1fr)); } .sk-luvut--ruudut > div { padding: 16px 20px 18px; } .sk-luvut--ruudut dd { font-size: 18.5px; } .sk-luvut--arvot dd { font-size: 30px; } }
+
+/* Alasivun loppu on samaa väriä kuin sivu, joten tekijärivin kohdalla ei ole rajaa. */
+.sk-sivu ~ .sk-loppu { --sk-loppu-pohja: #E4EDF8; }
+
+/* Evästetaulukko puhelimella allekkain (sama korjaus kuin laplandskiresortsissa 25.12.2026). */
+@media (max-width: 639px) {
+  .yo-laki :is(table, tbody, tr, td) { display: block; }
+  .yo-laki thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .yo-laki tr { padding: 14px 16px; }
+  .yo-laki td { padding: 2px 0 !important; overflow-wrap: anywhere; }
+  .yo-laki td:first-child { font-weight: 700; }
+}
+
+/* Tekijärivin tausta ulottuu alaosan lumihangen alle: sivun lopussa ei ole vaaleaa raitaa. */
+.lv-light > .sk-loppu:last-child { margin-bottom: calc(-1 * var(--hanki, 0px)); padding-bottom: calc(28px + var(--hanki, clamp(30px, 4.4vw, 64px))); }

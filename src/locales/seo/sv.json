@@ -34,12 +34,12 @@
   "description": "Två hastigheter i en och samma stad. Den arktiska huvudstaden, delad mellan turisthelger och vardagskvällar för lokalbor.",
   "h1": "Nattliv i Rovaniemi",
   "h2": {
-   "retket": "Turer i kväll i Rovaniemi",
+   "retket": "Kvällens turer i Rovaniemi",
    "baarit": "Barer och klubbar i Rovaniemi",
-   "tieto": "Redaktionell intel",
-   "oppaat": "Rovaniemi nattetid, tema för tema",
-   "verkosto": "Mer om Rovaniemi i LaplandVibes-nätverket",
-   "lahella": "Kombinera Rovaniemi med en annan kväll",
+   "tieto": "Bra att veta",
+   "oppaat": "Mer för kvällen i Rovaniemi",
+   "verkosto": "Mer om Rovaniemi",
+   "lahella": "Andra ställen för en utekväll",
    "majoitus": "Bo i Rovaniemi",
    "kuvat": "Bildkällor"
   }
@@ -49,39 +49,39 @@
   "description": "Från Hullu Poros dansgolv för 1 700 gäster till igloobaren med glastak i Saariselkä. Barer, klubbar och evenemang på 14 orter i norr.",
   "h1": "Lapplands nattliv",
   "h2": {
-   "sovellus": "Hungrig efter resan? Närmaste matställena i fickan.",
-   "kausi": "Missa inte säsongsfönstret.",
+   "sovellus": "Hungrig efter resan? Närmaste matställena i fickan",
+   "kausi": "Missa inte säsongsfönstret",
    "retket": "Turer för i kväll och i morgon",
-   "skenet": "Det finns inte ett enda \"Lapplands nattliv\".",
-   "varaus": "Boka sängen före baren.",
+   "skenet": "Vilken sorts kväll söker du?",
+   "varaus": "Boka hotellet före kvällen",
    "yhteys": "Fixa datan innan natten börjar",
    "airalo": "Landa i Lappland med data redan i telefonen. Airalo är ett eSIM som du ställer in före flyget.",
    "paikat": "Nattliv i Lappland ort för ort",
-   "tapahtumat": "Nätterna som betyder något",
-   "vinkit": "Bra att veta innan du går ut.",
-   "ukk": "Frågorna som alla ställer.",
-   "uutiskirje": "Missa inte en enda natt.",
+   "tapahtumat": "Kommande evenemang",
+   "vinkit": "Bra att veta innan du går ut",
+   "ukk": "Vanliga frågor",
+   "uutiskirje": "Missa inte en enda natt",
    "kuvat": "Bildkällor"
   }
  },
  "/city/levi": {
   "title": "Nattliv och afterski i Levi, Hullu Poro Areena och Ihku",
-  "description": "Hullu Poro Areena har plats för 1 700 gäster på två våningar, tio barer och ett stort dansgolv. För afterski går man också till Ihku vid backen.",
+  "description": "Hullu Poro Areena har plats för 1 700 gäster på två våningar, tio barer och ett stort dansgolv. För afterski går man till V'inkkari vid backen.",
   "h1": "Nattliv i Levi",
   "h2": {
-   "retket": "Turer i kväll i Levi",
+   "retket": "Kvällens turer i Levi",
    "baarit": "Barer och klubbar i Levi",
-   "tieto": "Redaktionell intel",
-   "oppaat": "Levi nattetid, tema för tema",
-   "verkosto": "Mer om Levi i LaplandVibes-nätverket",
-   "lahella": "Kombinera Levi med en annan kväll",
+   "tieto": "Bra att veta",
+   "oppaat": "Mer för kvällen i Levi",
+   "verkosto": "Mer om Levi",
+   "lahella": "Andra ställen för en utekväll",
    "majoitus": "Bo i Levi",
    "kuvat": "Bildkällor"
   }
  },
  "/cities": {
   "title": "Nattliv i Lappland och norra Finland, ort för ort",
-  "description": "Fjorton orter och fem sorters kvällar, från gågatorna vid Rotuaari i Uleåborg till skidorten i Salla. Med sista beställning och bästa säsong för varje ort.",
+  "description": "Fjorton orter och fem sorters kvällar, från gågatorna vid Rotuaari i Uleåborg till skidorten i Salla. Med baren som har öppet längst på varje ort.",
   "h1": "Nattliv i Lappland och norra Finland, ort för ort",
   "h2": {
    "lista": "Så läser du listan",
@@ -108,12 +108,12 @@
   "description": "Ylläs har 63 nedfarter, fördelade på två byar, Äkäslompolo (norr) och Ylläsjärvi (söder), sammanbundna via backarna men åtskilda av 20 minuters bilväg.",
   "h1": "Nattliv i Ylläs",
   "h2": {
-   "retket": "Turer i kväll i Ylläs",
+   "retket": "Kvällens turer i Ylläs",
    "baarit": "Barer och klubbar i Ylläs",
-   "tieto": "Redaktionell intel",
-   "oppaat": "Ylläs nattetid, tema för tema",
-   "verkosto": "Mer om Ylläs i LaplandVibes-nätverket",
-   "lahella": "Kombinera Ylläs med en annan kväll",
+   "tieto": "Bra att veta",
+   "oppaat": "Mer för kvällen i Ylläs",
+   "verkosto": "Mer om Ylläs",
+   "lahella": "Andra ställen för en utekväll",
    "majoitus": "Bo i Ylläs",
    "kuvat": "Bildkällor"
   }
@@ -123,8 +123,8 @@
   "description": "Sju vanor som skiljer lokalbor från turister. Servering som längst till 04:00, taxinumret att spara, salmiakritualen och fyra finska lagar att känna till.",
   "h1": "Tips och lokala regler för en utekväll i Lappland",
   "h2": {
-   "seitseman": "Sju saker som är bra att veta.",
-   "lait": "Finland är strängt. Mycket strängt.",
+   "seitseman": "Sju saker som är bra att veta",
+   "lait": "Finska lagar i korthet",
    "kuvat": "Bildkällor"
   }
  },
@@ -133,12 +133,12 @@
   "description": "Ruka hör till Kuusamo, inte till Lappland, men för skidåkare spelar det ingen roll. Det är ett av Finlands mest välbesökta skidområden.",
   "h1": "Nattliv i Ruka",
   "h2": {
-   "retket": "Turer i kväll i Ruka",
+   "retket": "Kvällens turer i Ruka",
    "baarit": "Barer och klubbar i Ruka",
-   "tieto": "Redaktionell intel",
-   "oppaat": "Ruka nattetid, tema för tema",
-   "verkosto": "Mer om Ruka i LaplandVibes-nätverket",
-   "lahella": "Kombinera Ruka med en annan kväll",
+   "tieto": "Bra att veta",
+   "oppaat": "Mer för kvällen i Ruka",
+   "verkosto": "Mer om Ruka",
+   "lahella": "Andra ställen för en utekväll",
    "majoitus": "Bo i Ruka",
    "kuvat": "Bildkällor"
   }
@@ -148,28 +148,28 @@
   "description": "Kvällar i Saariselkä. Igloo Bar med glastak på Kakslauttanen, Local Pub Panimo, hotellbaren på Riekonlinna och Teerenpesä med pub och nattklubb.",
   "h1": "Nattliv i Saariselkä",
   "h2": {
-   "retket": "Turer i kväll i Saariselkä",
+   "retket": "Kvällens turer i Saariselkä",
    "baarit": "Barer och klubbar i Saariselkä",
-   "tieto": "Redaktionell intel",
-   "oppaat": "Saariselkä nattetid, tema för tema",
-   "verkosto": "Mer om Saariselkä i LaplandVibes-nätverket",
-   "lahella": "Kombinera Saariselkä med en annan kväll",
+   "tieto": "Bra att veta",
+   "oppaat": "Mer för kvällen i Saariselkä",
+   "verkosto": "Mer om Saariselkä",
+   "lahella": "Andra ställen för en utekväll",
    "majoitus": "Bo i Saariselkä",
    "kuvat": "Bildkällor"
   }
  },
  "/city/oulu": {
   "title": "Nattliv i Uleåborg. Rotuaari, barer och klubbar",
-  "description": "218 000 invånare, en studentdriven klubbscen och gågatan Rotuaari, där de flesta av stadens adresser ligger inom en kort promenad.",
+  "description": "217 000 invånare, en studentdriven klubbscen och gågatan Rotuaari, där de flesta av stadens adresser ligger inom en kort promenad.",
   "h1": "Nattliv i Uleåborg",
   "h2": {
-   "retket": "Turer i kväll i Oulu",
+   "retket": "Kvällens turer i Uleåborg",
    "baarit": "Barer och klubbar i Uleåborg",
-   "tieto": "Redaktionell intel",
-   "oppaat": "Oulu nattetid, tema för tema",
-   "verkosto": "Mer om Oulu i LaplandVibes-nätverket",
-   "lahella": "Kombinera Oulu med en annan kväll",
-   "majoitus": "Bo i Oulu",
+   "tieto": "Bra att veta",
+   "oppaat": "Mer för kvällen i Uleåborg",
+   "verkosto": "Mer om Uleåborg",
+   "lahella": "Andra ställen för en utekväll",
+   "majoitus": "Bo i Uleåborg",
    "kuvat": "Bildkällor"
   }
  },
@@ -193,15 +193,15 @@
  },
  "/city/kittila": {
   "title": "Nattliv i Kittilä. Barer i kyrkbyn",
-  "description": "Kittilä är kommunens centralort. 6 500 invånare, flygplatsen och de människor som håller i gång Levi 18 km bort.",
+  "description": "Kittilä är kommunens centralort. Omkring 7 000 invånare, flygplatsen och de människor som håller i gång Levi 20 km bort.",
   "h1": "Nattliv i Kittilä",
   "h2": {
-   "retket": "Turer i kväll i Kittilä",
+   "retket": "Kvällens turer i Kittilä",
    "baarit": "Barer och klubbar i Kittilä",
-   "tieto": "Redaktionell intel",
-   "oppaat": "Kittilä nattetid, tema för tema",
-   "verkosto": "Mer om Kittilä i LaplandVibes-nätverket",
-   "lahella": "Kombinera Kittilä med en annan kväll",
+   "tieto": "Bra att veta",
+   "oppaat": "Mer för kvällen i Kittilä",
+   "verkosto": "Mer om Kittilä",
+   "lahella": "Andra ställen för en utekväll",
    "majoitus": "Bo i Kittilä",
    "kuvat": "Bildkällor"
   }
@@ -211,10 +211,10 @@
   "description": "Sommarnätter när solen inte går ner. Sjösaunor vid midnatt, uteserveringar i den ljusa natten och festivaler från filmveckan i Sodankylä till Qstock.",
   "h1": "Sommarnätter i Lappland",
   "h2": {
-   "kello": "Från 18:00 till 05:00, samma himmel.",
+   "kello": "En sommarnatt timme för timme",
    "paikat": "Midnattssol stad för stad",
    "tapahtumat": "Sommarens höjdpunkter",
-   "viisi": "Fem saker vid midnatt i juni.",
+   "viisi": "Fem saker vid midnatt i juni",
    "retket": "Sommaraktiviteter vid midnatt",
    "kuvat": "Bildkällor"
   }
@@ -224,12 +224,12 @@
   "description": "Ivalo är Finlands nordligaste flygplats och porten till Inari, Saariselkä och sameland.",
   "h1": "Nattliv i Ivalo",
   "h2": {
-   "retket": "Turer i kväll i Ivalo",
+   "retket": "Kvällens turer i Ivalo",
    "baarit": "Barer och klubbar i Ivalo",
-   "tieto": "Redaktionell intel",
-   "oppaat": "Ivalo nattetid, tema för tema",
-   "verkosto": "Mer om Ivalo i LaplandVibes-nätverket",
-   "lahella": "Kombinera Ivalo med en annan kväll",
+   "tieto": "Bra att veta",
+   "oppaat": "Mer för kvällen i Ivalo",
+   "verkosto": "Mer om Ivalo",
+   "lahella": "Andra ställen för en utekväll",
    "majoitus": "Bo i Ivalo",
    "kuvat": "Bildkällor"
   }
@@ -239,12 +239,12 @@
   "description": "Kemi är porten mellan tåget från Helsingfors och Lappland, med ett trumfkort. SnowCastle-området, där något har byggts av snö varje vinter sedan 1996.",
   "h1": "Nattliv i Kemi",
   "h2": {
-   "retket": "Turer i kväll i Kemi",
+   "retket": "Kvällens turer i Kemi",
    "baarit": "Barer och klubbar i Kemi",
-   "tieto": "Redaktionell intel",
-   "oppaat": "Kemi nattetid, tema för tema",
-   "verkosto": "Mer om Kemi i LaplandVibes-nätverket",
-   "lahella": "Kombinera Kemi med en annan kväll",
+   "tieto": "Bra att veta",
+   "oppaat": "Mer för kvällen i Kemi",
+   "verkosto": "Mer om Kemi",
+   "lahella": "Andra ställen för en utekväll",
    "majoitus": "Bo i Kemi",
    "kuvat": "Bildkällor"
   }
@@ -254,12 +254,12 @@
   "description": "Sodankylä är en by vid älven Kitinen, och en gång om året, i mitten av juni, blir den världens mest surrealistiska filmfestival.",
   "h1": "Nattliv i Sodankylä",
   "h2": {
-   "retket": "Turer i kväll i Sodankylä",
+   "retket": "Kvällens turer i Sodankylä",
    "baarit": "Barer och klubbar i Sodankylä",
-   "tieto": "Redaktionell intel",
-   "oppaat": "Sodankylä nattetid, tema för tema",
-   "verkosto": "Mer om Sodankylä i LaplandVibes-nätverket",
-   "lahella": "Kombinera Sodankylä med en annan kväll",
+   "tieto": "Bra att veta",
+   "oppaat": "Mer för kvällen i Sodankylä",
+   "verkosto": "Mer om Sodankylä",
+   "lahella": "Andra ställen för en utekväll",
    "majoitus": "Bo i Sodankylä",
    "kuvat": "Bildkällor"
   }
@@ -269,13 +269,13 @@
   "description": "Luosto har nattklubben Karhu och lobbybaren på Santa’s Hotel Aurora, Pyhä har SportBar Pyhä. Fjällen ligger 35 km från varandra i samma nationalpark.",
   "h1": "Nattliv i Pyhä och Luosto",
   "h2": {
-   "retket": "Turer i kväll i Pyhä & Luosto",
+   "retket": "Kvällens turer i Pyhä och Luosto",
    "baarit": "Barer och klubbar i Pyhä och Luosto",
-   "tieto": "Redaktionell intel",
-   "oppaat": "Pyhä & Luosto nattetid, tema för tema",
-   "verkosto": "Mer om Pyhä & Luosto i LaplandVibes-nätverket",
-   "lahella": "Kombinera Pyhä & Luosto med en annan kväll",
-   "majoitus": "Bo i Pyhä & Luosto",
+   "tieto": "Bra att veta",
+   "oppaat": "Mer för kvällen i Pyhä och Luosto",
+   "verkosto": "Mer om Pyhä och Luosto",
+   "lahella": "Andra ställen för en utekväll",
+   "majoitus": "Bo i Pyhä och Luosto",
    "kuvat": "Bildkällor"
   }
  },
@@ -284,12 +284,12 @@
   "description": "Inari är sameparlamentets kulturella säte (Sajos) och hemvist för Siida, museet som förklarar allt du inte visste om Sápmi.",
   "h1": "Nattliv i Enare",
   "h2": {
-   "retket": "Turer i kväll i Inari",
-   "baarit": "Barer och klubbar i Enare",
-   "tieto": "Redaktionell intel",
-   "oppaat": "Inari nattetid, tema för tema",
-   "verkosto": "Mer om Inari i LaplandVibes-nätverket",
-   "lahella": "Kombinera Inari med en annan kväll",
+   "retket": "Kvällens turer i Inari",
+   "baarit": "Barer och klubbar i Inari",
+   "tieto": "Bra att veta",
+   "oppaat": "Mer för kvällen i Inari",
+   "verkosto": "Mer om Inari",
+   "lahella": "Andra ställen för en utekväll",
    "majoitus": "Bo i Inari",
    "kuvat": "Bildkällor"
   }
@@ -299,12 +299,12 @@
   "description": "I Salla går man ut på restaurangen Sallan Maja. I puben Majan Pubi sjunger man karaoke och spelar brädspel långt in på småtimmarna.",
   "h1": "Nattliv i Salla",
   "h2": {
-   "retket": "Turer i kväll i Salla",
+   "retket": "Kvällens turer i Salla",
    "baarit": "Barer och klubbar i Salla",
-   "tieto": "Redaktionell intel",
-   "oppaat": "Salla nattetid, tema för tema",
-   "verkosto": "Mer om Salla i LaplandVibes-nätverket",
-   "lahella": "Kombinera Salla med en annan kväll",
+   "tieto": "Bra att veta",
+   "oppaat": "Mer för kvällen i Salla",
+   "verkosto": "Mer om Salla",
+   "lahella": "Andra ställen för en utekväll",
    "majoitus": "Bo i Salla",
    "kuvat": "Bildkällor"
   }
@@ -326,12 +326,12 @@
   "description": "Muonio har 2 300 invånare och är en av portarna till nationalparken Pallas-Yllästunturi (1 020 km², Finlands tredje största).",
   "h1": "Nattliv i Muonio",
   "h2": {
-   "retket": "Turer i kväll i Muonio",
+   "retket": "Kvällens turer i Muonio",
    "baarit": "Barer och klubbar i Muonio",
-   "tieto": "Redaktionell intel",
-   "oppaat": "Muonio nattetid, tema för tema",
-   "verkosto": "Mer om Muonio i LaplandVibes-nätverket",
-   "lahella": "Kombinera Muonio med en annan kväll",
+   "tieto": "Bra att veta",
+   "oppaat": "Mer för kvällen i Muonio",
+   "verkosto": "Mer om Muonio",
+   "lahella": "Andra ställen för en utekväll",
    "majoitus": "Bo i Muonio",
    "kuvat": "Bildkällor"
   }

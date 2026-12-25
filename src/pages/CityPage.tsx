@@ -8,13 +8,16 @@ import PageSeo, { citySchema } from '../components/PageSeo';
 import Paikkakortti from '../components/Paikkakortti';
 import { Nuoli, OsionOtsikko, taustat } from '../components/evOsat';
 import { CITIES, CITY_BY_SLUG } from '../data/cities';
-import { localizedCityName, localizeCity, localizeQuickFacts } from '../data/cityI18n';
+import { localizeCity, localizeQuickFacts } from '../data/cityI18n';
+import { PAIKKAKUVAT } from '../data/images';
 import { getCrossLinks, NEARBY } from '../data/cityCrossLinks';
+import { nimiLauseessa, taivuta } from '../data/paikannimet';
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 import { useSeo } from '../locales/seo';
 import { paivays, useUudet } from '../locales/uusi';
-import { paikanTiedot } from '../lib/aukiolot';
+import { illanTila, myohaisinBaari, paikanRivi } from '../lib/aukiolot';
+import { myohaisinTekstina } from '../lib/aukiolotekstit';
 import { ilmanNuolta, pilkuin } from '../lib/teksti';
 import { useAukiolot } from '../lib/useAukiolot';
 
@@ -65,24 +68,46 @@ const GYG_CITY_Q: Record<string, string> = {
   ruka: 'Ruka Kuusamo',
 };
 
-/** 🔴 Nappi nimeää sen mitä lukija SAA, ei kumppania. Vesa 2026-09-09:
- *  *"täällä mainostetaan GetYourGuidea eikä jotain palvelua jota asiakas saa"*.
- *  Kirjoitettu kunkin kielen omasta rakenteesta, ei suomen käännöksenä. */
-const TONIGHT_CTA: Record<Lang, (n: string) => string> = {
-  en: (n) => `See evening tours in ${n}`,
-  fi: (n) => `Katso illan retket (${n})`,
-  de: (n) => `Abendtouren in ${n} ansehen`,
-  ja: (n) => `${n}の夜のツアーを見る`,
-  es: (n) => `Ver las excursiones de esta noche (${n})`,
-  'pt-BR': (n) => `Ver passeios noturnos em ${n}`,
-  'zh-CN': (n) => `查看晚间行程（${n}）`,
-  ko: (n) => `${n} 저녁 투어 보기`,
-  fr: (n) => `Voir les sorties du soir à ${n}`,
-  it: (n) => `Veda le escursioni di stasera (${n})`,
-  nl: (n) => `Bekijk de tours van vanavond in ${n}`,
-  sv: (n) => `Se kvällens turer i ${n}`,
+/**
+ * Yläosan nappi nimeää, mitä lukija saa, ei kumppania (Vesa 9.9.2026), eikä siinä ole sulkuja (Hero 25.12.2026).
+ * Nimi on sen paikan, jonka retkisivu GetYourGuidessa aukeaa: Kittilän nappi vie Levin retkiin ja Muonion nappi koko Lapin retkiin.
+ */
+const RETKET: Record<Lang, { paikka: (n: string) => string; lappi: string }> = {
+  en: { paikka: (n) => `See evening tours in ${n}`, lappi: 'See evening tours in Lapland' },
+  fi: { paikka: (n) => `Katso ${n} iltaretket`, lappi: 'Katso Lapin iltaretket' },
+  de: { paikka: (n) => `Abendtouren in ${n} ansehen`, lappi: 'Abendtouren in Lappland ansehen' },
+  ja: { paikka: (n) => `${n}の夜のツアーを見る`, lappi: 'ラップランドの夜のツアーを見る' },
+  es: { paikka: (n) => `Ver excursiones nocturnas en ${n}`, lappi: 'Ver excursiones nocturnas en Laponia' },
+  'pt-BR': { paikka: (n) => `Ver passeios noturnos em ${n}`, lappi: 'Ver passeios noturnos na Lapônia' },
+  'zh-CN': { paikka: (n) => `查看${n}的晚间行程`, lappi: '查看拉普兰的晚间行程' },
+  ko: { paikka: (n) => `${n} 저녁 투어 보기`, lappi: '라플란드 저녁 투어 보기' },
+  fr: { paikka: (n) => `Voir les sorties du soir à ${n}`, lappi: 'Voir les sorties du soir en Laponie' },
+  it: { paikka: (n) => `Veda le escursioni serali a ${n}`, lappi: 'Veda le escursioni serali in Lapponia' },
+  nl: { paikka: (n) => `Bekijk avondtours in ${n}`, lappi: 'Bekijk avondtours in Lapland' },
+  sv: { paikka: (n) => `Se kvällsturer i ${n}`, lappi: 'Se kvällsturer i Lappland' },
 };
+const RETKIPAIKKA: Record<string, string> = { kittila: 'levi', muonio: 'lappi' };
 
+function retkinappi(slug: string, lang: Lang): string {
+  const kohde = RETKIPAIKKA[slug] ?? slug;
+  if (kohde === 'lappi') return RETKET[lang].lappi;
+  return RETKET[lang].paikka(lang === 'fi' ? taivuta(kohde, 'gen') : nimiLauseessa(kohde, lang));
+}
+
+const MAJOITUS: Record<Lang, (n: string) => string> = {
+  en: (n) => `See places to stay in ${n}`,
+  fi: (n) => `Katso majoitus ${n}`,
+  de: (n) => `Unterkünfte in ${n} ansehen`,
+  ja: (n) => `${n}の宿を見る`,
+  es: (n) => `Ver alojamientos en ${n}`,
+  'pt-BR': (n) => `Ver hospedagem em ${n}`,
+  'zh-CN': (n) => `查看${n}的住宿`,
+  ko: (n) => `${n} 숙소 보기`,
+  fr: (n) => `Voir les hébergements à ${n}`,
+  it: (n) => `Veda gli alloggi a ${n}`,
+  nl: (n) => `Bekijk verblijven in ${n}`,
+  sv: (n) => `Se boende i ${n}`,
+};
 
 export default function CityPage() {
   const lang = useLang();
@@ -109,15 +134,25 @@ export default function CityPage() {
   }
 
   const city = localizeCity(baseCity, lang);
-  const nimi = localizedCityName(baseCity, lang);
   const h2 = seo.h2 ?? {};
-  const tiedot = localizeQuickFacts(city.slug, lang);
+  const faktat = localizeQuickFacts(city.slug, lang);
+  // Asukasluku tai vuodepaikat, lentoasema, myöhäisin baari (aukioloajoista) ja paras kausi.
+  const tiedot = [
+    ...faktat.slice(0, 2),
+    { label: uudet.myohaisin, value: myohaisinTekstina(myohaisinBaari(city.slug, city.venues.map((v) => v.name), kuva, nyt), lang) },
+    ...faktat.slice(2),
+  ];
   const lahella = (NEARBY[city.slug] ?? [])
     .map((s) => CITIES.find((cc) => cc.slug === s))
     .filter((cc): cc is NonNullable<typeof cc> => Boolean(cc))
     .map((cc) => localizeCity(cc, lang));
-  const verkosto = getCrossLinks(city, lang);
-  const ajatTiedossa = city.venues.some((v) => kuva.places[paikanTiedot(city.slug, v.name)?.placeId ?? '']);
+  const verkosto = getCrossLinks(city.slug, lang);
+  const ajatTiedossa = city.venues.some((v) => illanTila(city.slug, v.name, kuva, nyt));
+  const arviot = city.venues.some((v) => paikanRivi(city.slug, v.name, kuva)?.r);
+  // Kuvalliset kortit ensin, jotta rivi on tasainen.
+  const kuvallinen = (v: { name: string }) => Boolean(PAIKKAKUVAT[`${city.slug}|${v.name}`]);
+  const kuvallisia = city.venues.some(kuvallinen);
+  const paikat = kuvallisia ? [...city.venues.filter(kuvallinen), ...city.venues.filter((v) => !kuvallinen(v))] : city.venues;
   const gygPolku = GYG_CITY_PATH[city.slug] ?? 'lapland-finland-l2652';
 
   return (
@@ -128,7 +163,7 @@ export default function CityPage() {
         <p className="sk-levy-johdanto">{city.intro}</p>
         <div className="sk-teko">
           <AffiliateCTA partner="activities" sid={`city_${city.slug}_top_tours`} destination={gygPolku} className="ev-nappi ev-nappi--teko">
-            {TONIGHT_CTA[lang](nimi)}<Nuoli suunta="ulos" />
+            {retkinappi(city.slug, lang)}<Nuoli suunta="ulos" />
           </AffiliateCTA>
         </div>
       </PageHero>
@@ -147,31 +182,31 @@ export default function CityPage() {
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.baarit ?? c.verifiedH(nimi)} />
-          <div className={`yo-kortit${city.venues.length === 4 || city.venues.length === 7 ? ' yo-kortit--4' : city.venues.length === 2 ? ' yo-kortit--2' : ''}`}>
-            {city.venues.map((v) => <Paikkakortti key={v.name} slug={city.slug} paikka={v} kuva={kuva} nyt={nyt} />)}
+          <OsionOtsikko otsikko={h2.baarit} />
+          <div className={`yo-kortit${kuvallisia ? '' : [4, 7].includes(city.venues.length) ? ' yo-kortit--4' : city.venues.length === 2 ? ' yo-kortit--2' : ''}`}>
+            {paikat.map((v) => <Paikkakortti key={v.name} slug={city.slug} paikka={v} kuva={kuva} nyt={nyt} />)}
           </div>
-          {ajatTiedossa && <p className="yo-lahde">{uudet.lahdeArviot.replace('{d}', paivays(lang, kuva.generatedAt))}</p>}
+          {(ajatTiedossa || arviot) && <p className="yo-lahde">{(arviot ? uudet.lahdeArviot : uudet.lahde).replace('{d}', paivays(lang, kuva.generatedAt))}</p>}
         </div>
       </section>
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
-        <div className="ev-sisus yo-jako yo-jako--retket">
+        <div className="ev-sisus grid gap-5">
           <div className="sk-paneeli">
-            <h2>{h2.tieto ?? c.intel}</h2>
-            <ul className="sk-pallot">{city.knowList.map((k) => <li key={k}>{k}</li>)}</ul>
+            <h2>{h2.tieto}</h2>
+            <ul className="sk-pallot md:grid-cols-2 md:gap-x-12">{city.knowList.map((k) => <li key={k}>{k}</li>)}</ul>
           </div>
           <div className="sk-paneeli">
-            <h2>{h2.retket ?? c.gygH(nimi)}</h2>
-            <p className="mb-4 text-[16.5px] leading-relaxed">{c.gygBody}</p>
-            <GygWidget query={GYG_CITY_Q[city.slug] ?? city.name} seeAllPath={gygPolku} campaign={`city_${city.slug}`} count={4} place={city.slug} kapea />
+            <h2>{h2.retket}</h2>
+            <p className="mb-5 text-[16.5px] leading-relaxed">{c.gygBody}</p>
+            <GygWidget query={GYG_CITY_Q[city.slug] ?? city.name} seeAllPath={gygPolku} campaign={`city_${city.slug}`} count={4} place={city.slug} />
           </div>
         </div>
       </section>
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.oppaat ?? c.deeperH(nimi)} />
+          <OsionOtsikko otsikko={h2.oppaat} />
           <LinkkiRivit
             palstat={4}
             rivit={[
@@ -187,7 +222,7 @@ export default function CityPage() {
       {lahella.length > 0 && (
         <section className="ev-osio" style={taustat('jaa', 'jaa')}>
           <div className="ev-sisus">
-            <OsionOtsikko otsikko={h2.lahella ?? c.nearbyH(nimi)} />
+            <OsionOtsikko otsikko={h2.lahella} />
             <div className="ev-ruudukko">{lahella.map((cc) => <CityCard key={cc.slug} city={cc} />)}</div>
           </div>
         </section>
@@ -197,11 +232,11 @@ export default function CityPage() {
         <div className="ev-sisus">
           <div className="sk-paneeli flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
             <div>
-              <h2>{h2.majoitus ?? c.stayH(nimi)}</h2>
+              <h2>{h2.majoitus}</h2>
               <p className="text-[17px] leading-relaxed">{c.stayBody}</p>
             </div>
             <AffiliateCTA partner="hotels" sid={`city_${city.slug}_cta`} destination={city.name} className="ev-nappi ev-nappi--teko shrink-0">
-              {ilmanNuolta(c.stayBtn(nimi))}<Nuoli suunta="ulos" />
+              {MAJOITUS[lang](lang === 'fi' ? taivuta(city.slug, 'mista') : nimiLauseessa(city.slug, lang))}<Nuoli suunta="ulos" />
             </AffiliateCTA>
           </div>
         </div>
@@ -210,7 +245,7 @@ export default function CityPage() {
       {verkosto.length > 0 && (
         <section className="ev-osio" style={taustat('jaa', 'jaa')}>
           <div className="ev-sisus">
-            <OsionOtsikko otsikko={h2.verkosto ?? c.sisterH(nimi)} johdanto={c.sisterBody} />
+            <OsionOtsikko otsikko={h2.verkosto} johdanto={c.sisterBody} />
             <LinkkiRivit rivit={verkosto.map((l) => ({ h: l.label, p: l.why, href: l.url }))} />
           </div>
         </section>

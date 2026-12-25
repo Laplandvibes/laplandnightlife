@@ -6,12 +6,17 @@ import { taustat } from '../components/evOsat';
 import { CITIES } from '../data/cities';
 import { localizedCityName, localizeCity, localizeQuickFacts } from '../data/cityI18n';
 import { useLang, useLocalePath } from '../i18n/useLang';
+import { myohaisinBaari } from '../lib/aukiolot';
+import { myohaisinTekstina } from '../lib/aukiolotekstit';
 import { pilkuin } from '../lib/teksti';
+import { useAukiolot } from '../lib/useAukiolot';
 import { COPY } from '../locales/copy';
 import { useSeo } from '../locales/seo';
+import { paivays, useUudet } from '../locales/uusi';
 
-/** Taulukon palstat: pikatietojen järjestys on kaikilla paikkakunnilla sama (cities.ts CITY_QUICK_FACTS). */
-const PALSTAT = [2, 3, 1];
+/** Pikatietojen järjestys on kaikilla paikkakunnilla sama (cities.ts CITY_QUICK_FACTS). */
+const LENTOASEMA = 1;
+const KAUSI = 2;
 
 export default function Cities() {
   const lang = useLang();
@@ -19,6 +24,8 @@ export default function Cities() {
   const c = COPY[lang].cities;
   const seo = useSeo();
   const path = to('/cities');
+  const uudet = useUudet();
+  const { kuva, nyt } = useAukiolot();
   const nimikkeet = localizeQuickFacts('rovaniemi', lang).map((f) => f.label);
 
   return (
@@ -41,7 +48,7 @@ export default function Cities() {
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
           <div className="sk-paneeli">
-            <h2>{seo.h2?.lista ?? c.leadH}</h2>
+            <h2>{seo.h2?.lista}</h2>
             <div className="yo-teksti">
               <p>{c.leadP1}</p>
               <p>{c.leadP2}</p>
@@ -51,7 +58,9 @@ export default function Cities() {
               <thead>
                 <tr>
                   <th scope="col">{COPY[lang].nightclubs.tCity}</th>
-                  {PALSTAT.map((i) => <th key={i} scope="col">{nimikkeet[i]}</th>)}
+                  <th scope="col">{uudet.myohaisin}</th>
+                  <th scope="col">{nimikkeet[KAUSI]}</th>
+                  <th scope="col">{nimikkeet[LENTOASEMA]}</th>
                 </tr>
               </thead>
               <tbody>
@@ -60,12 +69,15 @@ export default function Cities() {
                   return (
                     <tr key={city.slug}>
                       <th scope="row"><Link to={to(`/city/${city.slug}`)}>{localizedCityName(city, lang)}</Link></th>
-                      {PALSTAT.map((i) => <td key={i} data-nimi={nimikkeet[i]}>{tiedot[i] ? pilkuin(tiedot[i].value, lang) : ''}</td>)}
+                      <td data-nimi={uudet.myohaisin}>{myohaisinTekstina(myohaisinBaari(city.slug, city.venues.map((v) => v.name), kuva, nyt), lang)}</td>
+                      <td data-nimi={nimikkeet[KAUSI]}>{pilkuin(tiedot[KAUSI].value, lang)}</td>
+                      <td data-nimi={nimikkeet[LENTOASEMA]}>{pilkuin(tiedot[LENTOASEMA].value, lang)}</td>
                     </tr>
                   );
                 })}
               </tbody>
             </table>
+            <p className="yo-lahde">{uudet.lahde.replace('{d}', paivays(lang, kuva.generatedAt))}</p>
           </div>
         </div>
       </section>

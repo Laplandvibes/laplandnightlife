@@ -1,12 +1,11 @@
 import { AIRALO, airaloLink } from '../config/partners';
 import { useLang, type Lang } from '../i18n/useLang';
 import { trackAffiliateClick } from '../lib/analytics';
-import AffiliateDisclosure from './AffiliateDisclosure';
 import { Nuoli } from './evOsat';
 
 /**
  * Kumppanimainos: Airalo (Travelpayouts), matkapuhelimen eSIM. Airalon oma merkki ja korallinen nappi, kortti kuten muut mainokset.
- * Ei alennusprosentteja eikä hintoja, jotka vanhenisivat. Linkki rel="sponsored nofollow noopener", klikkaus kirjataan kuten ennen.
+ * Ei alennusprosentteja eikä hintoja, jotka vanhenisivat. Kumppanilinkeistä kertova lause on sivun lopussa (SAANNOT 63). Linkki rel="sponsored nofollow noopener", klikkaus kirjataan kuten ennen.
  */
 const T: Record<'mainos' | 'cta' | 'myyja' | 'sub' | 'etu1' | 'etu2' | 'etu3', Record<Lang, string>> = {
   mainos: { en: 'Ad', fi: 'Mainos', de: 'Anzeige', ja: '広告', es: 'Anuncio', 'pt-BR': 'Anúncio', 'zh-CN': '广告', ko: '광고', fr: 'Annonce', it: 'Annuncio', nl: 'Advertentie', sv: 'Annons' },
@@ -39,7 +38,7 @@ export default function AiraloAd({ sid = 'connectivity_esim', otsikko }: { sid?:
           <p className="mt-3 max-w-[62ch] text-[17px] leading-relaxed">{T.sub[lang]}</p>
         </div>
         <div>
-          <ul className="sk-pallot">
+          <ul className="sk-pallot max-sm:hidden">
             {[T.etu1[lang], T.etu2[lang], T.etu3[lang]].map((e) => <li key={e}>{e}</li>)}
           </ul>
           <a
@@ -47,7 +46,7 @@ export default function AiraloAd({ sid = 'connectivity_esim', otsikko }: { sid?:
             target="_blank"
             rel="sponsored nofollow noopener"
             onClick={() => trackAffiliateClick(AIRALO.slug, `airalo:${sid}`, href)}
-            className="ev-nappi mt-6 w-full sm:w-auto"
+            className="ev-nappi w-full sm:mt-6 sm:w-auto"
             style={{ backgroundColor: AIRALO_NAPPI, boxShadow: '0 14px 26px -16px rgb(200 52 78 / .85)' }}
           >
             {T.cta[lang]}<Nuoli suunta="ulos" />
@@ -55,7 +54,6 @@ export default function AiraloAd({ sid = 'connectivity_esim', otsikko }: { sid?:
           <p className="mt-3 text-[14px] text-[#334155]">{T.myyja[lang]}</p>
         </div>
       </div>
-      <div className="border-t border-[#D5E2F0] bg-[#EFF5FC] px-[22px] py-3 sm:px-8 lg:px-10"><AffiliateDisclosure /></div>
     </aside>
   );
 }

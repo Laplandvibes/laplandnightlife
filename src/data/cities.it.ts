@@ -10,7 +10,7 @@ const overlay: Record<string, CityOverlay> = {
       'St Michael': { type: 'Pub irlandese', note: 'Musica live e cover band vicino a Rotuaari.' },
       "Hemingway's": { type: 'Bar', note: 'Birra artigianale in Kirkkokatu.' },
       'Kaarlenholvi': { type: 'Bar notturno', note: "Bar notturno in un vecchio edificio di pietra. Nel fine settimana c'è la disco, e al piano di sotto c'è il Jumpru Pub." },
-      '45 Special': { type: 'Discoteca', note: 'Rock club e locale preferito dagli studenti. Aperto dal mercoledì al sabato.' },
+      '45 Special': { type: 'Discoteca', note: 'Rock club e locale preferito dagli studenti. Aperto dal martedì al sabato, il venerdì e il sabato fino alle 04:30.' },
     },
     knowList: [
       'In Rotuaari non passano auto, e i bar si raggiungono a piedi.',
@@ -20,8 +20,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Population': { label: 'Popolazione', value: '217.469' },
-      'Closest airport': { label: 'Aeroporto più vicino', value: 'OUL · 15 min' },
-      'Last call': { label: 'Ultimo giro', value: '01:30 · max 04:00' },
+      'Closest airport': { label: 'Aeroporto più vicino', value: 'OUL · 15 min' },
       'Best season': { label: 'Stagione migliore', value: "Tutto l'anno" },
     },
   },
@@ -42,13 +41,12 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       "Koskikatu e la via pedonale sono una accanto all'altra. Per andare da un bar all'altro non serve il taxi.",
       "Il Roy Club è aperto ogni notte dalle 22:00 alle 04:30 e smette di servire alcolici alle 04:00.",
-      'Il numero di Taksi Rovaniemi è 0600 14000. In città funziona anche Uber.',
+      'Il numero di Taksi Rovaniemi è 0600 14000. In città funziona anche Uber.',
       "Se vuole vedere l'aurora boreale, controlli le previsioni prima di andare in un club.",
     ],
     quickFacts: {
       'Population': { label: 'Popolazione', value: '66.191' },
-      'Closest airport': { label: 'Aeroporto più vicino', value: 'RVN · 10 min' },
-      'Last call': { label: 'Ultimo giro', value: '04:00 (Roy Club)' },
+      'Closest airport': { label: 'Aeroporto più vicino', value: 'RVN · 10 min' },
       'Best season': { label: 'Stagione migliore', value: 'Da settembre a marzo e a Natale' },
     },
   },
@@ -56,22 +54,22 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Comune di Kittilä',
     blurb: 'La Hullu Poro Areena può ospitare 1.700 persone.',
     pageTagline: 'Ballare accanto alle piste.',
-    intro: "La Hullu Poro Areena può ospitare 1.700 persone e ha dieci bar. È aperta nelle sere di concerto. Ai piedi della pista c'è l'Ihku, dove si può ballare con gli scarponi da sci. Dal Panorama Sky Bar si vede il fjäll. C'è più gente nelle vacanze invernali, da febbraio ad aprile. In estate e in autunno molti locali sono chiusi a inizio settimana.",
+    intro: "La Hullu Poro Areena può ospitare 1.700 persone e ha dieci bar. È aperta nelle sere di concerto. Ai piedi della pista c'è il V'inkkari, dove si può ballare con gli scarponi da sci. All'Ihku c'è il karaoke ogni sera. Dal Panorama Sky Bar si vede il fjäll. C'è più gente nelle vacanze invernali, da febbraio ad aprile. In estate e in autunno molti locali sono chiusi a inizio settimana.",
     venues: {
-      'Panorama Sky Bar': { type: 'Bar panoramico', note: "Bar nell'hotel alla stazione a monte della cabinovia. Dalle finestre si vede il fjäll." },
+      'Panorama Sky Bar': { type: 'Bar panoramico', note: "Bar all'ultimo piano dell'Hotel Levi Panorama. Dalle finestre si vedono il paese e i fjäll. In inverno è aperto la sera." },
       'Hullu Poro Areena': { type: 'Discoteca', note: "Può ospitare 1.700 persone e ha dieci bar. Aperta nelle sere di concerto. L'età minima è 18 anni." },
-      'Ihku': { type: 'Après-ski', note: 'Baita di tronchi ai piedi della pista. Si può ballare con gli scarponi da sci.' },
+      'Ihku': { type: 'Karaoke bar e discoteca', note: 'Karaoke ogni sera dalle 21:00. La discoteca apre dal giovedì al sabato. Si entra dai 22 anni.' },
+      "V'inkkari": { type: 'Bar après-ski', note: 'Bar ai piedi delle piste. Durante la stagione sciistica suonano gruppi, e si può ballare con gli scarponi da sci.' },
     },
     knowList: [
       'Fuori dalla stagione sciistica molti bar sono chiusi. Controlli gli orari prima di andare.',
       "La Coppa del Mondo di sci alpino è a novembre. Per quelle date prenoti la camera per tempo.",
       "Controlli prima i concerti della Hullu Poro Areena, perché non è aperta ogni sera.",
-      "All'Ihku si può entrare con gli scarponi da sci. Altrove è meglio chiedere prima.",
+      "Al V'inkkari si può ballare con gli scarponi da sci. Altrove è meglio chiedere prima.",
     ],
     quickFacts: {
       'Beds in resort': { label: 'Posti letto nel resort', value: '24.000' },
-      'Closest airport': { label: 'Aeroporto più vicino', value: 'KTT · 18 km' },
-      'Last call': { label: 'Ultimo giro', value: '03:30' },
+      'Closest airport': { label: 'Aeroporto più vicino', value: 'KTT · 15 km' },
       'Best season': { label: 'Stagione migliore', value: 'Da novembre ad aprile' },
     },
   },
@@ -89,13 +87,12 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       "In inverno al Teerenpesä c'è la disco ogni sera fino alle 01:30.",
       "Chiami Kakslauttanen prima di andare e chieda se può entrare all'Igloo Bar.",
-      "Dall'aeroporto di Ivalo a Saariselkä ci sono 25 km.",
+      "Dall'aeroporto di Ivalo a Saariselkä ci sono 25 km.",
       "Chieda in hotel se svegliano gli ospiti quando si vede l'aurora boreale.",
     ],
     quickFacts: {
       'Beds in village': { label: 'Posti letto nel villaggio', value: '7.500' },
-      'Closest airport': { label: 'Aeroporto più vicino', value: 'IVL, 25 km' },
-      'Last call': { label: 'Chiusura più tarda', value: '03:00 ven e sab (Panimo, in inverno)' },
+      'Closest airport': { label: 'Aeroporto più vicino', value: 'IVL, 25 km' },
       'Best season': { label: 'Stagione migliore', value: 'Da settembre ad aprile' },
     },
   },
@@ -118,8 +115,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Population': { label: 'Abitanti del comune', value: '7.244' },
-      'Closest airport': { label: 'Aeroporto più vicino', value: 'IVL, circa 45 min' },
-      'Last call': { label: 'Ultimo giro', value: '23:00 (Aanaar)' },
+      'Closest airport': { label: 'Aeroporto più vicino', value: 'IVL, circa 45 min' },
       'Best season': { label: 'Stagione migliore', value: 'Gennaio e agosto, quando ci sono i festival' },
     },
   },
@@ -129,7 +125,7 @@ const overlay: Record<string, CityOverlay> = {
     pageTagline: 'Un bar di ghiaccio in riva al mare.',
     intro: "A Kemi può visitare un bar di ghiaccio e fare una crociera su un rompighiaccio. Il bar di ghiaccio è dentro un mondo di neve aperto tutto l'anno, ma chiude prima di sera. Il rompighiaccio Sampo naviga in inverno e ha un bar a bordo. La sera, in centro, è aperto l'Hotel Merihovi.",
     venues: {
-      'SnowCastle Ice Bar': { type: 'Ice bar', note: "Bar di ghiaccio in un mondo di neve. Ci sono circa −5 °C. Aperto di giorno." },
+      'SnowCastle Ice Bar': { type: 'Ice bar', note: "Bar di ghiaccio in un mondo di neve. Ci sono circa −5 °C. Aperto di giorno." },
       'Sampo Icebreaker': { type: 'Bar a bordo', note: 'Il bar è aperto per tutta la crociera. La nave naviga in inverno.' },
       'Hotel Merihovi': { type: "Bar d'hotel", note: 'Bar nella hall, terrazza e ristorante nello stesso edificio.' },
     },
@@ -141,8 +137,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Population': { label: 'Popolazione', value: '19.339' },
-      'Closest airport': { label: 'Aeroporto più vicino', value: 'KEM, 5 min' },
-      'Last call': { label: 'Ultimo giro', value: '02:00' },
+      'Closest airport': { label: 'Aeroporto più vicino', value: 'KEM, 5 min' },
       'Best season': { label: 'Stagione migliore', value: 'Da gennaio ad aprile' },
     },
   },
@@ -164,8 +159,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Beds in resort': { label: 'Posti letto nel resort', value: '23.000' },
-      'Closest airport': { label: 'Aeroporto più vicino', value: 'KTT · 50 min' },
-      'Last call': { label: 'Ultimo giro', value: '02:00' },
+      'Closest airport': { label: 'Aeroporto più vicino', value: 'KTT · 50 min' },
       'Best season': { label: 'Stagione migliore', value: 'Da novembre ad aprile' },
     },
   },
@@ -184,13 +178,12 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       'La Coppa del Mondo è a fine novembre. Per quelle date prenoti la camera per tempo.',
       'Nella stagione sciistica i bar chiudono più tardi. Negli altri periodi controlli gli orari.',
-      "Dall'aeroporto di Kuusamo a Ruka ci sono 27 km, circa 30 minuti.",
+      "Dall'aeroporto di Kuusamo a Ruka ci sono 27 km, circa 30 minuti.",
       'Ruka è a Kuusamo e non fa parte della regione della Lapponia.',
     ],
     quickFacts: {
       'Beds in resort': { label: 'Posti letto nel resort', value: '15.000' },
-      'Closest airport': { label: 'Aeroporto più vicino', value: 'KAO · 30 min' },
-      'Last call': { label: 'Ultimo giro', value: '03:00 (in stagione)' },
+      'Closest airport': { label: 'Aeroporto più vicino', value: 'KAO · 30 min' },
       'Best season': { label: 'Stagione migliore', value: 'Da novembre ad aprile' },
     },
   },
@@ -213,7 +206,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Beds in two villages': { label: 'Posti letto nei due villaggi', value: '5.000' },
       'Closest airport': { label: 'Aeroporto più vicino', value: 'RVN · 1h30 · o KTT · 2h30' },
-      'Last call': { label: 'Ultimo giro', value: '04:00 (Karhu, primavera)' },
       'Best season': { label: 'Stagione migliore', value: 'Da dicembre ad aprile' },
     },
   },
@@ -236,7 +228,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: 'Popolazione', value: '8.095' },
       'Closest airport': { label: 'Aeroporto più vicino', value: 'RVN · 1h45' },
-      'Last call': { label: 'Ultimo giro', value: '01:00 / 04:00 durante il festival' },
       'Best season': { label: 'Stagione migliore', value: "Giugno, quando c'è il festival del cinema" },
     },
   },
@@ -257,8 +248,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Population': { label: 'Abitanti del comune', value: '6.973' },
-      'Closest airport': { label: 'Aeroporto più vicino', value: 'KTT · 5 min' },
-      'Last call': { label: 'Ultimo giro', value: '02:00' },
+      'Closest airport': { label: 'Aeroporto più vicino', value: 'KTT · 5 min' },
       'Best season': { label: 'Stagione migliore', value: "Tutto l'anno" },
     },
   },
@@ -279,8 +269,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Population': { label: 'Popolazione', value: '4.000' },
-      'Closest airport': { label: 'Aeroporto più vicino', value: 'IVL · 5 min' },
-      'Last call': { label: 'Ultimo giro', value: '02:00 / 03:00 nei weekend' },
+      'Closest airport': { label: 'Aeroporto più vicino', value: 'IVL · 5 min' },
       'Best season': { label: 'Stagione migliore', value: 'Da settembre a marzo' },
     },
   },
@@ -302,7 +291,6 @@ const overlay: Record<string, CityOverlay> = {
     quickFacts: {
       'Population': { label: 'Popolazione', value: '2.323' },
       'Closest airport': { label: 'Aeroporto più vicino', value: 'KTT · 1h15' },
-      'Last call': { label: 'Ultimo giro', value: '23:00 / 01:00 nei weekend' },
       'Best season': { label: 'Stagione migliore', value: 'Da settembre a marzo' },
     },
   },
@@ -318,13 +306,12 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       "L'aeroporto più vicino è a Kuusamo.",
       'Il confine con la Russia è chiuso. Non si può entrare nella zona di confine senza permesso. La zona è segnalata con cartelli gialli.',
-      'Il Majan Pubi chiude più tardi il venerdì. Controlli gli orari prima di andare.',
+      'Gli orari del Majan Pubi variano. Li controlli prima di andare.',
       'Per scherzo Salla si è candidata ai Giochi estivi del 2032. Lo scopo era parlare del riscaldamento globale.',
     ],
     quickFacts: {
       'Population': { label: 'Popolazione', value: 'circa 3.200' },
       'Closest airport': { label: 'Aeroporto più vicino', value: 'KAO · 1h30' },
-      'Last call': { label: 'Ultimo giro', value: '04:00 ven (Majan Pubi)' },
       'Best season': { label: 'Stagione migliore', value: 'Da dicembre ad aprile' },
     },
   },

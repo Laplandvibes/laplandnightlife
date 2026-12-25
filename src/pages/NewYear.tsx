@@ -9,7 +9,7 @@ import { IMG } from '../data/images';
 import { LANG_PREFIX, useLang, useLocalePath } from '../i18n/useLang';
 import { ilmanNuolta } from '../lib/teksti';
 import { COPY } from '../locales/copy';
-import { useSeo } from '../locales/seo';
+import { seoKohde, useSeo } from '../locales/seo';
 
 /* Uudenvuodenaatto Lapissa. Tiedot järjestäjien omista ohjelmista 23.12.2026 (12 paikkakuntaa, 12 kieltä).
    Joka vuosi 17.–23.12.: lue ohjelmat, pelastuslaitoksen kiellot (pelastustoimi.fi/lappi) ja Alkon 1.1. ajat uudelleen,
@@ -64,14 +64,14 @@ export default function NewYear() {
 
       <section className="ev-osio" style={{ ...taustat('jaa', 'jaa'), paddingTop: 0 }}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.ilotulitus ?? c.fwH} johdanto={c.fwBody} />
+          <OsionOtsikko otsikko={h2.ilotulitus} johdanto={c.fwBody} />
           <Tietokortit
             palstat={3}
             rivit={paikat.map((p) => ({
               h: p.name,
-              yla: p.when,
+              yla: lang === 'fi' && /^\d/.test(p.when) ? `Klo ${p.when}` : p.when,
               p: <><p>{p.body}</p><p className="sk-pieni mt-2">{p.note}</p></>,
-              ala: p.slug ? <Link to={to(`/city/${p.slug}`)} className="ev-linkki">{ilmanNuolta(c.cityLink(p.name))}<Nuoli /></Link> : undefined,
+              ala: p.slug ? <Link to={to(`/city/${p.slug}`)} className="ev-linkki">{seoKohde(lang, `/city/${p.slug}`).h1}<Nuoli /></Link> : undefined,
             }))}
           />
         </div>
@@ -79,7 +79,7 @@ export default function NewYear() {
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.baarit ?? c.barsH} johdanto={c.barsBody} />
+          <OsionOtsikko otsikko={h2.baarit} johdanto={c.barsBody} />
           <Tietokortit palstat={4} rivit={c.bars.map((b) => ({ h: b.h, p: b.body }))} />
         </div>
       </section>
@@ -87,7 +87,7 @@ export default function NewYear() {
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
           <div className="sk-paneeli">
-            <h2>{h2.pimea ?? c.darkH}</h2>
+            <h2>{h2.pimea}</h2>
             <p className="max-w-[76ch] text-[17px] leading-relaxed">{c.darkBody}</p>
             <div className="yo-jako mt-7">
               <div>
@@ -115,14 +115,14 @@ export default function NewYear() {
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.saannot ?? c.rulesH} />
+          <OsionOtsikko otsikko={h2.saannot} />
           <Tietokortit palstat={4} rivit={c.rules.map((r) => ({ h: r.h, p: r.body }))} />
         </div>
       </section>
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus yo-jako">
-          {[{ h: h2.auki ?? c.openH, rivit: c.open }, { h: h2.kotiin ?? c.homeH, rivit: c.home }].map((o) => (
+          {[{ h: h2.auki, rivit: c.open }, { h: h2.kotiin, rivit: c.home }].map((o) => (
             <div key={o.h} className="sk-paneeli">
               <h2>{o.h}</h2>
               <div className="grid gap-5">
@@ -140,19 +140,19 @@ export default function NewYear() {
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.ukk ?? c.faqH} />
+          <OsionOtsikko otsikko={h2.ukk} />
           <Kysymykset items={c.faq.map((f) => ({ q: f.q, a: f.a }))} />
         </div>
       </section>
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.retket ?? c.gygH} johdanto={c.gygBody} />
-          <GygWidget query="Rovaniemi New Year" seeAllPath="rovaniemi-l2653" campaign="newyear_pillar" count={6} />
+          <OsionOtsikko otsikko={h2.retket} johdanto={c.gygBody} />
+          <GygWidget query="Rovaniemi New Year" seeAllPath="rovaniemi-l2653" campaign="newyear_pillar" count={6} topic="juhla" />
         </div>
       </section>
 
-      <Kehotus otsikko={h2.majoitus ?? c.ctaH} teksti={c.ctaBody}>
+      <Kehotus otsikko={h2.majoitus} teksti={c.ctaBody}>
         <AffiliateCTA partner="hotels" sid="newyear_rovaniemi" destination="Rovaniemi" className="ev-nappi ev-nappi--teko">{ilmanNuolta(c.ctaRov)}<Nuoli suunta="ulos" /></AffiliateCTA>
         <AffiliateCTA partner="hotels" sid="newyear_levi" destination="Levi" className="ev-nappi ev-nappi--toinen">{ilmanNuolta(c.ctaLevi)}<Nuoli suunta="ulos" /></AffiliateCTA>
         <Link to={to('/events')} className="ev-nappi ev-nappi--toinen">{ilmanNuolta(c.eventsLink)}<Nuoli /></Link>

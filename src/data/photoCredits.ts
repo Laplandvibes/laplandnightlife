@@ -439,6 +439,25 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     alt: "Saana fell in Kilpisjärvi on an August night, a kota hut and a cabin in front",
     taken: "2026-08-04", changes: "Pienennetty 5000×3333 → 1600×1067; ei rajausta, ei muita muutoksia. sha1 6d872713bdde8f7229d22a8e2f5c5dd8ac0f3c52.", fetched: '2026-12-25', cost: '0 €',
   },
+  "/images/ilta/revontulet-koivut.webp": {
+    author: "Vincent Guth", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Lapland,_Finland_(Unsplash_XrwVIFy6rTw).jpg", title: "Lapland, Finland (Unsplash XrwVIFy6rTw).jpg",
+    alt: "Green northern lights above frosty birches in Finnish Lapland",
+    taken: "2016-12-21", changes: "Pienennetty 7360×4912 → 1600×1068; ei rajausta, ei muita muutoksia. sha1 5290bf2a78a5eac730fb85c8950943922dc55d36.", fetched: '2026-12-25', cost: '0 €',
+  },
+  // Levin baarien omat kuvat: samat tiedostot ja tekijätiedot kuin laplandbars.comissa (Hero 25.12.2026).
+  "/images/venues/hullu-poro-areena.webp": {
+    author: "hulluporo.fi", license: "", licenseUrl: "", sourceUrl: "https://www.hulluporo.fi/en/restaurants/hullu-poro-areena/", title: "Hullu Poro Areena",
+    alt: "A gig crowd on the dance floor of Hullu Poro Areena in Levi", taken: "", changes: "Pienennetty 800×500.", fetched: '2026-12-25', cost: '0 €',
+  },
+  "/images/venues/bar-ihku.webp": {
+    author: "barihku.fi", license: "", licenseUrl: "", sourceUrl: "https://barihku.fi/levi", title: "Bar Ihku",
+    alt: "Karaoke singers on stage at Bar Ihku in Levi", taken: "", changes: "Pienennetty 800×500.", fetched: '2026-12-25', cost: '0 €',
+  },
+  "/images/venues/v-inkkari.webp": {
+    author: "levi.fi", license: "", licenseUrl: "", sourceUrl: "https://www.levi.fi/en/services/restaurant-vinkkari/", title: "V'inkkari",
+    alt: "A crowd outside V'inkkari at the foot of the slope in Levi in spring", taken: "", changes: "Pienennetty 800×500.", fetched: '2026-12-25', cost: '0 €',
+  },
 };
 
 /** Polku ilman `?v=`-versiota ja origin-etuliitettä (version-images.mjs lisää version distissä). */

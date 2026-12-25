@@ -8,7 +8,7 @@ import { Nuoli, OsionOtsikko, taustat } from '../components/evOsat';
 import { eventWhen } from '../data/events';
 import { IMG } from '../data/images';
 import { useLang, useLocalePath } from '../i18n/useLang';
-import { ilmanNuolta, pilkuin } from '../lib/teksti';
+import { ilmanNuolta, kellonaika, pilkuin } from '../lib/teksti';
 import { COPY } from '../locales/copy';
 import { useSeo } from '../locales/seo';
 
@@ -59,7 +59,7 @@ export default function SummerNights() {
 
       <section className="ev-osio" style={{ ...taustat('jaa', 'jaa'), paddingTop: 0 }}>
         <div className="ev-sisus">
-          <dl className="sk-luvut sk-luvut--ruudut">
+          <dl className="sk-luvut sk-luvut--ruudut sk-luvut--arvot">
             {luvut.map(([arvo, nimi]) => <div key={nimi}><dt>{pilkuin(nimi, lang)}</dt><dd>{arvo}</dd></div>)}
           </dl>
         </div>
@@ -68,11 +68,11 @@ export default function SummerNights() {
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
           <div className="sk-paneeli">
-            <h2>{h2.kello ?? c.timeH}</h2>
+            <h2>{h2.kello}</h2>
             <ol className="yo-kellorivit">
               {kello.map((k) => (
                 <li key={k.aika}>
-                  <b>{k.aika}</b>
+                  <b>{kellonaika(k.aika, lang)}</b>
                   <div><h3>{k.h}</h3><p>{k.p}</p></div>
                 </li>
               ))}
@@ -83,7 +83,7 @@ export default function SummerNights() {
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.paikat ?? c.csH} />
+          <OsionOtsikko otsikko={h2.paikat} />
           <div className="ev-kortit ev-kortit--3 ev-kortit--rivit">
             {paikat.map((s) => (
               <Link key={s.h} to={s.to} className="ev-kortti">
@@ -102,7 +102,7 @@ export default function SummerNights() {
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.tapahtumat ?? c.evH} johdanto={c.evBody}>
+          <OsionOtsikko otsikko={h2.tapahtumat} johdanto={c.evBody}>
             <Link to={to('/events')} className="ev-nappi ev-nappi--toinen">{ilmanNuolta(COPY[lang].home.events.full)}<Nuoli /></Link>
           </OsionOtsikko>
           <div className="ev-kortit ev-kortit--rivit">
@@ -122,7 +122,7 @@ export default function SummerNights() {
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.viisi ?? c.localH} />
+          <OsionOtsikko otsikko={h2.viisi} />
           <div className="ev-kortit ev-kortit--3 ev-kortit--rivit">
             {viisi.map((l) => (
               <article key={l.h} className="ev-kortti">
@@ -136,7 +136,7 @@ export default function SummerNights() {
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.retket ?? c.gygH} johdanto={c.gygBody} />
+          <OsionOtsikko otsikko={h2.retket} johdanto={c.gygBody} />
           {/* Hakusanassa paikkakunta ja retken nimi: yleiset sanat toivat talviretkiä (Vesa 7.7.2026). */}
           <GygWidget query="midnight sun Rovaniemi" seeAllPath="rovaniemi-l2653" campaign="summer_pillar" count={6} topic="summer" />
         </div>

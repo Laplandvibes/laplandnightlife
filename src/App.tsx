@@ -19,11 +19,11 @@ const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'))
 const Terms = lazy(() => import('./pages/Terms'))
 const CookiePolicy = lazy(() => import('./pages/CookiePolicy'))
 const NotFound = lazy(() => import('./pages/NotFound'))
-import { trackPageView } from './lib/analytics';
 import { useHtmlLang, useLocalePath, useLang } from './i18n/useLang';
 import { COPY, loadCopy, isCopyLoaded } from './locales/copy';
 import { isCityOverlayLoaded, loadCityOverlays } from './data/cityI18n';
 import { lataaSeo, onSeoLadattu } from './locales/seo';
+import Vieritys from './components/Vieritys';
 import OsioonVieritys from './shared/OsioonVieritys';
 import LocaleAutoRedirect from './i18n/LocaleAutoRedirect';
 import { AppPromoNudge } from './components/AppPromo';
@@ -89,15 +89,6 @@ function usePillarLinks() {
   ];
 }
 
-function ScrollToTop() {
-  const { pathname } = useLocation();
-  useEffect(() => {
-    window.scrollTo(0, 0);
-    trackPageView(pathname);
-  }, [pathname]);
-  return null;
-}
-
 function FooterWithLocale() {
   const pillarLinks = usePillarLinks();
   return <SharedFooter pillarLinks={pillarLinks} />;
@@ -106,7 +97,7 @@ function FooterWithLocale() {
 function AppLayout() {
   return (
     <div className="min-h-screen bg-[#F1F6FC] text-[#0F172A]">
-      <ScrollToTop />
+      <Vieritys />
       <OsioonVieritys />
       <LocaleAutoRedirect />
       <LocaleSync />

@@ -1,226 +1,176 @@
-import type { City } from './cities';
-import { LANG_PREFIX, type Lang } from '../i18n/useLang';
+import { type Lang } from '../i18n/useLang';
 import { sisterHref } from '../lib/sisterHref';
+import { nimiLauseessa, taivuta } from './paikannimet';
 
-/** Sister-LV-site ecosystem cross-links derived per city tag.
- *  Drives the "More in Lapland" section on each city page. */
+/** Verkoston muut sivustot paikkakuntasivun lopussa. Linkki vie saman paikkakunnan sivulle, jos sivustolla on sellainen. */
 export interface CrossLink {
-  site: string;
   url: string;
   label: string;
   why: string;
-  /** Category accent (hex) — same palette as shared EcosystemMenu dots. */
-  accent: string;
 }
 
-/* Labelit ja perustelut lokalisoituina — kortit rakentuivat kovakoodatuista
- * englantilaisista literaaleista ilman i18n-kytkentää, joten ne olivat
- * englanniksi kaikilla 12 kielellä (auditti 4.8.). Kaksoispistemuoto
- * ("Rovaniemi: baarit …") välttää paikannimien sijataivutuksen. */
-type CLDict = {
-  ski: (c: string) => string; skiWhy: string;
-  nature: (c: string) => string; natureWhy: string;
-  husky: (c: string) => string; huskyWhy: string;
-  stays: (c: string) => string; staysWhy: string;
-  transport: (c: string) => string; transportWhy: string;
-  bars: (c: string) => string; barsWhy: string;
-};
+type Aihe = 'ski' | 'nature' | 'husky' | 'stays' | 'transport' | 'bars';
+/** `paikka` = nimi lauseessa, `slug` suomen taivutusta varten. `lappi` = linkki vie sivuston etusivulle, joten kortti puhuu koko Lapista. */
+type Sanat = Record<Aihe, { paikka: (n: string, slug: string) => string; lappi: string; why: string }>;
 
-const CL: Record<Lang, CLDict> = {
+const T: Record<Lang, Sanat> = {
   en: {
-    ski: (c) => `Ski ${c}: slopes, lifts, ski schools`, skiWhy: 'Slopes, lifts and ski schools.',
-    nature: (c) => `${c} national-park access`, natureWhy: 'Trails and viewpoints.',
-    husky: (c) => `Husky safaris near ${c}`, huskyWhy: 'Short rides and long trips.',
-    stays: (c) => `Where to sleep in ${c}`, staysWhy: 'Hotels, cabins and glass igloos.',
-    transport: (c) => `How to get to ${c}`, transportWhy: 'Airport buses, trains, car hire and taxis.',
-    bars: (c) => `${c} bars: cocktails & craft beer`, barsWhy: 'Bars for the start of the evening.',
+    ski: { paikka: (n) => `Slopes and lifts in ${n}`, lappi: 'Slopes and lifts in Lapland', why: 'Slopes, lifts and ski schools.' },
+    nature: { paikka: (n) => `Nature and trails in ${n}`, lappi: 'Nature and trails in Lapland', why: 'Trails and viewpoints.' },
+    husky: { paikka: (n) => `Husky safaris in ${n}`, lappi: 'Husky safaris in Lapland', why: 'Short rides and long trips.' },
+    stays: { paikka: (n) => `Hotels and cabins in ${n}`, lappi: 'Hotels and cabins in Lapland', why: 'Hotels, cabins and glass igloos.' },
+    transport: { paikka: (n) => `How to get to ${n}`, lappi: 'Getting around Lapland', why: 'Airport buses, trains, car hire and taxis.' },
+    bars: { paikka: (n) => `Bars and pubs in ${n}`, lappi: 'Bars and pubs in Lapland', why: 'Bars for the start of the evening.' },
   },
   fi: {
-    ski: (c) => `${c}: rinteet, hissit ja hiihtokoulut`, skiWhy: 'Rinteet, hissit ja hiihtokoulut.',
-    nature: (c) => `${c}: kansallispuistot ja reitit`, natureWhy: 'Reitit ja näköalapaikat.',
-    husky: (c) => `${c}: huskysafarit lähistöllä`, huskyWhy: 'Lyhyitä ajeluita ja pitkiä retkiä.',
-    stays: (c) => `${c}: majoitus`, staysWhy: 'Hotelleja, mökkejä ja lasi-igluja.',
-    transport: (c) => `${c}: näin pääset perille`, transportWhy: 'Lentokenttäbussit, junat, vuokra-autot ja taksit.',
-    bars: (c) => `${c}: baarit, cocktailit ja pienpanimo-oluet`, barsWhy: 'Baareja illan alkuun.',
+    ski: { paikka: (_n, s) => `Rinteet ja hissit ${taivuta(s, 'missa')}`, lappi: 'Rinteet ja hissit Lapissa', why: 'Rinteet, hissit ja hiihtokoulut.' },
+    nature: { paikka: (_n, s) => `Luonto ja reitit ${taivuta(s, 'missa')}`, lappi: 'Lapin luonto ja reitit', why: 'Reitit ja näköalapaikat.' },
+    husky: { paikka: (_n, s) => `Huskysafarit ${taivuta(s, 'missa')}`, lappi: 'Huskysafarit Lapissa', why: 'Lyhyitä ajeluita ja pitkiä retkiä.' },
+    stays: { paikka: (_n, s) => `Majoitus ${taivuta(s, 'missa')}`, lappi: 'Majoitus Lapissa', why: 'Hotelleja, mökkejä ja lasi-igluja.' },
+    transport: { paikka: (_n, s) => `Näin pääset ${taivuta(s, 'minne')}`, lappi: 'Näin liikut Lapissa', why: 'Lentokenttäbussit, junat, vuokra-autot ja taksit.' },
+    bars: { paikka: (_n, s) => `${taivuta(s, 'gen')} baarit ja pienpanimot`, lappi: 'Lapin baarit ja pienpanimot', why: 'Baareja illan alkuun.' },
   },
   de: {
-    ski: (c) => `${c}: Pisten, Lifte, Skischulen`, skiWhy: 'Pisten, Lifte und Skischulen.',
-    nature: (c) => `${c}: Nationalparks und Routen`, natureWhy: 'Wege und Aussichtspunkte.',
-    husky: (c) => `${c}: Husky-Safaris in der Nähe`, huskyWhy: 'Kurze Fahrten und lange Touren.',
-    stays: (c) => `${c}: Unterkünfte`, staysWhy: 'Hotels, Hütten und Glasiglus.',
-    transport: (c) => `${c}: Anreise`, transportWhy: 'Flughafenbusse, Züge, Mietwagen und Taxis.',
-    bars: (c) => `${c}: Bars, Cocktails und Craft-Bier`, barsWhy: 'Bars für den Anfang des Abends.',
+    ski: { paikka: (n) => `Pisten und Lifte in ${n}`, lappi: 'Pisten und Lifte in Lappland', why: 'Pisten, Lifte und Skischulen.' },
+    nature: { paikka: (n) => `Natur und Wege in ${n}`, lappi: 'Natur und Wege in Lappland', why: 'Wege und Aussichtspunkte.' },
+    husky: { paikka: (n) => `Husky-Safaris in ${n}`, lappi: 'Husky-Safaris in Lappland', why: 'Kurze Fahrten und lange Touren.' },
+    stays: { paikka: (n) => `Hotels und Hütten in ${n}`, lappi: 'Hotels und Hütten in Lappland', why: 'Hotels, Hütten und Glasiglus.' },
+    transport: { paikka: (n) => `Anreise nach ${n}`, lappi: 'Unterwegs in Lappland', why: 'Flughafenbusse, Züge, Mietwagen und Taxis.' },
+    bars: { paikka: (n) => `Bars und Pubs in ${n}`, lappi: 'Bars und Pubs in Lappland', why: 'Bars für den Anfang des Abends.' },
   },
   ja: {
-    ski: (c) => `${c}：スロープ・リフト・スキースクール`, skiWhy: 'スロープ、リフト、スキースクール。',
-    nature: (c) => `${c}：国立公園とルート`, natureWhy: 'ルートと展望スポット。',
-    husky: (c) => `${c}：近郊のハスキーサファリ`, huskyWhy: '短い犬ぞり体験と長いツアー。',
-    stays: (c) => `${c}：宿泊`, staysWhy: 'ホテル、キャビン、ガラスイグルー。',
-    transport: (c) => `${c}：アクセス`, transportWhy: '空港バス、列車、レンタカー、タクシー。',
-    bars: (c) => `${c}：バー、カクテル、クラフトビール`, barsWhy: '夜の始まりに合うバー。',
+    ski: { paikka: (n) => `${n}のゲレンデとリフト`, lappi: 'ラップランドのゲレンデとリフト', why: 'ゲレンデ、リフト、スキースクール。' },
+    nature: { paikka: (n) => `${n}の自然とトレイル`, lappi: 'ラップランドの自然とトレイル', why: 'トレイルと展望スポット。' },
+    husky: { paikka: (n) => `${n}のハスキーサファリ`, lappi: 'ラップランドのハスキーサファリ', why: '短い犬ぞり体験と長いツアー。' },
+    stays: { paikka: (n) => `${n}のホテルとキャビン`, lappi: 'ラップランドのホテルとキャビン', why: 'ホテル、キャビン、ガラスイグルー。' },
+    transport: { paikka: (n) => `${n}への行き方`, lappi: 'ラップランドの交通', why: '空港バス、列車、レンタカー、タクシー。' },
+    bars: { paikka: (n) => `${n}のバーとパブ`, lappi: 'ラップランドのバーとパブ', why: '夜の始まりに合うバー。' },
   },
   es: {
-    ski: (c) => `${c}: pistas, remontes y escuelas de esquí`, skiWhy: 'Pistas, remontes y escuelas de esquí.',
-    nature: (c) => `${c}: parques nacionales y rutas`, natureWhy: 'Rutas y miradores.',
-    husky: (c) => `${c}: safaris con huskies cerca`, huskyWhy: 'Paseos cortos y excursiones largas.',
-    stays: (c) => `${c}: alojamiento`, staysWhy: 'Hoteles, cabañas e iglús de cristal.',
-    transport: (c) => `${c}: cómo llegar`, transportWhy: 'Autobuses del aeropuerto, trenes, coches de alquiler y taxis.',
-    bars: (c) => `${c}: bares, cócteles y cerveza artesanal`, barsWhy: 'Bares para empezar la noche.',
+    ski: { paikka: (n) => `Pistas y remontes en ${n}`, lappi: 'Pistas y remontes en Laponia', why: 'Pistas, remontes y escuelas de esquí.' },
+    nature: { paikka: (n) => `Naturaleza y rutas en ${n}`, lappi: 'Naturaleza y rutas en Laponia', why: 'Rutas y miradores.' },
+    husky: { paikka: (n) => `Safaris con huskies en ${n}`, lappi: 'Safaris con huskies en Laponia', why: 'Paseos cortos y excursiones largas.' },
+    stays: { paikka: (n) => `Hoteles y cabañas en ${n}`, lappi: 'Hoteles y cabañas en Laponia', why: 'Hoteles, cabañas e iglús de cristal.' },
+    transport: { paikka: (n) => `Cómo llegar a ${n}`, lappi: 'Cómo moverse por Laponia', why: 'Autobuses del aeropuerto, trenes, coches de alquiler y taxis.' },
+    bars: { paikka: (n) => `Bares y pubs en ${n}`, lappi: 'Bares y pubs en Laponia', why: 'Bares para empezar la noche.' },
   },
   'pt-BR': {
-    ski: (c) => `${c}: pistas, teleféricos e escolas de esqui`, skiWhy: 'Pistas, teleféricos e escolas de esqui.',
-    nature: (c) => `${c}: parques nacionais e trilhas`, natureWhy: 'Trilhas e mirantes.',
-    husky: (c) => `${c}: safáris de husky por perto`, huskyWhy: 'Voltas curtas e passeios longos.',
-    stays: (c) => `${c}: onde ficar`, staysWhy: 'Hotéis, cabanas e iglus de vidro.',
-    transport: (c) => `${c}: como chegar`, transportWhy: 'Ônibus do aeroporto, trens, carros de aluguel e táxis.',
-    bars: (c) => `${c}: bares, coquetéis e cerveja artesanal`, barsWhy: 'Bares para começar a noite.',
+    ski: { paikka: (n) => `Pistas e teleféricos em ${n}`, lappi: 'Pistas e teleféricos na Lapônia', why: 'Pistas, teleféricos e escolas de esqui.' },
+    nature: { paikka: (n) => `Natureza e trilhas em ${n}`, lappi: 'Natureza e trilhas na Lapônia', why: 'Trilhas e mirantes.' },
+    husky: { paikka: (n) => `Safáris de husky em ${n}`, lappi: 'Safáris de husky na Lapônia', why: 'Voltas curtas e passeios longos.' },
+    stays: { paikka: (n) => `Hotéis e cabanas em ${n}`, lappi: 'Hotéis e cabanas na Lapônia', why: 'Hotéis, cabanas e iglus de vidro.' },
+    transport: { paikka: (n) => `Como chegar a ${n}`, lappi: 'Como circular pela Lapônia', why: 'Ônibus do aeroporto, trens, carros de aluguel e táxis.' },
+    bars: { paikka: (n) => `Bares e pubs em ${n}`, lappi: 'Bares e pubs na Lapônia', why: 'Bares para começar a noite.' },
   },
   'zh-CN': {
-    ski: (c) => `${c}：雪道、缆车与滑雪学校`, skiWhy: '雪道、缆车和滑雪学校。',
-    nature: (c) => `${c}：国家公园与路线`, natureWhy: '路线和观景点。',
-    husky: (c) => `${c}：附近的哈士奇雪橇`, huskyWhy: '短途雪橇体验和长途行程。',
-    stays: (c) => `${c}：住宿`, staysWhy: '酒店、木屋和玻璃冰屋。',
-    transport: (c) => `${c}：交通指南`, transportWhy: '机场巴士、火车、租车和出租车。',
-    bars: (c) => `${c}：酒吧、鸡尾酒与精酿啤酒`, barsWhy: '适合开启夜晚的酒吧。',
+    ski: { paikka: (n) => `${n}的雪道与缆车`, lappi: '拉普兰的雪道与缆车', why: '雪道、缆车和滑雪学校。' },
+    nature: { paikka: (n) => `${n}的自然与步道`, lappi: '拉普兰的自然与步道', why: '步道和观景点。' },
+    husky: { paikka: (n) => `${n}的哈士奇雪橇`, lappi: '拉普兰的哈士奇雪橇', why: '短途雪橇体验和长途行程。' },
+    stays: { paikka: (n) => `${n}的酒店与木屋`, lappi: '拉普兰的酒店与木屋', why: '酒店、木屋和玻璃冰屋。' },
+    transport: { paikka: (n) => `如何前往${n}`, lappi: '拉普兰的交通', why: '机场巴士、火车、租车和出租车。' },
+    bars: { paikka: (n) => `${n}的酒吧`, lappi: '拉普兰的酒吧', why: '适合开启夜晚的酒吧。' },
   },
   ko: {
-    ski: (c) => `${c}: 슬로프·리프트·스키 스쿨`, skiWhy: '슬로프, 리프트, 스키 스쿨 정보입니다.',
-    nature: (c) => `${c}: 국립공원과 코스`, natureWhy: '코스와 전망 명소 정보입니다.',
-    husky: (c) => `${c}: 인근 허스키 사파리`, huskyWhy: '짧은 체험과 긴 투어가 있습니다.',
-    stays: (c) => `${c}: 숙소`, staysWhy: '호텔, 오두막, 유리 이글루가 있습니다.',
-    transport: (c) => `${c}: 가는 방법`, transportWhy: '공항버스, 기차, 렌터카, 택시 정보입니다.',
-    bars: (c) => `${c}: 바, 칵테일, 크래프트 맥주`, barsWhy: '저녁을 시작하기 좋은 바입니다.',
+    ski: { paikka: (n) => `${n}의 슬로프와 리프트`, lappi: '라플란드의 슬로프와 리프트', why: '슬로프, 리프트, 스키 스쿨 정보입니다.' },
+    nature: { paikka: (n) => `${n}의 자연과 코스`, lappi: '라플란드의 자연과 코스', why: '코스와 전망 명소 정보입니다.' },
+    husky: { paikka: (n) => `${n}의 허스키 사파리`, lappi: '라플란드의 허스키 사파리', why: '짧은 체험과 긴 투어가 있습니다.' },
+    stays: { paikka: (n) => `${n}의 호텔과 오두막`, lappi: '라플란드의 호텔과 오두막', why: '호텔, 오두막, 유리 이글루가 있습니다.' },
+    transport: { paikka: (n) => `${n} 가는 방법`, lappi: '라플란드 교통', why: '공항버스, 기차, 렌터카, 택시 정보입니다.' },
+    bars: { paikka: (n) => `${n}의 바와 펍`, lappi: '라플란드의 바와 펍', why: '저녁을 시작하기 좋은 바입니다.' },
   },
   fr: {
-    ski: (c) => `${c} : pistes, remontées et écoles de ski`, skiWhy: 'Pistes, remontées et écoles de ski.',
-    nature: (c) => `${c} : parcs nationaux et itinéraires`, natureWhy: 'Sentiers et points de vue.',
-    husky: (c) => `${c} : safaris en husky à proximité`, huskyWhy: 'Courtes balades et longues sorties.',
-    stays: (c) => `${c} : hébergement`, staysWhy: 'Hôtels, chalets et igloos de verre.',
-    transport: (c) => `${c} : comment y aller`, transportWhy: 'Bus d’aéroport, trains, voitures de location et taxis.',
-    bars: (c) => `${c} : bars, cocktails et bières artisanales`, barsWhy: 'Des bars pour commencer la soirée.',
+    ski: { paikka: (n) => `Pistes et remontées à ${n}`, lappi: 'Pistes et remontées en Laponie', why: 'Pistes, remontées et écoles de ski.' },
+    nature: { paikka: (n) => `Nature et sentiers à ${n}`, lappi: 'Nature et sentiers en Laponie', why: 'Sentiers et points de vue.' },
+    husky: { paikka: (n) => `Safaris en husky à ${n}`, lappi: 'Safaris en husky en Laponie', why: 'Courtes balades et longues sorties.' },
+    stays: { paikka: (n) => `Hôtels et chalets à ${n}`, lappi: 'Hôtels et chalets en Laponie', why: 'Hôtels, chalets et igloos de verre.' },
+    transport: { paikka: (n) => `Comment aller à ${n}`, lappi: 'Se déplacer en Laponie', why: 'Bus d’aéroport, trains, voitures de location et taxis.' },
+    bars: { paikka: (n) => `Bars et pubs à ${n}`, lappi: 'Bars et pubs en Laponie', why: 'Des bars pour commencer la soirée.' },
   },
   it: {
-    ski: (c) => `${c}: piste, impianti e scuole di sci`, skiWhy: 'Piste, impianti e scuole di sci.',
-    nature: (c) => `${c}: parchi nazionali e sentieri`, natureWhy: 'Sentieri e punti panoramici.',
-    husky: (c) => `${c}: safari con husky nelle vicinanze`, huskyWhy: 'Giri brevi ed escursioni lunghe.',
-    stays: (c) => `${c}: dove dormire`, staysWhy: 'Hotel, baite e igloo di vetro.',
-    transport: (c) => `${c}: come arrivare`, transportWhy: "Autobus per l'aeroporto, treni, auto a noleggio e taxi.",
-    bars: (c) => `${c}: bar, cocktail e birra artigianale`, barsWhy: 'Bar per iniziare la serata.',
+    ski: { paikka: (n) => `Piste e impianti a ${n}`, lappi: 'Piste e impianti in Lapponia', why: 'Piste, impianti e scuole di sci.' },
+    nature: { paikka: (n) => `Natura e sentieri a ${n}`, lappi: 'Natura e sentieri in Lapponia', why: 'Sentieri e punti panoramici.' },
+    husky: { paikka: (n) => `Safari con husky a ${n}`, lappi: 'Safari con husky in Lapponia', why: 'Giri brevi ed escursioni lunghe.' },
+    stays: { paikka: (n) => `Hotel e baite a ${n}`, lappi: 'Hotel e baite in Lapponia', why: 'Hotel, baite e igloo di vetro.' },
+    transport: { paikka: (n) => `Come arrivare a ${n}`, lappi: 'Muoversi in Lapponia', why: 'Autobus per l’aeroporto, treni, auto a noleggio e taxi.' },
+    bars: { paikka: (n) => `Bar e pub a ${n}`, lappi: 'Bar e pub in Lapponia', why: 'Bar per iniziare la serata.' },
   },
   nl: {
-    ski: (c) => `${c}: pistes, liften en skischolen`, skiWhy: 'Pistes, liften en skischolen.',
-    nature: (c) => `${c}: nationale parken en routes`, natureWhy: 'Routes en uitzichtpunten.',
-    husky: (c) => `${c}: huskysafari's in de buurt`, huskyWhy: 'Korte ritten en lange tochten.',
-    stays: (c) => `${c}: overnachten`, staysWhy: 'Hotels, huisjes en glazen iglo’s.',
-    transport: (c) => `${c}: bereikbaarheid`, transportWhy: 'Luchthavenbussen, treinen, huurauto’s en taxi’s.',
-    bars: (c) => `${c}: bars, cocktails en craft beer`, barsWhy: 'Bars voor het begin van de avond.',
+    ski: { paikka: (n) => `Pistes en liften in ${n}`, lappi: 'Pistes en liften in Lapland', why: 'Pistes, liften en skischolen.' },
+    nature: { paikka: (n) => `Natuur en routes in ${n}`, lappi: 'Natuur en routes in Lapland', why: 'Routes en uitzichtpunten.' },
+    husky: { paikka: (n) => `Huskysafari’s in ${n}`, lappi: 'Huskysafari’s in Lapland', why: 'Korte ritten en lange tochten.' },
+    stays: { paikka: (n) => `Hotels en huisjes in ${n}`, lappi: 'Hotels en huisjes in Lapland', why: 'Hotels, huisjes en glazen iglo’s.' },
+    transport: { paikka: (n) => `Zo komt u in ${n}`, lappi: 'Reizen door Lapland', why: 'Luchthavenbussen, treinen, huurauto’s en taxi’s.' },
+    bars: { paikka: (n) => `Bars en pubs in ${n}`, lappi: 'Bars en pubs in Lapland', why: 'Bars voor het begin van de avond.' },
   },
   sv: {
-    ski: (c) => `${c}: pister, liftar och skidskolor`, skiWhy: 'Pister, liftar och skidskolor.',
-    nature: (c) => `${c}: nationalparker och leder`, natureWhy: 'Leder och utsiktsplatser.',
-    husky: (c) => `${c}: huskysafarier i närheten`, huskyWhy: 'Korta åkturer och långa utflykter.',
-    stays: (c) => `${c}: boende`, staysWhy: 'Hotell, stugor och glasigloor.',
-    transport: (c) => `${c}: så tar du dig dit`, transportWhy: 'Flygbussar, tåg, hyrbilar och taxi.',
-    bars: (c) => `${c}: barer, cocktails och hantverksöl`, barsWhy: 'Barer att börja kvällen på.',
+    ski: { paikka: (n) => `Pister och liftar i ${n}`, lappi: 'Pister och liftar i Lappland', why: 'Pister, liftar och skidskolor.' },
+    nature: { paikka: (n) => `Natur och leder i ${n}`, lappi: 'Natur och leder i Lappland', why: 'Leder och utsiktsplatser.' },
+    husky: { paikka: (n) => `Huskysafarier i ${n}`, lappi: 'Huskysafarier i Lappland', why: 'Korta åkturer och långa utflykter.' },
+    stays: { paikka: (n) => `Hotell och stugor i ${n}`, lappi: 'Hotell och stugor i Lappland', why: 'Hotell, stugor och glasigloor.' },
+    transport: { paikka: (n) => `Så tar du dig till ${n}`, lappi: 'Så reser du i Lappland', why: 'Flygbussar, tåg, hyrbilar och taxi.' },
+    bars: { paikka: (n) => `Barer och pubar i ${n}`, lappi: 'Barer och pubar i Lappland', why: 'Barer att börja kvällen på.' },
   },
 };
 
-// Category colours mirrored from shared/EcosystemMenu CAT_RGB so the network
-// reads colour-coded everywhere, not as a wall of identical dark cards.
-export const ACCENT = {
-  stay: '#F9A8D4',      // vibe pink
-  activity: '#A5F3FC',  // arctic cyan
-  food: '#FED7AA',      // orange
-  transport: '#BAE6FD', // sky blue
-  guide: '#A7F3D0',     // aurora green
-  ski: '#BAE6FD',       // aurora blue
-} as const;
-
-/** Our town -> the LaplandBars town page(s) covering it (laplandbars-new/src/data/barCities.ts
- *  BAR_CITIES). Pyhä and Luosto are two pages there and one here. Towns missing from this map have
- *  no page on LaplandBars. */
-const BARS_CITY: Record<string, { slug: string; name: string }[]> = {
-  rovaniemi: [{ slug: 'rovaniemi', name: 'Rovaniemi' }],
-  levi: [{ slug: 'levi', name: 'Levi' }],
-  yllas: [{ slug: 'yllas', name: 'Ylläs' }],
-  saariselka: [{ slug: 'saariselka', name: 'Saariselkä' }],
-  ruka: [{ slug: 'ruka', name: 'Ruka' }],
-  'pyha-luosto': [{ slug: 'pyha', name: 'Pyhä' }, { slug: 'luosto', name: 'Luosto' }],
-  salla: [{ slug: 'salla', name: 'Salla' }],
+/**
+ * Saman paikkakunnan sivu muilla sivustoilla (sivukartoista 25.12.2026, sama polku kaikilla 12 kielellä).
+ * Paikka, jota ei ole tässä, saa linkin sivuston etusivulle ja nimen, joka puhuu koko Lapista.
+ */
+const SIVUT: Record<Exclude<Aihe, 'bars'>, { juuri: string; sivu: Record<string, string> }> = {
+  ski: {
+    juuri: 'https://laplandskiresorts.com',
+    sivu: { levi: '/resort/levi/', yllas: '/resort/yllas/', ruka: '/resort/ruka/', saariselka: '/resort/saariselka/', salla: '/resort/salla/', pyha: '/resort/pyha/', luosto: '/resort/luosto/' },
+  },
+  nature: { juuri: 'https://laplandnature.com', sivu: {} },
+  husky: {
+    juuri: 'https://laplandhuskysafaris.com',
+    sivu: { rovaniemi: '/husky-safari-rovaniemi/', levi: '/husky-safari-levi/', saariselka: '/husky-safari-saariselka/', ruka: '/husky-safari-ruka/' },
+  },
+  stays: {
+    juuri: 'https://laplandstays.com',
+    sivu: {
+      rovaniemi: '/destinations/rovaniemi/', levi: '/destinations/levi/', saariselka: '/destinations/saariselka/', inari: '/destinations/inari/', yllas: '/destinations/yllas/',
+      ruka: '/destinations/ruka/', 'pyha-luosto': '/destinations/pyha-luosto/', sodankyla: '/cabins/sodankyla/', kittila: '/cabins/kittila/', muonio: '/cabins/muonio/', salla: '/cabins/salla/',
+    },
+  },
+  transport: {
+    juuri: 'https://laplandtransport.com',
+    sivu: {
+      oulu: '/city/oulu/', rovaniemi: '/city/rovaniemi/', levi: '/city/levi/', saariselka: '/city/saariselka/', kemi: '/city/kemi/', yllas: '/city/yllas/', kittila: '/city/kittila/', ivalo: '/city/ivalo/',
+    },
+  },
 };
 
-export function getCrossLinks(city: City, lang: Lang = 'en'): CrossLink[] {
-  const t = CL[lang] ?? CL.en;
-  const links: CrossLink[] = [];
+/** Mitä aiheita paikkakunnan sivulla on. Pyhän ja Luoston rinteet ja baarit ovat muilla sivustoilla kahdella sivulla. */
+const AIHEET: Record<string, readonly (readonly [Aihe, string?])[]> = {
+  oulu: [['stays'], ['transport']],
+  rovaniemi: [['husky'], ['stays'], ['transport'], ['bars']],
+  levi: [['ski'], ['husky'], ['stays'], ['transport'], ['bars']],
+  saariselka: [['ski'], ['nature'], ['husky'], ['stays'], ['transport'], ['bars']],
+  inari: [['nature'], ['husky'], ['stays'], ['transport']],
+  kemi: [['nature'], ['stays'], ['transport']],
+  yllas: [['ski'], ['nature'], ['husky'], ['stays'], ['transport'], ['bars']],
+  ruka: [['ski'], ['husky'], ['stays'], ['transport'], ['bars']],
+  'pyha-luosto': [['ski', 'pyha'], ['ski', 'luosto'], ['stays'], ['transport'], ['bars', 'pyha'], ['bars', 'luosto']],
+  sodankyla: [['nature'], ['stays'], ['transport']],
+  kittila: [['nature'], ['husky'], ['stays'], ['transport']],
+  ivalo: [['nature'], ['husky'], ['stays'], ['transport']],
+  muonio: [['nature'], ['husky'], ['stays'], ['transport']],
+  salla: [['ski'], ['nature'], ['stays'], ['transport'], ['bars']],
+};
 
-  // Ski-resort cities → ski-resort spoke
-  if (city.tag === 'Ski resort' || ['levi', 'yllas', 'ruka', 'pyha-luosto', 'saariselka', 'salla'].includes(city.slug)) {
-    links.push({
-      site: 'LaplandSkiResorts',
-      url: sisterHref('https://laplandskiresorts.com', lang),
-      label: t.ski(city.name),
-      why: t.skiWhy,
-      accent: ACCENT.ski,
-    });
-  }
-
-  // Wilderness / cultural-anchor → nature spoke
-  if (city.tag === 'Wilderness premium' || city.tag === 'Cultural anchor' || ['muonio', 'salla', 'pyha-luosto', 'saariselka'].includes(city.slug)) {
-    links.push({
-      site: 'LaplandNature',
-      url: sisterHref('https://laplandnature.com', lang),
-      label: t.nature(city.name),
-      why: t.natureWhy,
-      accent: ACCENT.guide,
-    });
-  }
-
-  // Husky safaris are everywhere — anchor cities especially
-  if (['rovaniemi', 'levi', 'saariselka', 'yllas', 'kittila', 'ivalo', 'inari'].includes(city.slug)) {
-    links.push({
-      site: 'LaplandHuskySafaris',
-      url: sisterHref('https://laplandhuskysafaris.com', lang),
-      label: t.husky(city.name),
-      why: t.huskyWhy,
-      accent: ACCENT.activity,
-    });
-  }
-
-  // Always present:
-  links.push(
-    {
-      site: 'LaplandStays',
-      url: sisterHref('https://laplandstays.com', lang),
-      label: t.stays(city.name),
-      why: t.staysWhy,
-      accent: ACCENT.stay,
-    },
-    {
-      site: 'LaplandTransport',
-      url: sisterHref('https://laplandtransport.com', lang),
-      label: t.transport(city.name),
-      why: t.transportWhy,
-      accent: ACCENT.transport,
-    },
-  );
-
-  // LaplandBars has its own page for these towns only; elsewhere the card would land on its
-  // front page and promise a town the site does not cover, so there is no card.
-  for (const b of BARS_CITY[city.slug] ?? []) {
-    links.push({
-      site: 'LaplandBars',
-      url: `https://laplandbars.com${LANG_PREFIX[lang] ? `/${LANG_PREFIX[lang]}` : ''}/city/${b.slug}/`,
-      label: t.bars(b.name),
-      why: t.barsWhy,
-      accent: ACCENT.food,
-    });
-  }
-
-  return links;
+export function getCrossLinks(slug: string, lang: Lang): CrossLink[] {
+  const t = T[lang] ?? T.en;
+  return (AIHEET[slug] ?? []).map(([aihe, oma]) => {
+    const s = oma ?? slug;
+    const nimi = () => t[aihe].paikka(nimiLauseessa(s, lang), s);
+    if (aihe === 'bars') return { url: sisterHref(`https://laplandbars.com/city/${s}/`, lang), label: nimi(), why: t.bars.why };
+    const { juuri, sivu } = SIVUT[aihe];
+    return { url: sisterHref(`${juuri}${sivu[s] ?? '/'}`, lang), label: sivu[s] ? nimi() : t[aihe].lappi, why: t[aihe].why };
+  });
 }
 
-/** Adjacent / nearby cities by region + drive time.
- *  Drives the "Nearby in the North" section on each city page. */
+/** Lähimmät muut paikkakunnat, enintään neljä. */
 export const NEARBY: Record<string, string[]> = {
   oulu: ['kemi', 'ruka'],
   rovaniemi: ['kemi', 'levi', 'sodankyla', 'pyha-luosto'],

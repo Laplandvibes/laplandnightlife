@@ -29,6 +29,7 @@ export const IMG = {
   pubScene: '/images/drive/pubScene.webp',
   hulluPoro: '/images/ilta/hullu-poro-areena.webp',
   riekonlinna: '/images/ilta/riekonlinna.webp',
+  retket: '/images/ilta/revontulet-koivut.webp',
 
   // Tapahtumat. Kuva sanoo saman kuin kortti: tapahtuma tai sen paikka. Muualla otetun kuvan paikka on tekijärivissä (`pictured`).
   eventIjahisIdja: '/images/drive/eventIjahisIdja.webp',
@@ -56,4 +57,11 @@ export const IMG = {
   summerJazz: '/images/drive/summerJazz.webp',
   summerAirGuitar: '/images/drive/summerAirGuitar.webp',
   summerTunturi: '/images/ilta/tunturi-ilta.webp',
+};
+
+/** Baarien omat kuvat paikkakuntasivun korteissa (samat kuin laplandbars.comissa, tekijät data/photoCredits.ts). */
+export const PAIKKAKUVAT: Record<string, string> = {
+  'levi|Hullu Poro Areena': '/images/venues/hullu-poro-areena.webp',
+  'levi|Ihku': '/images/venues/bar-ihku.webp',
+  "levi|V'inkkari": '/images/venues/v-inkkari.webp',
 };
