@@ -31,7 +31,6 @@ export default function Newsletter() {
       source="laplandnightlife"
       lang={lang}
       intro={JOHDANTO}
-      topColor="var(--color-night)"
       supabaseUrl={SUPABASE_URL}
       supabaseAnonKey={SUPABASE_ANON_KEY}
       onSubscribed={trackNewsletterSignup}

@@ -23,6 +23,8 @@ import { trackPageView } from './lib/analytics';
 import { useHtmlLang, useLocalePath, useLang } from './i18n/useLang';
 import { COPY, loadCopy, isCopyLoaded } from './locales/copy';
 import { isCityOverlayLoaded, loadCityOverlays } from './data/cityI18n';
+import { lataaSeo, onSeoLadattu } from './locales/seo';
+import OsioonVieritys from './shared/OsioonVieritys';
 import LocaleAutoRedirect from './i18n/LocaleAutoRedirect';
 import { AppPromoNudge } from './components/AppPromo';
 import { CreditsProvider, PhotoCreditList } from './components/PhotoCredit';
@@ -47,19 +49,19 @@ import { CreditsProvider, PhotoCreditList } from './components/PhotoCredit';
 function MainOrDiv({ children }: { children?: ReactNode }) {
   const { pathname } = useLocation();
   const Tag = /(^|\/)terms\/?$/.test(pathname) ? 'div' : 'main';
-  return <Tag>{children}</Tag>;
+  return <Tag className="lv-light">{children}</Tag>;
 }
 
 function CopyGate({ children }: { children: React.ReactNode }) {
   const lang = useLang();
   const [, bump] = useReducer((x: number) => x + 1, 0);
-  const ready = isCopyLoaded(lang) && isCityOverlayLoaded(lang);
+  const ready = isCopyLoaded(lang) && isCityOverlayLoaded(lang) && onSeoLadattu(lang);
   useEffect(() => {
     let alive = true;
-    if (!ready) Promise.all([loadCopy(lang), loadCityOverlays(lang)]).then(() => { if (alive) bump(); });
+    if (!ready) Promise.all([loadCopy(lang), loadCityOverlays(lang), lataaSeo(lang)]).then(() => { if (alive) bump(); });
     return () => { alive = false; };
   }, [lang, ready]);
-  if (!ready) return <div className="min-h-screen bg-night" />;
+  if (!ready) return <div className="min-h-screen bg-[#F1F6FC]" />;
   return <>{children}</>;
 }
 
@@ -82,6 +84,8 @@ function usePillarLinks() {
     { name: c.events, href: to('/events') },
     { name: c.photography, href: to('/photography') },
     { name: c.summer, href: to('/summer-nights') },
+    { name: c.newYear, href: to('/new-year') },
+    { name: c.tips, href: to('/tips') },
   ];
 }
 
@@ -101,8 +105,9 @@ function FooterWithLocale() {
 
 function AppLayout() {
   return (
-    <div className="min-h-screen bg-night text-white">
+    <div className="min-h-screen bg-[#F1F6FC] text-[#0F172A]">
       <ScrollToTop />
+      <OsioonVieritys />
       <LocaleAutoRedirect />
       <LocaleSync />
       <CopyGate>
@@ -143,8 +148,7 @@ function AppLayout() {
           })()}
         </Routes>
         </Suspense>
-        {/* Sivun valokuvien tekijät ja lisenssit linkkeinä (CC BY / BY-SA). Korttien
-            päällä merkintä on pelkkää tekstiä, koska kortti on itse linkki. */}
+        {/* Kumppanilinkeistä kertova lause ja kuvien tekijät yhtenä rivinä sivun lopussa. */}
         <PhotoCreditList />
       </MainOrDiv>
       </CreditsProvider>

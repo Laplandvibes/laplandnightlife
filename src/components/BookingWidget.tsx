@@ -1,8 +1,8 @@
-import { useEffect, useRef, useState, type FormEvent } from 'react';
-import { Hotel, Plane, Car, Search, MapPin, Calendar, Users, ChevronDown } from 'lucide-react';
+import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { buildAffiliateHref } from './AffiliateCTA';
 import { buildTripFlightUrl, buildTripFlightHome } from '../lib/tripcom';
 import { useLang } from '../i18n/useLang';
+import { Nuoli } from './evOsat';
 import { COPY } from '../locales/copy';
 
 /**
@@ -116,21 +116,16 @@ export default function BookingWidget() {
     window.open(href, '_blank', 'noopener');
   }
 
-  const tabBtn = (active: boolean) =>
-    `flex-1 min-w-0 flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 py-3 sm:py-4 px-1 sm:px-3 font-body font-semibold text-[0.7rem] sm:text-sm uppercase tracking-wider transition-all ${
-      active
-        ? 'text-pink border-b-2 border-pink'
-        : 'text-white/80 border-b-2 border-transparent hover:text-white'
-    }`;
-
-  // 🔴 `[color-scheme:dark]` on PAKKO type="date"-kentassa: ilman sita selain
-  // piirtaa natiivin kalenteri-ikonin TUMMANA tummalle taustalle, jolloin se on
-  // kaytannossa nakymaton (Vesa 9.9.: "kalenteri-ikonit varsinkin"). Se ei ole
-  // Tailwind-vari vaan selaimen oma UI-kerros — luokka `text-white` ei yllä siihen.
-  const inputCls =
-    'w-full bg-night-light/60 backdrop-blur-sm text-white [color-scheme:dark] border border-white/10 rounded-lg px-3 sm:px-4 py-3 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-pink/50 focus:border-pink/40 transition-colors';
-  const labelCls =
-    'block text-[0.65rem] font-bold uppercase tracking-[0.18em] text-white/75 mb-1.5';
+  const id = useId();
+  /** Kenttä nimineen: label osoittaa kenttään, joten ruudunlukija ja napautus toimivat. */
+  const kentta = (avain: string, nimi: string, sisus: (k: string) => ReactNode) => (
+    <div>
+      <label htmlFor={`${id}-${avain}`}>{nimi}</label>
+      {sisus(`${id}-${avain}`)}
+    </div>
+  );
+  const paiva = (avain: string, nimi: string, arvo: string, aseta: (v: string) => void) =>
+    kentta(avain, nimi, (k) => <input id={k} type="date" value={arvo} onFocus={trackStart} onChange={(e) => aseta(e.target.value)} />);
 
   return (
     <form
@@ -146,143 +141,69 @@ export default function BookingWidget() {
         const el = e.target as HTMLInputElement;
         track('booking_blocked', { ...funnelData, tab, reason: el.type === 'date' ? 'dates' : 'field' });
       }}
-      className="bg-night/80 backdrop-blur-md border border-white/10 rounded-2xl shadow-[0_20px_60px_-20px_rgba(0,0,0,0.6)] overflow-hidden w-full"
+      className="w-full"
     >
-      <div className="flex border-b border-white/10">
-        <button type="button" onClick={() => setTab('hotels')} className={tabBtn(tab === 'hotels')}>
-          <Hotel size={16} className="shrink-0" />
-          <span className="sm:hidden">{c.tabHotelsShort}</span>
-          <span className="hidden sm:inline">{c.tabHotels}</span>
-        </button>
-        <button type="button" onClick={() => setTab('flights')} className={tabBtn(tab === 'flights')}>
-          <Plane size={16} className="shrink-0" />
-          <span>{c.tabFlights}</span>
-        </button>
-        <button type="button" onClick={() => setTab('cars')} className={tabBtn(tab === 'cars')}>
-          <Car size={16} className="shrink-0" />
-          <span className="sm:hidden">{c.tabCarsShort}</span>
-          <span className="hidden sm:inline">{c.tabCars}</span>
-        </button>
+      <div className="yo-haku-valilehdet">
+        {([['hotels', c.tabHotels, c.tabHotelsShort], ['flights', c.tabFlights, c.tabFlights], ['cars', c.tabCars, c.tabCarsShort]] as const).map(([avain, nimi, lyhyt]) => (
+          <button key={avain} type="button" aria-pressed={tab === avain} onClick={() => setTab(avain)}>
+            <span className="sm:hidden">{lyhyt}</span>
+            <span className="hidden sm:inline">{nimi}</span>
+          </button>
+        ))}
       </div>
 
-      <div className="p-4 sm:p-6">
+      <div className="yo-haku-kentat">
         {tab === 'hotels' && (
-          <div className="grid sm:grid-cols-2 gap-4">
-            <div>
-              <label className={labelCls}>
-                <MapPin size={10} className="inline mr-1" />
-                {c.destination}
-              </label>
-              <input
-                aria-label={c.destination}
-                value={destination}
-                onFocus={trackStart}
-                onChange={(e) => setDestination(e.target.value)}
-                className={inputCls}
-                placeholder={c.placeholderDest}
-              />
-            </div>
-            <div>
-              <label className={labelCls}>
-                <Users size={10} className="inline mr-1" />
-                {c.guests}
-              </label>
-              <div className="relative">
-                <select aria-label={c.guests} value={guests} onFocus={trackStart} onChange={(e) => setGuests(e.target.value)} className={`${inputCls} appearance-none pr-9 sm:pr-10`}>
-                  <option value="1">{c.g1}</option>
-                  <option value="2">{c.g2}</option>
-                  <option value="3">{c.g3}</option>
-                  <option value="4">{c.g4}</option>
-                </select>
-                <ChevronDown className="w-4 h-4 absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-white/60" aria-hidden="true" />
-              </div>
-            </div>
-            <div>
-              <label className={labelCls}>
-                <Calendar size={10} className="inline mr-1" />
-                {c.checkin}
-              </label>
-              <input aria-label={c.checkin} type="date" value={checkin} onFocus={trackStart} onChange={(e) => setCheckin(e.target.value)} className={inputCls} />
-            </div>
-            <div>
-              <label className={labelCls}>
-                <Calendar size={10} className="inline mr-1" />
-                {c.checkout}
-              </label>
-              <input aria-label={c.checkout} type="date" value={checkout} onFocus={trackStart} onChange={(e) => setCheckout(e.target.value)} className={inputCls} />
-            </div>
-          </div>
+          <>
+            {kentta('kohde', c.destination, (k) => (
+              <input id={k} value={destination} onFocus={trackStart} onChange={(e) => setDestination(e.target.value)} placeholder={c.placeholderDest} />
+            ))}
+            {kentta('vieraat', c.guests, (k) => (
+              <select id={k} value={guests} onFocus={trackStart} onChange={(e) => setGuests(e.target.value)}>
+                <option value="1">{c.g1}</option>
+                <option value="2">{c.g2}</option>
+                <option value="3">{c.g3}</option>
+                <option value="4">{c.g4}</option>
+              </select>
+            ))}
+            {paiva('tulo', c.checkin, checkin, setCheckin)}
+            {paiva('lahto', c.checkout, checkout, setCheckout)}
+          </>
         )}
-
         {tab === 'flights' && (
-          <div className="grid sm:grid-cols-2 gap-4">
-            <div>
-              <label className={labelCls}>{c.from}</label>
-              <input aria-label={c.from} value={origin} onFocus={trackStart} onChange={(e) => setOrigin(e.target.value.toUpperCase())} className={inputCls} maxLength={3} />
-            </div>
-            <div>
-              <label className={labelCls}>{c.to}</label>
-              <input aria-label={c.to} value={destination} onFocus={trackStart} onChange={(e) => setDestination(e.target.value)} className={inputCls} placeholder={c.placeholderTo} />
-            </div>
-            <div>
-              <label className={labelCls}>{c.depart}</label>
-              <input aria-label={c.depart} type="date" value={checkin} onFocus={trackStart} onChange={(e) => setCheckin(e.target.value)} className={inputCls} />
-            </div>
-            <div>
-              <label className={labelCls}>{c.return}</label>
-              <input aria-label={c.return} type="date" value={checkout} onFocus={trackStart} onChange={(e) => setCheckout(e.target.value)} className={inputCls} />
-            </div>
-          </div>
+          <>
+            {kentta('mista', c.from, (k) => (
+              <input id={k} value={origin} onFocus={trackStart} onChange={(e) => setOrigin(e.target.value.toUpperCase())} maxLength={3} />
+            ))}
+            {kentta('minne', c.to, (k) => (
+              <input id={k} value={destination} onFocus={trackStart} onChange={(e) => setDestination(e.target.value)} placeholder={c.placeholderTo} />
+            ))}
+            {paiva('meno', c.depart, checkin, setCheckin)}
+            {paiva('paluu', c.return, checkout, setCheckout)}
+          </>
         )}
-
         {tab === 'cars' && (
-          <div className="grid sm:grid-cols-2 gap-4">
-            <div>
-              <label className={labelCls}>{c.pickup}</label>
-              <input aria-label={c.pickup} value={pickup} onFocus={trackStart} onChange={(e) => setPickup(e.target.value.toUpperCase())} className={inputCls} maxLength={3} placeholder={c.placeholderPickup} />
-            </div>
-            <div>
-              <label className={labelCls}>{c.drivers}</label>
-              <div className="relative">
-                <select aria-label={c.drivers} value={guests} onFocus={trackStart} onChange={(e) => setGuests(e.target.value)} className={`${inputCls} appearance-none pr-9 sm:pr-10`}>
-                  <option value="1">{c.d1}</option>
-                  <option value="2">{c.d2}</option>
-                </select>
-                <ChevronDown className="w-4 h-4 absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-white/60" aria-hidden="true" />
-              </div>
-            </div>
-            <div>
-              <label className={labelCls}>{c.pickupDate}</label>
-              <input aria-label={c.pickupDate} type="date" value={checkin} onFocus={trackStart} onChange={(e) => setCheckin(e.target.value)} className={inputCls} />
-            </div>
-            <div>
-              <label className={labelCls}>{c.dropoff}</label>
-              <input aria-label={c.dropoff} type="date" value={checkout} onFocus={trackStart} onChange={(e) => setCheckout(e.target.value)} className={inputCls} />
-            </div>
-          </div>
+          <>
+            {kentta('nouto', c.pickup, (k) => (
+              <input id={k} value={pickup} onFocus={trackStart} onChange={(e) => setPickup(e.target.value.toUpperCase())} maxLength={3} placeholder={c.placeholderPickup} />
+            ))}
+            {kentta('kuljettajat', c.drivers, (k) => (
+              <select id={k} value={guests} onFocus={trackStart} onChange={(e) => setGuests(e.target.value)}>
+                <option value="1">{c.d1}</option>
+                <option value="2">{c.d2}</option>
+              </select>
+            ))}
+            {paiva('noutopaiva', c.pickupDate, checkin, setCheckin)}
+            {paiva('palautus', c.dropoff, checkout, setCheckout)}
+          </>
         )}
-
-        <button
-          type="submit"
-          className="mt-5 w-full bg-[#DB2777] hover:bg-[#BE185D] text-white font-bold py-3.5 sm:py-4 rounded-xl transition-all duration-300 text-xs sm:text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2 sm:gap-2.5 hover:shadow-xl hover:shadow-black/40 hover:-translate-y-0.5 active:translate-y-0"
-        >
-          <Search size={16} className="shrink-0 sm:hidden" />
-          <Search size={18} className="shrink-0 hidden sm:inline-block" />
-          {tab === 'hotels' && (
-            <>
-              <span className="sm:hidden">{c.searchHotelsShort}</span>
-              <span className="hidden sm:inline">{c.searchHotels}</span>
-            </>
-          )}
-          {tab === 'flights' && <span>{c.searchFlights}</span>}
-          {tab === 'cars' && <span>{c.searchCars}</span>}
-          <span className="opacity-60">→</span>
-        </button>
-
-        <p className="text-center text-xs text-white/75 mt-3">
-          {tab === 'flights' ? c.poweredTrip : c.poweredExpedia}
-        </p>
       </div>
+
+      <button type="submit" className="ev-nappi ev-nappi--teko mt-5 w-full">
+        {tab === 'hotels' ? <><span className="sm:hidden">{c.searchHotelsShort}</span><span className="hidden sm:inline">{c.searchHotels}</span></> : tab === 'flights' ? c.searchFlights : c.searchCars}
+        <Nuoli suunta="ulos" />
+      </button>
+      <p className="yo-haku-alaviite">{tab === 'flights' ? c.poweredTrip : c.poweredExpedia}</p>
     </form>
   );
 }

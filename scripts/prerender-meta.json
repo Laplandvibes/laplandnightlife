@@ -1,4 +1,454 @@
 {
+  "/": {
+    "en": {
+      "title": "Lapland Nightlife in Rovaniemi and Levi, Bars and Clubs",
+      "description": "From Hullu Poro's 1,700-capacity dance floor to the glass-roof igloo bar in Saariselkä. Bars, clubs and events across 14 towns in Finland's north."
+    },
+    "fi": {
+      "title": "Lapin yöelämä, Levin ja Rovaniemen yökerhot ja klubit",
+      "description": "Hullu Poron 1 700 hengen tanssilattialta Saariselän lasikattoiseen iglubaariin. Baarit, klubit ja tapahtumat 14 pohjoisen paikkakunnalla."
+    },
+    "de": {
+      "title": "Lapplands Nachtleben, Bars, Clubs und Mitternachtssonne",
+      "description": "Von Hullu Poros Tanzfläche für 1.700 Gäste bis zur Iglu-Bar mit Glasdach in Saariselkä. Bars, Clubs und Events in 14 Orten im finnischen Norden."
+    },
+    "ja": {
+      "title": "ラップランドのナイトライフ、バー・クラブと白夜",
+      "description": "Hullu Poroの1,700人ダンスフロアからSaariselkäのガラス屋根イグルーバーまで。北部14都市のバー、クラブ、イベントのガイド。"
+    },
+    "es": {
+      "title": "La noche en Laponia, bares, discotecas y sol de medianoche",
+      "description": "De la pista para 1.700 personas de Hullu Poro al bar iglú con techo de cristal de Saariselkä. Bares, discotecas y eventos en 14 localidades del norte."
+    },
+    "pt-BR": {
+      "title": "Noites na Lapônia, bares, baladas e sol da meia-noite",
+      "description": "Da pista para 1.700 pessoas do Hullu Poro ao bar iglu com teto de vidro de Saariselkä. Bares, baladas e eventos em 14 cidades do norte finlandês."
+    },
+    "zh-CN": {
+      "title": "拉普兰夜生活，酒吧、夜店与午夜阳光",
+      "description": "从Hullu Poro可容纳1,700人的舞池，到萨利色尔卡的玻璃屋顶冰屋吧。芬兰北部14座城镇的酒吧、夜店与活动指南。"
+    },
+    "ko": {
+      "title": "라플란드 나이트라이프, 바와 클럽, 백야",
+      "description": "Hullu Poro의 1,700명 플로어부터 사리셀카의 유리 지붕 이글루 바까지. 북부 14개 도시의 바, 클럽, 이벤트 가이드."
+    },
+    "fr": {
+      "title": "Nuits de Laponie, bars, clubs et soleil de minuit",
+      "description": "De la salle de 1 700 places du Hullu Poro à l'igloo-bar au toit de verre de Saariselkä. Bars, clubs et événements dans 14 localités du Nord finlandais."
+    },
+    "it": {
+      "title": "Notti in Lapponia, bar, club e sole di mezzanotte",
+      "description": "Dalla pista da 1.700 persone dell'Hullu Poro all'igloo bar con tetto di vetro di Saariselkä. Bar, club ed eventi in 14 località del nord finlandese."
+    },
+    "nl": {
+      "title": "Nachtleven in Lapland, bars, clubs en middernachtzon",
+      "description": "Van de dansvloer voor 1.700 man in Hullu Poro tot de iglobar met glazen dak in Saariselkä. Bars, clubs en evenementen in 14 plaatsen in het noorden."
+    },
+    "sv": {
+      "title": "Lapplands nattliv, barer, klubbar och midnattssol",
+      "description": "Från Hullu Poros dansgolv för 1 700 gäster till igloobaren med glastak i Saariselkä. Barer, klubbar och evenemang på 14 orter i norr."
+    }
+  },
+  "/cities": {
+    "en": {
+      "title": "Nightlife in Lapland and the North, Town by Town",
+      "description": "Fourteen towns and five kinds of night, from Oulu’s Rotuaari pedestrian streets to the ski resort in Salla. Every nightlife town, honestly assessed."
+    },
+    "fi": {
+      "title": "Yöelämä Lapissa ja pohjoisessa kaupungeittain",
+      "description": "Neljätoista paikkakuntaa ja viisi erilaista iltaa Oulun Rotuaarin kävelykaduilta Sallan hiihtokeskukseen. Jokainen yöelämäkohde rehellisesti arvioituna."
+    },
+    "de": {
+      "title": "Nachtleben in Lappland und im Norden, Ort für Ort",
+      "description": "Vierzehn Orte und fünf Arten auszugehen, von Oulus Fußgängerzone am Rotuaari bis zum Skigebiet in Salla. Jeder Ort ehrlich bewertet."
+    },
+    "ja": {
+      "title": "ラップランドと北部のナイトライフを町別に",
+      "description": "オウルのロトゥアーリ歩行者天国からサッラのスキーリゾートまで、14の町と5種類の夜。ナイトライフのある町を正直に評価しました。"
+    },
+    "es": {
+      "title": "Vida nocturna en Laponia y el norte, ciudad a ciudad",
+      "description": "Catorce localidades y cinco tipos de noche, de las calles peatonales de Rotuaari en Oulu a la estación de esquí de Salla. Todo valorado con franqueza."
+    },
+    "pt-BR": {
+      "title": "Vida noturna na Lapônia e no norte, cidade a cidade",
+      "description": "Catorze cidades e cinco tipos de noite, das ruas de pedestres de Rotuaari, em Oulu, à estação de esqui de Salla. Tudo avaliado com franqueza."
+    },
+    "zh-CN": {
+      "title": "拉普兰与芬兰北部夜生活，按城镇查看",
+      "description": "拉普兰与芬兰北部的夜生活，从奥卢的罗图阿里步行街到萨拉的滑雪场，共十四座城镇、五种夜晚。每个地方都如实评价。"
+    },
+    "ko": {
+      "title": "라플란드와 북부의 나이트라이프, 도시별 안내",
+      "description": "오울루의 로투아리 보행자 거리부터 살라의 스키 리조트까지, 14개 도시와 다섯 가지 밤. 도시마다 솔직하게 평가했습니다."
+    },
+    "fr": {
+      "title": "Vie nocturne en Laponie et dans le Nord, ville par ville",
+      "description": "Quatorze localités et cinq façons de sortir, des rues piétonnes de Rotuaari à Oulu jusqu’à la station de ski de Salla. Chaque ville, en toute franchise."
+    },
+    "it": {
+      "title": "Vita notturna in Lapponia e al nord, città per città",
+      "description": "Quattordici località e cinque tipi di serata, dalle vie pedonali di Rotuaari a Oulu fino alla stazione sciistica di Salla. Giudizi sinceri."
+    },
+    "nl": {
+      "title": "Uitgaan in Lapland en het noorden, plaats voor plaats",
+      "description": "Veertien plaatsen en vijf soorten avonden, van de voetgangersstraten rond Rotuaari in Oulu tot het skigebied in Salla. Eerlijk beoordeeld."
+    },
+    "sv": {
+      "title": "Nattliv i Lappland och norra Finland, ort för ort",
+      "description": "Fjorton orter och fem sorters kvällar, från gågatorna vid Rotuaari i Uleåborg till skidorten i Salla. Varje ort ärligt bedömd."
+    }
+  },
+  "/nightclubs": {
+    "en": {
+      "title": "Nightclubs in Lapland. Rovaniemi, Levi, Ylläs and Oulu",
+      "description": "Four ways to go out in the North. Hullu Poro Areena's 1,700-capacity floor in Levi, the Oulu and Rovaniemi club circuits and the hotel-bar resorts."
+    },
+    "fi": {
+      "title": "Yökerhot ja livemusiikki Lapissa. Levi, Rovaniemi ja Oulu",
+      "description": "Neljä tapaa lähteä ulos pohjoisessa. Hullu Poro Areenan 1 700 hengen lattia Levillä, Oulun ja Rovaniemen klubikierrokset sekä tunturikylien hotellibaarit."
+    },
+    "de": {
+      "title": "Nachtclubs und Livemusik in Lappland. Levi und Rovaniemi",
+      "description": "Vier Arten, im Norden auszugehen. Die Hullu Poro Areena mit 1.700 Plätzen in Levi, die Club-Runden von Oulu und Rovaniemi und die Hotelbar-Resorts."
+    },
+    "ja": {
+      "title": "ラップランドのナイトクラブとライブ音楽",
+      "description": "北の夜遊びを4層で解説。レヴィのHullu Poro Areena（1,700人収容）、オウルとロヴァニエミのクラブ街、そして山岳リゾートのホテルバー。"
+    },
+    "es": {
+      "title": "Discotecas y música en vivo en Laponia. Levi y Rovaniemi",
+      "description": "Cuatro maneras de salir en el norte. La pista para 1.700 de Hullu Poro Areena en Levi, los circuitos de Oulu y Rovaniemi y los bares de hotel."
+    },
+    "pt-BR": {
+      "title": "Casas noturnas e música ao vivo na Lapônia. Levi e Rovaniemi",
+      "description": "Quatro jeitos de sair à noite no norte. A pista para 1.700 do Hullu Poro Areena em Levi, os circuitos de Oulu e Rovaniemi e os bares de hotel."
+    },
+    "zh-CN": {
+      "title": "拉普兰夜店与现场音乐",
+      "description": "在北方享受夜生活的四种方式。莱维Hullu Poro Areena的1,700人舞池、奥卢与罗瓦涅米的夜店街区，以及山地度假村的酒店酒吧。"
+    },
+    "ko": {
+      "title": "라플란드 나이트클럽과 라이브 음악",
+      "description": "북부의 밤을 즐기는 네 가지 방법. 레비 Hullu Poro Areena의 1,700명 플로어, 오울루와 로바니에미의 클럽 거리, 그리고 리조트의 호텔 바."
+    },
+    "fr": {
+      "title": "Discothèques et concerts en Laponie. Levi et Rovaniemi",
+      "description": "Quatre façons de sortir dans le Nord. La salle de 1 700 places du Hullu Poro Areena à Levi, les circuits d'Oulu et Rovaniemi et les bars d'hôtel."
+    },
+    "it": {
+      "title": "Discoteche e musica live in Lapponia. Levi e Rovaniemi",
+      "description": "Quattro modi di uscire la sera al nord. La pista da 1.700 posti dell'Hullu Poro Areena a Levi, i circuiti di Oulu e Rovaniemi e i bar d'hotel."
+    },
+    "nl": {
+      "title": "Nachtclubs en livemuziek in Lapland. Levi en Rovaniemi",
+      "description": "Vier manieren om uit te gaan in het noorden. De vloer voor 1.700 man van Hullu Poro Areena in Levi, de circuits van Oulu en Rovaniemi en de hotelbars."
+    },
+    "sv": {
+      "title": "Nattklubbar och livemusik i Lappland. Levi och Rovaniemi",
+      "description": "Fyra sätt att gå ut i norr. Hullu Poro Areenas golv för 1 700 gäster i Levi, klubbrundorna i Uleåborg och Rovaniemi och fjällens hotellbarer."
+    }
+  },
+  "/aurora-bars": {
+    "en": {
+      "title": "Aurora Bars in Lapland. Igloo Bar, Lounges and Ice Bar",
+      "description": "Glass-roof igloo bars, aurora-window cocktail rooms, and the SnowCastle ice bar. Six verified northern-lights drinking spots from Saariselkä to Kemi."
+    },
+    "fi": {
+      "title": "Revontulibaarit Lapissa. Iglubaari ja revontulilounget",
+      "description": "Lasikattoiset iglubaarit, revontuli-ikkunaiset cocktail-huoneet ja LumiLinnan jääbaari. Kuusi käsin valittua revontulijuomakohdetta Saariselältä Kemiin."
+    },
+    "de": {
+      "title": "Polarlicht-Bars in Lappland. Iglu-Bar und Lounges",
+      "description": "Iglu-Bars mit Glasdach, Cocktailräume mit Polarlicht-Fenster und die Eisbar des SnowCastle. Sechs handverlesene Polarlicht-Lokale von Saariselkä bis Kemi."
+    },
+    "ja": {
+      "title": "ラップランドのオーロラバー｜イグルーバーとラウンジ",
+      "description": "ガラス屋根のイグルーバー、オーロラ窓のカクテルラウンジ、SnowCastleのアイスバー。サーリセルカからケミまで、認定されたオーロラドリンクスポット6軒。"
+    },
+    "es": {
+      "title": "Bares para ver auroras en Laponia. Iglú y salones",
+      "description": "Bares iglú con techo de cristal, salas de cóctel con ventana a la aurora y el bar de hielo del SnowCastle. Seis lugares verificados de Saariselkä a Kemi."
+    },
+    "pt-BR": {
+      "title": "Bares para ver a aurora na Lapônia. Bar iglu e lounges",
+      "description": "Bares iglu com teto de vidro, salas de coquetel com janela para a aurora e o bar de gelo do SnowCastle. Seis pontos verificados de Saariselkä a Kemi."
+    },
+    "zh-CN": {
+      "title": "拉普兰极光酒吧，冰屋酒吧与酒廊",
+      "description": "玻璃屋顶冰屋吧、面向极光的鸡尾酒厅，以及SnowCastle冰吧。从萨利色尔卡到凯米，六家经核实的北极光小酌地点。"
+    },
+    "ko": {
+      "title": "라플란드 오로라 바, 이글루 바와 라운지",
+      "description": "유리 천장 이글루 바, 오로라 창 칵테일 룸, SnowCastle 아이스 바. Saariselkä부터 Kemi까지 검증된 명소 여섯 곳."
+    },
+    "fr": {
+      "title": "Bars à aurores boréales en Laponie. Bar igloo et salons",
+      "description": "Bars igloos au toit en verre, salons à cocktails avec fenêtre aurores, et le bar de glace du SnowCastle. Six adresses vérifiées de Saariselkä à Kemi."
+    },
+    "it": {
+      "title": "Bar per l’aurora in Lapponia. Igloo bar e lounge",
+      "description": "Bar igloo a tetto di vetro, sale cocktail con finestre sull'aurora e il bar di ghiaccio dello SnowCastle. Sei locali verificati da Saariselkä a Kemi."
+    },
+    "nl": {
+      "title": "Noorderlichtbars in Lapland. Iglobar en lounges",
+      "description": "Iglobars met glazen dak, cocktailzalen met noorderlicht-ramen en de ijsbar in het SnowCastle. Zes geverifieerde plekken van Saariselkä tot Kemi."
+    },
+    "sv": {
+      "title": "Norrskensbarer i Lappland. Igloobar och lounger",
+      "description": "Igloobarer med glastak, cocktailrum med norrskensfönster och isbaren i SnowCastle. Sex verifierade norrskensställen från Saariselkä till Kemi."
+    }
+  },
+  "/events": {
+    "en": {
+      "title": "Lapland Events Calendar. Festivals and Concerts by Month",
+      "description": "Events in Lapland and Oulu month by month. Skábmagovat, the Midnight Sun Film Festival, Qstock, the air guitar world championships and where to get tickets."
+    },
+    "fi": {
+      "title": "Lapin tapahtumat ja festivaalit kuukausittain, myös Oulu",
+      "description": "Lapin ja Oulun tapahtumat kuukausittain. Skábmagovat, saamelaisten kansallispäivä, Arctic Lapland Rally, Sodankylän elokuvajuhlat, Qstock, Simerock ja liput."
+    },
+    "de": {
+      "title": "Veranstaltungen in Lappland. Festivals und Konzerte",
+      "description": "Veranstaltungen in Lappland und Oulu Monat für Monat. Skábmagovat, Midnight Sun Film Festival, Qstock, Luftgitarren-WM, Weltcup-Wochenenden und Tickets."
+    },
+    "ja": {
+      "title": "ラップランドのイベント｜フェスとコンサートを月別に",
+      "description": "ラップランドとオウルのイベントを月別に案内。Skábmagovat、ミッドナイトサン映画祭、Qstock、エアギター世界選手権、FISワールドカップ、チケットの入手先まで。"
+    },
+    "es": {
+      "title": "Eventos en Laponia. Festivales y conciertos mes a mes",
+      "description": "Eventos en Laponia y Oulu mes a mes. Skábmagovat, Midnight Sun Film Festival, Qstock, el mundial de air guitar, la Copa del Mundo FIS y dónde comprar entradas."
+    },
+    "pt-BR": {
+      "title": "Eventos na Lapônia. Festivais e shows mês a mês",
+      "description": "Eventos na Lapônia e em Oulu mês a mês. Skábmagovat, Midnight Sun Film Festival, Qstock, mundial de air guitar, Copa do Mundo FIS e onde comprar ingressos."
+    },
+    "zh-CN": {
+      "title": "拉普兰活动日历，逐月节庆与音乐会",
+      "description": "按月介绍拉普兰与奥卢的活动，包括Skábmagovat、午夜阳光电影节、Qstock、空气吉他世锦赛、FIS世界杯周末以及购票方式。"
+    },
+    "ko": {
+      "title": "라플란드 행사 일정, 월별 축제와 콘서트",
+      "description": "라플란드와 오울루의 행사를 월별로 안내합니다. Skábmagovat, 백야 영화제, Qstock, 에어 기타 세계 선수권, FIS 월드컵 주말과 티켓 구입처까지."
+    },
+    "fr": {
+      "title": "Événements en Laponie. Festivals et concerts par mois",
+      "description": "Les événements de Laponie et d’Oulu mois par mois. Skábmagovat, Midnight Sun Film Festival, Qstock, mondiaux d’air guitar et week-ends de Coupe du monde."
+    },
+    "it": {
+      "title": "Eventi in Lapponia. Festival e concerti mese per mese",
+      "description": "Gli eventi in Lapponia e a Oulu mese per mese. Skábmagovat, Midnight Sun Film Festival, Qstock, mondiali di air guitar, Coppa del Mondo FIS e biglietti."
+    },
+    "nl": {
+      "title": "Evenementen in Lapland. Festivals en concerten per maand",
+      "description": "Evenementen in Lapland en Oulu maand voor maand. Skábmagovat, Midnight Sun Film Festival, Qstock, het WK luchtgitaar, wereldbekerweekends en tickets."
+    },
+    "sv": {
+      "title": "Evenemang i Lappland. Festivaler och konserter per månad",
+      "description": "Evenemang i Lappland och Uleåborg månad för månad. Skábmagovat, Midnight Sun Film Festival, Qstock, luftgitarr-VM, världscuphelger och var biljetterna säljs."
+    }
+  },
+  "/new-year": {
+    "en": {
+      "title": "New Year's Eve in Lapland, Fireworks in Rovaniemi and Levi",
+      "description": "Where and when the New Year's Eve fireworks go up in Rovaniemi, Levi, Saariselkä and Kemi, how late the bars may serve and what is open on 1 January."
+    },
+    "fi": {
+      "title": "Uusivuosi Lapissa, ilotulitukset Rovaniemellä ja Levillä",
+      "description": "Missä ja mihin aikaan uudenvuoden ilotulitus ammutaan Rovaniemellä, Levillä, Saariselällä ja Kemissä, kauanko baarit saavat anniskella ja mikä on auki 1.1."
+    },
+    "de": {
+      "title": "Silvester in Lappland, Feuerwerk in Rovaniemi und Levi",
+      "description": "Wo und wann das Silvesterfeuerwerk in Rovaniemi, Levi, Saariselkä und Kemi steigt, wie lange Bars ausschenken dürfen und was am 1. Januar geöffnet hat."
+    },
+    "ja": {
+      "title": "ラップランドの大晦日、ロヴァニエミとレヴィの花火",
+      "description": "ロヴァニエミ、レヴィ、サーリセルカ、ケミの大晦日の花火はどこで何時に上がるのか。バーの酒類提供時間、個人の花火のルール、1月1日に開いている店もわかります。"
+    },
+    "es": {
+      "title": "Fin de Año en Laponia, fuegos artificiales en Rovaniemi",
+      "description": "Dónde y a qué hora se lanzan los fuegos de Nochevieja en Rovaniemi, Levi, Saariselkä y Kemi, hasta qué hora sirven los bares y qué abre el 1 de enero."
+    },
+    "pt-BR": {
+      "title": "Réveillon na Lapônia, fogos em Rovaniemi e Levi",
+      "description": "Onde e a que horas são os fogos de Ano-Novo em Rovaniemi, Levi, Saariselkä e Kemi, até que horas os bares podem servir e o que abre em 1º de janeiro."
+    },
+    "zh-CN": {
+      "title": "拉普兰跨年夜，罗瓦涅米和莱维的烟花",
+      "description": "罗瓦涅米、莱维、萨利色尔卡和凯米的跨年烟花在哪里、几点燃放，在哪里观看最合适，酒吧可以供酒到几点，自带烟花有哪些规定，以及 1 月 1 日哪些地方开门。"
+    },
+    "ko": {
+      "title": "라플란드 새해 전야, 로바니에미와 레비의 불꽃놀이",
+      "description": "로바니에미, 레비, 사리셀카, 케미의 새해 불꽃놀이가 어디서 몇 시에 열리는지, 바는 몇 시까지 술을 파는지, 1월 1일에 문을 여는 곳은 어디인지 알려 드립니다."
+    },
+    "fr": {
+      "title": "Nouvel An en Laponie, feux d'artifice à Rovaniemi et Levi",
+      "description": "Où et quand voir le feu d'artifice du Nouvel An à Rovaniemi, Levi, Saariselkä et Kemi, jusqu'à quelle heure servent les bars et ce qui ouvre le 1er janvier."
+    },
+    "it": {
+      "title": "Capodanno in Lapponia, fuochi a Rovaniemi e Levi",
+      "description": "Dove e a che ora partono i fuochi di Capodanno a Rovaniemi, Levi, Saariselkä e Kemi, fino a che ora servono i bar e cosa è aperto il 1º gennaio."
+    },
+    "nl": {
+      "title": "Oud en nieuw in Lapland, vuurwerk in Rovaniemi en Levi",
+      "description": "Waar en hoe laat het oudejaarsvuurwerk afgaat in Rovaniemi, Levi, Saariselkä en Kemi, tot hoe laat bars mogen schenken en wat er op 1 januari open is."
+    },
+    "sv": {
+      "title": "Nyårsafton i Lappland, fyrverkerier i Rovaniemi och Levi",
+      "description": "Var och när nyårsfyrverkerierna skjuts upp i Rovaniemi, Levi, Saariselkä och Kemi, hur länge barerna får servera och vad som har öppet 1 januari."
+    }
+  },
+  "/photography": {
+    "en": {
+      "title": "Night Photography in Finnish Lapland",
+      "description": "Camera settings for aurora, club light, igloo bars and the midnight sun. Six proven shoot locations from Levi to Kemi, and the etiquette of asking first."
+    },
+    "fi": {
+      "title": "Yövalokuvaus Suomen Lapissa",
+      "description": "Kuinka kuvata Lappia pimeällä. Revontulten asetukset, iglubaarin sekavalo, klubikuvaus, keskiyön aurinko. Paikat, jotka antavat kuvausluvan."
+    },
+    "de": {
+      "title": "Nachtfotografie in Finnisch-Lappland",
+      "description": "So fotografieren Sie Lappland nach Einbruch der Dunkelheit. Polarlicht-Einstellungen, Iglu-Bar-Mischlicht, Clubfotografie und Mitternachtssonne."
+    },
+    "ja": {
+      "title": "フィンランド・ラップランドの夜間撮影",
+      "description": "オーロラ、クラブの照明、イグルーバー、白夜のカメラ設定。レヴィからケミまで実証済みの撮影地6か所と、まず許可を取るマナー。"
+    },
+    "es": {
+      "title": "Fotografía nocturna en la Laponia finlandesa",
+      "description": "Ajustes para aurora, luz de discoteca, bares iglú y sol de medianoche. Seis localizaciones probadas de Levi a Kemi y la etiqueta de pedir permiso."
+    },
+    "pt-BR": {
+      "title": "Fotografia noturna na Lapônia finlandesa",
+      "description": "Ajustes para aurora, luz de balada, bares iglu e sol da meia-noite. Seis locações comprovadas de Levi a Kemi e a etiqueta de pedir antes."
+    },
+    "zh-CN": {
+      "title": "芬兰拉普兰夜间摄影指南，极光与夜生活拍摄",
+      "description": "极光、夜店灯光、冰屋吧与午夜阳光的相机参数。从莱维到凯米六处经过验证的拍摄地，以及先问再拍的礼仪。拉普兰的夜分为极光的清冷与夜店的紫光。"
+    },
+    "ko": {
+      "title": "핀란드 라플란드의 야간 사진",
+      "description": "오로라, 클럽 조명, 이글루 바, 백야를 위한 카메라 설정. 레비부터 케미까지 검증된 촬영지 여섯 곳과 먼저 묻는 에티켓."
+    },
+    "fr": {
+      "title": "Photographie de nuit en Laponie finlandaise",
+      "description": "Comment shooter la Laponie après la tombée du jour. Réglages aurores, lumière mixte dans un bar iglou, photo de club et soleil de minuit."
+    },
+    "it": {
+      "title": "Fotografia notturna nella Lapponia finlandese",
+      "description": "Impostazioni per aurora, luci da club, bar igloo e sole di mezzanotte. Sei location provate da Levi a Kemi e il galateo del chiedere prima."
+    },
+    "nl": {
+      "title": "Nachtfotografie in Fins Lapland",
+      "description": "Camera-instellingen voor noorderlicht, clublicht, iglobars en de middernachtzon. Zes bewezen fotolocaties van Levi tot Kemi, en eerst even vragen."
+    },
+    "sv": {
+      "title": "Nattfotografering i finska Lappland",
+      "description": "Kamerainställningar för norrsken, klubbljus, igloobarer och midnattssol. Sex beprövade fotoplatser från Levi till Kemi, och etiketten att fråga först."
+    }
+  },
+  "/summer-nights": {
+    "en": {
+      "title": "Summer Nights in Lapland. Terraces and Festivals in Daylight",
+      "description": "Summer nights when the sun never sets. Midnight lake saunas, terraces in the bright night and festivals from Sodankylä’s film week to Qstock."
+    },
+    "fi": {
+      "title": "Kesäillat Lapissa. Terassit ja festivaalit yöttömässä yössä",
+      "description": "Kesäyöt, jolloin aurinko ei laske. Järvisaunat keskiyöllä, terassit valoisassa yössä ja festivaalit Sodankylän elokuvaviikosta Qstockiin."
+    },
+    "de": {
+      "title": "Sommernächte in Lappland. Terrassen und Festivals",
+      "description": "Sommernächte ohne Sonnenuntergang. Seesaunas um Mitternacht, Terrassen in der hellen Nacht und Festivals von der Filmwoche in Sodankylä bis Qstock."
+    },
+    "ja": {
+      "title": "ラップランドの夏の夜｜テラスとフェスティバル",
+      "description": "太陽が沈まない夏の夜。真夜中の湖畔サウナ、明るい夜のテラス、ソダンキュラの映画週間からQstockまで続くフェスティバルを紹介します。"
+    },
+    "es": {
+      "title": "Noches de verano en Laponia. Terrazas y festivales",
+      "description": "Noches de verano sin puesta de sol. Saunas junto al lago a medianoche, terrazas en la noche clara y festivales, de la semana de cine de Sodankylä a Qstock."
+    },
+    "pt-BR": {
+      "title": "Noites de verão na Lapônia. Terraços e festivais",
+      "description": "Noites de verão sem pôr do sol. Saunas à beira do lago à meia-noite, terraços na noite clara e festivais, da semana de cinema de Sodankylä ao Qstock."
+    },
+    "zh-CN": {
+      "title": "拉普兰的夏夜，露台与音乐节",
+      "description": "太阳不落的拉普兰夏夜。午夜的湖畔桑拿、明亮夜色中的露台，以及从索丹屈莱电影周到Qstock的各个节庆活动。"
+    },
+    "ko": {
+      "title": "라플란드의 여름밤, 테라스와 축제",
+      "description": "해가 지지 않는 여름밤. 자정의 호숫가 사우나, 환한 밤의 테라스, 소단퀼래 영화 주간부터 Qstock까지 이어지는 축제를 소개합니다."
+    },
+    "fr": {
+      "title": "Nuits d’été en Laponie. Terrasses et festivals",
+      "description": "Nuits d’été sans coucher de soleil. Saunas au bord du lac à minuit, terrasses dans la nuit claire et festivals, de la semaine du cinéma de Sodankylä à Qstock."
+    },
+    "it": {
+      "title": "Notti d’estate in Lapponia. Terrazze e festival",
+      "description": "Notti d’estate senza tramonto. Saune sul lago a mezzanotte, terrazze nella notte chiara e festival, dalla settimana del cinema di Sodankylä a Qstock."
+    },
+    "nl": {
+      "title": "Zomernachten in Lapland. Terrassen en festivals",
+      "description": "Zomernachten zonder zonsondergang. Sauna’s aan het meer om middernacht, terrassen in de lichte nacht en festivals, van de filmweek in Sodankylä tot Qstock."
+    },
+    "sv": {
+      "title": "Sommarnätter i Lappland. Uteserveringar och festivaler",
+      "description": "Sommarnätter när solen inte går ner. Sjösaunor vid midnatt, uteserveringar i den ljusa natten och festivaler från filmveckan i Sodankylä till Qstock."
+    }
+  },
+  "/tips": {
+    "en": {
+      "title": "Tips and Local Rules for a Night Out in Lapland",
+      "description": "Seven local nightlife tips. Serving until 04:00 at the latest, the taxi number to save, the salmiakki rite and four Finnish laws."
+    },
+    "fi": {
+      "title": "Vinkit ja paikalliset säännöt Lapin iltaan",
+      "description": "Seitsemän tapaa, jotka erottavat paikallisen turistista. Anniskelu enintään klo 4 asti, tallennettava taksinumero, salmiakkirituaali ja neljä Suomen lakia."
+    },
+    "de": {
+      "title": "Tipps und lokale Regeln für Lapplands Nächte",
+      "description": "Sieben Tipps fürs Nachtleben. Ausschank höchstens bis 04:00 Uhr, Taxinummer, Salmiakki-Ritual und vier finnische Gesetze."
+    },
+    "ja": {
+      "title": "ラップランドの夜のヒントと現地ルール",
+      "description": "地元の人と観光客を分ける7つの習慣。酒類の提供は最も遅くて04:00まで、保存しておくべきタクシー番号、サルミアッキの儀式、知っておくべき4つのフィンランドの法律。"
+    },
+    "es": {
+      "title": "Consejos y reglas locales para salir en Laponia",
+      "description": "Siete consejos para salir. Servicio hasta las 04:00 como máximo, taxis, el ritual del salmiakki y cuatro leyes finlandesas."
+    },
+    "pt-BR": {
+      "title": "Dicas e regras locais para sair na Lapônia",
+      "description": "Sete hábitos que separam moradores de turistas. Serviço até as 04:00 no máximo, o número de táxi para salvar, o ritual do salmiakki e quatro leis finlandesas."
+    },
+    "zh-CN": {
+      "title": "拉普兰夜生活贴士与本地规则",
+      "description": "区分本地人和游客的七个习惯。酒类最晚供应到 04:00、要存下的出租车号码、咸甘草糖仪式，以及四条芬兰法律。"
+    },
+    "ko": {
+      "title": "라플란드 밤 외출 팁과 현지 규칙",
+      "description": "현지인과 관광객을 가르는 일곱 가지 습관. 주류 판매는 늦어도 04:00까지, 저장해 둘 택시 번호, 살미아키 의식, 알아 둘 핀란드 법 네 가지."
+    },
+    "fr": {
+      "title": "Conseils et règles locales pour sortir en Laponie",
+      "description": "Sept conseils pour sortir. Service jusqu’à 4 h au plus tard, taxis, rite du salmiakki et quatre lois finlandaises."
+    },
+    "it": {
+      "title": "Consigli e regole locali per uscire in Lapponia",
+      "description": "Sette consigli per uscire. Mescita al massimo fino alle 04:00, taxi, rito del salmiakki e quattro leggi finlandesi."
+    },
+    "nl": {
+      "title": "Tips en lokale regels voor uitgaan in Lapland",
+      "description": "Zeven gewoonten die locals van toeristen onderscheiden. Schenken tot uiterlijk 04:00, het taxinummer om op te slaan, het salmiakritueel en vier Finse wetten."
+    },
+    "sv": {
+      "title": "Tips och lokala regler för en utekväll i Lappland",
+      "description": "Sju vanor som skiljer lokalbor från turister. Servering som längst till 04:00, taxinumret att spara, salmiakritualen och fyra finska lagar att känna till."
+    }
+  },
   "/privacy": {
     "en": {
       "title": "Privacy Policy",
@@ -76,7 +526,7 @@
     },
     "zh-CN": {
       "title": "服务条款",
-      "description": "LaplandNightlife 服务条款：编辑标准、联盟营销披露、内容许可。由 LaPeso Oy 运营。访问或使用本网站，即表示您同意本条款。"
+      "description": "LaplandNightlife 服务条款。编辑标准、联盟营销披露、内容许可。由 LaPeso Oy 运营。访问或使用本网站，即表示您同意本条款。"
     },
     "ko": {
       "title": "이용약관",
@@ -151,702 +601,702 @@
   },
   "/city/oulu": {
     "en": {
-      "title": "Oulu bars & nightlife: European Capital of Culture 2026",
-      "description": "218 000 people, a student-driven club scene, and the Rotuaari pedestrian strip with most of the city's venues inside a short walk."
+      "title": "Oulu Nightlife. Rotuaari Bars and Clubs",
+      "description": "Oulu has 218,000 people, a student-driven club scene and the pedestrian street Rotuaari, with most of the city’s venues within a short walk."
     },
     "fi": {
-      "title": "Oulun baarit ja yökerhot: Rotuaari ja klubiskene",
+      "title": "Oulun yöelämä. Rotuaari ja yökerhot",
       "description": "218 000 asukasta, opiskelijavetoinen klubiskene ja Rotuaarin kävelykatu, jonka varrelta löytyy valtaosa kaupungin menopaikoista lyhyen kävelyn säteellä."
     },
     "de": {
-      "title": "Bars und Nachtleben in Oulu: Kulturhauptstadt Europas 2026",
+      "title": "Nachtleben in Oulu. Rotuaari, Bars und Clubs",
       "description": "218 000 Einwohner, eine studentisch geprägte Clubszene und die Fußgängerzone Rotuaari, an der die meisten Adressen der Stadt in kurzer Gehdistanz liegen."
     },
     "ja": {
-      "title": "オウルのナイトライフ：欧州文化首都2026",
+      "title": "オウルのナイトライフ｜ロトゥアーリのバーとクラブ",
       "description": "人口21万8千人、学生が牽引するクラブシーン、そして市内の主要スポットの大半が徒歩圏内に収まる歩行者天国ロトゥアーリ通り。"
     },
     "es": {
-      "title": "Bares y vida nocturna en Oulu",
+      "title": "Vida nocturna en Oulu. Rotuaari, bares y discotecas",
       "description": "218 000 habitantes, una escena de clubes estudiantil y la calle peatonal Rotuaari, que concentra la mayoría de los locales."
     },
     "pt-BR": {
-      "title": "Bares e vida noturna em Oulu",
+      "title": "Vida noturna em Oulu. Rotuaari, bares e baladas",
       "description": "218 mil habitantes, uma cena de clubes estudantil e a rua de pedestres Rotuaari, com a maioria dos endereços a poucos passos."
     },
     "zh-CN": {
-      "title": "奥卢夜生活与酒吧：2026 年欧洲文化之都",
+      "title": "奥卢夜生活，罗图阿里步行街的酒吧与夜店",
       "description": "21.8万人口、由学生撑起的俱乐部场景，以及步行街罗图阿里（Rotuaari），城里大多数好去处都在一小段步行范围内。"
     },
     "ko": {
-      "title": "Oulu 나이트라이프: 2026 유럽 문화수도",
+      "title": "오울루 나이트라이프, 로투아리의 바와 클럽",
       "description": "인구 21만 8천 명, 학생들이 이끄는 클럽 씬, 그리고 도시 대부분의 명소가 짧은 도보 거리에 모여 있는 보행자 거리 로투아리."
     },
     "fr": {
-      "title": "Bars et vie nocturne à Oulu",
+      "title": "Vie nocturne à Oulu. Rotuaari, bars et clubs",
       "description": "218 000 habitants, une scène club étudiante et la rue piétonne Rotuaari, où la plupart des adresses sont à deux pas."
     },
     "it": {
-      "title": "Bar e vita notturna a Oulu",
+      "title": "Vita notturna a Oulu. Rotuaari, bar e discoteche",
       "description": "218.000 abitanti, una scena club studentesca e la via pedonale Rotuaari, con la maggior parte dei locali a due passi."
     },
     "nl": {
-      "title": "Uitgaan in Oulu: Culturele Hoofdstad van Europa 2026",
+      "title": "Uitgaan in Oulu. Rotuaari, bars en clubs",
       "description": "218.000 inwoners, een door studenten gedreven clubscene en de voetgangersstraat Rotuaari, waar de meeste adressen van de stad binnen een korte wandeling liggen."
     },
     "sv": {
-      "title": "Barer och nattliv i Oulu: Europas kulturhuvudstad 2026",
+      "title": "Nattliv i Uleåborg. Rotuaari, barer och klubbar",
       "description": "218 000 invånare, en studentdriven klubbscen och gågatan Rotuaari, där de flesta av stadens adresser ligger inom en kort promenad."
     }
   },
   "/city/rovaniemi": {
     "en": {
-      "title": "Rovaniemi bars & nightlife: The Arctic capital",
+      "title": "Rovaniemi Nightlife. Nightclubs, Bars and Pubs",
       "description": "Two speeds inside one city. The Arctic capital, split between tourist weekends and locals-only weekdays."
     },
     "fi": {
-      "title": "Rovaniemen baarit ja yökerhot: arktinen pääkaupunki",
+      "title": "Rovaniemen yöelämä. Yökerhot, klubit ja pubit",
       "description": "Rovaniemen baarit ja yökerhot Roy Clubista Oluthuoneeseen. Viikonloppuisin turistit jonottavat Koskikadun tuntumassa, arki-illat kuuluvat paikallisille."
     },
     "de": {
-      "title": "Bars und Nachtleben in Rovaniemi: die arktische Hauptstadt",
-      "description": "Zwei Geschwindigkeiten in einer Stadt: Touristenwochenenden mit Schlangen und ruhige Werktage, die nur den Einheimischen gehören."
+      "title": "Nachtleben in Rovaniemi. Clubs, Bars und Kneipen",
+      "description": "Zwei Geschwindigkeiten in einer Stadt. Touristenwochenenden mit Schlangen und ruhige Werktage, die nur den Einheimischen gehören."
     },
     "ja": {
-      "title": "ロヴァニエミのナイトライフ：北極圏の首都",
+      "title": "ロヴァニエミのナイトライフ｜クラブ、バー、パブ",
       "description": "ひとつの街にふたつの速度。週末はコスキカトゥ周辺のバーに観光客の列ができ、平日の夜は静かになって地元の人だけの街に戻る。"
     },
     "es": {
-      "title": "Bares y vida nocturna en Rovaniemi: la capital ártica",
-      "description": "Dos velocidades en una misma ciudad. La capital ártica: dividida entre los fines de semana turísticos y los días de diario solo para locales."
+      "title": "Vida nocturna en Rovaniemi. Discotecas, bares y pubs",
+      "description": "Dos velocidades en una misma ciudad. Los fines de semana son de los turistas, con colas en la puerta, y las noches de diario, tranquilas, de los locales."
     },
     "pt-BR": {
-      "title": "Bares e vida noturna em Rovaniemi: a capital do Ártico",
+      "title": "Vida noturna em Rovaniemi. Baladas, bares e pubs",
       "description": "Duas velocidades em uma só cidade. A capital do Ártico, dividida entre fins de semana de turistas e dias de semana só de locais."
     },
     "zh-CN": {
-      "title": "罗瓦涅米夜生活与酒吧：北极之都",
-      "description": "一座城，两种节奏：周末游客在科斯基卡图（Koskikatu）一带的酒吧门口排队，工作日的夜晚则安静下来，只属于本地人。"
+      "title": "罗瓦涅米夜生活，夜店、酒吧与酒馆",
+      "description": "一座城，两种节奏。周末游客在科斯基卡图（Koskikatu）一带的酒吧门口排队，工作日的夜晚则安静下来，只属于本地人。"
     },
     "ko": {
-      "title": "Rovaniemi 나이트라이프: 북극의 수도",
-      "description": "한 도시, 두 개의 속도: 주말 관광객은 코스키카투 주변에 줄을 서고, 현지인들은 보행자 거리를 따라 흩어집니다. 평일엔 조용하고 현지인 위주입니다."
+      "title": "로바니에미 나이트라이프, 클럽과 바와 펍",
+      "description": "한 도시, 두 개의 속도. 주말 관광객은 코스키카투 주변에 줄을 서고, 현지인들은 보행자 거리를 따라 흩어집니다. 평일엔 조용하고 현지인 위주입니다."
     },
     "fr": {
-      "title": "Bars et vie nocturne à Rovaniemi : la capitale arctique",
+      "title": "Vie nocturne à Rovaniemi. Boîtes de nuit, bars et pubs",
       "description": "Deux rythmes dans une seule ville. La capitale arctique, partagée entre week-ends touristiques et soirées de semaine réservées aux locaux."
     },
     "it": {
-      "title": "Bar e vita notturna a Rovaniemi: la capitale dell'Artico",
+      "title": "Vita notturna a Rovaniemi. Discoteche, bar e pub",
       "description": "Due velocità in una sola città. La capitale dell'Artico, divisa tra i weekend turistici e le serate infrasettimanali solo per i locali."
     },
     "nl": {
-      "title": "Uitgaan in Rovaniemi: de arctische hoofdstad",
-      "description": "Twee snelheden in één stad. De arctische hoofdstad: verdeeld tussen toeristenweekends en doordeweekse avonden voor locals."
+      "title": "Uitgaan in Rovaniemi. Clubs, bars en kroegen",
+      "description": "Twee snelheden in één stad. Drukke toeristenweekends met rijen voor de deur en rustige doordeweekse avonden voor de inwoners."
     },
     "sv": {
-      "title": "Barer och nattliv i Rovaniemi: den arktiska huvudstaden",
+      "title": "Nattliv i Rovaniemi. Nattklubbar, barer och pubar",
       "description": "Två hastigheter i en och samma stad. Den arktiska huvudstaden, delad mellan turisthelger och vardagskvällar för lokalbor."
     }
   },
   "/city/levi": {
     "en": {
-      "title": "Levi bars & nightlife: Finland's biggest ski-resort party",
-      "description": "Hullu Poro Areena is the centrepiece: room for 1 700 across two floors, ten bars and a large dance floor."
+      "title": "Levi nightlife and après-ski, Hullu Poro Areena and Ihku",
+      "description": "Hullu Poro Areena holds 1,700 guests across two floors, ten bars and a large dance floor, with après-ski also at Ihku by the slopes."
     },
     "fi": {
-      "title": "Levin baarit ja after ski: Hullu Poro Areena ja Ihku",
-      "description": "Levin illan keskipiste on Hullu Poro Areena: tilaa 1 700 hengelle kahdessa kerroksessa ja kymmenen baaria. After skille mennään myös Ihkuun rinteen juurelle."
+      "title": "Levin yöelämä ja after ski, Hullu Poro Areena ja Ihku",
+      "description": "Hullu Poro Areenassa on tilaa 1 700 hengelle kahdessa kerroksessa ja kymmenen baaria. After skille mennään myös Ihkuun rinteen juurelle."
     },
     "de": {
       "title": "Bars und Nachtleben in Levi",
-      "description": "Finnlands größte Skigebiets-Party. Herzstück ist die Hullu Poro Areena: Platz für 1 700 Gäste auf zwei Etagen, zehn Bars und eine große Tanzfläche."
+      "description": "Die Hullu Poro Areena fasst 1.700 Gäste auf zwei Etagen mit zehn Bars und einer großen Tanzfläche. Zum Après-Ski geht es auch ins Ihku an der Piste."
     },
     "ja": {
       "title": "レヴィのナイトライフ",
-      "description": "フィンランド最大のスキーリゾート・パーティー。中心はHullu Poro Areenaで、2フロアに1,700人を収容し、バーは10か所、広いダンスフロアがあります。"
+      "description": "Hullu Poro Areenaは2フロアに1,700人を収容し、10か所のバーと広いダンスフロアを備えています。ゲレンデそばのIhkuでもアフタースキーを楽しめます。"
     },
     "es": {
       "title": "Bares y vida nocturna en Levi",
-      "description": "El centro es el Hullu Poro Areena: 1.700 personas en dos plantas, diez barras y una gran pista de baile."
+      "description": "Hullu Poro Areena tiene aforo para 1.700 personas en dos plantas, diez barras y una gran pista de baile. También hay après-ski en Ihku a pie de pista."
     },
     "pt-BR": {
       "title": "Bares e vida noturna em Levi",
-      "description": "O centro é o Hullu Poro Areena: 1.700 pessoas em dois andares, dez bares e uma pista de dança grande."
+      "description": "O Hullu Poro Areena comporta 1.700 pessoas em dois andares, com dez bares e uma grande pista de dança. Também há après-ski no Ihku, ao pé das pistas."
     },
     "zh-CN": {
-      "title": "莱维夜生活与酒吧：芬兰最盛大的滑雪场派对",
-      "description": "芬兰最大的滑雪度假区派对。核心是 Hullu Poro Areena：两层楼可容纳 1,700 人，有十个吧台和一个大舞池，有演出的晚上营业到 03:30。"
+      "title": "莱维夜生活与滑雪后派对，Hullu Poro Areena 和 Ihku",
+      "description": "Hullu Poro Areena 两层楼可容纳 1,700 位客人，设有十个吧台和一个大舞池。在雪道旁的 Ihku 也能享受滑雪后派对。"
     },
     "ko": {
-      "title": "Levi 나이트라이프: 핀란드 최대의 스키 리조트 파티",
-      "description": "핀란드 최대의 스키 리조트 파티. 중심은 Hullu Poro Areena로, 2개 층에 1,700명이 들어가고 바 10곳과 넓은 댄스플로어가 있습니다."
+      "title": "레비 나이트라이프와 애프터스키, Hullu Poro Areena와 Ihku",
+      "description": "Hullu Poro Areena는 2개 층에 1,700명을 수용하며 바 10곳과 넓은 댄스플로어를 갖추고 있습니다. 슬로프 옆 Ihku에서도 애프터스키를 즐길 수 있습니다."
     },
     "fr": {
       "title": "Bars et vie nocturne à Levi",
-      "description": "La plus grande fête de station de ski de Finlande. Le cœur, c'est le Hullu Poro Areena : 1 700 places sur deux niveaux, dix bars et une grande piste de danse."
+      "description": "Hullu Poro Areena compte 1 700 places sur deux niveaux, dix bars et une grande piste de danse. L'après-ski se passe aussi à l'Ihku, au pied des pistes."
     },
     "it": {
       "title": "Bar e vita notturna a Levi",
-      "description": "Il più grande party di una località sciistica della Finlandia. Il cuore è l'Hullu Poro Areena: 1.700 posti su due piani, dieci bar e una grande pista da ballo."
+      "description": "L'Hullu Poro Areena ha 1.700 posti su due piani, dieci bar e una grande pista da ballo. Per l'après-ski si va anche all'Ihku ai piedi delle piste."
     },
     "nl": {
-      "title": "Uitgaan in Levi: het grootste skigebiedsfeest van Finland",
-      "description": "Het grootste skifeest van Finland. Hullu Poro Areena is het middelpunt: plaats voor 1.700 mensen op twee verdiepingen, tien bars en een grote dansvloer."
+      "title": "Uitgaan in Levi, après-ski, Hullu Poro Areena en Ihku",
+      "description": "Hullu Poro Areena biedt plaats aan 1.700 gasten op twee verdiepingen, met tien bars en een grote dansvloer. Après-ski is er ook bij Ihku aan de piste."
     },
     "sv": {
-      "title": "Barer och nattliv i Levi: Finlands största skidortsfest",
-      "description": "Hullu Poro Areena är navet: plats för 1 700 på två våningar, tio barer och ett stort dansgolv."
+      "title": "Nattliv och afterski i Levi, Hullu Poro Areena och Ihku",
+      "description": "Hullu Poro Areena har plats för 1 700 gäster på två våningar, tio barer och ett stort dansgolv. För afterski går man också till Ihku vid backen."
     }
   },
   "/city/saariselka": {
     "en": {
-      "title": "Saariselkä bars & nightlife",
-      "description": "Kakslauttanen's Igloo Bar, Local Pub Panimo and the Teerenpesä nightclub."
+      "title": "Saariselkä Nightlife. Igloo Bar, Panimo and Teerenpesä",
+      "description": "Nights out in Saariselkä. The glass-roofed Igloo Bar at Kakslauttanen, Local Pub Panimo, the Riekonlinna hotel bar and the Teerenpesä pub and nightclub."
     },
     "fi": {
-      "title": "Saariselän baarit: Igloo Bar, Panimo ja Teerenpesä",
-      "description": "Saariselän illat: Kakslauttasen lasikattoinen Igloo Bar, Local Pub Panimo, Riekonlinnan hotellibaari sekä Teerenpesän pubi ja yökerho kylän keskustassa."
+      "title": "Saariselän yöelämä. Igloo Bar, Panimo ja Teerenpesä",
+      "description": "Saariselän illat. Kakslauttasen lasikattoinen Igloo Bar, Local Pub Panimo, Riekonlinnan hotellibaari sekä Teerenpesän pubi ja yökerho kylän keskustassa."
     },
     "de": {
-      "title": "Bars und Nachtleben in Saariselkä",
-      "description": "Wildnis-Premium: das Dorf der Iglu-Bars. Kakslauttanens Igloo Bar, der Local Pub Panimo und der Nachtclub im Teerenpesä."
+      "title": "Nachtleben in Saariselkä. Igloo Bar, Panimo und Teerenpesä",
+      "description": "Abende in Saariselkä. Die Igloo Bar mit Glasdach in Kakslauttanen, der Local Pub Panimo, die Hotelbar Riekonlinna sowie Pub und Nachtclub Teerenpesä."
     },
     "ja": {
-      "title": "サーリセルカのナイトライフ",
+      "title": "サーリセルカのナイトライフ｜Igloo Bar、Panimo、Teerenpesä",
       "description": "大自然のプレミアム、イグルーバーの村。KakslauttanenのIgloo Bar、Local Pub Panimo、そしてTeerenpesäのナイトクラブがあります。"
     },
     "es": {
-      "title": "Bares y vida nocturna en Saariselkä",
-      "description": "Naturaleza de lujo: el pueblo de los bares iglú. El Igloo Bar de Kakslauttanen, el Local Pub Panimo y la discoteca del Teerenpesä."
+      "title": "Vida nocturna en Saariselkä. Igloo Bar, Panimo y Teerenpesä",
+      "description": "Noches en Saariselkä. El Igloo Bar con techo de cristal de Kakslauttanen, el Local Pub Panimo, el bar del hotel Riekonlinna y el pub y discoteca Teerenpesä."
     },
     "pt-BR": {
-      "title": "Bares e vida noturna em Saariselkä",
-      "description": "Natureza premium: o vilarejo dos bares-iglu. O Igloo Bar de Kakslauttanen, o Local Pub Panimo e a balada do Teerenpesä."
+      "title": "Vida noturna em Saariselkä. Igloo Bar, Panimo e Teerenpesä",
+      "description": "Noites em Saariselkä. O Igloo Bar com teto de vidro de Kakslauttanen, o Local Pub Panimo, o bar do hotel Riekonlinna e o pub e a balada do Teerenpesä."
     },
     "zh-CN": {
-      "title": "萨利色尔卡夜生活与酒吧：荒野高端，玻璃冰屋酒吧之村",
-      "description": "荒野里的高端之选：冰屋酒吧之村。这里有 Kakslauttanen 的 Igloo Bar、Local Pub Panimo 和 Teerenpesä 的夜店。"
+      "title": "萨利色尔卡夜生活，Igloo Bar、Panimo、Teerenpesä",
+      "description": "萨利色尔卡的夜晚。Kakslauttanen 的玻璃屋顶 Igloo Bar、Local Pub Panimo、Riekonlinna 酒店酒吧，以及 Teerenpesä 的酒馆和夜店。"
     },
     "ko": {
-      "title": "Saariselkä 나이트라이프",
+      "title": "사리셀카 나이트라이프, Igloo Bar, Panimo, Teerenpesä",
       "description": "자연 속 프리미엄, 이글루 바의 마을. Kakslauttanen의 Igloo Bar, Local Pub Panimo, 그리고 Teerenpesä의 나이트클럽이 있습니다."
     },
     "fr": {
-      "title": "Bars et vie nocturne à Saariselkä",
-      "description": "Nature haut de gamme : le village des bars-igloos. L'Igloo Bar de Kakslauttanen, le Local Pub Panimo et la boîte de nuit du Teerenpesä."
+      "title": "Vie nocturne à Saariselkä. Igloo Bar, Panimo et Teerenpesä",
+      "description": "Soirées à Saariselkä. L'Igloo Bar au toit de verre de Kakslauttanen, le Local Pub Panimo, le bar de l'hôtel Riekonlinna, le pub et la boîte du Teerenpesä."
     },
     "it": {
-      "title": "Bar e vita notturna a Saariselkä",
-      "description": "Natura di lusso: il villaggio dei bar-igloo. L'Igloo Bar di Kakslauttanen, il Local Pub Panimo e la discoteca del Teerenpesä."
+      "title": "Vita notturna a Saariselkä. Igloo Bar, Panimo e Teerenpesä",
+      "description": "Serate a Saariselkä. L'Igloo Bar con tetto di vetro di Kakslauttanen, il Local Pub Panimo, il bar dell'hotel Riekonlinna, il pub e la discoteca Teerenpesä."
     },
     "nl": {
-      "title": "Uitgaan in Saariselkä",
-      "description": "Wildernis-premium: het dorp van de iglobars. De Igloo Bar van Kakslauttanen, Local Pub Panimo en de nachtclub van Teerenpesä."
+      "title": "Uitgaan in Saariselkä. Igloo Bar, Panimo en Teerenpesä",
+      "description": "Avonden in Saariselkä. De Igloo Bar met glazen dak van Kakslauttanen, Local Pub Panimo, de hotelbar van Riekonlinna en de pub en nachtclub Teerenpesä."
     },
     "sv": {
-      "title": "Barer och nattliv i Saariselkä",
-      "description": "Vildmarkspremium: igloobarernas by. Kakslauttanens Igloo Bar, Local Pub Panimo och nattklubben på Teerenpesä."
+      "title": "Nattliv i Saariselkä. Igloo Bar, Panimo och Teerenpesä",
+      "description": "Kvällar i Saariselkä. Igloo Bar med glastak på Kakslauttanen, Local Pub Panimo, hotellbaren på Riekonlinna och Teerenpesä med pub och nattklubb."
     }
   },
   "/city/inari": {
     "en": {
-      "title": "Inari bars & nightlife: The Sámi cultural capital",
+      "title": "Inari Nightlife. Hotel Bars and Aanaar",
       "description": "Inari is the cultural seat of the Sámi parliament (Sajos) and home to Siida, the museum that explains everything you didn't know about Sápmi."
     },
     "fi": {
-      "title": "Inarin baarit: hotellibaarit ja ravintola Aanaar",
-      "description": "Inarin illat vietetään hotellien baareissa ja Wilderness Hotel Juutuan ravintola Aanaarissa. Kylä on saamelaiskulttuurin keskus: täällä ovat Sajos ja Siida."
+      "title": "Inarin yöelämä. Hotellibaarit ja Aanaar",
+      "description": "Inarin illat vietetään hotellien baareissa ja Wilderness Hotel Juutuan ravintola Aanaarissa. Kylä on saamelaiskulttuurin keskus. Täällä ovat Sajos ja Siida."
     },
     "de": {
-      "title": "Bars und Nachtleben in Inari",
+      "title": "Nachtleben in Inari. Hotelbars und Aanaar",
       "description": "Inari ist der kulturelle Sitz des samischen Parlaments (Sajos) und Heimat des Siida, des Museums, das alles erklärt, was man über Sápmi nicht wusste."
     },
     "ja": {
-      "title": "イナリのナイトライフ：サーミ文化の首都",
+      "title": "イナリのナイトライフ｜ホテルバーとAanaar",
       "description": "Inariはサーミ議会（Sajos）が置かれた文化の拠点であり、Sápmi（サーミの地）について知らなかったすべてを教えてくれる博物館Siidaのある町だ。"
     },
     "es": {
-      "title": "Bares y vida nocturna en Inari: la capital cultural sami",
+      "title": "Vida nocturna en Inari. Bares de hotel y Aanaar",
       "description": "Inari es la sede cultural del parlamento sami (Sajos) y alberga Siida, el museo que le explica todo lo que no sabía sobre Sápmi."
     },
     "pt-BR": {
-      "title": "Bares e vida noturna em Inari: a capital cultural sámi",
+      "title": "Vida noturna em Inari. Bares de hotel e Aanaar",
       "description": "Inari é a sede cultural do parlamento sámi (Sajos) e o lar do Siida, o museu que explica tudo que você não sabia sobre Sápmi."
     },
     "zh-CN": {
-      "title": "伊纳里夜生活与酒吧：萨米文化之都",
+      "title": "伊纳里夜生活，酒店酒吧与Aanaar",
       "description": "Inari 是萨米议会（Sajos）的文化所在地，也是 Siida 的所在地，这座博物馆会把你对萨普米（Sápmi）一无所知的一切讲清楚。"
     },
     "ko": {
-      "title": "Inari 나이트라이프: 사미 문화의 수도",
+      "title": "이나리 나이트라이프, 호텔 바와 Aanaar",
       "description": "이나리는 사미 의회(Sajos)가 자리한 문화의 중심이자, 사프미(Sápmi)에 대해 미처 몰랐던 모든 것을 설명해 주는 박물관 Siida가 있는 곳입니다."
     },
     "fr": {
-      "title": "Bars et vie nocturne à Inari : la capitale culturelle sámi",
+      "title": "Vie nocturne à Inari. Bars d’hôtel et Aanaar",
       "description": "Inari est le siège culturel du parlement sámi (Sajos) et abrite Siida, le musée qui explique tout ce que vous ignoriez du Sápmi."
     },
     "it": {
-      "title": "Bar e vita notturna a Inari: la capitale culturale Sámi",
+      "title": "Vita notturna a Inari. Bar degli hotel e Aanaar",
       "description": "Inari è la sede culturale del parlamento sámi (Sajos) e ospita il Siida, il museo che Le spiega tutto ciò che non sapeva sulla Sápmi."
     },
     "nl": {
-      "title": "Uitgaan in Inari: de culturele hoofdstad van de Sámi",
+      "title": "Uitgaan in Inari. Hotelbars en Aanaar",
       "description": "Inari is de culturele zetel van het Samische parlement (Sajos) en de thuisbasis van Siida, het museum dat alles uitlegt wat u niet wist over Sápmi."
     },
     "sv": {
-      "title": "Barer och nattliv i Inari: samernas kulturella huvudstad",
+      "title": "Nattliv i Enare. Hotellbarer och Aanaar",
       "description": "Inari är sameparlamentets kulturella säte (Sajos) och hemvist för Siida, museet som förklarar allt du inte visste om Sápmi."
     }
   },
   "/city/kemi": {
     "en": {
-      "title": "Kemi bars & nightlife: SnowCastle, icebreaker, sea Lapland",
-      "description": "Kemi is the gateway between Helsinki rail and Lapland, and a town with one trick: the SnowCastle Area, building something from snow every winter since 1996."
+      "title": "Kemi Nightlife. SnowCastle Ice Bar and Sampo",
+      "description": "Kemi is the rail gateway from Helsinki to Lapland, with one big trick. At the SnowCastle Area something has been built from snow every winter since 1996."
     },
     "fi": {
-      "title": "Kemin baarit: LumiLinnan jääbaari ja jäänmurtaja Sampo",
+      "title": "Kemin yöelämä. LumiLinnan jääbaari ja Sampo",
       "description": "Kemin erikoisuudet ovat LumiLinnan jääbaari ja jäänmurtaja Sammon baari, joka palvelee koko risteilyn ajan. Kaupungissa iltaa vietetään myös Merihovissa."
     },
     "de": {
-      "title": "Bars und Nachtleben in Kemi",
-      "description": "Kemi ist das Tor zwischen der Bahn aus Helsinki und Lappland und hat einen Trick: das SnowCastle-Areal, wo seit 1996 jeden Winter etwas aus Schnee entsteht."
+      "title": "Nachtleben in Kemi. Eisbar im SnowCastle und Sampo",
+      "description": "Kemi ist das Tor zwischen der Bahn aus Helsinki und Lappland und hat einen Trumpf. Das SnowCastle-Areal, wo seit 1996 jeden Winter etwas aus Schnee entsteht."
     },
     "ja": {
-      "title": "ケミのナイトライフ：SnowCastle、砕氷船、海のラップランド",
-      "description": "Kemiはヘルシンキからの鉄道とラップランドをつなぐ玄関口であり、ひとつの切り札を持つ町だ：1996年以来、毎冬なにかを雪で建て続けているSnowCastleエリア。"
+      "title": "ケミのナイトライフ｜SnowCastleのアイスバー",
+      "description": "ケミはヘルシンキからの鉄道とラップランドをつなぐ玄関口で、切り札をひとつ持つ町です。SnowCastleエリアでは1996年から毎冬、何かが雪で建てられています。"
     },
     "es": {
-      "title": "Bares y vida nocturna en Kemi",
-      "description": "Kemi es la puerta entre el tren de Helsinki y Laponia, con un único truco: la zona del SnowCastle, donde cada invierno desde 1996 se construye algo con nieve."
+      "title": "Vida nocturna en Kemi. Bar de hielo del SnowCastle",
+      "description": "Kemi es la puerta entre el tren de Helsinki y Laponia, con un as en la manga. El SnowCastle, donde cada invierno desde 1996 se construye algo con nieve."
     },
     "pt-BR": {
-      "title": "Bares e vida noturna em Kemi",
-      "description": "Kemi é a porta de entrada entre o trem de Helsinque e a Lapônia, com um truque só: a área do SnowCastle, onde todo inverno desde 1996 se constrói algo de neve."
+      "title": "Vida noturna em Kemi. Bar de gelo do SnowCastle",
+      "description": "Kemi é a porta de entrada entre o trem de Helsinque e a Lapônia, com um trunfo. A área do SnowCastle, onde todo inverno desde 1996 se constrói algo de neve."
     },
     "zh-CN": {
-      "title": "凯米夜生活与酒吧：雪堡、破冰船、海拉普兰",
-      "description": "Kemi 是赫尔辛基铁路与拉普兰之间的门户，一座只有一招的城镇：雪堡园区（SnowCastle Area），自 1996 年起每年冬天都用雪建造新东西。"
+      "title": "凯米夜生活，雪堡冰吧",
+      "description": "凯米是赫尔辛基铁路与拉普兰之间的门户，也有自己的一张王牌。自 1996 年起，雪堡园区（SnowCastle Area）每年冬天都用雪建造新东西。"
     },
     "ko": {
-      "title": "Kemi 나이트라이프: SnowCastle, 쇄빙선, 바다 라플란드",
-      "description": "Kemi는 헬싱키 철도와 라플란드를 잇는 관문이자, 단 하나의 카드를 쥔 도시입니다: 1996년 이래 매년 겨울 눈으로 무언가를 지어 온 SnowCastle 구역."
+      "title": "케미 나이트라이프, SnowCastle 아이스 바",
+      "description": "케미는 헬싱키 철도와 라플란드를 잇는 관문이자 확실한 카드 하나를 쥔 도시입니다. SnowCastle 구역에서는 1996년부터 겨울마다 눈으로 무언가를 짓습니다."
     },
     "fr": {
-      "title": "Bars et vie nocturne à Kemi",
-      "description": "Kemi, porte d'entrée entre le rail d'Helsinki et la Laponie, a un seul tour de magie : le site du SnowCastle, où l'on bâtit en neige chaque hiver depuis 1996."
+      "title": "Vie nocturne à Kemi. Bar de glace du SnowCastle",
+      "description": "Kemi, porte d'entrée entre le rail d'Helsinki et la Laponie, a un seul atout. Le site du SnowCastle, où l'on bâtit en neige chaque hiver depuis 1996."
     },
     "it": {
-      "title": "Bar e vita notturna a Kemi",
-      "description": "Kemi è la porta tra la ferrovia di Helsinki e la Lapponia, con un asso nella manica: lo SnowCastle, dove dal 1996 ogni inverno si costruisce con la neve."
+      "title": "Vita notturna a Kemi. Ice bar dello SnowCastle",
+      "description": "Kemi è la porta tra la ferrovia di Helsinki e la Lapponia, con un asso nella manica. Lo SnowCastle, dove dal 1996 ogni inverno si costruisce con la neve."
     },
     "nl": {
-      "title": "Uitgaan in Kemi: SnowCastle, ijsbreker, Zee-Lapland",
-      "description": "Kemi is de poort tussen de trein uit Helsinki en Lapland, met één troef: het SnowCastle-terrein, waar sinds 1996 elke winter iets van sneeuw wordt gebouwd."
+      "title": "Uitgaan in Kemi. IJsbar van het SnowCastle",
+      "description": "Kemi is de poort tussen de trein uit Helsinki en Lapland, met één troef. Het SnowCastle-terrein, waar sinds 1996 elke winter iets van sneeuw wordt gebouwd."
     },
     "sv": {
-      "title": "Barer och nattliv i Kemi",
-      "description": "Kemi är porten mellan tåget från Helsingfors och Lappland, med ett trumfkort: SnowCastle-området, där något har byggts av snö varje vinter sedan 1996."
+      "title": "Nattliv i Kemi. SnowCastle, isbar och Sampo",
+      "description": "Kemi är porten mellan tåget från Helsingfors och Lappland, med ett trumfkort. SnowCastle-området, där något har byggts av snö varje vinter sedan 1996."
     }
   },
   "/city/yllas": {
     "en": {
-      "title": "Ylläs bars & nightlife: One of Finland's biggest ski areas",
+      "title": "Ylläs Nightlife. Pirtukellari and Äkäslompolo",
       "description": "Ylläs has 63 slopes split between two villages, Äkäslompolo (north) and Ylläsjärvi (south), connected by ski runs but separated by a 20-minute drive."
     },
     "fi": {
-      "title": "Ylläksen baarit ja after ski: Äkäslompolo ja Ylläsjärvi",
+      "title": "Ylläksen yöelämä ja after ski. Pirtukellari ja Äkäslompolo",
       "description": "Ylläksen illanvietto jakautuu kahteen kylään, joiden välillä on 20 minuutin ajomatka. Äkäslompolossa on yökerho Pirtukellari, ravintola Otso on molemmissa."
     },
     "de": {
-      "title": "Bars und Nachtleben in Ylläs",
+      "title": "Nachtleben in Ylläs. Pirtukellari und Äkäslompolo",
       "description": "Ylläs hat 63 Pisten in zwei Dörfern, Äkäslompolo (Nord) und Ylläsjärvi (Süd), die durch Abfahrten verbunden, aber 20 Fahrminuten voneinander entfernt sind."
     },
     "ja": {
-      "title": "ユッラスのナイトライフ",
+      "title": "ユッラスのナイトライフ｜Pirtukellari、Äkäslompolo",
       "description": "ユッラスには63本のゲレンデがあり、アカスロンポロ（北）とユッラスヤルヴィ（南）の2つの村に分かれています。"
     },
     "es": {
-      "title": "Bares y vida nocturna en Ylläs",
+      "title": "Vida nocturna en Ylläs. Pirtukellari y Äkäslompolo",
       "description": "Ylläs tiene 63 pistas repartidas entre dos pueblos, Äkäslompolo (norte) y Ylläsjärvi (sur), unidos por las pistas pero separados por 20 minutos en coche."
     },
     "pt-BR": {
-      "title": "Bares e vida noturna em Ylläs",
+      "title": "Vida noturna em Ylläs. Pirtukellari e Äkäslompolo",
       "description": "Ylläs tem 63 pistas divididas entre dois vilarejos, Äkäslompolo (norte) e Ylläsjärvi (sul), conectados pelas pistas, mas separados por 20 minutos de carro."
     },
     "zh-CN": {
-      "title": "于莱斯夜生活与酒吧：芬兰规模最大的滑雪区之一",
+      "title": "于拉斯夜生活，Pirtukellari、Äkäslompolo",
       "description": "于拉斯有63条雪道，分属两个村子，北边的阿卡斯隆波洛（Äkäslompolo）和南边的于拉斯耶尔维（Ylläsjärvi），雪道相连，开车却要20分钟。"
     },
     "ko": {
-      "title": "Ylläs 나이트라이프: 핀란드에서 손꼽히는 규모의 스키 구역",
+      "title": "윌래스 나이트라이프, Pirtukellari, Äkäslompolo",
       "description": "핀란드에서 손꼽히는 규모의 스키 구역. 윌래스에는 63개의 슬로프가 두 마을, 애캐슬롬폴로(북)와 윌래스야르비(남)에 나뉘어 있습니다."
     },
     "fr": {
-      "title": "Bars et vie nocturne à Ylläs",
+      "title": "Vie nocturne à Ylläs. Pirtukellari et Äkäslompolo",
       "description": "Ylläs compte 63 pistes réparties entre deux villages, Äkäslompolo (nord) et Ylläsjärvi (sud), reliés par les pistes mais séparés par 20 minutes de route."
     },
     "it": {
-      "title": "Bar e vita notturna a Ylläs",
+      "title": "Vita notturna a Ylläs. Pirtukellari e Äkäslompolo",
       "description": "Ylläs ha 63 piste divise tra due villaggi, Äkäslompolo (nord) e Ylläsjärvi (sud), collegati dalle piste ma separati da 20 minuti di auto."
     },
     "nl": {
-      "title": "Uitgaan in Ylläs",
+      "title": "Uitgaan in Ylläs. Pirtukellari en Äkäslompolo",
       "description": "Ylläs heeft 63 pistes, verdeeld over twee dorpen, Äkäslompolo (noord) en Ylläsjärvi (zuid), verbonden via de pistes maar gescheiden door 20 minuten rijden."
     },
     "sv": {
-      "title": "Barer och nattliv i Ylläs",
+      "title": "Nattliv i Ylläs. Pirtukellari och Äkäslompolo",
       "description": "Ylläs har 63 nedfarter, fördelade på två byar, Äkäslompolo (norr) och Ylläsjärvi (söder), sammanbundna via backarna men åtskilda av 20 minuters bilväg."
     }
   },
   "/city/ruka": {
     "en": {
-      "title": "Ruka bars & nightlife: Bear country ski resort",
+      "title": "Ruka Nightlife. Zone, Piste and Colorado Bar",
       "description": "Ruka is technically Kuusamo, technically not in Lapland, but skiers don't care; it's one of the busiest resorts in Finland."
     },
     "fi": {
-      "title": "Rukan baarit ja after ski: Zone, Piste ja Colorado",
+      "title": "Rukan yöelämä. Zone, Piste ja Colorado Bar",
       "description": "Rukan after ski -paikat ovat Zone ja Piste, illan baarit Colorado Bar ja Hanki Baari. Ruka on virallisesti Kuusamoa eikä Lappia."
     },
     "de": {
-      "title": "Bars und Nachtleben in Ruka: Skigebiet im Bärenland",
-      "description": "Ruka gehört offiziell zu Kuusamo, nicht zu Lappland, doch das ist Skifahrern egal: Es ist eines der meistbesuchten Skigebiete Finnlands."
+      "title": "Nachtleben in Ruka. Zone, Piste und Colorado Bar",
+      "description": "Ruka gehört offiziell zu Kuusamo, nicht zu Lappland, doch das ist Skifahrern egal. Es ist eines der meistbesuchten Skigebiete Finnlands."
     },
     "ja": {
-      "title": "ルカのナイトライフ：クマの国のスキーリゾート",
+      "title": "ルカのナイトライフ｜Zone、Piste、Colorado Bar",
       "description": "クマの国のスキーリゾート。ルカは正確にはクーサモ、正確にはラップランドではありませんが、スキーヤーは気にしません。"
     },
     "es": {
-      "title": "Bares y vida nocturna en Ruka",
-      "description": "Ruka es técnicamente Kuusamo, no Laponia, pero a los esquiadores les da igual: es una de las más concurridas de Finlandia."
+      "title": "Vida nocturna en Ruka. Zone, Piste y Colorado Bar",
+      "description": "Ruka pertenece a Kuusamo, no a Laponia, pero a los esquiadores les da igual. Es una de las estaciones de esquí más concurridas de Finlandia."
     },
     "pt-BR": {
-      "title": "Bares e vida noturna em Ruka",
-      "description": "Ruka é tecnicamente Kuusamo, não Lapônia, mas os esquiadores não ligam: é uma das estações mais movimentadas da Finlândia."
+      "title": "Vida noturna em Ruka. Zone, Piste e Colorado Bar",
+      "description": "Ruka pertence a Kuusamo, não à Lapônia, mas os esquiadores não ligam. É uma das estações de esqui mais movimentadas da Finlândia."
     },
     "zh-CN": {
-      "title": "鲁卡夜生活与酒吧：熊出没之地的滑雪场",
+      "title": "鲁卡夜生活，Zone、Piste、Colorado Bar",
       "description": "鲁卡严格说属于库萨莫，严格说不算拉普兰，但滑雪的人不在乎，它是芬兰最热闹的雪场之一，11月开板周最为喧腾。雪道下的 Zone 是滑雪后的中心，Piste 和 Colorado Bar 接力撑起夜晚。"
     },
     "ko": {
-      "title": "Ruka 나이트라이프: 곰의 땅, 스키 리조트",
+      "title": "루카 나이트라이프, Zone, Piste, Colorado Bar",
       "description": "곰의 땅, 스키 리조트. 루카는 엄밀히는 쿠사모이고 엄밀히는 라플란드가 아니지만, 스키어들은 개의치 않습니다."
     },
     "fr": {
-      "title": "Bars et vie nocturne à Ruka",
-      "description": "Ruka est à Kuusamo, pas en Laponie, mais les skieurs s'en moquent : c'est l'une des plus fréquentées de Finlande."
+      "title": "Vie nocturne à Ruka. Zone, Piste et Colorado Bar",
+      "description": "Ruka est à Kuusamo, pas en Laponie, mais les skieurs s'en moquent. C'est l'une des stations de ski les plus fréquentées de Finlande."
     },
     "it": {
-      "title": "Bar e vita notturna a Ruka",
-      "description": "Ruka è a Kuusamo, non in Lapponia, ma agli sciatori non importa: è tra le stazioni più frequentate della Finlandia."
+      "title": "Vita notturna a Ruka. Zone, Piste e Colorado Bar",
+      "description": "Ruka è a Kuusamo, non in Lapponia, ma agli sciatori non importa. È tra le stazioni più frequentate della Finlandia."
     },
     "nl": {
-      "title": "Uitgaan in Ruka: skiresort in berenland",
-      "description": "Ruka is technisch Kuusamo, geen Lapland, maar skiërs maakt het niets uit: het is een van de drukste skigebieden van Finland."
+      "title": "Uitgaan in Ruka. Zone, Piste en Colorado Bar",
+      "description": "Ruka hoort officieel bij Kuusamo en niet bij Lapland, maar dat maakt skiërs niets uit. Het is een van de drukste skigebieden van Finland."
     },
     "sv": {
-      "title": "Barer och nattliv i Ruka: skidort i björnland",
-      "description": "Ruka är tekniskt sett Kuusamo, inte Lappland, men för skidåkare spelar det ingen roll: det är ett av Finlands mest välbesökta skidområden."
+      "title": "Nattliv i Ruka. Zone, Piste och Colorado Bar",
+      "description": "Ruka hör till Kuusamo, inte till Lappland, men för skidåkare spelar det ingen roll. Det är ett av Finlands mest välbesökta skidområden."
     }
   },
   "/city/pyha-luosto": {
     "en": {
-      "title": "Pyhä & Luosto bars & nightlife: The amethyst fells",
-      "description": "The amethyst fells. Two small fells, 35 km apart, sharing a national park."
+      "title": "Pyhä and Luosto Nightlife. Karhu and SportBar Pyhä",
+      "description": "Luosto has the nightclub Karhu and the lobby bar at Santa’s Hotel Aurora, Pyhä has SportBar Pyhä. The two fells are 35 km apart in the same national park."
     },
     "fi": {
-      "title": "Pyhän ja Luoston baarit: yökerho Karhu ja hotellibaarit",
-      "description": "Luostolla on yökerho Karhu ja Santa's Hotel Auroran aulabaari, Pyhällä SportBar Pyhä. Tunturit ovat 35 km:n päässä toisistaan samassa kansallispuistossa."
+      "title": "Pyhän ja Luoston yöelämä. Yökerho Karhu ja SportBar Pyhä",
+      "description": "Luostolla on yökerho Karhu ja Santa’s Hotel Auroran aulabaari, Pyhällä SportBar Pyhä. Tuntureilla on väliä 35 km samassa kansallispuistossa."
     },
     "de": {
-      "title": "Bars und Nachtleben in Pyhä & Luosto: die Amethyst-Fjells",
-      "description": "Zwei kleine Fjells, 35 km voneinander entfernt, die sich einen Nationalpark teilen."
+      "title": "Nachtleben in Pyhä und Luosto. Karhu und SportBar Pyhä",
+      "description": "Luosto hat den Nachtclub Karhu und die Lobbybar im Santa’s Hotel Aurora, Pyhä die SportBar Pyhä. Die Fjells liegen 35 km auseinander im selben Nationalpark."
     },
     "ja": {
-      "title": "ピュハ＆ルオストのナイトライフ：アメジストのフェル",
-      "description": "35 km離れた二つの小さなフェルが、ひとつの国立公園を分け合っている。アメジスト、フェル（丘）、そしてラップランドで最も静かなスキー。"
+      "title": "ピュハとルオストのナイトライフ｜Karhu、SportBar Pyhä",
+      "description": "ルオストにはナイトクラブKarhuとSanta’s Hotel Auroraのロビーバー、ピュハにはSportBar Pyhäがあります。2つの山は同じ国立公園内で35km離れています。"
     },
     "es": {
-      "title": "Bares y vida nocturna en Pyhä & Luosto",
-      "description": "Dos pequeños montes, a 35 km uno del otro, que comparten un parque nacional."
+      "title": "Vida nocturna en Pyhä y Luosto. Karhu y SportBar Pyhä",
+      "description": "Luosto tiene la discoteca Karhu y el bar del Santa’s Hotel Aurora, y Pyhä, el SportBar Pyhä. Los dos montes están a 35 km, en el mismo parque nacional."
     },
     "pt-BR": {
-      "title": "Bares e vida noturna em Pyhä & Luosto: os montes de ametista",
-      "description": "Dois pequenos montes, a 35 km um do outro, dividindo um parque nacional."
+      "title": "Vida noturna em Pyhä e Luosto. Karhu e SportBar Pyhä",
+      "description": "Luosto tem a casa noturna Karhu e o bar do Santa’s Hotel Aurora, e Pyhä, o SportBar Pyhä. Os dois montes ficam a 35 km, no mesmo parque nacional."
     },
     "zh-CN": {
-      "title": "皮哈-卢奥斯托夜生活与酒吧：紫水晶之峰",
-      "description": "两座相距 35 公里的小山峰，共享一座国家公园。紫水晶、群峰，以及拉普兰最安静的滑雪。Pyhä 的滑雪区更大；Luosto 则有一座可以在午夜、极光之下参观的紫水晶矿。"
+      "title": "皮哈与卢奥斯托夜生活，Karhu、SportBar Pyhä",
+      "description": "卢奥斯托有夜店Karhu和Santa’s Hotel Aurora的大堂酒吧，皮哈有SportBar Pyhä。两座山同在一个国家公园内，相距35公里。"
     },
     "ko": {
-      "title": "Pyhä & Luosto 나이트라이프: 자수정의 펠",
-      "description": "35km 떨어진 두 개의 작은 펠이 하나의 국립공원을 공유합니다. 자수정, 펠(fell), 그리고 라플란드에서 가장 조용한 스키."
+      "title": "퓌해와 루오스토 나이트라이프, Karhu, SportBar Pyhä",
+      "description": "루오스토에는 나이트클럽 Karhu와 Santa’s Hotel Aurora 로비 바가, 퓌해에는 SportBar Pyhä가 있습니다. 두 산은 같은 국립공원 안에서 35 km 떨어져 있습니다."
     },
     "fr": {
-      "title": "Bars et vie nocturne à Pyhä & Luosto",
-      "description": "Deux petits fjälls, à 35 km l'un de l'autre, partageant un parc national."
+      "title": "Vie nocturne à Pyhä et Luosto. Karhu et SportBar Pyhä",
+      "description": "Luosto a la discothèque Karhu et le bar du Santa’s Hotel Aurora, Pyhä le SportBar Pyhä. Les deux monts sont à 35 km l’un de l’autre, dans le même parc national."
     },
     "it": {
-      "title": "Bar e vita notturna a Pyhä & Luosto: i fjäll dell'ametista",
-      "description": "Due piccoli fjäll, a 35 km l'uno dall'altro, che condividono un parco nazionale."
+      "title": "Vita notturna a Pyhä e Luosto. Karhu e SportBar Pyhä",
+      "description": "Luosto ha la discoteca Karhu e il bar del Santa’s Hotel Aurora, Pyhä lo SportBar Pyhä. I due monti distano 35 km nello stesso parco nazionale."
     },
     "nl": {
-      "title": "Uitgaan in Pyhä & Luosto: de amethistfjälls",
-      "description": "De amethistfjälls. Twee kleine fjälls, 35 km uit elkaar, samen één nationaal park."
+      "title": "Uitgaan in Pyhä en Luosto. Karhu en SportBar Pyhä",
+      "description": "Luosto heeft nachtclub Karhu en de lobbybar van Santa’s Hotel Aurora, Pyhä heeft SportBar Pyhä. De bergen liggen 35 km uit elkaar in hetzelfde nationale park."
     },
     "sv": {
-      "title": "Barer och nattliv i Pyhä & Luosto: ametistfjällen",
-      "description": "Ametistfjällen. Två små fjäll, 35 km isär, tillsammans en nationalpark."
+      "title": "Nattliv i Pyhä och Luosto. Karhu och SportBar Pyhä",
+      "description": "Luosto har nattklubben Karhu och lobbybaren på Santa’s Hotel Aurora, Pyhä har SportBar Pyhä. Fjällen ligger 35 km från varandra i samma nationalpark."
     }
   },
   "/city/sodankyla": {
     "en": {
-      "title": "Sodankylä bars & nightlife: Midnight Sun Film Festival",
+      "title": "Sodankylä Nightlife. Pubs and the Midnight Sun Film Festival",
       "description": "Sodankylä is a village on the Kitinen river, and once a year, in mid-June, it becomes the most surreal cinema festival in the world."
     },
     "fi": {
-      "title": "Sodankylän baarit: pubit ja elokuvajuhlien yöt",
+      "title": "Sodankylän yöelämä. Pubit ja elokuvajuhlat",
       "description": "Sodankylän illat vietetään Piitsi Pubissa Kitisen rannalla, Olohuone Tähdessä ja hotellin baarissa. Kesäkuun puolivälissä kylän täyttävät elokuvajuhlat."
     },
     "de": {
-      "title": "Bars und Nachtleben in Sodankylä",
+      "title": "Nachtleben in Sodankylä. Kneipen und das Filmfestival",
       "description": "Sodankylä ist ein Dorf am Fluss Kitinen, und einmal im Jahr, Mitte Juni, wird es zum surrealsten Filmfestival der Welt."
     },
     "ja": {
-      "title": "ソダンキュラのナイトライフ：真夜中の太陽映画祭",
+      "title": "ソダンキュラのナイトライフ｜パブと映画祭",
       "description": "ソダンキュラはキティネン川沿いの村。年に一度、6月中旬になると、昼夜を問わず上映が続く世界で最もシュールな映画祭の舞台になります。"
     },
     "es": {
-      "title": "Bares y vida nocturna en Sodankylä",
-      "description": "Una vez al año, a mediados de junio, Sodankylä se convierte en el festival de cine más surrealista del mundo: cinco días de proyecciones a todas horas."
+      "title": "Vida nocturna en Sodankylä. Pubs y festival de cine",
+      "description": "Una vez al año, a mediados de junio, Sodankylä acoge el festival de cine más surrealista del mundo. Cinco días de proyecciones a todas horas."
     },
     "pt-BR": {
-      "title": "Bares e vida noturna em Sodankylä",
+      "title": "Vida noturna em Sodankylä. Pubs e festival de cinema",
       "description": "Sodankylä é um vilarejo à beira do rio Kitinen, e uma vez por ano, em meados de junho, vira o festival de cinema mais surreal do mundo."
     },
     "zh-CN": {
-      "title": "索丹屈莱夜生活与酒吧：午夜阳光电影节",
-      "description": "索丹屈莱是基蒂宁河畔的村庄。每年 6 月中旬，这里会变成世界上最超现实的电影节现场：午夜阳光电影节连续五天昼夜放映，没人睡觉，因为太阳不落。"
+      "title": "索丹屈莱夜生活，酒馆与电影节",
+      "description": "索丹屈莱是基蒂宁河畔的村庄。每年 6 月中旬，这里会变成世界上最超现实的电影节现场。午夜阳光电影节连续五天昼夜放映，没人睡觉，因为太阳不落。"
     },
     "ko": {
-      "title": "Sodankylä 나이트라이프: 미드나이트 선 영화제",
+      "title": "소단퀼래 나이트라이프, 펍과 영화제",
       "description": "소단퀼래는 키티넨 강가의 마을로, 해마다 6월 중순이면 밤낮없이 상영이 이어지는 세계에서 가장 초현실적인 영화제의 무대가 됩니다."
     },
     "fr": {
-      "title": "Bars et vie nocturne à Sodankylä",
+      "title": "Vie nocturne à Sodankylä. Pubs et festival de cinéma",
       "description": "Sodankylä est un village au bord de la rivière Kitinen, et une fois par an, mi-juin, il devient le festival de cinéma le plus surréaliste du monde."
     },
     "it": {
-      "title": "Bar e vita notturna a Sodankylä",
+      "title": "Vita notturna a Sodankylä. Pub e festival del cinema",
       "description": "Sodankylä è un villaggio sul fiume Kitinen, e una volta all'anno, a metà giugno, diventa il festival di cinema più surreale del mondo."
     },
     "nl": {
-      "title": "Uitgaan in Sodankylä",
+      "title": "Uitgaan in Sodankylä. Kroegen en het filmfestival",
       "description": "Elk jaar half juni wordt Sodankylä, een dorp aan de rivier de Kitinen, het toneel van het meest surrealistische filmfestival ter wereld."
     },
     "sv": {
-      "title": "Barer och nattliv i Sodankylä",
+      "title": "Nattliv i Sodankylä. Pubar och filmfestivalen",
       "description": "Sodankylä är en by vid älven Kitinen, och en gång om året, i mitten av juni, blir den världens mest surrealistiska filmfestival."
     }
   },
   "/city/kittila": {
     "en": {
-      "title": "Kittilä town bars & nightlife",
-      "description": "Kittilä is the municipal seat: 6 500 residents, the airport, and the people who staff Levi 18 km away."
+      "title": "Kittilä Nightlife. Bars in the Village Centre",
+      "description": "Kittilä is the municipal seat. 6,500 residents, the airport, and the people who staff Levi 18 km away."
     },
     "fi": {
-      "title": "Kittilän baarit: kirkonkylä, jossa Levin väki asuu",
-      "description": "Kittilän kirkonkylä on kuntakeskus: 6 500 asukasta, lentokenttä ja väki, joka pyörittää Leviä 18 kilometrin päässä. Iltaa istutaan Hotelli Kittilän baarissa."
+      "title": "Kittilän yöelämä. Kirkonkylän baarit",
+      "description": "Kittilän kirkonkylä on kuntakeskus. 6 500 asukasta, lentokenttä ja väki, joka pyörittää Leviä 18 kilometrin päässä. Iltaa istutaan Hotelli Kittilän baarissa."
     },
     "de": {
-      "title": "Bars und Nachtleben in Kittilä (Ortskern)",
-      "description": "Kittilä ist der Hauptort der Gemeinde: 6 500 Einwohner, der Flughafen und die Menschen, die das 18 km entfernte Levi am Laufen halten."
+      "title": "Nachtleben in Kittilä. Bars im Ortskern",
+      "description": "Kittilä ist der Hauptort der Gemeinde. 6.500 Einwohner, der Flughafen und die Menschen, die das 18 km entfernte Levi am Laufen halten."
     },
     "ja": {
-      "title": "キッティラの町のナイトライフ：Leviの地元民が実際に暮らす場所",
-      "description": "Leviの地元民が実際に暮らす場所。キッティラは自治体の中心地：人口6,500人、空港、そして18km先のレヴィを支える人々の街です。"
+      "title": "キッティラのナイトライフ｜中心部のバー",
+      "description": "キッティラは自治体の中心地です。人口6,500人、空港、そして18km先のレヴィで働く人々が暮らす町。夜の行き先はHotel Kittiläのバーです。"
     },
     "es": {
-      "title": "Bares y vida nocturna en Kittilä (pueblo)",
-      "description": "Kittilä es la capital del municipio: 6 500 habitantes, el aeropuerto y la gente que hace funcionar Levi, a 18 km."
+      "title": "Vida nocturna en Kittilä. Bares del pueblo",
+      "description": "Kittilä es la capital del municipio. 6500 habitantes, el aeropuerto y la gente que hace funcionar Levi, a 18 km."
     },
     "pt-BR": {
-      "title": "Bares e vida noturna em Kittilä (vila)",
-      "description": "Kittilä é a sede do município: 6.500 habitantes, o aeroporto e as pessoas que fazem Levi funcionar, a 18 km."
+      "title": "Vida noturna em Kittilä. Bares do centro",
+      "description": "Kittilä é a sede do município. 6.500 habitantes, o aeroporto e as pessoas que fazem Levi funcionar, a 18 km."
     },
     "zh-CN": {
-      "title": "基蒂莱镇夜生活与酒吧：Levi 的本地人真正生活的地方",
-      "description": "基蒂莱是市镇中心，6500名居民、机场，以及支撑着18公里外莱维运转的人们。酒吧生活规模小而本地化：一家酒店酒吧和几间村酒馆，没有旅游项目。大多数游客径直路过。"
+      "title": "基蒂莱夜生活，镇中心的酒吧",
+      "description": "基蒂莱是市镇中心，有6500名居民和一座机场，18公里外莱维的许多从业者就住在这里。夜生活规模小而本地化，有一家酒店酒吧和几间村酒馆。"
     },
     "ko": {
-      "title": "Kittilä 마을 나이트라이프: Levi 현지인이 실제로 사는 곳",
-      "description": "Levi 현지인이 실제로 사는 곳. 키틸래는 지자체의 중심지입니다: 인구 6,500명, 공항, 그리고 18km 떨어진 레비를 움직이는 사람들."
+      "title": "키틸래 나이트라이프, 읍내의 바",
+      "description": "키틸래는 지자체의 중심지입니다. 인구 6,500명에 공항이 있고, 18km 떨어진 레비에서 일하는 사람들이 사는 곳입니다."
     },
     "fr": {
-      "title": "Bars et vie nocturne à Kittilä (bourg)",
-      "description": "Kittilä est le chef-lieu de la commune : 6 500 habitants, l'aéroport et les gens qui font tourner Levi, à 18 km."
+      "title": "Vie nocturne à Kittilä. Les bars du bourg",
+      "description": "Kittilä est le chef-lieu de la commune. 6 500 habitants, l'aéroport et les gens qui font tourner Levi, à 18 km."
     },
     "it": {
-      "title": "Bar e vita notturna a Kittilä (paese)",
-      "description": "Kittilä è il capoluogo del comune: 6.500 abitanti, l'aeroporto e le persone che mandano avanti Levi, a 18 km."
+      "title": "Vita notturna a Kittilä. I bar del centro",
+      "description": "Kittilä è il capoluogo del comune. 6.500 abitanti, l'aeroporto e le persone che mandano avanti Levi, a 18 km."
     },
     "nl": {
-      "title": "Uitgaan in Kittilä (dorp)",
-      "description": "Kittilä is de hoofdplaats van de gemeente: 6.500 inwoners, de luchthaven en de mensen die het 18 km verderop gelegen Levi draaiende houden."
+      "title": "Uitgaan in Kittilä. Bars in het dorp",
+      "description": "Kittilä is de hoofdplaats van de gemeente. 6.500 inwoners, de luchthaven en de mensen die het 18 km verderop gelegen Levi draaiende houden."
     },
     "sv": {
-      "title": "Barer och nattliv i Kittilä (kyrkby)",
-      "description": "Kittilä är kommunens centralort: 6 500 invånare, flygplatsen och de människor som håller i gång Levi 18 km bort."
+      "title": "Nattliv i Kittilä. Barer i kyrkbyn",
+      "description": "Kittilä är kommunens centralort. 6 500 invånare, flygplatsen och de människor som håller i gång Levi 18 km bort."
     }
   },
   "/city/ivalo": {
     "en": {
-      "title": "Ivalo bars & nightlife",
+      "title": "Ivalo Nightlife. Kultahippu and Hotel Bars",
       "description": "Ivalo is the northernmost airport in Finland and the gateway to Inari, Saariselkä and the Sámi Homeland."
     },
     "fi": {
-      "title": "Ivalon baarit: Kultahipun pubi ja hotellien baarit",
-      "description": "Ivalo on Suomen pohjoisin lentoasema ja portti Inariin ja Saariselälle. Illat vietetään hotellien baareissa: Kultahipun pubissa ja Hotelli Ivalon aulabaarissa."
+      "title": "Ivalon yöelämä. Kultahippu ja hotellien baarit",
+      "description": "Ivalossa on Suomen pohjoisin lentoasema, ja kylä on portti Inariin ja Saariselälle. Illat vietetään Kultahipun pubissa ja Hotelli Ivalon aulabaarissa."
     },
     "de": {
-      "title": "Bars und Nachtleben in Ivalo",
+      "title": "Nachtleben in Ivalo. Kultahippu und Hotelbars",
       "description": "Ivalo ist der nördlichste Flughafen Finnlands und das Tor zu Inari, Saariselkä und dem Heimatgebiet der Samen."
     },
     "ja": {
-      "title": "イヴァロのナイトライフ：最北の空港。夜はホテルバーだけ",
+      "title": "イヴァロのナイトライフ｜Kultahippuとホテルバー",
       "description": "最北の空港。夜はホテルバーだけ。Ivaloはフィンランド最北の空港であり、Inari、Saariselkä、そしてサーミの故郷への玄関口だ。"
     },
     "es": {
-      "title": "Bares y vida nocturna en Ivalo",
+      "title": "Vida nocturna en Ivalo. Kultahippu y bares de hotel",
       "description": "Ivalo es el aeropuerto más al norte de Finlandia y la puerta de entrada a Inari, Saariselkä y la Tierra Natal Sami."
     },
     "pt-BR": {
-      "title": "Bares e vida noturna em Ivalo",
+      "title": "Vida noturna em Ivalo. Kultahippu e bares de hotel",
       "description": "Ivalo é o aeroporto mais ao norte da Finlândia e a porta de entrada para Inari, Saariselkä e a Terra Natal Sámi."
     },
     "zh-CN": {
-      "title": "伊瓦洛夜生活与酒吧：最北的机场，夜生活只有酒店酒吧",
+      "title": "伊瓦洛夜生活，Kultahippu与酒店酒吧",
       "description": "最北的机场，夜生活只有酒店酒吧。Ivalo 是芬兰最北的机场，也是通往 Inari、Saariselkä 和萨米故土的门户。"
     },
     "ko": {
-      "title": "Ivalo 나이트라이프: 최북단 공항, 밤은 호텔 바뿐",
+      "title": "이발로 나이트라이프, Kultahippu와 호텔 바",
       "description": "최북단 공항, 밤은 호텔 바뿐. Ivalo는 핀란드 최북단 공항이자 Inari, Saariselkä, 사미 본향으로 가는 관문입니다."
     },
     "fr": {
-      "title": "Bars et vie nocturne à Ivalo",
+      "title": "Vie nocturne à Ivalo. Kultahippu et bars d’hôtel",
       "description": "Ivalo est l'aéroport le plus au nord de Finlande et la porte d'entrée vers Inari, Saariselkä et le Pays sámi."
     },
     "it": {
-      "title": "Bar e vita notturna a Ivalo",
+      "title": "Vita notturna a Ivalo. Kultahippu e bar degli hotel",
       "description": "Ivalo è l'aeroporto più a nord della Finlandia e la porta d'accesso a Inari, Saariselkä e alla Terra dei Sámi."
     },
     "nl": {
-      "title": "Uitgaan in Ivalo",
+      "title": "Uitgaan in Ivalo. Kultahippu en hotelbars",
       "description": "Ivalo is de noordelijkste luchthaven van Finland en de toegangspoort tot Inari, Saariselkä en het Sámi-thuisland."
     },
     "sv": {
-      "title": "Barer och nattliv i Ivalo",
+      "title": "Nattliv i Ivalo. Kultahippu och hotellbarer",
       "description": "Ivalo är Finlands nordligaste flygplats och porten till Inari, Saariselkä och sameland."
     }
   },
   "/city/muonio": {
     "en": {
-      "title": "Muonio bars & nightlife: The national-park gateway",
+      "title": "Muonio Nightlife. Hotel Bars at Harriniva and Jeris",
       "description": "Muonio is 2 300 people and one of the gateways to Pallas-Yllästunturi National Park (1 020 km², third-biggest in Finland)."
     },
     "fi": {
-      "title": "Muonion baarit: hotellibaarit kansallispuiston portilla",
+      "title": "Muonion yöelämä. Harriniva ja Jeris",
       "description": "Muonion illat vietetään hotellien baareissa Harrinivassa ja Jeris Lakeside Resortissa. Muonio on yksi Pallas-Yllästunturin kansallispuiston porteista."
     },
     "de": {
-      "title": "Bars und Nachtleben in Muonio: das Tor zum Nationalpark",
+      "title": "Nachtleben in Muonio. Hotelbars in Harriniva und Jeris",
       "description": "Muonio hat 2 300 Einwohner und ist eines der Tore zum Nationalpark Pallas-Yllästunturi (1 020 km², der drittgrößte Finnlands)."
     },
     "ja": {
-      "title": "ムオニオのナイトライフ：国立公園の玄関口",
+      "title": "ムオニオのナイトライフ｜HarrinivaとJerisのホテルバー",
       "description": "ムオニオは人口2,300人、パッラス=ユッラストゥントゥリ国立公園（1,020 km²、フィンランド第3の広さ）への玄関口のひとつです。"
     },
     "es": {
-      "title": "Bares y vida nocturna en Muonio",
+      "title": "Vida nocturna en Muonio. Bares de hotel en Harriniva y Jeris",
       "description": "Muonio tiene 2 300 habitantes y es una de las puertas del Parque Nacional Pallas-Yllästunturi (1 020 km², el tercero más grande de Finlandia)."
     },
     "pt-BR": {
-      "title": "Bares e vida noturna em Muonio",
+      "title": "Vida noturna em Muonio. Bares de hotel em Harriniva e Jeris",
       "description": "Muonio tem 2.300 habitantes e é uma das portas de entrada do Parque Nacional Pallas-Yllästunturi (1.020 km², o terceiro maior da Finlândia)."
     },
     "zh-CN": {
-      "title": "穆奥尼奥夜生活与酒吧：国家公园门户",
+      "title": "穆奥尼奥夜生活，Harriniva与Jeris的酒店酒吧",
       "description": "国家公园门户。穆奥尼奥有2300名居民，是帕拉斯-于拉斯通图里国家公园（1020平方公里，芬兰第三大）的门户之一。"
     },
     "ko": {
-      "title": "Muonio 나이트라이프: 국립공원의 관문",
+      "title": "무오니오 나이트라이프, Harriniva와 Jeris의 호텔 바",
       "description": "무오니오는 인구 2,300명으로, 팔라스-윌래스툰투리 국립공원(1,020km², 핀란드 3위)으로 가는 관문 중 하나입니다."
     },
     "fr": {
-      "title": "Bars et vie nocturne à Muonio",
+      "title": "Vie nocturne à Muonio. Bars d’hôtel à Harriniva et Jeris",
       "description": "Muonio compte 2 300 habitants et constitue l'une des portes du parc national Pallas-Yllästunturi (1 020 km², le troisième de Finlande)."
     },
     "it": {
-      "title": "Bar e vita notturna a Muonio: la porta del parco nazionale",
+      "title": "Vita notturna a Muonio. Bar degli hotel a Harriniva e Jeris",
       "description": "Muonio ha 2.300 abitanti ed è una delle porte del Parco nazionale Pallas-Yllästunturi (1.020 km², il terzo della Finlandia)."
     },
     "nl": {
-      "title": "Uitgaan in Muonio: de toegangspoort tot het nationaal park",
+      "title": "Uitgaan in Muonio. Hotelbars in Harriniva en Jeris",
       "description": "Muonio telt 2.300 inwoners en is een van de poorten naar nationaal park Pallas-Yllästunturi (1.020 km², het op twee na grootste van Finland)."
     },
     "sv": {
-      "title": "Barer och nattliv i Muonio: porten till nationalparken",
+      "title": "Nattliv i Muonio. Hotellbarer i Harriniva och Jeris",
       "description": "Muonio har 2 300 invånare och är en av portarna till nationalparken Pallas-Yllästunturi (1 020 km², Finlands tredje största)."
     }
   },
   "/city/salla": {
     "en": {
-      "title": "Salla bars & nightlife: In the middle of nowhere",
-      "description": "In Salla the place for the evening is the restaurant Sallan Maja, with karaoke and board games at weekends. The municipality has 3,300 residents."
+      "title": "Salla Nightlife. Sallan Maja and Karaoke",
+      "description": "In Salla the place for the evening is the restaurant Sallan Maja. Its pub, Majan Pubi, has karaoke and board games into the small hours."
     },
     "fi": {
-      "title": "Sallan baarit: Sallan Maja keskellä ei-mitään",
-      "description": "Sallassa illan paikka on ravintola Sallan Maja, jossa on karaokea ja lautapelejä viikonloppuisin. Kunnassa on 3 300 asukasta ja hiihtokeskus."
+      "title": "Sallan yöelämä. Sallan Maja ja karaoke",
+      "description": "Sallassa illan paikka on ravintola Sallan Maja. Majan Pubissa lauletaan karaokea ja pelataan lautapelejä pikkutunneille asti."
     },
     "de": {
-      "title": "Bars und Nachtleben in Salla: mitten im Nirgendwo",
-      "description": "In Salla trifft man sich abends im Restaurant Sallan Maja, am Wochenende mit Karaoke und Brettspielen. Die Gemeinde hat 3.300 Einwohner."
+      "title": "Nachtleben in Salla. Sallan Maja und Karaoke",
+      "description": "In Salla trifft man sich abends im Restaurant Sallan Maja. In dessen Kneipe Majan Pubi gibt es Karaoke und Brettspiele bis in die frühen Morgenstunden."
     },
     "ja": {
-      "title": "サッラのナイトライフ：何もないど真ん中",
-      "description": "サッラの夜はレストランSallan Majaへ。週末はカラオケやボードゲームを楽しめます。人口3,300人のスキーリゾートの町です。"
+      "title": "サッラのナイトライフ｜Sallan Majaとカラオケ",
+      "description": "スキーリゾートのある町サッラの夜は、レストランSallan Majaへ。併設のMajan Pubiでは、夜更けまでカラオケやボードゲームを楽しめます。"
     },
     "es": {
-      "title": "Bares y vida nocturna en Salla: en medio de la nada",
-      "description": "En Salla la noche está en el restaurante Sallan Maja, con karaoke y juegos de mesa los fines de semana. El municipio tiene 3300 habitantes."
+      "title": "Vida nocturna en Salla. Sallan Maja y karaoke",
+      "description": "En Salla, el plan de la noche es el restaurante Sallan Maja. En su pub, Majan Pubi, hay karaoke y juegos de mesa hasta la madrugada."
     },
     "pt-BR": {
-      "title": "Bares e vida noturna em Salla: no meio do nada",
-      "description": "Em Salla, a noite acontece no restaurante Sallan Maja, com karaokê e jogos de tabuleiro nos fins de semana. O município tem 3.300 habitantes."
+      "title": "Vida noturna em Salla. Sallan Maja e karaokê",
+      "description": "Em Salla, a noite acontece no restaurante Sallan Maja. No pub da casa, o Majan Pubi, há karaokê e jogos de tabuleiro até a madrugada."
     },
     "zh-CN": {
-      "title": "萨拉夜生活与酒吧：位于天涯海角",
-      "description": "在萨拉，晚上的去处是Sallan Maja餐厅，周末有卡拉OK和桌游。全市有3,300名居民和一座滑雪场。"
+      "title": "萨拉夜生活，Sallan Maja与卡拉OK",
+      "description": "在滑雪小镇萨拉，晚上的去处是Sallan Maja餐厅。餐厅里的Majan Pubi酒吧可以唱卡拉OK、玩桌游，一直营业到凌晨。"
     },
     "ko": {
-      "title": "Salla 나이트라이프: 한복판의 아무것도 없는 곳",
-      "description": "살라의 저녁은 레스토랑 Sallan Maja에서 보냅니다. 주말에는 노래방과 보드게임을 즐길 수 있습니다. 인구는 3,300명입니다."
+      "title": "살라 나이트라이프, Sallan Maja와 노래방",
+      "description": "살라의 저녁은 레스토랑 Sallan Maja에서 보냅니다. 이곳의 Majan Pubi에서는 새벽까지 노래방과 보드게임을 즐길 수 있습니다."
     },
     "fr": {
-      "title": "Bars et vie nocturne à Salla : au milieu de nulle part",
-      "description": "À Salla, la soirée se passe au restaurant Sallan Maja, avec karaoké et jeux de société le week-end. La commune compte 3 300 habitants."
+      "title": "Vie nocturne à Salla. Sallan Maja et karaoké",
+      "description": "À Salla, la soirée se passe au restaurant Sallan Maja. Dans son pub, le Majan Pubi, karaoké et jeux de société jusqu’au petit matin."
     },
     "it": {
-      "title": "Bar e vita notturna a Salla: in mezzo al nulla",
-      "description": "A Salla la serata si passa al ristorante Sallan Maja, con karaoke e giochi da tavolo nel fine settimana. Il comune ha 3300 abitanti."
+      "title": "Vita notturna a Salla. Sallan Maja e karaoke",
+      "description": "A Salla la serata si passa al ristorante Sallan Maja. Nel suo pub, il Majan Pubi, karaoke e giochi da tavolo fino a notte fonda."
     },
     "nl": {
-      "title": "Uitgaan in Salla: middenin het niets",
-      "description": "In Salla gaat u ’s avonds naar restaurant Sallan Maja, met karaoke en bordspellen in het weekend. De gemeente telt 3300 inwoners."
+      "title": "Uitgaan in Salla. Sallan Maja en karaoke",
+      "description": "In Salla gaat u ’s avonds naar restaurant Sallan Maja. In de pub, Majan Pubi, zijn er karaoke en bordspellen tot in de kleine uurtjes."
     },
     "sv": {
-      "title": "Barer och nattliv i Salla: mitt ute i ingenstans",
-      "description": "I Salla går man ut på restaurangen Sallan Maja, med karaoke och brädspel på helgerna. Kommunen har 3 300 invånare och en skidort."
+      "title": "Nattliv i Salla. Sallan Maja och karaoke",
+      "description": "I Salla går man ut på restaurangen Sallan Maja. I puben Majan Pubi sjunger man karaoke och spelar brädspel långt in på småtimmarna."
     }
   }
 }

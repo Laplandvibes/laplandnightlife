@@ -24,9 +24,7 @@ export default defineConfig({
             if (/[\\/]node_modules[\\/](react|react-dom|react-router|react-router-dom|scheduler)[\\/]/.test(id)) return 'react-vendor'
             if (/[\\/]node_modules[\\/]lucide-react/.test(id)) return 'ui-vendor'
           }
-          // Split the monolithic per-locale COPY blob into its own chunk so
-          // the main entry bundle stays small. Loaded in parallel with main.
-          if (id.includes('/src/locales/copy') || id.includes('\\src\\locales\\copy')) return 'locales'
+          // Kielitiedostoja (src/locales) ei koota yhteen: jokainen kieli latautuu vain omilla sivuillaan.
           return undefined
         },
       },

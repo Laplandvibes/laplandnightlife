@@ -1,13 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowUpRight, Clock, ExternalLink, MapPin } from 'lucide-react';
-import { useLang } from '../i18n/useLang';
-import AffiliateCTA from './AffiliateCTA';
-import { gygHref, gygIdOf } from '../shared/gyg/picks';
 import { nightPicks } from '../data/gygNightPicks';
+import { useLang } from '../i18n/useLang';
+import { gygHref, gygIdOf } from '../shared/gyg/picks';
+import AffiliateCTA from './AffiliateCTA';
+import Kuva from './Kuva';
+import { Nuoli } from './evOsat';
 
-// Map the page language → GetYourGuide widget locale code, so the embedded tour
-// cards render in the visitor's language. Without this the GYG SDK geo-defaults
-// to Finnish (the partner's home market), regardless of the page language.
+/** GetYourGuiden upotuksen kieli. Ilman tätä upotus näkyy suomeksi sivun kielestä riippumatta. */
 const GYG_LOCALE: Record<string, string> = {
   en: 'en-US', fi: 'fi-FI', de: 'de-DE', ja: 'ja-JP', es: 'es-ES',
   'pt-BR': 'pt-BR', 'zh-CN': 'zh-CN', ko: 'ko-KR', fr: 'fr-FR', it: 'it-IT', nl: 'nl-NL', sv: 'sv-SE',
@@ -28,7 +27,7 @@ const SEE_ALL: Record<string, string> = {
   sv: 'Se alla turer på GetYourGuide',
 };
 
-/** Näkymätön lähdemaininta ruudunlukijalle sivun kielellä (gate:a11y-nimet 24.10.2026). */
+/** Näkymätön lähdemaininta ruudunlukijalle sivun kielellä. */
 const POWERED_BY: Record<string, string> = {
   en: 'Powered by GetYourGuide', fi: 'Palvelun tarjoaa GetYourGuide', sv: 'Tillhandahålls av GetYourGuide',
   de: 'Bereitgestellt von GetYourGuide', es: 'Ofrecido por GetYourGuide', fr: 'Proposé par GetYourGuide',
@@ -36,189 +35,113 @@ const POWERED_BY: Record<string, string> = {
   ja: 'GetYourGuide提供', ko: 'GetYourGuide 제공', 'zh-CN': '由 GetYourGuide 提供',
 };
 
-
-/** Varapaneelin korttien napin teksti. */
-const CHECK: Record<string, string> = {
-  en: 'Check availability', fi: 'Katso saatavuus', de: 'Verfügbarkeit prüfen', ja: '空き状況を見る',
-  es: 'Ver disponibilidad', 'pt-BR': 'Ver disponibilidade', 'zh-CN': '查看可订日期', ko: '예약 가능 여부 확인',
-  fr: 'Voir les disponibilités', it: 'Vedi disponibilità', nl: 'Bekijk beschikbaarheid', sv: 'Se tillgänglighet',
-};
-
 interface GygWidgetProps {
-  /** Query for the embedded widget only (its own API, data-gyg-q). Never sent to the Worker. */
+  /** Upotuksen hakusana (data-gyg-q). Ei koskaan linkin osoite. */
   query: string;
   /**
-   * GetYourGuide path behind the "See all experiences" link: a location
-   * (`rovaniemi-l2653`) or a category (`lapland-finland-l2652/northern-lights-tc310`),
-   * taken from the GYG catalogue — never hand-written, never a search.
-   *
-   * 🔴🔴 8.10.2026: this link used to be `/go/activities/s?q=<query>`. The
-   * Worker forwarded `s` as a path: getyourguide.com/fi-fi/s/ with no query,
-   * measured 4.10. in a browser = Crete boat trips (Balos). Since 4.10. the
-   * Worker treats a path with no -l/-t/-tc id as search words (LV-GYG-TOPIC),
-   * but that is a safety net, not a link pattern; GYG search itself has been
-   * dead since 23.8.
+   * GetYourGuiden polku "Katso kaikki" -linkkiin: paikkakunta (`rovaniemi-l2653`) tai luokka
+   * (`lapland-finland-l2652/northern-lights-tc310`) GYG-luettelosta. Ei hakua eikä käsin keksittyä polkua (8.10.2026).
    */
   seeAllPath: string;
-  /** Number of items to render (default 6). */
   count?: number;
-  /** Optional campaign tag — appears in CJ click attribution. */
   campaign?: string;
-  /** Currency code shown on prices (default EUR). */
   currency?: string;
-  /** Kaupunkisivun tunniste (`rovaniemi`, `levi`, `saariselka`): varakortit ensin siltä paikkakunnalta. */
+  /** Kaupunkisivun tunniste: retket ensin siltä paikkakunnalta. */
   place?: string;
-  /** `summer` = kesäöiden sivu: varapaneelissa ei revontuliretkiä, vain linkki. */
+  /** `summer` = kesäiltojen sivu: ei revontuliretkiä, vain linkki. */
   topic?: 'night' | 'summer';
-  /** true = alysta oma laatikko pois; widget on jo raamitetussa paneelissa.
-   *  Ilman tata syntyy KAKSI raamia sisakkain ja ote nayttaa loysalta. */
-  bare?: boolean;
-  /** true = vain omat, käsin valitut kortit, ei upotusta. Upotus vaihtaa sisältöään itse: tapahtumasivulla se näytti 18.12.2026
-   *  karhujen katseluretken (t964455), joka ei sovi otsikkoon ja voi olla maksavan kumppanin (Bear Kuusamo) kilpailijan. */
+  /** Kapea palsta: retket allekkain ilman kuvaa. */
+  kapea?: boolean;
+  /** Vain omat, käsin valitut retket, ei upotusta (tapahtumasivu, ks. 18.12.2026). */
   picksOnly?: boolean;
+  /** Kuva retkilistan vieressä leveässä paneelissa. */
+  kuva?: string;
 }
 
 /**
- * GetYourGuide activities widget. Picked up by the Integration Analyzer
- * script in `index.html` (data-gyg-partner-id="VRMKD7N"), which loads only
- * after the visitor accepts cookies (consent-gated loader, 8.10.2026).
- *
- * 🔴🔴 6.12.2026 (Vesa: *"getyourguide widget ei näy"*): the check used to give up
- * after 12 s. A reader who accepted cookies later than that got the iframe
- * loaded INSIDE a box already collapsed to 0 px, so the section stayed on the
- * fallback for the whole page view (measured live: accept at 3 s = widget
- * visible, accept at 15 s = iframe present, box `h-0`). Now a MutationObserver
- * watches the box for the whole life of the component: whenever the iframe
- * appears, the widget is shown.
- *
- * Without consent (or with an ad blocker) the embed never mounts. The fallback
- * is then the same kind of bookable evening tours as plain cards through the
- * Worker, not an empty photo panel: GetYourGuide's photos come only through
- * the widget (the affiliate programme gives us links, not pictures), so the
- * cards carry no image and no price (gygFreshPrice: prices older than 7 days
- * are not shown).
+ * GetYourGuiden retket. Oma retkilista näkyy heti, joten kohdassa ei ole hetkeäkään tyhjää eikä harmaita latauslaatikoita.
+ * GetYourGuiden upotus latautuu näkymättömänä (vasta evästeluvan jälkeen, partner VRMKD7N) ja vaihtuu listan tilalle, kun
+ * sen kehys on saanut korkeuden. Jos upotus ei tule, lista ja linkit toimivat ennallaan saman seurannan kautta.
  */
 export default function GygWidget({
-  query,
-  seeAllPath,
-  count = 6,
-  campaign = 'laplandnightlife',
-  currency = 'EUR',
-  place,
-  topic = 'night',
-  bare = false,
-  picksOnly = false,
+  query, seeAllPath, count = 6, campaign = 'laplandnightlife', currency = 'EUR', place, topic = 'night', kapea = false, picksOnly = false, kuva,
 }: GygWidgetProps) {
   const ref = useRef<HTMLDivElement>(null);
   const lang = useLang();
-  const [embedMissing, setBlocked] = useState(false);
-  const blocked = picksOnly || embedMissing;
+  const [upotusValmis, setUpotusValmis] = useState(false);
   const sidBase = campaign.replace(/[^a-z0-9_]/g, '_');
-  const picks = nightPicks(lang, place, topic).slice(0, Math.min(count, 4));
+  const retket = nightPicks(lang, place, topic).slice(0, Math.min(count, 4));
 
   useEffect(() => {
     if (picksOnly) return;
     const w = window as unknown as { GYG?: { trigger?: () => void } };
     if (typeof w.GYG?.trigger === 'function') w.GYG.trigger();
-    const box = ref.current;
-    if (!box) return;
-    const hasFrame = () => !!box.querySelector('iframe');
-    // The iframe can arrive at any time: on load (consent given earlier), seconds
-    // after the reader clicks "Accept", or never (declined, ad blocker).
-    const mo = new MutationObserver(() => { if (hasFrame()) setBlocked(false); });
-    mo.observe(box, { childList: true, subtree: true });
-    // After 2.5 s without an iframe, show the fallback; the observer above still
-    // swaps the widget in if it turns up later. State only changes in callbacks.
-    const t = setTimeout(() => setBlocked(!hasFrame()), 2500);
-    return () => {
-      mo.disconnect();
-      clearTimeout(t);
-    };
+    const laatikko = ref.current;
+    if (!laatikko) return;
+    const onSisalto = () => (laatikko.querySelector('iframe')?.offsetHeight ?? 0) > 260;
+    const katso = () => { if (onSisalto()) setUpotusValmis(true); };
+    katso();
+    const mo = new MutationObserver(katso);
+    mo.observe(laatikko, { childList: true, subtree: true, attributes: true, attributeFilter: ['style', 'height'] });
+    return () => { mo.disconnect(); setUpotusValmis(false); };
   }, [query, lang, picksOnly]);
 
-  return (
-    <div className={blocked || bare ? '' : 'bg-night-light/40 border border-cream/25 rounded-2xl p-4 sm:p-6'}>
-      {/* Embed target — kept mounted (just hidden when blocked) so the SDK can populate it. */}
-      {!picksOnly && <div
-        ref={ref}
-        className={blocked ? 'h-0 overflow-hidden' : ''}
-        key={`gyg-${lang}-${query}`}
-        data-gyg-href="https://widget.getyourguide.com/default/activities.frame"
-        data-gyg-locale-code={GYG_LOCALE[lang] ?? 'en-US'}
-        data-gyg-widget="activities"
-        data-gyg-number-of-items={String(count)}
-        data-gyg-currency={currency}
-        data-gyg-cmp={campaign}
-        data-gyg-partner-id="VRMKD7N"
-        data-gyg-q={query}
-      >
-        <span className="sr-only">{POWERED_BY[lang] ?? POWERED_BY.en}</span>
-      </div>}
+  const kaikki = (sid: string) => (
+    <AffiliateCTA partner="activities" sid={sid} destination={seeAllPath} className={retket.length || upotusValmis ? 'ev-nappi ev-nappi--toinen' : 'ev-nappi'}>
+      {SEE_ALL[lang] ?? SEE_ALL.en}<Nuoli suunta="ulos" />
+    </AffiliateCTA>
+  );
 
-      {blocked ? (
-        <div>
-          {picks.length > 0 && (
-            <ul className={`grid gap-3 sm:gap-4 ${bare ? 'sm:grid-cols-2 lg:grid-cols-1' : picks.length >= 4 ? 'sm:grid-cols-2 lg:grid-cols-4' : picks.length === 3 ? 'sm:grid-cols-2 lg:grid-cols-3' : 'sm:grid-cols-2'}`}>
-              {picks.map((p) => (
-                <li key={p.path} className="flex">
-                  {/* Puhelimella rivi (paikka ja kesto, nimi, nuoli), jotta neljä retkeä mahtuu
-                      yhteen näytölliseen; tabletista ylöspäin kortti, jonka nappi on aina alareunassa.
-                      Kaupunkisivun 340 px:n sivupalstassa (`bare`, lg) sama rivi kuin puhelimella: neljä palstaa
-                      rinnakkain hajotti nimet tavuiksi (löytyi 19.12.2026). */}
-                  <a
-                    href={gygHref(p, lang, `${sidBase}_pick_${gygIdOf(p.path) ?? 'x'}`)}
-                    target="_blank"
-                    rel="sponsored nofollow noopener"
-                    className={`lv-tap group flex w-full items-center gap-3 rounded-2xl border border-white/12 bg-white/[0.05] p-4 text-left no-underline transition-colors hover:border-white/30 hover:bg-white/[0.08] sm:flex-col sm:items-stretch sm:gap-0 sm:p-5${bare ? ' lg:flex-row lg:items-center lg:gap-3 lg:p-4' : ''}`}
-                  >
-                    <div className="flex min-w-0 flex-1 flex-col">
-                      <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-semibold uppercase tracking-wider text-white/70">
-                        <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
-                          <MapPin size={13} className="text-[#BAE6FD]" aria-hidden="true" />
-                          {p.place}
-                        </span>
-                        {p.duration && (
-                          <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
-                            <Clock size={13} className="text-[#BAE6FD]" aria-hidden="true" />
-                            {p.duration}
-                          </span>
-                        )}
-                      </div>
-                      {/* h3: japanin ja kiinan otsikko saa fraasirajat (shared/cjk), muuten 3時間-kortti katkesi ツ / アー. */}
-                      <h3 className={`mt-1.5 font-body text-base font-bold leading-snug text-white normal-case tracking-normal [text-wrap:pretty] sm:mt-3 sm:mb-5${bare ? ' lg:mt-1.5 lg:mb-0' : ''}`}>{p.title}</h3>
-                    </div>
-                    <span className={`mt-auto hidden items-center justify-center gap-2 rounded-full bg-[#DB2777] px-4 py-2.5 text-sm font-bold text-white transition-colors group-hover:bg-[#BE185D] sm:inline-flex${bare ? ' lg:hidden' : ''}`}>
-                      {CHECK[lang] ?? CHECK.en}
-                      <ArrowUpRight size={15} aria-hidden="true" />
-                    </span>
-                    <ArrowUpRight size={20} className={`shrink-0 text-[#BAE6FD] sm:hidden${bare ? ' lg:block' : ''}`} aria-label={CHECK[lang] ?? CHECK.en} />
-                  </a>
-                </li>
-              ))}
-            </ul>
-          )}
-          <div className="mt-6 text-center">
-            <AffiliateCTA
-              partner="activities"
-              sid={`${sidBase}_fallback`}
-              destination={seeAllPath}
-              className="lv-tap inline-flex items-center gap-1.5 text-sm font-semibold text-[#BAE6FD] hover:text-white transition-colors"
-            >
-              {SEE_ALL[lang] ?? SEE_ALL.en} <ExternalLink size={14} aria-hidden="true" />
-            </AffiliateCTA>
+  const lista = retket.length > 0 && (
+    <ul className={`yo-retket${kapea || kuva ? '' : ' yo-retket--leve'}`}>
+      {retket.map((p) => (
+        <li key={p.path}>
+          <a href={gygHref(p, lang, `${sidBase}_pick_${gygIdOf(p.path) ?? 'x'}`)} target="_blank" rel="sponsored nofollow noopener" className="yo-retki">
+            <div>
+              <h3>{p.title}</h3>
+              <p>{[p.place, p.duration].filter(Boolean).join(lang === 'ja' || lang === 'zh-CN' ? '、' : ', ')}</p>
+            </div>
+            <Nuoli suunta="ulos" />
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+
+  return (
+    <div className="relative" data-lv-sales-surface="gyg-activities">
+      {!picksOnly && (
+        <div
+          ref={ref}
+          key={`gyg-${lang}-${query}`}
+          className={upotusValmis ? 'min-h-[160px]' : 'invisible pointer-events-none absolute inset-x-0 top-0 overflow-hidden'}
+          data-gyg-href="https://widget.getyourguide.com/default/activities.frame"
+          data-gyg-locale-code={GYG_LOCALE[lang] ?? 'en-US'}
+          data-gyg-widget="activities"
+          data-gyg-number-of-items={String(count)}
+          data-gyg-currency={currency}
+          data-gyg-cmp={campaign}
+          data-gyg-partner-id="VRMKD7N"
+          data-gyg-q={query}
+        >
+          <span className="sr-only">{POWERED_BY[lang] ?? POWERED_BY.en}</span>
+        </div>
+      )}
+      {upotusValmis ? (
+        <div className="mt-5 flex justify-center">{kaikki(`${sidBase}_see_all`)}</div>
+      ) : kuva && lista ? (
+        <div className="ev-paneeli ev-jako">
+          <div className="ev-jako-kuva"><Kuva src={kuva} sizes="(min-width: 1024px) 760px, 100vw" /></div>
+          <div className="ev-jako-teksti ev-jako-teksti--vasen">
+            <div className="w-full">{lista}</div>
+            {kaikki(`${sidBase}_fallback`)}
           </div>
         </div>
       ) : (
-        <div className="mt-4 text-center">
-          <AffiliateCTA
-            partner="activities"
-            sid={`${sidBase}_see_all`}
-            destination={seeAllPath}
-            className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.18em] font-bold text-white/70 hover:text-pink transition-colors"
-          >
-            {SEE_ALL[lang] ?? SEE_ALL.en} <ExternalLink size={12} />
-          </AffiliateCTA>
-        </div>
+        <>
+          {lista}
+          <div className={lista ? 'mt-5' : ''}>{kaikki(`${sidBase}_fallback`)}</div>
+        </>
       )}
     </div>
   );

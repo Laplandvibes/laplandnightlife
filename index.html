@@ -5,7 +5,7 @@
     <script>
       (function () {
         try {
-          var T = {"en":"LaplandNightlife: Finnish Lapland After Dark & Midnight Sun","fi":"LaplandNightlife: Lapin yöelämä pimeästä keskiyön aurinkoon","de":"LaplandNightlife: Finnisches Lappland nach Sonnenuntergang & Mitternachtssonne","ja":"LaplandNightlife：日暮れ後と白夜のフィンランド・ラップランド","es":"LaplandNightlife: la Laponia finlandesa de noche y bajo el sol de medianoche","pt-br":"LaplandNightlife: a Lapônia finlandesa após o anoitecer e sob o sol da meia-noite","zh-cn":"LaplandNightlife：芬兰拉普兰的夜晚与午夜阳光","kr":"LaplandNightlife: 해 진 뒤와 백야의 핀란드 라플란드","fr":"Nuits de Laponie : bars, clubs et soleil de minuit","it":"LaplandNightlife: la Lapponia finlandese dopo il tramonto e il sole di mezzanotte","nl":"LaplandNightlife: Fins Lapland na zonsondergang en de middernachtszon","sv":"LaplandNightlife: finska Lappland efter mörkrets inbrott och midnattssol"};
+          var T = {"en":"Lapland Nightlife in Rovaniemi and Levi, Bars and Clubs","fi":"Lapin yöelämä, Levin ja Rovaniemen yökerhot ja klubit","de":"Lapplands Nachtleben, Bars, Clubs und Mitternachtssonne","ja":"ラップランドのナイトライフ、バー・クラブと白夜","es":"La noche en Laponia, bares, discotecas y sol de medianoche","pt-br":"Noites na Lapônia, bares, baladas e sol da meia-noite","zh-cn":"拉普兰夜生活，酒吧、夜店与午夜阳光","kr":"라플란드 나이트라이프, 바와 클럽, 백야","fr":"Nuits de Laponie, bars, clubs et soleil de minuit","it":"Notti in Lapponia, bar, club e sole di mezzanotte","nl":"Nachtleven in Lapland, bars, clubs en middernachtzon","sv":"Lapplands nattliv, barer, klubbar och midnattssol"};
           var path = location.pathname || '/';
           var map = { fi: 'fi', de: 'de', ja: 'ja', es: 'es', br: 'pt-br', cn: 'zh-cn', kr: 'kr', fr: 'fr', it: 'it', nl: 'nl', sv: 'sv' };
           var loc = 'en';
@@ -16,7 +16,7 @@
           // reitti kantaa yha kuoren EN-oletusta (= esirenderoimaton reitti). Vertailu tehdaan
           // readyState 'interactive' -hetkella, kun title-elementti on jasennetty.
           // Lahde: scripts/lib/otsikkovartija.mjs, ala muokkaa kasin.
-          var oletus = "LaplandNightlife: Finnish Lapland After Dark & Midnight Sun";
+          var oletus = "Lapland Nightlife in Rovaniemi and Levi, Bars and Clubs";
           var aseta = function () {
             try {
               var nyt = (document.title || '').trim();
@@ -90,15 +90,14 @@
          Never write the literal title-tag sequence in this comment: a naive title parser
          reads the first match in the document and would report the comment instead of the
          real title below. -->
-    <title>LaplandNightlife: Finnish Lapland After Dark & Midnight Sun</title>
+    <title>Lapland Nightlife in Rovaniemi and Levi, Bars and Clubs</title>
     <meta name="author" content="LaplandVibes editorial team" />
 
     <!-- Per-route <meta description>, <link rel=canonical>, og:*, twitter:* are emitted
          by src/components/PageSeo.tsx so each of the 21 routes has unique values.
          We deliberately do NOT set them here to avoid duplicate-tag ambiguity. -->
 
-    <!-- Preload home hero image -->
-    <link rel="preload" as="image" href="/images/hero/aurora-bars-neon.webp" fetchpriority="high" />
+    <!-- Yläkuvan esilataus kirjoitetaan sivuittain: scripts/esilataa-ylakuvat.mjs -->
 
     <!-- Static og:meta needed before React mounts (Slack/WhatsApp link previews don't render JS).
          PageSeo overrides og:title / og:description / og:image / og:url per route on the client. -->
@@ -106,11 +105,11 @@
     <meta property="og:site_name" content="LaplandNightlife" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:url" content="https://laplandnightlife.com/" />
-    <meta property="og:title" content="LaplandNightlife: Finnish Lapland After Dark & Midnight Sun" />
-    <meta property="og:description" content="The honest guide to nightlife in Finland's North: bars, clubs, aurora and ice bars, live music and the events calendar across 14 northern cities." />
-    <meta name="twitter:title" content="LaplandNightlife: Finnish Lapland After Dark & Midnight Sun" />
-    <meta name="twitter:description" content="Bars, clubs, aurora and ice bars and the events calendar across 14 cities of Finland's North." />
-    <meta name="description" content="The honest guide to nightlife in Finland's North: bars, clubs, aurora and ice bars, live music and the events calendar across 14 northern cities." />
+    <meta property="og:title" content="Lapland Nightlife in Rovaniemi and Levi, Bars and Clubs" />
+    <meta property="og:description" content="From Hullu Poro's 1,700-capacity dance floor to the glass-roof igloo bar in Saariselkä. Bars, clubs and events across 14 towns in Finland's north." />
+    <meta name="twitter:title" content="Lapland Nightlife in Rovaniemi and Levi, Bars and Clubs" />
+    <meta name="twitter:description" content="From Hullu Poro's 1,700-capacity dance floor to the glass-roof igloo bar in Saariselkä. Bars, clubs and events across 14 towns in Finland's north." />
+    <meta name="description" content="From Hullu Poro's 1,700-capacity dance floor to the glass-roof igloo bar in Saariselkä. Bars, clubs and events across 14 towns in Finland's north." />
     <!-- rel=canonical is emitted per route by src/components/PageSeo.tsx (and baked into
          prerendered HTML by ../_prerender_routes.mjs). No static canonical here — it would
          duplicate the per-route one. -->
@@ -178,7 +177,7 @@
     <link rel="alternate icon" href="/favicon.ico?v=20261114" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261114" sizes="180x180" />
     <link rel="manifest" href="/site.webmanifest" />
-    <meta name="theme-color" content="#0F172A" />
+    <meta name="theme-color" content="#002F6C" />
     <meta name="apple-mobile-web-app-title" content="LaplandNightlife" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
@@ -189,8 +188,7 @@
          which guarantees a visible pass in the fallback sans on every cold
          load. crossorigin is required even same-origin — fonts are fetched in
          CORS mode and a preload without it downloads the file twice. -->
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/v17-rP2Hp2ywxg089UriCZOIHQ.woff2" />
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/v16-JTUSjIg69CK48gW7PXoo9Wlhyw.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/SchibstedGrotesk-latin.woff2" />
   </head>
   <body>
     <div id="root"></div>

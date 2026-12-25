@@ -1,42 +1,31 @@
-import { Hotel, Plane, Car } from 'lucide-react';
 import BookingWidget from './BookingWidget';
+import { OsionOtsikko, taustat } from './evOsat';
 import { VENUE_COUNT } from '../data/cities';
 import { useLang } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 
-export default function BookingSection() {
+/** Majoitus, lennot ja autot samassa hakulomakkeessa, vieressä kolme lyhyttä tietoa matkasta. */
+export default function BookingSection({ otsikko }: { otsikko?: string }) {
   const lang = useLang();
   const c = COPY[lang].booking;
-
   return (
-    <section className="relative py-20 px-4 sm:px-6 lg:px-8 overflow-hidden border-t border-white/5">
-      <div className="absolute inset-0 bg-gradient-to-b from-night via-night-light/50 to-night" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-purple/10 rounded-full blur-[160px] pointer-events-none" />
-      <div className="absolute top-0 right-0 w-[300px] h-[300px] bg-pink/10 rounded-full blur-[100px] pointer-events-none" />
-
-      <div className="relative max-w-3xl mx-auto">
-        <div className="text-center mb-8">
-          <p className="text-xs uppercase tracking-[0.25em] text-pink font-bold mb-3">{c.eyebrow}</p>
-          <h2 className="font-heading text-4xl sm:text-5xl text-white tracking-wide mb-3">{c.h}</h2>
-          <p className="text-white/85 max-w-xl mx-auto max-lg:w-fit max-lg:text-left">
-            {c.body}
-          </p>
-        </div>
-
-        <BookingWidget />
-
-        <div className="mt-10 grid sm:grid-cols-3 gap-3 text-center">
-          {[
-            { icon: Hotel, h: c.s1H(String(VENUE_COUNT)), body: c.s1Body },
-            { icon: Plane, h: c.s2H, body: c.s2Body },
-            { icon: Car, h: c.s3H, body: c.s3Body },
-          ].map((s) => (
-            <div key={s.h} className="bg-night-light/40 border border-white/10 rounded-xl p-4">
-              <s.icon size={18} className="text-purple-light mx-auto mb-2" />
-              <p className="font-heading text-base text-white tracking-wide">{s.h}</p>
-              <p className="text-xs text-white/80 mt-1">{s.body}</p>
-            </div>
-          ))}
+    <section className="ev-osio" style={taustat('jaa', 'lumi')}>
+      <div className="ev-sisus">
+        <OsionOtsikko otsikko={otsikko ?? c.h} johdanto={c.body} />
+        <div className="ev-paneeli grid lg:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)]">
+          <div className="p-[18px] sm:p-7 lg:p-9"><BookingWidget /></div>
+          <div className="flex flex-col justify-center border-t border-[#D5E2F0] bg-[#EFF5FC] p-[22px] sm:p-7 lg:border-l lg:border-t-0 lg:p-9">
+            {[
+              { h: c.s1H(String(VENUE_COUNT)), p: c.s1Body },
+              { h: c.s2H, p: c.s2Body },
+              { h: c.s3H, p: c.s3Body },
+            ].map((r, i) => (
+              <div key={r.h} className={i ? 'mt-5 border-t border-[#D5E2F0] pt-5' : ''}>
+                <h3 className="text-[18.5px] font-[720] leading-snug">{r.h}</h3>
+                <p className="mt-1.5 text-[16px] leading-relaxed">{r.p}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

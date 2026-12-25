@@ -409,6 +409,36 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     alt: "A floatplane on the shore of Lake Inari in July, the sun low over the lake",
     taken: "8 July 2014", changes: "Pienennetty 2816×2112 → .webp 1600x1200; ei rajausta, ei muita muutoksia.", fetched: '2026-12-06', cost: '0 €',
   },
+  "/images/ilta/kemi-yokatu.webp": {
+    author: "Lijonama80", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Y%C3%B6katu.jpg", title: "Yökatu.jpg",
+    alt: "The pedestrian street in Kemi at night, street lamps and a dark blue August sky",
+    taken: "2017-08-29 20:57:39", changes: "Pienennetty 5472×3648 → 1600×1067; ei rajausta, ei muita muutoksia. sha1 2d96c1e5a0d18965cc376f6507840175226d0954.", fetched: '2026-12-25', cost: '0 €',
+  },
+  "/images/ilta/salla-keselmajarvi.webp": {
+    author: "MKFI", license: "Public domain", licenseUrl: "",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Keselm%C3%A4j%C3%A4rvi.JPG", title: "Keselmäjärvi.JPG",
+    alt: "Frozen Lake Keselmäjärvi in Salla in March, tracks in the snow",
+    taken: "2016-03-14", changes: "Pienennetty 5184×3456 → 1600×1067; ei rajausta, ei muita muutoksia. sha1 dbb998326629c07bde231f1960b3e3baa31fc29a.", fetched: '2026-12-25', cost: '0 €',
+  },
+  "/images/ilta/lappi-mannyt.webp": {
+    author: "Vincent Guth", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Lapland,_Finland_(Unsplash).jpg", title: "Lapland, Finland (Unsplash).jpg",
+    alt: "Frosty pines and a faint aurora under a starry sky in Finnish Lapland",
+    taken: "2016-12-19", changes: "Pienennetty 6682×4459 → 1600×1068; ei rajausta, ei muita muutoksia. sha1 9a899c297a352c1664d0b7ec44d5fbc0c8c048fd.", fetched: '2026-12-25', cost: '0 €',
+  },
+  "/images/ilta/pyha-rinne.webp": {
+    author: "kallerna", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:N%C3%A4kym%C3%A4_Pyh%C3%A4tunturilta.jpg", title: "Näkymä Pyhätunturilta.jpg",
+    alt: "View down a ski slope on Pyhätunturi in winter, a drag lift and the forest below",
+    taken: "2010", changes: "Pienennetty 2400×3515 → 1600×2343; ei rajausta, ei muita muutoksia. sha1 18132dfd2287d55230424bfc890998254a626860.", fetched: '2026-12-25', cost: '0 €',
+  },
+  "/images/ilta/tunturi-ilta.webp": {
+    author: "Ximonic (Simo Räsänen)", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Nocturnal_view_to_Saana_from_Tsahkalj%C3%A4rvi_kota_hut_site,_Enonteki%C3%B6,_Lapland,_Finland,_2026_August.jpg", title: "Nocturnal view to Saana from Tsahkaljärvi kota hut site, Enontekiö, Lapland, Finland, 2026 August.jpg",
+    alt: "Saana fell in Kilpisjärvi on an August night, a kota hut and a cabin in front",
+    taken: "2026-08-04", changes: "Pienennetty 5000×3333 → 1600×1067; ei rajausta, ei muita muutoksia. sha1 6d872713bdde8f7229d22a8e2f5c5dd8ac0f3c52.", fetched: '2026-12-25', cost: '0 €',
+  },
 };
 
 /** Polku ilman `?v=`-versiota ja origin-etuliitettä (version-images.mjs lisää version distissä). */

@@ -1,32 +1,11 @@
-import { ArrowRight } from 'lucide-react';
-import { useLang } from '../i18n/useLang';
-import type { Lang } from '../i18n/useLang';
+import { useLang, type Lang } from '../i18n/useLang';
+import { Nuoli } from './evOsat';
 
 /**
- * Lipunmyynnin tunnistettava nosto.
- *
- * Vesa 2026-09-09: *"ticketmaster pitää olla ihan heidän logollaan ja
- * väreillään, suomalainen varsinkin tunnistaa, ja sivun yläosaan tottakai"*
- * — ja *"ja etusivulle"*.
- *
- * 🔴 **Logo on kumppanin omasta lähteestä**, ei kaavittu eikä piirretty:
- * `uk.tmconst.com/rc-4a6613e5/images/logo/ticketmaster_black.svg`, Ticketmasterin
- * oma CDN. Valkoista varianttia ei ollut saatavilla (403), joten logoa EI
- * väritetä uudelleen — se saa **valkoisen laatan**, mikä on CLAUDE.md:n
- * dokumentoitu ratkaisu tummalle pinnalle ja samalla Ticketmasterin oma
- * esitystapa. Logon muuttaminen olisi sääntörikko.
- *
- * 🔴 **Brändiväriä ei arvattu.** Sääntö: väri mitataan logosta. Haettu tiedosto
- * on yksivärinen musta, joten mitattavaa sävyä ei ole — kortti käyttää sivuston
- * omaa tummaa pohjaa ja valkoista laattaa, ei keksittyä sinistä.
- *
- * 🔴🔴 **Lukijapalvelu, ei tuotto-odotus.** CLAUDE.md: Ticketmaster on
- * dokumentoitu poikkeus, koska Travelpayouts sallii vain valmiin linkin
- * (`Ticketmaster FI: Main Page`) — yksittäiseen tapahtumaan ei voi linkittää.
- * Palkkio on 0,40 € / myynti. Siksi teksti kertoo MIHIN linkki vie eikä lupaa
- * lippua tiettyyn tapahtumaan, ja tämä kuuluu vain tapahtumapinnalle.
+ * Lipunmyynti Ticketmasterin omalla logolla (Vesa 9.9.2026). Logo on kumppanin omasta lähteestä eikä sitä väritetä.
+ * Lukijapalvelu: kumppaniohjelma sallii vain etusivulinkin, joten teksti kertoo, minne linkki vie, eikä lupaa lippua
+ * tiettyyn tapahtumaan.
  */
-
 const COPY: Record<Lang, { eyebrow: string; h: string; body: string; cta: string }> = {
   en: { eyebrow: 'Where the tickets are', h: 'Finland’s arena and festival tickets', body: 'You can find big concerts and festivals on Ticketmaster by name. Small festivals often sell their own tickets, so check their website first.', cta: 'Open Ticketmaster Finland' },
   fi: { eyebrow: 'Mistä liput ostetaan', h: 'Suomen areena- ja festivaaliliput', body: 'Suuret keikat ja festivaalit löydät Ticketmasterista tapahtuman nimellä. Pienet festivaalit myyvät liput usein itse, joten katso ensin niiden oma sivu.', cta: 'Avaa Ticketmaster Suomi' },
@@ -42,37 +21,26 @@ const COPY: Record<Lang, { eyebrow: string; h: string; body: string; cta: string
   sv: { eyebrow: 'Var biljetterna finns', h: 'Arena- och festivalbiljetter i Finland', body: 'Stora konserter och festivaler hittar du på Ticketmaster under evenemangets namn. Små festivaler säljer ofta biljetterna själva, så titta först på deras egen webbplats.', cta: 'Öppna Ticketmaster Finland' },
 };
 
-export default function TicketmasterCard({ sid, compact = false }: { sid: string; compact?: boolean }) {
+export default function TicketmasterCard({ sid, otsikko }: { sid: string; otsikko?: string }) {
   const lang = useLang();
   const t = COPY[lang];
   return (
-    <div className="overflow-hidden rounded-2xl border border-cream/30 bg-night-light/60 shadow-[0_24px_60px_-24px_rgba(0,0,0,0.85)] ring-1 ring-inset ring-cream/10">
-      <div className="flex flex-col gap-5 p-5 sm:p-6 sm:flex-row sm:items-center sm:gap-7">
-        {/* 🔴 Valkoinen laatta, koska haettu logo on musta eikä sitä väritetä. */}
-        <div className="shrink-0 self-start rounded-xl bg-white px-4 py-3 sm:px-5 sm:py-4">
-          <img
-            src="/images/partners/ticketmaster/ticketmaster-black.svg"
-            alt="Ticketmaster"
-            width={176}
-            height={25}
-            loading="lazy"
-            className="h-5 w-auto sm:h-6"
-          />
-        </div>
-        <div className="min-w-0">
-          <p className="text-[0.6rem] uppercase tracking-[0.25em] text-pink font-bold mb-1.5">{t.eyebrow}</p>
-          <h2 className="font-heading text-xl sm:text-2xl text-white tracking-wide leading-tight mb-2">{t.h}</h2>
-          {!compact && <p className="text-sm text-white/70 leading-relaxed mb-4 max-w-2xl">{t.body}</p>}
-          <a
-            href={`https://go.laplandvibes.com/go/ticketmaster?sid=${sid}`}
-            target="_blank"
-            rel="sponsored nofollow noopener"
-            className="inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-night transition-transform hover:-translate-y-0.5"
-          >
-            {t.cta} <ArrowRight size={14} />
-          </a>
-        </div>
+    <div className="sk-paneeli flex flex-col gap-5 md:flex-row md:items-center md:gap-10">
+      <img
+        src="/images/partners/ticketmaster/ticketmaster-black.svg"
+        alt="Ticketmaster"
+        width={176}
+        height={25}
+        loading="lazy"
+        className="h-6 w-auto shrink-0 self-start md:h-7 md:self-center"
+      />
+      <div className="min-w-0 flex-1">
+        <h2>{otsikko ?? t.h}</h2>
+        <p className="text-[16.5px] leading-relaxed">{t.body}</p>
       </div>
+      <a href={`https://go.laplandvibes.com/go/ticketmaster?sid=${sid}`} target="_blank" rel="sponsored nofollow noopener" className="ev-nappi shrink-0">
+        {t.cta}<Nuoli suunta="ulos" />
+      </a>
     </div>
   );
 }

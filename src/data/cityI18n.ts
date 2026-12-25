@@ -6,7 +6,6 @@
 
 import type { City } from './cities';
 import { CITY_QUICK_FACTS } from './cities';
-import { cityTitle } from './cityMeta.mjs';
 import type { Lang } from '../i18n/useLang';
 
 /** Translatable fields of a city. venues/quickFacts are keyed by their English
@@ -112,18 +111,6 @@ const TAG_LABEL: Record<City['tag'], Record<Exclude<Lang, 'en'>, string>> = {
 
 export function cityTagLabel(tag: City['tag'], lang: Lang): string {
   return lang === 'en' ? tag : TAG_LABEL[tag]?.[lang] ?? tag;
-}
-
-/** <title> and meta description of a city page: the same fields, read the same way, as
- *  scripts/generate-prerender-meta.mjs reads them for the prerendered HTML, so Google, the share card and the
- *  browser tab show one text. The title takes the overlay's localized name (ja, zh-CN, Kittilä), which the
- *  visible h1 does not. Pass the base (English) city. */
-export function cityMeta(city: City, lang: Lang): { title: string; description: string } {
-  const ov = lang === 'en' ? undefined : OVERLAYS[lang]?.[city.slug];
-  return {
-    title: cityTitle(ov?.name ?? city.name, ov?.pageTagline ?? city.pageTagline, lang, ov?.seoTitle),
-    description: ov?.metaDescription ?? city.metaDescription,
-  };
 }
 
 /** Localized quick-facts for a slug (English fallback per field). */

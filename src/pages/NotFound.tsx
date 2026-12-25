@@ -42,6 +42,8 @@ export default function NotFound() {
   return (
     <SharedNotFound
       landmark={false}
+      variant="light"
+      className="yo-404"
       lang={lang}
       siteName="LaplandNightlife"
       homeHref={to('/')}
