@@ -1,5 +1,6 @@
 import type { City } from './cities';
 import { LANG_PREFIX, type Lang } from '../i18n/useLang';
+import { sisterHref } from '../lib/sisterHref';
 
 /** Sister-LV-site ecosystem cross-links derived per city tag.
  *  Drives the "More in Lapland" section on each city page. */
@@ -156,7 +157,7 @@ export function getCrossLinks(city: City, lang: Lang = 'en'): CrossLink[] {
   if (city.tag === 'Ski resort' || ['levi', 'yllas', 'ruka', 'pyha-luosto', 'saariselka', 'salla'].includes(city.slug)) {
     links.push({
       site: 'LaplandSkiResorts',
-      url: 'https://laplandskiresorts.com',
+      url: sisterHref('https://laplandskiresorts.com', lang),
       label: t.ski(city.name),
       why: t.skiWhy,
       accent: ACCENT.ski,
@@ -167,7 +168,7 @@ export function getCrossLinks(city: City, lang: Lang = 'en'): CrossLink[] {
   if (city.tag === 'Wilderness premium' || city.tag === 'Cultural anchor' || ['muonio', 'salla', 'pyha-luosto', 'saariselka'].includes(city.slug)) {
     links.push({
       site: 'LaplandNature',
-      url: 'https://laplandnature.com',
+      url: sisterHref('https://laplandnature.com', lang),
       label: t.nature(city.name),
       why: t.natureWhy,
       accent: ACCENT.guide,
@@ -178,7 +179,7 @@ export function getCrossLinks(city: City, lang: Lang = 'en'): CrossLink[] {
   if (['rovaniemi', 'levi', 'saariselka', 'yllas', 'kittila', 'ivalo', 'inari'].includes(city.slug)) {
     links.push({
       site: 'LaplandHuskySafaris',
-      url: 'https://laplandhuskysafaris.com',
+      url: sisterHref('https://laplandhuskysafaris.com', lang),
       label: t.husky(city.name),
       why: t.huskyWhy,
       accent: ACCENT.activity,
@@ -189,14 +190,14 @@ export function getCrossLinks(city: City, lang: Lang = 'en'): CrossLink[] {
   links.push(
     {
       site: 'LaplandStays',
-      url: 'https://laplandstays.com',
+      url: sisterHref('https://laplandstays.com', lang),
       label: t.stays(city.name),
       why: t.staysWhy,
       accent: ACCENT.stay,
     },
     {
       site: 'LaplandTransport',
-      url: 'https://laplandtransport.com',
+      url: sisterHref('https://laplandtransport.com', lang),
       label: t.transport(city.name),
       why: t.transportWhy,
       accent: ACCENT.transport,

@@ -11,7 +11,6 @@ import { CITIES, CITY_BY_SLUG } from '../data/cities';
 import { cityMeta, cityTagLabel, localizedCityName, localizeCity, localizeQuickFacts } from '../data/cityI18n';
 import { getCrossLinks, NEARBY } from '../data/cityCrossLinks';
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang';
-import { sisterHref } from '../lib/sisterHref';
 import { COPY } from '../locales/copy';
 import { Erotinrivi, erotinOsat } from '../shared/Erotin';
 
@@ -368,7 +367,7 @@ export default function CityPage() {
                 return (
                   <a
                     key={l.url}
-                    href={sisterHref(l.url, lang)}
+                    href={l.url}
                     target="_blank"
                     rel="noopener"
                     className="group relative overflow-hidden bg-night-light/40 border rounded-xl p-5 hover:-translate-y-1 transition-all flex flex-col"
