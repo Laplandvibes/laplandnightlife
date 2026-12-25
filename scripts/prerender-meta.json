@@ -52,51 +52,51 @@
   "/cities": {
     "en": {
       "title": "Nightlife in Lapland and the North, Town by Town",
-      "description": "Fourteen towns and five kinds of night, from Oulu’s Rotuaari pedestrian streets to the ski resort in Salla. Every nightlife town, honestly assessed."
+      "description": "Fourteen towns and five kinds of night, from Oulu’s Rotuaari pedestrian streets to the ski resort in Salla. See which bar stays open latest in each town."
     },
     "fi": {
       "title": "Yöelämä Lapissa ja pohjoisessa kaupungeittain",
-      "description": "Neljätoista paikkakuntaa ja viisi erilaista iltaa Oulun Rotuaarin kävelykaduilta Sallan hiihtokeskukseen. Jokainen yöelämäkohde rehellisesti arvioituna."
+      "description": "Neljätoista paikkakuntaa ja viisi erilaista iltaa Oulun Rotuaarin kävelykaduilta Sallan hiihtokeskukseen. Katso, missä baari on auki pisimpään."
     },
     "de": {
       "title": "Nachtleben in Lappland und im Norden, Ort für Ort",
-      "description": "Vierzehn Orte und fünf Arten auszugehen, von Oulus Fußgängerzone am Rotuaari bis zum Skigebiet in Salla. Jeder Ort ehrlich bewertet."
+      "description": "Vierzehn Orte und fünf Arten auszugehen, von Oulus Fußgängerzone am Rotuaari bis zum Skigebiet in Salla. Mit der Bar, die am längsten geöffnet hat."
     },
     "ja": {
       "title": "ラップランドと北部のナイトライフを町別に",
-      "description": "オウルのロトゥアーリ歩行者天国からサッラのスキーリゾートまで、14の町と5種類の夜。ナイトライフのある町を正直に評価しました。"
+      "description": "オウルのロトゥアーリ歩行者天国からサッラのスキーリゾートまで、14の町と5種類の夜。町ごとに、いちばん遅くまで開いているバーがわかります。"
     },
     "es": {
       "title": "Vida nocturna en Laponia y el norte, ciudad a ciudad",
-      "description": "Catorce localidades y cinco tipos de noche, de las calles peatonales de Rotuaari en Oulu a la estación de esquí de Salla. Todo valorado con franqueza."
+      "description": "Catorce localidades y cinco tipos de noche, de las calles peatonales de Rotuaari en Oulu a la estación de esquí de Salla. Con el bar que cierra más tarde."
     },
     "pt-BR": {
       "title": "Vida noturna na Lapônia e no norte, cidade a cidade",
-      "description": "Catorze cidades e cinco tipos de noite, das ruas de pedestres de Rotuaari, em Oulu, à estação de esqui de Salla. Tudo avaliado com franqueza."
+      "description": "Catorze cidades e cinco tipos de noite, das ruas de pedestres de Rotuaari, em Oulu, à estação de esqui de Salla. Com o bar que fecha mais tarde."
     },
     "zh-CN": {
       "title": "拉普兰与芬兰北部夜生活，按城镇查看",
-      "description": "拉普兰与芬兰北部的夜生活，从奥卢的罗图阿里步行街到萨拉的滑雪场，共十四座城镇、五种夜晚。每个地方都如实评价。"
+      "description": "拉普兰与芬兰北部的夜生活，从奥卢的罗图阿里步行街到萨拉的滑雪场，共十四座城镇、五种夜晚。每个地方都列出营业最晚的酒吧。"
     },
     "ko": {
       "title": "라플란드와 북부의 나이트라이프, 도시별 안내",
-      "description": "오울루의 로투아리 보행자 거리부터 살라의 스키 리조트까지, 14개 도시와 다섯 가지 밤. 도시마다 솔직하게 평가했습니다."
+      "description": "오울루의 로투아리 보행자 거리부터 살라의 스키 리조트까지, 14개 도시와 다섯 가지 밤. 도시마다 가장 늦게까지 여는 바를 알려드립니다."
     },
     "fr": {
       "title": "Vie nocturne en Laponie et dans le Nord, ville par ville",
-      "description": "Quatorze localités et cinq façons de sortir, des rues piétonnes de Rotuaari à Oulu jusqu’à la station de ski de Salla. Chaque ville, en toute franchise."
+      "description": "Quatorze localités et cinq façons de sortir, des rues piétonnes de Rotuaari à Oulu jusqu’à la station de ski de Salla. Avec le bar ouvert le plus tard."
     },
     "it": {
       "title": "Vita notturna in Lapponia e al nord, città per città",
-      "description": "Quattordici località e cinque tipi di serata, dalle vie pedonali di Rotuaari a Oulu fino alla stazione sciistica di Salla. Giudizi sinceri."
+      "description": "Quattordici località e cinque tipi di serata, dalle vie pedonali di Rotuaari a Oulu fino alla stazione sciistica di Salla. Con il bar aperto fino a più tardi."
     },
     "nl": {
       "title": "Uitgaan in Lapland en het noorden, plaats voor plaats",
-      "description": "Veertien plaatsen en vijf soorten avonden, van de voetgangersstraten rond Rotuaari in Oulu tot het skigebied in Salla. Eerlijk beoordeeld."
+      "description": "Veertien plaatsen en vijf soorten avonden, van de voetgangersstraten rond Rotuaari in Oulu tot het skigebied in Salla. Met de bar die het langst open is."
     },
     "sv": {
       "title": "Nattliv i Lappland och norra Finland, ort för ort",
-      "description": "Fjorton orter och fem sorters kvällar, från gågatorna vid Rotuaari i Uleåborg till skidorten i Salla. Varje ort ärligt bedömd."
+      "description": "Fjorton orter och fem sorters kvällar, från gågatorna vid Rotuaari i Uleåborg till skidorten i Salla. Med baren som har öppet längst på varje ort."
     }
   },
   "/nightclubs": {
@@ -152,51 +152,51 @@
   "/aurora-bars": {
     "en": {
       "title": "Aurora Bars in Lapland. Igloo Bar, Lounges and Ice Bar",
-      "description": "Glass-roof igloo bars, aurora-window cocktail rooms, and the SnowCastle ice bar. Six verified northern-lights drinking spots from Saariselkä to Kemi."
+      "description": "Glass-roof igloo bars, aurora-window cocktail rooms, and the SnowCastle ice bar. Six northern lights bars from Saariselkä to Kemi."
     },
     "fi": {
       "title": "Revontulibaarit Lapissa. Iglubaari ja revontulilounget",
-      "description": "Lasikattoiset iglubaarit, revontuli-ikkunaiset cocktail-huoneet ja LumiLinnan jääbaari. Kuusi käsin valittua revontulijuomakohdetta Saariselältä Kemiin."
+      "description": "Lasikattoiset iglubaarit, revontuli-ikkunaiset cocktail-huoneet ja LumiLinnan jääbaari. Kuusi revontulibaaria Saariselältä Kemiin."
     },
     "de": {
       "title": "Polarlicht-Bars in Lappland. Iglu-Bar und Lounges",
-      "description": "Iglu-Bars mit Glasdach, Cocktailräume mit Polarlicht-Fenster und die Eisbar des SnowCastle. Sechs handverlesene Polarlicht-Lokale von Saariselkä bis Kemi."
+      "description": "Iglu-Bars mit Glasdach, Cocktailräume mit Polarlicht-Fenster und die Eisbar des SnowCastle. Sechs Polarlicht-Bars von Saariselkä bis Kemi."
     },
     "ja": {
       "title": "ラップランドのオーロラバー｜イグルーバーとラウンジ",
-      "description": "ガラス屋根のイグルーバー、オーロラ窓のカクテルラウンジ、SnowCastleのアイスバー。サーリセルカからケミまで、認定されたオーロラドリンクスポット6軒。"
+      "description": "ガラス屋根のイグルーバー、オーロラ窓のカクテルラウンジ、SnowCastleのアイスバー。サーリセルカからケミまで、オーロラバー6軒を紹介します。"
     },
     "es": {
       "title": "Bares para ver auroras en Laponia. Iglú y salones",
-      "description": "Bares iglú con techo de cristal, salas de cóctel con ventana a la aurora y el bar de hielo del SnowCastle. Seis lugares verificados de Saariselkä a Kemi."
+      "description": "Bares iglú con techo de cristal, salas de cóctel con ventana a la aurora y el bar de hielo del SnowCastle. Seis bares de Saariselkä a Kemi."
     },
     "pt-BR": {
       "title": "Bares para ver a aurora na Lapônia. Bar iglu e lounges",
-      "description": "Bares iglu com teto de vidro, salas de coquetel com janela para a aurora e o bar de gelo do SnowCastle. Seis pontos verificados de Saariselkä a Kemi."
+      "description": "Bares iglu com teto de vidro, salas de coquetel com janela para a aurora e o bar de gelo do SnowCastle. Seis bares de Saariselkä a Kemi."
     },
     "zh-CN": {
       "title": "拉普兰极光酒吧，冰屋酒吧与酒廊",
-      "description": "玻璃屋顶冰屋吧、面向极光的鸡尾酒厅，以及SnowCastle冰吧。从萨利色尔卡到凯米，六家经核实的北极光小酌地点。"
+      "description": "玻璃屋顶冰屋吧、面向极光的鸡尾酒厅，以及SnowCastle冰吧。从萨利色尔卡到凯米，共六家极光酒吧，并附季节和出行建议。"
     },
     "ko": {
       "title": "라플란드 오로라 바, 이글루 바와 라운지",
-      "description": "유리 천장 이글루 바, 오로라 창 칵테일 룸, SnowCastle 아이스 바. Saariselkä부터 Kemi까지 검증된 명소 여섯 곳."
+      "description": "유리 천장 이글루 바, 오로라 창 칵테일 룸, SnowCastle 아이스 바. Saariselkä부터 Kemi까지 오로라 바 여섯 곳."
     },
     "fr": {
       "title": "Bars à aurores boréales en Laponie. Bar igloo et salons",
-      "description": "Bars igloos au toit en verre, salons à cocktails avec fenêtre aurores, et le bar de glace du SnowCastle. Six adresses vérifiées de Saariselkä à Kemi."
+      "description": "Bars igloos au toit en verre, salons à cocktails avec fenêtre aurores, et le bar de glace du SnowCastle. Six bars de Saariselkä à Kemi."
     },
     "it": {
       "title": "Bar per l’aurora in Lapponia. Igloo bar e lounge",
-      "description": "Bar igloo a tetto di vetro, sale cocktail con finestre sull'aurora e il bar di ghiaccio dello SnowCastle. Sei locali verificati da Saariselkä a Kemi."
+      "description": "Bar igloo a tetto di vetro, sale cocktail con finestre sull'aurora e il bar di ghiaccio dello SnowCastle. Sei bar da Saariselkä a Kemi."
     },
     "nl": {
       "title": "Noorderlichtbars in Lapland. Iglobar en lounges",
-      "description": "Iglobars met glazen dak, cocktailzalen met noorderlicht-ramen en de ijsbar in het SnowCastle. Zes geverifieerde plekken van Saariselkä tot Kemi."
+      "description": "Iglobars met glazen dak, cocktailzalen met noorderlicht-ramen en de ijsbar in het SnowCastle. Zes noorderlichtbars van Saariselkä tot Kemi."
     },
     "sv": {
       "title": "Norrskensbarer i Lappland. Igloobar och lounger",
-      "description": "Igloobarer med glastak, cocktailrum med norrskensfönster och isbaren i SnowCastle. Sex verifierade norrskensställen från Saariselkä till Kemi."
+      "description": "Igloobarer med glastak, cocktailrum med norrskensfönster och isbaren i SnowCastle. Sex norrskensbarer från Saariselkä till Kemi."
     }
   },
   "/events": {
@@ -302,11 +302,11 @@
   "/photography": {
     "en": {
       "title": "Night Photography in Finnish Lapland",
-      "description": "Camera settings for aurora, club light, igloo bars and the midnight sun. Six proven shoot locations from Levi to Kemi, and the etiquette of asking first."
+      "description": "Camera settings for aurora, club light, igloo bars and the midnight sun. Six shoot locations from Levi to Kemi, and the etiquette of asking first."
     },
     "fi": {
       "title": "Yövalokuvaus Suomen Lapissa",
-      "description": "Kuinka kuvata Lappia pimeällä. Revontulten asetukset, iglubaarin sekavalo, klubikuvaus, keskiyön aurinko. Paikat, jotka antavat kuvausluvan."
+      "description": "Kuinka kuvata Lappia pimeällä. Revontulten asetukset, iglubaarin sekavalo, klubikuvaus, keskiyön aurinko. Kuusi kuvauspaikkaa Leviltä Kemiin."
     },
     "de": {
       "title": "Nachtfotografie in Finnisch-Lappland",
@@ -314,23 +314,23 @@
     },
     "ja": {
       "title": "フィンランド・ラップランドの夜間撮影",
-      "description": "オーロラ、クラブの照明、イグルーバー、白夜のカメラ設定。レヴィからケミまで実証済みの撮影地6か所と、まず許可を取るマナー。"
+      "description": "オーロラ、クラブの照明、イグルーバー、白夜のカメラ設定。レヴィからケミまでの撮影地6か所と、まず許可を取るマナー。"
     },
     "es": {
       "title": "Fotografía nocturna en la Laponia finlandesa",
-      "description": "Ajustes para aurora, luz de discoteca, bares iglú y sol de medianoche. Seis localizaciones probadas de Levi a Kemi y la etiqueta de pedir permiso."
+      "description": "Ajustes para aurora, luz de discoteca, bares iglú y sol de medianoche. Seis localizaciones de Levi a Kemi y la etiqueta de pedir permiso."
     },
     "pt-BR": {
       "title": "Fotografia noturna na Lapônia finlandesa",
-      "description": "Ajustes para aurora, luz de balada, bares iglu e sol da meia-noite. Seis locações comprovadas de Levi a Kemi e a etiqueta de pedir antes."
+      "description": "Ajustes para aurora, luz de balada, bares iglu e sol da meia-noite. Seis locações de Levi a Kemi e a etiqueta de pedir antes."
     },
     "zh-CN": {
       "title": "芬兰拉普兰夜间摄影指南，极光与夜生活拍摄",
-      "description": "极光、夜店灯光、冰屋吧与午夜阳光的相机参数。从莱维到凯米六处经过验证的拍摄地，以及先问再拍的礼仪。拉普兰的夜分为极光的清冷与夜店的紫光。"
+      "description": "极光、夜店灯光、冰屋吧与午夜阳光的相机参数。从莱维到凯米六处拍摄地，以及先问再拍的礼仪。拉普兰的夜分为极光的清冷与夜店的紫光。"
     },
     "ko": {
       "title": "핀란드 라플란드의 야간 사진",
-      "description": "오로라, 클럽 조명, 이글루 바, 백야를 위한 카메라 설정. 레비부터 케미까지 검증된 촬영지 여섯 곳과 먼저 묻는 에티켓."
+      "description": "오로라, 클럽 조명, 이글루 바, 백야를 위한 카메라 설정. 레비부터 케미까지 촬영지 여섯 곳과 먼저 묻는 에티켓."
     },
     "fr": {
       "title": "Photographie de nuit en Laponie finlandaise",
@@ -338,15 +338,15 @@
     },
     "it": {
       "title": "Fotografia notturna nella Lapponia finlandese",
-      "description": "Impostazioni per aurora, luci da club, bar igloo e sole di mezzanotte. Sei location provate da Levi a Kemi e il galateo del chiedere prima."
+      "description": "Impostazioni per aurora, luci da club, bar igloo e sole di mezzanotte. Sei location da Levi a Kemi e il galateo del chiedere prima."
     },
     "nl": {
       "title": "Nachtfotografie in Fins Lapland",
-      "description": "Camera-instellingen voor noorderlicht, clublicht, iglobars en de middernachtzon. Zes bewezen fotolocaties van Levi tot Kemi, en eerst even vragen."
+      "description": "Camera-instellingen voor noorderlicht, clublicht, iglobars en de middernachtzon. Zes fotolocaties van Levi tot Kemi, en eerst even vragen."
     },
     "sv": {
       "title": "Nattfotografering i finska Lappland",
-      "description": "Kamerainställningar för norrsken, klubbljus, igloobarer och midnattssol. Sex beprövade fotoplatser från Levi till Kemi, och etiketten att fråga först."
+      "description": "Kamerainställningar för norrsken, klubbljus, igloobarer och midnattssol. Sex fotoplatser från Levi till Kemi, och etiketten att fråga först."
     }
   },
   "/summer-nights": {
@@ -602,15 +602,15 @@
   "/city/oulu": {
     "en": {
       "title": "Oulu Nightlife. Rotuaari Bars and Clubs",
-      "description": "Oulu has 218,000 people, a student-driven club scene and the pedestrian street Rotuaari, with most of the city’s venues within a short walk."
+      "description": "Oulu has 217,000 people, a student-driven club scene and the pedestrian street Rotuaari, with most of the city’s venues within a short walk."
     },
     "fi": {
       "title": "Oulun yöelämä. Rotuaari ja yökerhot",
-      "description": "218 000 asukasta, opiskelijavetoinen klubiskene ja Rotuaarin kävelykatu, jonka varrelta löytyy valtaosa kaupungin menopaikoista lyhyen kävelyn säteellä."
+      "description": "217 000 asukasta, opiskelijavetoinen klubiskene ja Rotuaarin kävelykatu, jonka varrelta löytyy valtaosa kaupungin menopaikoista lyhyen kävelyn säteellä."
     },
     "de": {
       "title": "Nachtleben in Oulu. Rotuaari, Bars und Clubs",
-      "description": "218 000 Einwohner, eine studentisch geprägte Clubszene und die Fußgängerzone Rotuaari, an der die meisten Adressen der Stadt in kurzer Gehdistanz liegen."
+      "description": "217 000 Einwohner, eine studentisch geprägte Clubszene und die Fußgängerzone Rotuaari, an der die meisten Adressen der Stadt in kurzer Gehdistanz liegen."
     },
     "ja": {
       "title": "オウルのナイトライフ｜ロトゥアーリのバーとクラブ",
@@ -618,7 +618,7 @@
     },
     "es": {
       "title": "Vida nocturna en Oulu. Rotuaari, bares y discotecas",
-      "description": "218 000 habitantes, una escena de clubes estudiantil y la calle peatonal Rotuaari, que concentra la mayoría de los locales."
+      "description": "217 000 habitantes, una escena de clubes estudiantil y la calle peatonal Rotuaari, que concentra la mayoría de los locales."
     },
     "pt-BR": {
       "title": "Vida noturna em Oulu. Rotuaari, bares e baladas",
@@ -634,19 +634,19 @@
     },
     "fr": {
       "title": "Vie nocturne à Oulu. Rotuaari, bars et clubs",
-      "description": "218 000 habitants, une scène club étudiante et la rue piétonne Rotuaari, où la plupart des adresses sont à deux pas."
+      "description": "217 000 habitants, une scène club étudiante et la rue piétonne Rotuaari, où la plupart des adresses sont à deux pas."
     },
     "it": {
       "title": "Vita notturna a Oulu. Rotuaari, bar e discoteche",
-      "description": "218.000 abitanti, una scena club studentesca e la via pedonale Rotuaari, con la maggior parte dei locali a due passi."
+      "description": "217.000 abitanti, una scena club studentesca e la via pedonale Rotuaari, con la maggior parte dei locali a due passi."
     },
     "nl": {
       "title": "Uitgaan in Oulu. Rotuaari, bars en clubs",
-      "description": "218.000 inwoners, een door studenten gedreven clubscene en de voetgangersstraat Rotuaari, waar de meeste adressen van de stad binnen een korte wandeling liggen."
+      "description": "217.000 inwoners, een door studenten gedreven clubscene en de voetgangersstraat Rotuaari, waar de meeste adressen van de stad binnen een korte wandeling liggen."
     },
     "sv": {
       "title": "Nattliv i Uleåborg. Rotuaari, barer och klubbar",
-      "description": "218 000 invånare, en studentdriven klubbscen och gågatan Rotuaari, där de flesta av stadens adresser ligger inom en kort promenad."
+      "description": "217 000 invånare, en studentdriven klubbscen och gågatan Rotuaari, där de flesta av stadens adresser ligger inom en kort promenad."
     }
   },
   "/city/rovaniemi": {
@@ -702,51 +702,51 @@
   "/city/levi": {
     "en": {
       "title": "Levi nightlife and après-ski, Hullu Poro Areena and Ihku",
-      "description": "Hullu Poro Areena holds 1,700 guests across two floors, ten bars and a large dance floor, with après-ski also at Ihku by the slopes."
+      "description": "Hullu Poro Areena holds 1,700 guests across two floors, ten bars and a large dance floor, with après-ski at V'inkkari by the slopes."
     },
     "fi": {
       "title": "Levin yöelämä ja after ski, Hullu Poro Areena ja Ihku",
-      "description": "Hullu Poro Areenassa on tilaa 1 700 hengelle kahdessa kerroksessa ja kymmenen baaria. After skille mennään myös Ihkuun rinteen juurelle."
+      "description": "Hullu Poro Areenassa on tilaa 1 700 hengelle kahdessa kerroksessa ja kymmenen baaria. After ski on V'inkkarissa rinteen juurella."
     },
     "de": {
       "title": "Bars und Nachtleben in Levi",
-      "description": "Die Hullu Poro Areena fasst 1.700 Gäste auf zwei Etagen mit zehn Bars und einer großen Tanzfläche. Zum Après-Ski geht es auch ins Ihku an der Piste."
+      "description": "Die Hullu Poro Areena fasst 1.700 Gäste auf zwei Etagen mit zehn Bars und einer großen Tanzfläche. Zum Après-Ski geht es ins V'inkkari an der Piste."
     },
     "ja": {
       "title": "レヴィのナイトライフ",
-      "description": "Hullu Poro Areenaは2フロアに1,700人を収容し、10か所のバーと広いダンスフロアを備えています。ゲレンデそばのIhkuでもアフタースキーを楽しめます。"
+      "description": "Hullu Poro Areenaは2フロアに1,700人を収容し、10か所のバーと広いダンスフロアを備えています。ゲレンデそばのV'inkkariではアフタースキーを楽しめます。"
     },
     "es": {
       "title": "Bares y vida nocturna en Levi",
-      "description": "Hullu Poro Areena tiene aforo para 1.700 personas en dos plantas, diez barras y una gran pista de baile. También hay après-ski en Ihku a pie de pista."
+      "description": "Hullu Poro Areena tiene aforo para 1.700 personas en dos plantas, diez barras y una gran pista de baile. Hay après-ski en V'inkkari a pie de pista."
     },
     "pt-BR": {
       "title": "Bares e vida noturna em Levi",
-      "description": "O Hullu Poro Areena comporta 1.700 pessoas em dois andares, com dez bares e uma grande pista de dança. Também há après-ski no Ihku, ao pé das pistas."
+      "description": "O Hullu Poro Areena comporta 1.700 pessoas em dois andares, com dez bares e uma grande pista de dança. Há après-ski no V'inkkari, ao pé das pistas."
     },
     "zh-CN": {
       "title": "莱维夜生活与滑雪后派对，Hullu Poro Areena 和 Ihku",
-      "description": "Hullu Poro Areena 两层楼可容纳 1,700 位客人，设有十个吧台和一个大舞池。在雪道旁的 Ihku 也能享受滑雪后派对。"
+      "description": "Hullu Poro Areena 两层楼可容纳 1,700 位客人，设有十个吧台和一个大舞池。在雪道旁的 V'inkkari 能享受滑雪后派对。"
     },
     "ko": {
       "title": "레비 나이트라이프와 애프터스키, Hullu Poro Areena와 Ihku",
-      "description": "Hullu Poro Areena는 2개 층에 1,700명을 수용하며 바 10곳과 넓은 댄스플로어를 갖추고 있습니다. 슬로프 옆 Ihku에서도 애프터스키를 즐길 수 있습니다."
+      "description": "Hullu Poro Areena는 2개 층에 1,700명을 수용하며 바 10곳과 넓은 댄스플로어를 갖추고 있습니다. 슬로프 옆 V'inkkari에서 애프터스키를 즐길 수 있습니다."
     },
     "fr": {
       "title": "Bars et vie nocturne à Levi",
-      "description": "Hullu Poro Areena compte 1 700 places sur deux niveaux, dix bars et une grande piste de danse. L'après-ski se passe aussi à l'Ihku, au pied des pistes."
+      "description": "Hullu Poro Areena compte 1 700 places sur deux niveaux, dix bars et une grande piste de danse. L'après-ski se passe au V'inkkari, au pied des pistes."
     },
     "it": {
       "title": "Bar e vita notturna a Levi",
-      "description": "L'Hullu Poro Areena ha 1.700 posti su due piani, dieci bar e una grande pista da ballo. Per l'après-ski si va anche all'Ihku ai piedi delle piste."
+      "description": "L'Hullu Poro Areena ha 1.700 posti su due piani, dieci bar e una grande pista da ballo. Per l'après-ski si va al V'inkkari ai piedi delle piste."
     },
     "nl": {
       "title": "Uitgaan in Levi, après-ski, Hullu Poro Areena en Ihku",
-      "description": "Hullu Poro Areena biedt plaats aan 1.700 gasten op twee verdiepingen, met tien bars en een grote dansvloer. Après-ski is er ook bij Ihku aan de piste."
+      "description": "Hullu Poro Areena biedt plaats aan 1.700 gasten op twee verdiepingen, met tien bars en een grote dansvloer. Après-ski is er bij V'inkkari aan de piste."
     },
     "sv": {
       "title": "Nattliv och afterski i Levi, Hullu Poro Areena och Ihku",
-      "description": "Hullu Poro Areena har plats för 1 700 gäster på två våningar, tio barer och ett stort dansgolv. För afterski går man också till Ihku vid backen."
+      "description": "Hullu Poro Areena har plats för 1 700 gäster på två våningar, tio barer och ett stort dansgolv. För afterski går man till V'inkkari vid backen."
     }
   },
   "/city/saariselka": {
@@ -1102,51 +1102,51 @@
   "/city/kittila": {
     "en": {
       "title": "Kittilä Nightlife. Bars in the Village Centre",
-      "description": "Kittilä is the municipal seat. 6,500 residents, the airport, and the people who staff Levi 18 km away."
+      "description": "Kittilä is the municipal seat, with the airport and the people who staff Levi 20 km away. The municipality has about 7,000 residents."
     },
     "fi": {
       "title": "Kittilän yöelämä. Kirkonkylän baarit",
-      "description": "Kittilän kirkonkylä on kuntakeskus. 6 500 asukasta, lentokenttä ja väki, joka pyörittää Leviä 18 kilometrin päässä. Iltaa istutaan Hotelli Kittilän baarissa."
+      "description": "Kittilän kirkonkylä on kuntakeskus. Kunnassa on noin 7 000 asukasta. Levi on 20 kilometrin päässä. Iltaa istutaan Hotelli Kittilän baarissa."
     },
     "de": {
       "title": "Nachtleben in Kittilä. Bars im Ortskern",
-      "description": "Kittilä ist der Hauptort der Gemeinde. 6.500 Einwohner, der Flughafen und die Menschen, die das 18 km entfernte Levi am Laufen halten."
+      "description": "Kittilä ist der Hauptort der Gemeinde. Rund 7.000 Einwohner, der Flughafen und die Menschen, die das 20 km entfernte Levi am Laufen halten."
     },
     "ja": {
       "title": "キッティラのナイトライフ｜中心部のバー",
-      "description": "キッティラは自治体の中心地です。人口6,500人、空港、そして18km先のレヴィで働く人々が暮らす町。夜の行き先はHotel Kittiläのバーです。"
+      "description": "キッティラは自治体の中心地です。人口は約7,000人。空港があり、20km先のレヴィで働く人々が暮らす町です。夜の行き先はHotel Kittiläのバーです。"
     },
     "es": {
       "title": "Vida nocturna en Kittilä. Bares del pueblo",
-      "description": "Kittilä es la capital del municipio. 6500 habitantes, el aeropuerto y la gente que hace funcionar Levi, a 18 km."
+      "description": "Kittilä es la capital del municipio. Unos 7000 habitantes, el aeropuerto y la gente que hace funcionar Levi, a 20 km."
     },
     "pt-BR": {
       "title": "Vida noturna em Kittilä. Bares do centro",
-      "description": "Kittilä é a sede do município. 6.500 habitantes, o aeroporto e as pessoas que fazem Levi funcionar, a 18 km."
+      "description": "Kittilä é a sede do município. Cerca de 7.000 habitantes, o aeroporto e as pessoas que fazem Levi funcionar, a 20 km."
     },
     "zh-CN": {
       "title": "基蒂莱夜生活，镇中心的酒吧",
-      "description": "基蒂莱是市镇中心，有6500名居民和一座机场，18公里外莱维的许多从业者就住在这里。夜生活规模小而本地化，有一家酒店酒吧和几间村酒馆。"
+      "description": "基蒂莱是市镇中心，全市约7000名居民，有一座机场，20公里外莱维的许多从业者就住在这里。夜生活规模小而本地化，有一家酒店酒吧和几间村酒馆。"
     },
     "ko": {
       "title": "키틸래 나이트라이프, 읍내의 바",
-      "description": "키틸래는 지자체의 중심지입니다. 인구 6,500명에 공항이 있고, 18km 떨어진 레비에서 일하는 사람들이 사는 곳입니다."
+      "description": "키틸래는 지자체의 중심지입니다. 인구 약 7,000명에 공항이 있고, 20km 떨어진 레비에서 일하는 사람들이 사는 곳입니다."
     },
     "fr": {
       "title": "Vie nocturne à Kittilä. Les bars du bourg",
-      "description": "Kittilä est le chef-lieu de la commune. 6 500 habitants, l'aéroport et les gens qui font tourner Levi, à 18 km."
+      "description": "Kittilä est le chef-lieu de la commune. Environ 7 000 habitants, l'aéroport et les gens qui font tourner Levi, à 20 km."
     },
     "it": {
       "title": "Vita notturna a Kittilä. I bar del centro",
-      "description": "Kittilä è il capoluogo del comune. 6.500 abitanti, l'aeroporto e le persone che mandano avanti Levi, a 18 km."
+      "description": "Kittilä è il capoluogo del comune. Circa 7.000 abitanti, l'aeroporto e le persone che mandano avanti Levi, a 20 km."
     },
     "nl": {
       "title": "Uitgaan in Kittilä. Bars in het dorp",
-      "description": "Kittilä is de hoofdplaats van de gemeente. 6.500 inwoners, de luchthaven en de mensen die het 18 km verderop gelegen Levi draaiende houden."
+      "description": "Kittilä is de hoofdplaats van de gemeente. Ongeveer 7.000 inwoners, de luchthaven en de mensen die het 20 km verderop gelegen Levi draaiende houden."
     },
     "sv": {
       "title": "Nattliv i Kittilä. Barer i kyrkbyn",
-      "description": "Kittilä är kommunens centralort. 6 500 invånare, flygplatsen och de människor som håller i gång Levi 18 km bort."
+      "description": "Kittilä är kommunens centralort. Omkring 7 000 invånare, flygplatsen och de människor som håller i gång Levi 20 km bort."
     }
   },
   "/city/ivalo": {
