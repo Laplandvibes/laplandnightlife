@@ -46,7 +46,7 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       'Koskikatu ja kävelykatu kattavat lähes koko skenen. Kaikki on kävelymatkan päässä.',
       'Roy Club on auki joka päivä 22–04:30, ja anniskelu jatkuu 04:00 asti, myöhäisimpään alkoholilain sallimaan aikaan.',
-      'Uberia ei ole. Tallenna paikallistaksin numero 0100 84 84.',
+      'Taksi Rovaniemen numero on 0600 14000. Myös Uber toimii kaupungissa.',
       'Revontulikausi huipentuu loka–maaliskuussa. Tsekkaa ennuste ennen kuin lyöt tanssilattiaillan lukkoon.',
     ],
     quickFacts: {
@@ -345,9 +345,9 @@ const overlay: Record<string, CityOverlay> = {
     },
     knowList: [
       'Lähin lentokenttä: Kuusamo (KAO), 90 km.',
-      'Venäjän raja on muutaman kilometrin päässä idässä. Rajanylitys on kiinni; erämaa on se pointti.',
+      'Venäjän raja on kiinni. Rajavyöhykkeelle ei saa mennä ilman lupaa. Vyöhyke on merkitty keltaisilla merkeillä.',
       'Majan Pubi on perjantaisin auki 04:00 asti.',
-      '"Salla 2032" -talvikisahaku oli pilke silmäkulmassa tehty ilmastokampanja. Sopii kylän huumoriin.',
+      'Salla haki leikillään vuoden 2032 kesäkisoja. Tarkoitus oli puhua ilmaston lämpenemisestä.',
     ],
     quickFacts: {
       'Population': { label: 'Asukasluku', value: '3 159' },

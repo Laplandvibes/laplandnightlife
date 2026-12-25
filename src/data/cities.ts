@@ -166,7 +166,7 @@ export const CITIES: City[] = [
     knowList: [
       'Koskikatu and the pedestrian street hold most of the scene; everything is walkable.',
       'Roy Club is open daily 22–04:30 and serves until 04:00, the latest the Alcohol Act allows.',
-      'No Uber: save the local taxi number 0100 84 84.',
+      'The number for Taxi Rovaniemi is 0600 14000. Uber works in the city too.',
       'Aurora season peaks October–March; check the forecast before committing to a dancefloor night.',
     ],
     priority: 0.9,
@@ -440,9 +440,9 @@ export const CITIES: City[] = [
     ],
     knowList: [
       'Closest airport: Kuusamo (KAO), 90 km.',
-      'The Russian border is a few kilometres east. The crossing is closed; the wilderness is the point.',
+      'The Russian border is closed. You may not enter the border zone without a permit. The zone is marked with yellow signs.',
       'Majan Pubi stays open until 04:00 on Fridays.',
-      'The "Salla 2032" Winter Games bid was a tongue-in-cheek climate campaign; it fits the town\'s humour.',
+      'As a joke, Salla bid for the 2032 Summer Games. The aim was to talk about global warming.',
     ],
     priority: 0.6,
   },

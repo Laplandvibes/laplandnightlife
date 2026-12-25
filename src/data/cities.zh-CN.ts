@@ -46,7 +46,7 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       '科斯基卡图和步行街承载了几乎整个夜生活圈，全程步行可达。',
       'Roy Club 每天 22 点至 04:30 营业，供酒到 04:00，这是酒类法允许的最晚时间。',
-      '没有 Uber，存好本地出租车电话 0100 84 84。',
+      'Taksi Rovaniemi 的电话是 0600 14000。市内也可以用 Uber。',
       '极光季10–3月最盛，把夜晚交给舞池之前，先看看极光预报。',
     ],
     quickFacts: {
@@ -344,9 +344,9 @@ const overlay: Record<string, CityOverlay> = {
     },
     knowList: [
       '最近的机场：库萨莫（KAO），90公里。',
-      '俄罗斯边境就在东边几公里，口岸已关闭；荒野才是重点。',
+      '与俄罗斯的边境已关闭。未经许可不得进入边境区。边境区有黄色标志。',
       'Majan Pubi 周五营业到 04:00。',
-      '"Salla 2032"申办其实是一场幽默的气候营销，正合小镇的幽默感。',
+      '萨拉曾开玩笑地申办 2032 年夏季运动会，目的是让大家谈论全球变暖。',
     ],
     quickFacts: {
       'Population': { label: '人口', value: '3 159' },

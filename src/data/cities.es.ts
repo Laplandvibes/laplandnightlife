@@ -43,7 +43,7 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       'Koskikatu y la calle peatonal concentran casi toda la escena: todo queda a pie.',
       'El Roy Club abre todos los días de 22 a 04:30 y sirve hasta las 04:00, lo más tarde que permite la ley del alcohol.',
-      'No hay Uber: guarde el número del taxi local 0100 84 84.',
+      'El número de Taksi Rovaniemi es el 0600 14000. Uber también funciona en la ciudad.',
       'La temporada de auroras culmina de octubre a marzo: consulte el pronóstico antes de comprometer la noche a la pista de baile.',
     ],
     quickFacts: {
@@ -330,9 +330,9 @@ const overlay: Record<string, CityOverlay> = {
     },
     knowList: [
       'Aeropuerto más cercano: Kuusamo (KAO), 90 km.',
-      'La frontera rusa queda a pocos kilómetros al este: el paso está cerrado; la naturaleza salvaje es el atractivo.',
+      'La frontera con Rusia está cerrada. No se puede entrar en la zona fronteriza sin permiso. La zona está marcada con señales amarillas.',
       'El Majan Pubi sigue abierto hasta las 04:00 los viernes.',
-      'La candidatura "Salla 2032" fue una campaña climática con ironía: encaja con el humor del pueblo.',
+      'Salla se presentó en broma a los Juegos de verano de 2032. El objetivo era hablar del calentamiento global.',
     ],
     quickFacts: {
       'Population': { label: 'Población', value: '3 159' },

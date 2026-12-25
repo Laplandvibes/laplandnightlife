@@ -44,7 +44,7 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       'Koskikatu och gågatan bär nästan hela scenen; allt går att gå till.',
       'Roy Club har öppet varje dag 22–04:30 och serverar till 04:00, det senaste alkohollagen tillåter.',
-      'Ingen Uber. Spara det lokala taxinumret 0100 84 84.',
+      'Numret till Taksi Rovaniemi är 0600 14000. Även Uber fungerar i staden.',
       'Norrskenssäsongen är som starkast okt–mars. Kolla prognosen innan du ger kvällen åt dansgolvet.',
     ],
     quickFacts: {
@@ -331,9 +331,9 @@ const overlay: Record<string, CityOverlay> = {
     },
     knowList: [
       'Närmaste flygplats: Kuusamo (KAO), 90 km.',
-      'Ryska gränsen ligger några kilometer österut. Gränsövergången är stängd; ödemarken är poängen.',
+      'Gränsen till Ryssland är stängd. Du får inte gå in i gränszonen utan tillstånd. Zonen är utmärkt med gula skyltar.',
       'Majan Pubi har öppet till 04:00 på fredagar.',
-      'Kandidaturen "Salla 2032" var en skämtsam klimatkampanj, passande för byns humor.',
+      'Salla sökte på skämt sommarspelen 2032. Syftet var att prata om den globala uppvärmningen.',
     ],
     quickFacts: {
       'Population': { label: 'Invånare', value: '3 159' },

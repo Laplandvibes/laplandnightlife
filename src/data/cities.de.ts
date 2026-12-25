@@ -44,7 +44,7 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       'Koskikatu und die Fußgängerzone tragen fast die ganze Szene. Alles ist zu Fuß erreichbar.',
       'Der Roy Club ist täglich von 22 bis 04:30 Uhr geöffnet und schenkt bis 04:00 Uhr aus, so spät, wie es das Alkoholgesetz erlaubt.',
-      'Kein Uber: die lokale Taxinummer 0100 84 84 speichern.',
+      'Die Nummer von Taksi Rovaniemi ist 0600 14000. Auch Uber fährt in der Stadt.',
       'Die Polarlichtsaison hat ihren Höhepunkt von Oktober bis März: erst die Vorhersage prüfen, dann die Clubnacht planen.',
     ],
     quickFacts: {
@@ -331,9 +331,9 @@ const overlay: Record<string, CityOverlay> = {
     },
     knowList: [
       'Nächster Flughafen: Kuusamo (KAO), 90 km.',
-      'Die russische Grenze liegt wenige Kilometer östlich. Der Übergang ist geschlossen; die Wildnis ist der Punkt.',
+      'Die Grenze zu Russland ist geschlossen. Die Grenzzone dürfen Sie ohne Genehmigung nicht betreten. Sie ist mit gelben Schildern markiert.',
       'Der Majan Pubi hat freitags bis 04:00 Uhr geöffnet.',
-      'Die „Salla 2032“-Bewerbung war eine augenzwinkernde Klimakampagne. Sie passt zum Humor des Ortes.',
+      'Salla bewarb sich zum Spaß um die Sommerspiele 2032. Damit wollte der Ort über die Erderwärmung reden.',
     ],
     quickFacts: {
       'Population': { label: 'Einwohner', value: '3 159' },
