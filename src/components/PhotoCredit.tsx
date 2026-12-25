@@ -1,60 +1,24 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from 'react';
 import { useLocation } from 'react-router-dom';
 import { creditFor, photoKey, type PhotoCredit as Credit } from '../data/photoCredits';
 import { PHOTO_ALT_I18N } from '../data/photoAltI18n';
 import { useLang, type Lang } from '../i18n/useLang';
-import IllustrationMark from './IllustrationMark';
-import { Erotinrivi } from '../shared/Erotin';
+import AffiliateDisclosure from './AffiliateDisclosure';
 
 /**
- * Kuvan merkintä: oikean valokuvan tekijä + lisenssi, tai tekoälykuvituksen "Kuvituskuva".
- *
- * Vesa 4.10.2026: verkoston tekoälykuvat aidoiksi valokuviksi. Wikimedia Commonsin
- * CC BY / CC BY-SA -kuva vaatii tekijän, lisenssin JA lisenssilinkin näkyviin
- * (CC BY-SA 4.0 §3(a)(1)(C)). Merkintä tulee kuvan polusta (`creditFor`), joten se ei voi
- * unohtua yhdeltä pinnalta.
- *
- * - `linked` (oletus): tekijä linkkinä Commonsin tiedostosivulle, lisenssi linkkinä
- *   lisenssiin. Käytä kun kuva EI ole linkin sisällä (hero, osion kuva).
- * - `linked={false}`: pelkkä teksti, kun koko kortti on linkki (sisäkkäinen linkki on
- *   virheellistä HTML:ää). Linkit ovat silloin sivun lopun kuvaluettelossa.
- *
- * Aina oikea alakulma, 9–10 px (Vesa 23.9.2026: *"kuvatiedot pitää olla aina oikea alalaita,
- * ei me mainosteta sitä"*). Kontrasti tulee kiinteästä pohjasta: valkoinen `bg-black/55`:n
- * päällä on puhtaan valkoisen kuvan päälläkin 4,7:1, joten merkintä on luettava minkä
- * tahansa kuvan päällä (verkoston mitattu malli, laplandactivities 24.9.2026).
- * `rel` sisältää `noopener` mutta EI `noreferrer` (verkoston sääntö).
+ * Kuvien tekijät ja lisenssit yhtenä avattavana rivinä sivun lopussa ennen uutiskirjekorttia (SAANNOT 15, 83, 121).
+ * Kuvan päällä ei näytetä kuvatekstiä, tekijää eikä lisenssiä. Jokainen `Kuva` ilmoittaa itsensä tähän luetteloon,
+ * joten Wikimedia Commonsin CC BY ja CC BY-SA -kuvan tekijä, lisenssi ja linkit ovat aina samalla sivulla.
+ * `rel` sisältää `noopener`, ei `noreferrer` (verkoston sääntö).
  */
-
-const PHOTO: Record<Lang, string> = {
-  en: 'Photo', fi: 'Kuva', de: 'Foto', ja: '写真', es: 'Foto', 'pt-BR': 'Foto',
-  'zh-CN': '图片', ko: '사진', fr: 'Photo', it: 'Foto', nl: 'Foto', sv: 'Foto',
-};
-
 const LIST_TITLE: Record<Lang, string> = {
-  en: 'Photo credits', fi: 'Kuvat ja lisenssit', de: 'Bildnachweise', sv: 'Bildkällor', ja: '写真クレジット',
-  es: 'Créditos fotográficos', 'pt-BR': 'Créditos das fotos', 'zh-CN': '图片来源', ko: '사진 출처',
-  fr: 'Crédits photo', it: 'Crediti fotografici', nl: 'Fotoverantwoording',
+  en: 'Photo credits', fi: 'Kuvien tekijät', de: 'Bildnachweise', sv: 'Fotografer', ja: '写真のクレジット',
+  es: 'Créditos de las fotos', 'pt-BR': 'Créditos das fotos', 'zh-CN': '图片来源', ko: '사진 출처',
+  fr: 'Crédits photo', it: 'Crediti fotografici', nl: 'Fotocredits',
 };
 
-const LIST_LEAD: Record<Lang, string> = {
-  en: 'The photos on this page come from Wikimedia Commons. The link shows the original photo and its licence.',
-  fi: 'Tämän sivun kuvat ovat Wikimedia Commonsista. Linkistä näet alkuperäisen kuvan ja lisenssin.',
-  de: 'Die Bilder auf dieser Seite stammen von Wikimedia Commons. Über den Link sehen Sie das Originalbild und die Lizenz.',
-  sv: 'Bilderna på den här sidan kommer från Wikimedia Commons. Via länken ser du originalbilden och licensen.',
-  ja: 'このページの写真はWikimedia Commonsのものです。リンクから元の写真とライセンスを確認できます。',
-  es: 'Las fotos de esta página son de Wikimedia Commons. En el enlace puede ver la foto original y su licencia.',
-  'pt-BR': 'As fotos desta página são do Wikimedia Commons. No link você vê a foto original e a licença.',
-  'zh-CN': '本页图片来自 Wikimedia Commons。点开链接可以看到原图和许可协议。',
-  ko: '이 페이지의 사진은 Wikimedia Commons에서 가져왔습니다. 링크에서 원본 사진과 라이선스를 볼 수 있습니다.',
-  fr: 'Les photos de cette page viennent de Wikimedia Commons. Le lien mène à la photo d’origine et à sa licence.',
-  it: 'Le foto di questa pagina vengono da Wikimedia Commons. Dal link può vedere la foto originale e la licenza.',
-  nl: "De foto’s op deze pagina komen van Wikimedia Commons. Via de link ziet u de oorspronkelijke foto en de licentie.",
-};
-
-/* ── Sivun kuvaluettelo: jokainen renderöity krediitti ilmoittautuu, luettelo listaa ne ── */
 type Reg = { add: (k: string) => void; remove: (k: string) => void; keys: string[] };
-const CreditsCtx = createContext<Reg | null>(null);
+export const KuvatCtx = createContext<Reg | null>(null);
 
 export function CreditsProvider({ children }: { children: ReactNode }) {
   const [counts, setCounts] = useState<Record<string, number>>({});
@@ -66,106 +30,61 @@ export function CreditsProvider({ children }: { children: ReactNode }) {
     return next;
   }), []);
   const value = useMemo(() => ({ add, remove, keys: Object.keys(counts) }), [add, remove, counts]);
-  return <CreditsCtx.Provider value={value}>{children}</CreditsCtx.Provider>;
+  return <KuvatCtx.Provider value={value}>{children}</KuvatCtx.Provider>;
 }
 
-function useRegister(key: string) {
-  const reg = useContext(CreditsCtx);
-  const add = reg?.add;
-  const remove = reg?.remove;
-  useEffect(() => {
-    if (!key || !add || !remove) return;
-    add(key);
-    return () => remove(key);
-  }, [key, add, remove]);
-}
-
-const LINK = 'lv-tap underline decoration-white/50 underline-offset-2 hover:decoration-white';
-
-export function PhotoCredit({ src, linked = true, className = '' }: { src?: string | null; linked?: boolean; className?: string }) {
-  const lang = useLang();
-  const c = creditFor(src);
-  useRegister(c ? photoKey(src) : '');
-  if (!c) return null;
-  // Yksi rivi (whitespace-nowrap): kaksirivinen merkintä nousi kortin otsikon päälle
-  // (tekstipaallekkain-portti 4.10.2026, "Ximonic (Simo Räsänen) · CC BY-SA 4.0" 280 px:n kortissa).
-  const base = `absolute bottom-0 right-0 z-20 max-w-full whitespace-nowrap rounded-tl bg-black/75 px-1.5 py-[2px] text-[9px] sm:text-[10px] leading-tight text-white ${className}`;
-  return (
-    <span className={base} data-photo-credit="">
-      {/* Toisen paikan kuva kortin tapahtumalle: missä kuva on otettu, ennen tekijää (6.12.2026). */}
-      {c.pictured && <span className="block">{(lang !== 'en' && c.pictured[lang]) || c.pictured.en}</span>}
-      {PHOTO[lang]}:{' '}
-      {linked ? (
-        <>
-          <a href={c.sourceUrl} target="_blank" rel="noopener" className={LINK} translate="no">{c.author}</a>
-          {' · '}
-          {c.licenseUrl ? (
-            <a href={c.licenseUrl} target="_blank" rel="license noopener" className={`${LINK} whitespace-nowrap`} translate="no">{c.license}</a>
-          ) : (
-            <span className="whitespace-nowrap" translate="no">{c.license}</span>
-          )}
-        </>
-      ) : (
-        <>
-          <span translate="no">{c.author}</span> · <span className="whitespace-nowrap" translate="no">{c.license}</span>
-        </>
-      )}
-    </span>
-  );
-}
-
-/** Valokuvalle krediitti, tekoälykuvitukselle "Kuvituskuva" (vain jos kuva on yhä AI). */
-export default function ImageMark({ src, linked = true }: { src?: string | null; linked?: boolean }) {
-  if (creditFor(src)) return <PhotoCredit src={src} linked={linked} />;
-  return <IllustrationMark />;
-}
-
-/** 🔴 Avaimet normalisoidaan: version-images.mjs kirjoittaa `?v=`-version myös tämän taulun avaimiin. */
+/** Avaimet normalisoidaan: version-images.mjs kirjoittaa `?v=`-version myös tämän taulun avaimiin. */
 const ALT_BY_KEY = Object.fromEntries(Object.entries(PHOTO_ALT_I18N).map(([k, v]) => [photoKey(k), v]));
 
-/** Totuudellinen kuvateksti: krediitin alt sivun kielellä (photoAltI18n.ts, englanti varalla),
- *  tai annettu varateksti tekoälykuvitukselle. Ilman `lang`ia englanniksi. */
+/** Kuvan kuvaus sivun kielellä, tai annettu varateksti. */
 export function photoAlt(src: string | null | undefined, fallback: string, lang?: Lang): string {
+  const oma = ALT_BY_KEY[photoKey(src)] as Partial<Record<Lang, string>> | undefined;
   const c = creditFor(src);
-  if (!c) return fallback;
-  if (lang && lang !== 'en') return ALT_BY_KEY[photoKey(src)]?.[lang] ?? c.alt;
-  return c.alt;
+  if (lang && lang !== 'en' && oma?.[lang]) return oma[lang] as string;
+  return c?.alt ?? oma?.en ?? fallback;
 }
 
-/** Sivun lopun kuvaluettelo: tämän sivun valokuvat linkkeineen (tiedostosivu + lisenssi). */
-/** Etusivulla luettelo on uutiskirjekortin yläpuolella, koska kortin sininen jatkuu suoraan alaosaan. Muilla sivuilla se on sivun lopussa (App.tsx). */
 const ETUSIVU = /^\/(?:(?:fi|de|ja|es|br|cn|kr|fr|it|nl|sv)\/?)?$/;
+/** Lakisivuilla ja virhesivulla ei ole kumppanilinkkejä. */
+const EI_KUMPPANEITA = /\/(?:privacy|terms|cookie-policy)\/?$/;
 
+/** Etusivulla rivi on uutiskirjekortin yläpuolella, muilla sivuilla sivun lopussa (App.tsx). */
 export function PhotoCreditList({ etusivulla = false }: { etusivulla?: boolean }) {
   const { pathname } = useLocation();
   const lang = useLang();
-  const reg = useContext(CreditsCtx);
-  const credits = (reg?.keys ?? []).map((k) => creditFor(k)).filter((c): c is Credit => !!c);
-  if (!credits.length || ETUSIVU.test(pathname) !== etusivulla) return null;
-  const seen = new Set<string>();
-  const uniq = credits.filter((c) => (seen.has(c.sourceUrl) ? false : (seen.add(c.sourceUrl), true)));
+  const reg = useContext(KuvatCtx);
+  if (ETUSIVU.test(pathname) !== etusivulla) return null;
+  const nahty = new Set<string>();
+  const rivit = (reg?.keys ?? [])
+    .map((k) => creditFor(k))
+    .filter((c): c is Credit => !!c && !nahty.has(c.sourceUrl) && !!nahty.add(c.sourceUrl));
+  const kumppanit = !EI_KUMPPANEITA.test(pathname);
+  if (!rivit.length && !kumppanit) return null;
+  const vali = lang === 'ja' || lang === 'zh-CN' ? '、' : ', ';
   return (
-    <section aria-labelledby="photo-credits-h" className="bg-night px-4 sm:px-6 lg:px-8 py-10 border-t border-white/10">
-      <div className="max-w-5xl mx-auto">
-        <h2 id="photo-credits-h" className="font-heading text-2xl text-white tracking-wide mb-2 text-center lg:text-left">{LIST_TITLE[lang]}</h2>
-        <p className="text-white/80 text-base leading-relaxed mb-4">{LIST_LEAD[lang]}</p>
-        <ul className="columns-1 sm:columns-2 gap-8 text-base leading-relaxed text-white/80">
-          {uniq.map((c) => (
-            <li key={c.sourceUrl} className="break-inside-avoid mb-1.5">
-              {/* Tiedostonimi, tekijä ja lisenssi ovat tunnisteita, eivät käännettävää tekstiä. */}
-              <Erotinrivi as="span" osat={[
-                <a href={c.sourceUrl} target="_blank" rel="noopener" className="lv-tap text-aurora-blue underline underline-offset-2 hover:text-white break-words" translate="no">{c.title}</a>,
-                <span translate="no">{c.author}</span>,
-                c.licenseUrl ? (
-                  <a href={c.licenseUrl} target="_blank" rel="license noopener" className="lv-tap whitespace-nowrap underline underline-offset-2 hover:text-white" translate="no">{c.license}</a>
-                ) : (
-                  <span className="whitespace-nowrap" translate="no">{c.license}</span>
-                ),
-              ]} />
-            </li>
-          ))}
-        </ul>
+    <div className="sk-loppu">
+      <div className="ev-sisus">
+        {kumppanit && <div className="sk-kumppanit"><AffiliateDisclosure /></div>}
+        {rivit.length > 0 && (
+          <details className="sk-tekijat">
+            <summary>{LIST_TITLE[lang]} ({rivit.length})</summary>
+            <ul>
+              {rivit.map((c) => (
+                <li key={c.sourceUrl}>
+                  {c.pictured && <>{(lang !== 'en' && c.pictured[lang]) || c.pictured.en}{vali}</>}
+                  <a href={c.sourceUrl} target="_blank" rel="noopener" translate="no">{c.title.replace(/\.\w+$/, '')}</a>
+                  {vali}
+                  <span translate="no">{c.author}</span>
+                  {vali}
+                  {c.licenseUrl
+                    ? <a href={c.licenseUrl} target="_blank" rel="license noopener" translate="no">{c.license}</a>
+                    : <span translate="no">{c.license}</span>}
+                </li>
+              ))}
+            </ul>
+          </details>
+        )}
       </div>
-    </section>
+    </div>
   );
 }

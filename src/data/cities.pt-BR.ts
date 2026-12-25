@@ -336,7 +336,7 @@ const overlay: Record<string, CityOverlay> = {
       'De brincadeira, Salla se candidatou aos Jogos de Verão de 2032. O objetivo era falar do aquecimento global.',
     ],
     quickFacts: {
-      'Population': { label: 'População', value: '3.231' },
+      'Population': { label: 'População', value: 'cerca de 3.200' },
       'Closest airport': { label: 'Aeroporto mais próximo', value: 'KAO · 1h30' },
       'Last call': { label: 'Último pedido', value: '04:00 sex (Majan Pubi)' },
       'Best season': { label: 'Melhor época', value: 'De dezembro a abril' },

@@ -336,7 +336,7 @@ const overlay: Record<string, CityOverlay> = {
       'Voor de grap stelde Salla zich kandidaat voor de Zomerspelen van 2032. Het doel was om over de opwarming van de aarde te praten.',
     ],
     quickFacts: {
-      'Population': { label: 'Inwoners', value: '3.231' },
+      'Population': { label: 'Inwoners', value: 'ongeveer 3.200' },
       'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'KAO · 1u30' },
       'Last call': { label: 'Laatste ronde', value: '04:00 vr (Majan Pubi)' },
       'Best season': { label: 'Beste seizoen', value: 'December tot en met april' },

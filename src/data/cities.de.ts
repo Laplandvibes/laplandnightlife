@@ -336,7 +336,7 @@ const overlay: Record<string, CityOverlay> = {
       'Salla bewarb sich zum Spaß um die Sommerspiele 2032. Damit wollte der Ort über die Erderwärmung reden.',
     ],
     quickFacts: {
-      'Population': { label: 'Einwohner', value: '3.231' },
+      'Population': { label: 'Einwohner', value: 'etwa 3.200' },
       'Closest airport': { label: 'Nächster Flughafen', value: 'KAO · 1 Std. 30' },
       'Last call': { label: 'Letzte Runde', value: '04:00 Fr (Majan Pubi)' },
       'Best season': { label: 'Beste Saison', value: 'Dezember bis April' },

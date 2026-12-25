@@ -1,0 +1,354 @@
+{
+ "/new-year": {
+  "title": "ラップランドの大晦日、ロヴァニエミとレヴィの花火",
+  "description": "ロヴァニエミ、レヴィ、サーリセルカ、ケミの大晦日の花火はどこで何時に上がるのか。バーの酒類提供時間、個人の花火のルール、1月1日に開いている店もわかります。",
+  "h1": "ラップランドの大晦日",
+  "h2": {
+   "ilotulitus": "花火が上がる場所",
+   "baarit": "この夜、バーは03:00まで酒類を提供できます",
+   "pimea": "午後なかばにはもう暗く、そして寒い",
+   "saannot": "個人で花火を上げるときのルール",
+   "auki": "1月1日に開いているところ",
+   "kotiin": "帰り道",
+   "ukk": "よくある質問",
+   "retket": "年越しのツアーと夜のプログラム",
+   "majoitus": "年越しまで滞在しますか？",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/events": {
+  "title": "ラップランドのイベント｜フェスとコンサートを月別に",
+  "description": "ラップランドとオウルのイベントを月別に案内。Skábmagovat、ミッドナイトサン映画祭、Qstock、エアギター世界選手権、FISワールドカップ、チケットの入手先まで。",
+  "h1": "ラップランドのイベント",
+  "h2": {
+   "liputTm": "フィンランドのアリーナ・フェス チケット",
+   "odottaa": "次回の日程は未発表",
+   "liput": "チケットはどこで買う？",
+   "retket": "フェスティバルにツアーを組み合わせる",
+   "majoitus": "日付に合わせて旅を組む",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/city/rovaniemi": {
+  "title": "ロヴァニエミのナイトライフ｜クラブ、バー、パブ",
+  "description": "ひとつの街にふたつの速度。週末はコスキカトゥ周辺のバーに観光客の列ができ、平日の夜は静かになって地元の人だけの街に戻る。",
+  "h1": "ロヴァニエミのナイトライフ",
+  "h2": {
+   "retket": "Rovaniemiの今夜のツアー",
+   "baarit": "ロヴァニエミのバーとクラブ",
+   "tieto": "編集部の情報",
+   "oppaat": "Rovaniemiの夜、テーマ別",
+   "verkosto": "LaplandVibesネットワークでさらにRovaniemiを",
+   "lahella": "Rovaniemiにもう一晩を組み合わせる",
+   "majoitus": "Rovaniemiに泊まる",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/": {
+  "title": "ラップランドのナイトライフ、バー・クラブと白夜",
+  "description": "Hullu Poroの1,700人ダンスフロアからSaariselkäのガラス屋根イグルーバーまで。北部14都市のバー、クラブ、イベントのガイド。",
+  "h1": "ラップランドのナイトライフ",
+  "h2": {
+   "sovellus": "着いたらまずはごはん？近くのお店をスマホで。",
+   "kausi": "シーズンの窓を逃さないで。",
+   "retket": "今夜と明日のツアー",
+   "skenet": "「ラップランドのナイトライフ」はひとつではありません。",
+   "varaus": "バーより先にベッドを予約。",
+   "yhteys": "夜が始まる前に、データの準備を",
+   "airalo": "ラップランドに着いた瞬間から、スマホでネットを。Airalo はフライト前に設定しておける eSIM です。",
+   "paikat": "ラップランドのナイトライフを町別に",
+   "tapahtumat": "見逃せない夜",
+   "vinkit": "出かける前に知っておきたいこと。",
+   "ukk": "よくある質問",
+   "uutiskirje": "ひと晩も逃さない。",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/city/levi": {
+  "title": "レヴィのナイトライフ",
+  "description": "Hullu Poro Areenaは2フロアに1,700人を収容し、10か所のバーと広いダンスフロアを備えています。ゲレンデそばのIhkuでもアフタースキーを楽しめます。",
+  "h1": "レヴィのナイトライフ",
+  "h2": {
+   "retket": "Leviの今夜のツアー",
+   "baarit": "レヴィのバーとクラブ",
+   "tieto": "編集部の情報",
+   "oppaat": "Leviの夜、テーマ別",
+   "verkosto": "LaplandVibesネットワークでさらにLeviを",
+   "lahella": "Leviにもう一晩を組み合わせる",
+   "majoitus": "Leviに泊まる",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/cities": {
+  "title": "ラップランドと北部のナイトライフを町別に",
+  "description": "オウルのロトゥアーリ歩行者天国からサッラのスキーリゾートまで、14の町と5種類の夜。ナイトライフのある町を正直に評価しました。",
+  "h1": "ラップランドと北部のナイトライフを町別に",
+  "h2": {
+   "lista": "このリストの読み方",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/nightclubs": {
+  "title": "ラップランドのナイトクラブとライブ音楽",
+  "description": "北の夜遊びを4層で解説。レヴィのHullu Poro Areena（1,700人収容）、オウルとロヴァニエミのクラブ街、そして山岳リゾートのホテルバー。",
+  "h1": "ラップランドのナイトクラブとライブ音楽",
+  "h2": {
+   "t1": "メガクラブ",
+   "t2": "本物のシーンのクラブ",
+   "t3": "最北のホテルバー",
+   "t4": "ホテルバーの連なり",
+   "luettelo": "認定リスト",
+   "retket": "夜にツアーを組み合わせる",
+   "majoitus": "夜の中心近くに泊まる",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/city/yllas": {
+  "title": "ユッラスのナイトライフ｜Pirtukellari、Äkäslompolo",
+  "description": "ユッラスには63本のゲレンデがあり、アカスロンポロ（北）とユッラスヤルヴィ（南）の2つの村に分かれています。",
+  "h1": "ユッラスのナイトライフ",
+  "h2": {
+   "retket": "Ylläsの今夜のツアー",
+   "baarit": "ユッラスのバーとクラブ",
+   "tieto": "編集部の情報",
+   "oppaat": "Ylläsの夜、テーマ別",
+   "verkosto": "LaplandVibesネットワークでさらにYlläsを",
+   "lahella": "Ylläsにもう一晩を組み合わせる",
+   "majoitus": "Ylläsに泊まる",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/tips": {
+  "title": "ラップランドの夜のヒントと現地ルール",
+  "description": "地元の人と観光客を分ける7つの習慣。酒類の提供は最も遅くて04:00まで、保存しておくべきタクシー番号、サルミアッキの儀式、知っておくべき4つのフィンランドの法律。",
+  "h1": "ラップランドの夜のヒントと現地ルール",
+  "h2": {
+   "seitseman": "知っておきたい7つのこと。",
+   "lait": "フィンランドは厳しい。とても厳しい。",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/city/ruka": {
+  "title": "ルカのナイトライフ｜Zone、Piste、Colorado Bar",
+  "description": "クマの国のスキーリゾート。ルカは正確にはクーサモ、正確にはラップランドではありませんが、スキーヤーは気にしません。",
+  "h1": "ルカのナイトライフ",
+  "h2": {
+   "retket": "Rukaの今夜のツアー",
+   "baarit": "ルカのバーとクラブ",
+   "tieto": "編集部の情報",
+   "oppaat": "Rukaの夜、テーマ別",
+   "verkosto": "LaplandVibesネットワークでさらにRukaを",
+   "lahella": "Rukaにもう一晩を組み合わせる",
+   "majoitus": "Rukaに泊まる",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/city/saariselka": {
+  "title": "サーリセルカのナイトライフ｜Igloo Bar、Panimo、Teerenpesä",
+  "description": "大自然のプレミアム、イグルーバーの村。KakslauttanenのIgloo Bar、Local Pub Panimo、そしてTeerenpesäのナイトクラブがあります。",
+  "h1": "サーリセルカのナイトライフ",
+  "h2": {
+   "retket": "Saariselkäの今夜のツアー",
+   "baarit": "サーリセルカのバーとクラブ",
+   "tieto": "編集部の情報",
+   "oppaat": "Saariselkäの夜、テーマ別",
+   "verkosto": "LaplandVibesネットワークでさらにSaariselkäを",
+   "lahella": "Saariselkäにもう一晩を組み合わせる",
+   "majoitus": "Saariselkäに泊まる",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/city/oulu": {
+  "title": "オウルのナイトライフ｜ロトゥアーリのバーとクラブ",
+  "description": "人口21万8千人、学生が牽引するクラブシーン、そして市内の主要スポットの大半が徒歩圏内に収まる歩行者天国ロトゥアーリ通り。",
+  "h1": "オウルのナイトライフ",
+  "h2": {
+   "retket": "Ouluの今夜のツアー",
+   "baarit": "オウルのバーとクラブ",
+   "tieto": "編集部の情報",
+   "oppaat": "Ouluの夜、テーマ別",
+   "verkosto": "LaplandVibesネットワークでさらにOuluを",
+   "lahella": "Ouluにもう一晩を組み合わせる",
+   "majoitus": "Ouluに泊まる",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/aurora-bars": {
+  "title": "ラップランドのオーロラバー｜イグルーバーとラウンジ",
+  "description": "ガラス屋根のイグルーバー、オーロラ窓のカクテルラウンジ、SnowCastleのアイスバー。サーリセルカからケミまで、認定されたオーロラドリンクスポット6軒。",
+  "h1": "ラップランドのオーロラバー",
+  "h2": {
+   "sovellus": "オーロラ通知をスマホに",
+   "v1": "Kakslauttanenイグルーバー",
+   "v2": "Santa's Hotel Aurora",
+   "v3": "SnowCastleアイスバー",
+   "v4": "Arctic SnowHotelアイスバー",
+   "v5": "KURU kitchen & bar, Nova Skyland",
+   "v6": "Hotel Riekonlinnaオーロラロビー",
+   "ilta": "夜を計画する",
+   "retket": "今夜のオーロラハント",
+   "majoitus": "オーロラのある場所で眠る",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/city/kittila": {
+  "title": "キッティラのナイトライフ｜中心部のバー",
+  "description": "キッティラは自治体の中心地です。人口6,500人、空港、そして18km先のレヴィで働く人々が暮らす町。夜の行き先はHotel Kittiläのバーです。",
+  "h1": "キッティラのナイトライフ",
+  "h2": {
+   "retket": "キッティラの今夜のツアー",
+   "baarit": "キッティラのバーとクラブ",
+   "tieto": "編集部の情報",
+   "oppaat": "キッティラの夜、テーマ別",
+   "verkosto": "LaplandVibesネットワークでさらにキッティラを",
+   "lahella": "キッティラにもう一晩を組み合わせる",
+   "majoitus": "キッティラに泊まる",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/summer-nights": {
+  "title": "ラップランドの夏の夜｜テラスとフェスティバル",
+  "description": "太陽が沈まない夏の夜。真夜中の湖畔サウナ、明るい夜のテラス、ソダンキュラの映画週間からQstockまで続くフェスティバルを紹介します。",
+  "h1": "ラップランドの夏の夜",
+  "h2": {
+   "kello": "午後6時から午前5時まで、同じ空。",
+   "paikat": "都市別の白夜",
+   "tapahtumat": "夏の注目イベント",
+   "viisi": "6月の深夜にやる5つのこと。",
+   "retket": "深夜の夏のアクティビティ",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/city/ivalo": {
+  "title": "イヴァロのナイトライフ｜Kultahippuとホテルバー",
+  "description": "最北の空港。夜はホテルバーだけ。Ivaloはフィンランド最北の空港であり、Inari、Saariselkä、そしてサーミの故郷への玄関口だ。",
+  "h1": "イヴァロのナイトライフ",
+  "h2": {
+   "retket": "Ivaloの今夜のツアー",
+   "baarit": "イヴァロのバーとクラブ",
+   "tieto": "編集部の情報",
+   "oppaat": "Ivaloの夜、テーマ別",
+   "verkosto": "LaplandVibesネットワークでさらにIvaloを",
+   "lahella": "Ivaloにもう一晩を組み合わせる",
+   "majoitus": "Ivaloに泊まる",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/city/kemi": {
+  "title": "ケミのナイトライフ｜SnowCastleのアイスバー",
+  "description": "ケミはヘルシンキからの鉄道とラップランドをつなぐ玄関口で、切り札をひとつ持つ町です。SnowCastleエリアでは1996年から毎冬、何かが雪で建てられています。",
+  "h1": "ケミのナイトライフ",
+  "h2": {
+   "retket": "Kemiの今夜のツアー",
+   "baarit": "ケミのバーとクラブ",
+   "tieto": "編集部の情報",
+   "oppaat": "Kemiの夜、テーマ別",
+   "verkosto": "LaplandVibesネットワークでさらにKemiを",
+   "lahella": "Kemiにもう一晩を組み合わせる",
+   "majoitus": "Kemiに泊まる",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/city/sodankyla": {
+  "title": "ソダンキュラのナイトライフ｜パブと映画祭",
+  "description": "ソダンキュラはキティネン川沿いの村。年に一度、6月中旬になると、昼夜を問わず上映が続く世界で最もシュールな映画祭の舞台になります。",
+  "h1": "ソダンキュラのナイトライフ",
+  "h2": {
+   "retket": "Sodankyläの今夜のツアー",
+   "baarit": "ソダンキュラのバーとクラブ",
+   "tieto": "編集部の情報",
+   "oppaat": "Sodankyläの夜、テーマ別",
+   "verkosto": "LaplandVibesネットワークでさらにSodankyläを",
+   "lahella": "Sodankyläにもう一晩を組み合わせる",
+   "majoitus": "Sodankyläに泊まる",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/city/pyha-luosto": {
+  "title": "ピュハとルオストのナイトライフ｜Karhu、SportBar Pyhä",
+  "description": "ルオストにはナイトクラブKarhuとSanta’s Hotel Auroraのロビーバー、ピュハにはSportBar Pyhäがあります。2つの山は同じ国立公園内で35km離れています。",
+  "h1": "ピュハとルオストのナイトライフ",
+  "h2": {
+   "retket": "Pyhä & Luostoの今夜のツアー",
+   "baarit": "ピュハとルオストのバーとクラブ",
+   "tieto": "編集部の情報",
+   "oppaat": "Pyhä & Luostoの夜、テーマ別",
+   "verkosto": "LaplandVibesネットワークでさらにPyhä & Luostoを",
+   "lahella": "Pyhä & Luostoにもう一晩を組み合わせる",
+   "majoitus": "Pyhä & Luostoに泊まる",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/city/inari": {
+  "title": "イナリのナイトライフ｜ホテルバーとAanaar",
+  "description": "Inariはサーミ議会（Sajos）が置かれた文化の拠点であり、Sápmi（サーミの地）について知らなかったすべてを教えてくれる博物館Siidaのある町だ。",
+  "h1": "イナリのナイトライフ",
+  "h2": {
+   "retket": "Inariの今夜のツアー",
+   "baarit": "イナリのバーとクラブ",
+   "tieto": "編集部の情報",
+   "oppaat": "Inariの夜、テーマ別",
+   "verkosto": "LaplandVibesネットワークでさらにInariを",
+   "lahella": "Inariにもう一晩を組み合わせる",
+   "majoitus": "Inariに泊まる",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/city/salla": {
+  "title": "サッラのナイトライフ｜Sallan Majaとカラオケ",
+  "description": "スキーリゾートのある町サッラの夜は、レストランSallan Majaへ。併設のMajan Pubiでは、夜更けまでカラオケやボードゲームを楽しめます。",
+  "h1": "サッラのナイトライフ",
+  "h2": {
+   "retket": "Sallaの今夜のツアー",
+   "baarit": "サッラのバーとクラブ",
+   "tieto": "編集部の情報",
+   "oppaat": "Sallaの夜、テーマ別",
+   "verkosto": "LaplandVibesネットワークでさらにSallaを",
+   "lahella": "Sallaにもう一晩を組み合わせる",
+   "majoitus": "Sallaに泊まる",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/photography": {
+  "title": "フィンランド・ラップランドの夜間撮影",
+  "description": "オーロラ、クラブの照明、イグルーバー、白夜のカメラ設定。レヴィからケミまで実証済みの撮影地6か所と、まず許可を取るマナー。",
+  "h1": "フィンランド・ラップランドの夜間撮影",
+  "h2": {
+   "asetukset": "設定のカンニングペーパー",
+   "paikat": "認定撮影スポット6か所",
+   "tavat": "撮影のマナー",
+   "retket": "写真家がリードするオーロラツアー",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/city/muonio": {
+  "title": "ムオニオのナイトライフ｜HarrinivaとJerisのホテルバー",
+  "description": "ムオニオは人口2,300人、パッラス=ユッラストゥントゥリ国立公園（1,020 km²、フィンランド第3の広さ）への玄関口のひとつです。",
+  "h1": "ムオニオのナイトライフ",
+  "h2": {
+   "retket": "Muonioの今夜のツアー",
+   "baarit": "ムオニオのバーとクラブ",
+   "tieto": "編集部の情報",
+   "oppaat": "Muonioの夜、テーマ別",
+   "verkosto": "LaplandVibesネットワークでさらにMuonioを",
+   "lahella": "Muonioにもう一晩を組み合わせる",
+   "majoitus": "Muonioに泊まる",
+   "kuvat": "写真クレジット"
+  }
+ },
+ "/cookie-policy": {
+  "title": "クッキーポリシー",
+  "description": "LaplandNightlifeのクッキー使用について。GDPR準拠。同意は初期状態で無効。運営はLaPeso Oy。クッキーとは、ウェブサイトを訪問した際にお客様のデバイスに保存される小さなテキストファイルです。",
+  "h1": "クッキーポリシー"
+ },
+ "/privacy": {
+  "title": "プライバシーポリシー",
+  "description": "LaplandNightlifeの個人データの取り扱いについて。GDPR準拠。運営はLaPeso Oy。Google Analytics 4 を通じて仮名化されたアクセス解析データを収集しています。",
+  "h1": "プライバシーポリシー"
+ },
+ "/terms": {
+  "title": "利用規約",
+  "description": "LaplandNightlifeの利用規約。編集基準、アフィリエイト開示、コンテンツのライセンスについて。運営はLaPeso Oy。",
+  "h1": "利用規約"
+ }
+}

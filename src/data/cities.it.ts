@@ -336,7 +336,7 @@ const overlay: Record<string, CityOverlay> = {
       'Per scherzo Salla si è candidata ai Giochi estivi del 2032. Lo scopo era parlare del riscaldamento globale.',
     ],
     quickFacts: {
-      'Population': { label: 'Popolazione', value: '3.231' },
+      'Population': { label: 'Popolazione', value: 'circa 3.200' },
       'Closest airport': { label: 'Aeroporto più vicino', value: 'KAO · 1h30' },
       'Last call': { label: 'Ultimo giro', value: '04:00 ven (Majan Pubi)' },
       'Best season': { label: 'Stagione migliore', value: 'Da dicembre ad aprile' },

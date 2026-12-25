@@ -1,0 +1,354 @@
+{
+ "/new-year": {
+  "title": "라플란드 새해 전야, 로바니에미와 레비의 불꽃놀이",
+  "description": "로바니에미, 레비, 사리셀카, 케미의 새해 불꽃놀이가 어디서 몇 시에 열리는지, 바는 몇 시까지 술을 파는지, 1월 1일에 문을 여는 곳은 어디인지 알려 드립니다.",
+  "h1": "라플란드 새해 전야",
+  "h2": {
+   "ilotulitus": "불꽃놀이가 열리는 곳",
+   "baarit": "이날 밤은 03:00까지 술을 팔 수 있습니다",
+   "pimea": "오후 중반이면 어둡고, 춥습니다",
+   "saannot": "개인 불꽃놀이 규칙",
+   "auki": "1월 1일에 문을 여는 곳",
+   "kotiin": "돌아가는 길",
+   "ukk": "자주 묻는 질문",
+   "retket": "새해 투어와 저녁 프로그램",
+   "majoitus": "연말연시를 이곳에서 보내시나요?",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/events": {
+  "title": "라플란드 행사 일정, 월별 축제와 콘서트",
+  "description": "라플란드와 오울루의 행사를 월별로 안내합니다. Skábmagovat, 백야 영화제, Qstock, 에어 기타 세계 선수권, FIS 월드컵 주말과 티켓 구입처까지.",
+  "h1": "라플란드 행사 일정",
+  "h2": {
+   "liputTm": "핀란드 아레나·페스티벌 티켓",
+   "odottaa": "일정 미발표",
+   "liput": "티켓은 어디서 사나",
+   "retket": "페스티벌과 투어를 결합",
+   "majoitus": "날짜에 맞춰 여행을 계획하세요",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/city/rovaniemi": {
+  "title": "로바니에미 나이트라이프, 클럽과 바와 펍",
+  "description": "한 도시, 두 개의 속도. 주말 관광객은 코스키카투 주변에 줄을 서고, 현지인들은 보행자 거리를 따라 흩어집니다. 평일엔 조용하고 현지인 위주입니다.",
+  "h1": "로바니에미 나이트라이프",
+  "h2": {
+   "retket": "오늘 밤 Rovaniemi의 투어",
+   "baarit": "로바니에미의 바와 클럽",
+   "tieto": "에디토리얼 인텔",
+   "oppaat": "Rovaniemi, 테마별 밤",
+   "verkosto": "LaplandVibes 네트워크에서 더 보는 Rovaniemi",
+   "lahella": "Rovaniemi을 다른 밤과 짝지으세요",
+   "majoitus": "Rovaniemi에 머물기",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/": {
+  "title": "라플란드 나이트라이프, 바와 클럽, 백야",
+  "description": "Hullu Poro의 1,700명 플로어부터 사리셀카의 유리 지붕 이글루 바까지. 북부 14개 도시의 바, 클럽, 이벤트 가이드.",
+  "h1": "라플란드 나이트라이프",
+  "h2": {
+   "sovellus": "도착해서 배가 고프세요? 가까운 식당을 휴대폰에.",
+   "kausi": "시즌의 창을 놓치지 마세요.",
+   "retket": "오늘과 내일의 투어",
+   "skenet": "\"라플란드 나이트라이프\"라는 하나의 장면은 없다.",
+   "varaus": "바보다 침대를 먼저 예약하세요.",
+   "yhteys": "밤이 시작되기 전에 데이터부터 챙기세요",
+   "airalo": "라플란드에 도착하는 순간 바로 데이터를. Airalo는 비행 전에 미리 설정해 두는 eSIM입니다.",
+   "paikat": "지역별 라플란드 나이트라이프",
+   "tapahtumat": "의미 있는 밤들",
+   "vinkit": "나가기 전에 알아둘 것들.",
+   "ukk": "모두가 묻는 질문",
+   "uutiskirje": "단 하룻밤도 놓치지 마세요.",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/city/levi": {
+  "title": "레비 나이트라이프와 애프터스키, Hullu Poro Areena와 Ihku",
+  "description": "Hullu Poro Areena는 2개 층에 1,700명을 수용하며 바 10곳과 넓은 댄스플로어를 갖추고 있습니다. 슬로프 옆 Ihku에서도 애프터스키를 즐길 수 있습니다.",
+  "h1": "레비 나이트라이프",
+  "h2": {
+   "retket": "오늘 밤 Levi의 투어",
+   "baarit": "레비의 바와 클럽",
+   "tieto": "에디토리얼 인텔",
+   "oppaat": "Levi, 테마별 밤",
+   "verkosto": "LaplandVibes 네트워크에서 더 보는 Levi",
+   "lahella": "Levi을 다른 밤과 짝지으세요",
+   "majoitus": "Levi에 머물기",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/cities": {
+  "title": "라플란드와 북부의 나이트라이프, 도시별 안내",
+  "description": "오울루의 로투아리 보행자 거리부터 살라의 스키 리조트까지, 14개 도시와 다섯 가지 밤. 도시마다 솔직하게 평가했습니다.",
+  "h1": "라플란드와 북부의 나이트라이프, 도시별 안내",
+  "h2": {
+   "lista": "이 목록을 읽는 법",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/nightclubs": {
+  "title": "라플란드 나이트클럽과 라이브 음악",
+  "description": "북부의 밤을 즐기는 네 가지 방법. 레비 Hullu Poro Areena의 1,700명 플로어, 오울루와 로바니에미의 클럽 거리, 그리고 리조트의 호텔 바.",
+  "h1": "라플란드 나이트클럽과 라이브 음악",
+  "h2": {
+   "t1": "메가 클럽",
+   "t2": "진짜 씬의 클럽들",
+   "t3": "최북단 호텔 바",
+   "t4": "호텔 바 회로",
+   "luettelo": "검증된 리스트",
+   "retket": "투어와 함께 밤을 즐기세요",
+   "majoitus": "클럽 근처에서 묵으세요",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/city/yllas": {
+  "title": "윌래스 나이트라이프, Pirtukellari, Äkäslompolo",
+  "description": "핀란드에서 손꼽히는 규모의 스키 구역. 윌래스에는 63개의 슬로프가 두 마을, 애캐슬롬폴로(북)와 윌래스야르비(남)에 나뉘어 있습니다.",
+  "h1": "윌래스 나이트라이프",
+  "h2": {
+   "retket": "오늘 밤 Ylläs의 투어",
+   "baarit": "윌래스의 바와 클럽",
+   "tieto": "에디토리얼 인텔",
+   "oppaat": "Ylläs, 테마별 밤",
+   "verkosto": "LaplandVibes 네트워크에서 더 보는 Ylläs",
+   "lahella": "Ylläs을 다른 밤과 짝지으세요",
+   "majoitus": "Ylläs에 머물기",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/tips": {
+  "title": "라플란드 밤 외출 팁과 현지 규칙",
+  "description": "현지인과 관광객을 가르는 일곱 가지 습관. 주류 판매는 늦어도 04:00까지, 저장해 둘 택시 번호, 살미아키 의식, 알아 둘 핀란드 법 네 가지.",
+  "h1": "라플란드 밤 외출 팁과 현지 규칙",
+  "h2": {
+   "seitseman": "알아두면 좋은 일곱 가지.",
+   "lait": "핀란드는 엄격합니다. 매우.",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/city/ruka": {
+  "title": "루카 나이트라이프, Zone, Piste, Colorado Bar",
+  "description": "곰의 땅, 스키 리조트. 루카는 엄밀히는 쿠사모이고 엄밀히는 라플란드가 아니지만, 스키어들은 개의치 않습니다.",
+  "h1": "루카 나이트라이프",
+  "h2": {
+   "retket": "오늘 밤 Ruka의 투어",
+   "baarit": "루카의 바와 클럽",
+   "tieto": "에디토리얼 인텔",
+   "oppaat": "Ruka, 테마별 밤",
+   "verkosto": "LaplandVibes 네트워크에서 더 보는 Ruka",
+   "lahella": "Ruka을 다른 밤과 짝지으세요",
+   "majoitus": "Ruka에 머물기",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/city/saariselka": {
+  "title": "사리셀카 나이트라이프, Igloo Bar, Panimo, Teerenpesä",
+  "description": "자연 속 프리미엄, 이글루 바의 마을. Kakslauttanen의 Igloo Bar, Local Pub Panimo, 그리고 Teerenpesä의 나이트클럽이 있습니다.",
+  "h1": "사리셀카 나이트라이프",
+  "h2": {
+   "retket": "오늘 밤 Saariselkä의 투어",
+   "baarit": "사리셀카의 바와 클럽",
+   "tieto": "에디토리얼 인텔",
+   "oppaat": "Saariselkä, 테마별 밤",
+   "verkosto": "LaplandVibes 네트워크에서 더 보는 Saariselkä",
+   "lahella": "Saariselkä을 다른 밤과 짝지으세요",
+   "majoitus": "Saariselkä에 머물기",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/city/oulu": {
+  "title": "오울루 나이트라이프, 로투아리의 바와 클럽",
+  "description": "인구 21만 8천 명, 학생들이 이끄는 클럽 씬, 그리고 도시 대부분의 명소가 짧은 도보 거리에 모여 있는 보행자 거리 로투아리.",
+  "h1": "오울루 나이트라이프",
+  "h2": {
+   "retket": "오늘 밤 Oulu의 투어",
+   "baarit": "오울루의 바와 클럽",
+   "tieto": "에디토리얼 인텔",
+   "oppaat": "Oulu, 테마별 밤",
+   "verkosto": "LaplandVibes 네트워크에서 더 보는 Oulu",
+   "lahella": "Oulu을 다른 밤과 짝지으세요",
+   "majoitus": "Oulu에 머물기",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/aurora-bars": {
+  "title": "라플란드 오로라 바, 이글루 바와 라운지",
+  "description": "유리 천장 이글루 바, 오로라 창 칵테일 룸, SnowCastle 아이스 바. Saariselkä부터 Kemi까지 검증된 명소 여섯 곳.",
+  "h1": "라플란드 오로라 바",
+  "h2": {
+   "sovellus": "오로라 알림을 휴대폰으로",
+   "v1": "Kakslauttanen 이글루 바",
+   "v2": "Santa's Hotel Aurora",
+   "v3": "SnowCastle 아이스 바",
+   "v4": "Arctic SnowHotel 아이스 바",
+   "v5": "KURU kitchen & bar, Nova Skyland",
+   "v6": "Hotel Riekonlinna Aurora Lobby",
+   "ilta": "밤 계획",
+   "retket": "오늘 밤 오로라 추적",
+   "majoitus": "오로라가 있는 곳에서 자기",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/city/kittila": {
+  "title": "키틸래 나이트라이프, 읍내의 바",
+  "description": "키틸래는 지자체의 중심지입니다. 인구 6,500명에 공항이 있고, 18km 떨어진 레비에서 일하는 사람들이 사는 곳입니다.",
+  "h1": "키틸래 나이트라이프",
+  "h2": {
+   "retket": "오늘 밤 키틸래의 투어",
+   "baarit": "키틸래의 바와 클럽",
+   "tieto": "에디토리얼 인텔",
+   "oppaat": "키틸래, 테마별 밤",
+   "verkosto": "LaplandVibes 네트워크에서 더 보는 키틸래",
+   "lahella": "키틸래를 다른 밤과 짝지으세요",
+   "majoitus": "키틸래에 머물기",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/summer-nights": {
+  "title": "라플란드의 여름밤, 테라스와 축제",
+  "description": "해가 지지 않는 여름밤. 자정의 호숫가 사우나, 환한 밤의 테라스, 소단퀼래 영화 주간부터 Qstock까지 이어지는 축제를 소개합니다.",
+  "h1": "라플란드의 여름밤",
+  "h2": {
+   "kello": "18:00부터 05:00까지, 같은 하늘.",
+   "paikat": "도시별 백야",
+   "tapahtumat": "여름의 주요 행사",
+   "viisi": "6월 자정에 하는 다섯 가지.",
+   "retket": "자정의 여름 액티비티",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/city/ivalo": {
+  "title": "이발로 나이트라이프, Kultahippu와 호텔 바",
+  "description": "최북단 공항, 밤은 호텔 바뿐. Ivalo는 핀란드 최북단 공항이자 Inari, Saariselkä, 사미 본향으로 가는 관문입니다.",
+  "h1": "이발로 나이트라이프",
+  "h2": {
+   "retket": "오늘 밤 Ivalo의 투어",
+   "baarit": "이발로의 바와 클럽",
+   "tieto": "에디토리얼 인텔",
+   "oppaat": "Ivalo, 테마별 밤",
+   "verkosto": "LaplandVibes 네트워크에서 더 보는 Ivalo",
+   "lahella": "Ivalo을 다른 밤과 짝지으세요",
+   "majoitus": "Ivalo에 머물기",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/city/kemi": {
+  "title": "케미 나이트라이프, SnowCastle 아이스 바",
+  "description": "케미는 헬싱키 철도와 라플란드를 잇는 관문이자 확실한 카드 하나를 쥔 도시입니다. SnowCastle 구역에서는 1996년부터 겨울마다 눈으로 무언가를 짓습니다.",
+  "h1": "케미 나이트라이프",
+  "h2": {
+   "retket": "오늘 밤 Kemi의 투어",
+   "baarit": "케미의 바와 클럽",
+   "tieto": "에디토리얼 인텔",
+   "oppaat": "Kemi, 테마별 밤",
+   "verkosto": "LaplandVibes 네트워크에서 더 보는 Kemi",
+   "lahella": "Kemi을 다른 밤과 짝지으세요",
+   "majoitus": "Kemi에 머물기",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/city/sodankyla": {
+  "title": "소단퀼래 나이트라이프, 펍과 영화제",
+  "description": "소단퀼래는 키티넨 강가의 마을로, 해마다 6월 중순이면 밤낮없이 상영이 이어지는 세계에서 가장 초현실적인 영화제의 무대가 됩니다.",
+  "h1": "소단퀼래 나이트라이프",
+  "h2": {
+   "retket": "오늘 밤 Sodankylä의 투어",
+   "baarit": "소단퀼래의 바와 클럽",
+   "tieto": "에디토리얼 인텔",
+   "oppaat": "Sodankylä, 테마별 밤",
+   "verkosto": "LaplandVibes 네트워크에서 더 보는 Sodankylä",
+   "lahella": "Sodankylä을 다른 밤과 짝지으세요",
+   "majoitus": "Sodankylä에 머물기",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/city/pyha-luosto": {
+  "title": "퓌해와 루오스토 나이트라이프, Karhu, SportBar Pyhä",
+  "description": "루오스토에는 나이트클럽 Karhu와 Santa’s Hotel Aurora 로비 바가, 퓌해에는 SportBar Pyhä가 있습니다. 두 산은 같은 국립공원 안에서 35 km 떨어져 있습니다.",
+  "h1": "퓌해와 루오스토 나이트라이프",
+  "h2": {
+   "retket": "오늘 밤 Pyhä & Luosto의 투어",
+   "baarit": "퓌해와 루오스토의 바와 클럽",
+   "tieto": "에디토리얼 인텔",
+   "oppaat": "Pyhä & Luosto, 테마별 밤",
+   "verkosto": "LaplandVibes 네트워크에서 더 보는 Pyhä & Luosto",
+   "lahella": "Pyhä & Luosto을 다른 밤과 짝지으세요",
+   "majoitus": "Pyhä & Luosto에 머물기",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/city/inari": {
+  "title": "이나리 나이트라이프, 호텔 바와 Aanaar",
+  "description": "이나리는 사미 의회(Sajos)가 자리한 문화의 중심이자, 사프미(Sápmi)에 대해 미처 몰랐던 모든 것을 설명해 주는 박물관 Siida가 있는 곳입니다.",
+  "h1": "이나리 나이트라이프",
+  "h2": {
+   "retket": "오늘 밤 Inari의 투어",
+   "baarit": "이나리의 바와 클럽",
+   "tieto": "에디토리얼 인텔",
+   "oppaat": "Inari, 테마별 밤",
+   "verkosto": "LaplandVibes 네트워크에서 더 보는 Inari",
+   "lahella": "Inari을 다른 밤과 짝지으세요",
+   "majoitus": "Inari에 머물기",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/city/salla": {
+  "title": "살라 나이트라이프, Sallan Maja와 노래방",
+  "description": "살라의 저녁은 레스토랑 Sallan Maja에서 보냅니다. 이곳의 Majan Pubi에서는 새벽까지 노래방과 보드게임을 즐길 수 있습니다.",
+  "h1": "살라 나이트라이프",
+  "h2": {
+   "retket": "오늘 밤 Salla의 투어",
+   "baarit": "살라의 바와 클럽",
+   "tieto": "에디토리얼 인텔",
+   "oppaat": "Salla, 테마별 밤",
+   "verkosto": "LaplandVibes 네트워크에서 더 보는 Salla",
+   "lahella": "Salla을 다른 밤과 짝지으세요",
+   "majoitus": "Salla에 머물기",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/photography": {
+  "title": "핀란드 라플란드의 야간 사진",
+  "description": "오로라, 클럽 조명, 이글루 바, 백야를 위한 카메라 설정. 레비부터 케미까지 검증된 촬영지 여섯 곳과 먼저 묻는 에티켓.",
+  "h1": "핀란드 라플란드의 야간 사진",
+  "h2": {
+   "asetukset": "설정 치트시트",
+   "paikat": "검증된 촬영 장소 6곳",
+   "tavat": "촬영 에티켓",
+   "retket": "사진가가 이끄는 오로라 투어",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/city/muonio": {
+  "title": "무오니오 나이트라이프, Harriniva와 Jeris의 호텔 바",
+  "description": "무오니오는 인구 2,300명으로, 팔라스-윌래스툰투리 국립공원(1,020km², 핀란드 3위)으로 가는 관문 중 하나입니다.",
+  "h1": "무오니오 나이트라이프",
+  "h2": {
+   "retket": "오늘 밤 Muonio의 투어",
+   "baarit": "무오니오의 바와 클럽",
+   "tieto": "에디토리얼 인텔",
+   "oppaat": "Muonio, 테마별 밤",
+   "verkosto": "LaplandVibes 네트워크에서 더 보는 Muonio",
+   "lahella": "Muonio을 다른 밤과 짝지으세요",
+   "majoitus": "Muonio에 머물기",
+   "kuvat": "사진 출처"
+  }
+ },
+ "/cookie-policy": {
+  "title": "쿠키 정책",
+  "description": "LaplandNightlife의 쿠키 사용 안내. GDPR 준수. 동의는 기본 차단. 운영사 LaPeso Oy. 쿠키는 귀하가 웹사이트를 방문할 때 기기에 저장되는 작은 텍스트 파일입니다.",
+  "h1": "쿠키 정책"
+ },
+ "/privacy": {
+  "title": "개인정보 처리방침",
+  "description": "LaplandNightlife의 데이터 처리 방식. GDPR 준수. 운영사 LaPeso Oy. 당사는 Google Analytics 4를 통해 가명 처리된 분석 데이터를 수집합니다.",
+  "h1": "개인정보 처리방침"
+ },
+ "/terms": {
+  "title": "이용약관",
+  "description": "LaplandNightlife 이용약관. 편집 기준, 제휴 고지, 콘텐츠 라이선스 안내. 운영사 LaPeso Oy. 본 웹사이트에 접속하거나 이용하시는 것은 본 약관에 동의하시는 것입니다.",
+  "h1": "이용약관"
+ }
+}

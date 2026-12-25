@@ -349,7 +349,7 @@ const overlay: Record<string, CityOverlay> = {
       'サッラは冗談で2032年の夏季大会に立候補しました。地球温暖化について話してもらうことが目的でした。',
     ],
     quickFacts: {
-      'Population': { label: '人口', value: '3,231' },
+      'Population': { label: '人口', value: '約3,200' },
       'Closest airport': { label: '最寄り空港', value: 'KAO · 1時間30分' },
       'Last call': { label: 'ラストオーダー', value: '04:00 金（Majan Pubi）' },
       'Best season': { label: 'ベストシーズン', value: '12月〜4月' },

@@ -1,4 +1,3 @@
-import { Info } from 'lucide-react';
 import { useLang, type Lang } from '../i18n/useLang';
 
 /**
@@ -30,32 +29,8 @@ const DISCLOSURE: Record<Lang, string> = {
   sv: 'Den här sidan innehåller affiliate-länkar. Om du bokar eller köper via dem kan LaplandVibes få en provision utan extra kostnad för dig.',
 };
 
-interface AffiliateDisclosureProps {
-  /** Override the language; defaults to the locale derived from the URL. */
-  lang?: Lang;
-  className?: string;
-  /** `compact` for inline-near-CTA placement, `full` for footer/page blocks. */
-  variant?: 'compact' | 'full';
-}
-
-export default function AffiliateDisclosure({
-  lang: langProp,
-  className = '',
-  variant = 'full',
-}: AffiliateDisclosureProps) {
-  const detected = useLang();
-  const lang = langProp ?? detected;
-  const text = DISCLOSURE[lang];
-
-  return (
-    <p
-      className={`flex items-center gap-2 ${
-        variant === 'compact' ? 'text-xs' : 'text-sm justify-center'
-      } ${className}`}
-      role="note"
-    >
-      <Info className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-      <span>{text}</span>
-    </p>
-  );
+/** Kumppanilinkeistä kertova lause sivun lopussa (SAANNOT 63) tai mainoksen alla. */
+export default function AffiliateDisclosure({ className = '' }: { className?: string }) {
+  const lang = useLang();
+  return <p role="note" className={`text-[14px] leading-relaxed text-[#334155] ${className}`}>{DISCLOSURE[lang]}</p>;
 }

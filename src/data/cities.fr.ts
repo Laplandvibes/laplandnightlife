@@ -336,7 +336,7 @@ const overlay: Record<string, CityOverlay> = {
       'Pour rire, Salla s’est portée candidate aux Jeux d’été de 2032. Le but était de parler du réchauffement climatique.',
     ],
     quickFacts: {
-      'Population': { label: 'Population', value: '3 231' },
+      'Population': { label: 'Population', value: 'environ 3 200' },
       'Closest airport': { label: 'Aéroport le plus proche', value: 'KAO · 1h30' },
       'Last call': { label: 'Dernier service', value: '04:00 ven. (Majan Pubi)' },
       'Best season': { label: 'Meilleure saison', value: 'De décembre à avril' },

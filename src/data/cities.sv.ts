@@ -336,7 +336,7 @@ const overlay: Record<string, CityOverlay> = {
       'Salla sökte på skämt sommarspelen 2032. Syftet var att prata om den globala uppvärmningen.',
     ],
     quickFacts: {
-      'Population': { label: 'Invånare', value: '3 231' },
+      'Population': { label: 'Invånare', value: 'cirka 3 200' },
       'Closest airport': { label: 'Närmaste flygplats', value: 'KAO · 1 h 30' },
       'Last call': { label: 'Sista beställning', value: '04:00 fre (Majan Pubi)' },
       'Best season': { label: 'Bästa säsong', value: 'December till april' },

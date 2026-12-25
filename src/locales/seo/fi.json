@@ -1,0 +1,354 @@
+{
+ "/new-year": {
+  "title": "Uusivuosi Lapissa, ilotulitukset Rovaniemellä ja Levillä",
+  "description": "Missä ja mihin aikaan uudenvuoden ilotulitus ammutaan Rovaniemellä, Levillä, Saariselällä ja Kemissä, kauanko baarit saavat anniskella ja mikä on auki 1.1.",
+  "h1": "Uusivuosi Lapissa",
+  "h2": {
+   "ilotulitus": "Missä ilotulitus ammutaan",
+   "baarit": "Anniskelu saa jatkua klo 03:00 asti",
+   "pimea": "Pimeää jo iltapäivällä, ja kylmää",
+   "saannot": "Säännöt omille ilotulitteille",
+   "auki": "Mitä on auki uudenvuodenpäivänä",
+   "kotiin": "Kotiin pääsy",
+   "ukk": "Usein kysyttyä",
+   "retket": "Uudenvuoden retket ja illat",
+   "majoitus": "Jäätkö vuodenvaihteeksi?",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/events": {
+  "title": "Lapin tapahtumat ja festivaalit kuukausittain, myös Oulu",
+  "description": "Lapin ja Oulun tapahtumat kuukausittain. Skábmagovat, saamelaisten kansallispäivä, Arctic Lapland Rally, Sodankylän elokuvajuhlat, Qstock, Simerock ja liput.",
+  "h1": "Lapin tapahtumat ja festivaalit",
+  "h2": {
+   "liputTm": "Suomen areena- ja festivaaliliput",
+   "odottaa": "Päivämäärää ei ole vielä julkistettu",
+   "liput": "Mistä liput ostetaan",
+   "retket": "Yhdistä festivaali retken kanssa",
+   "majoitus": "Suunnittele matka päivämäärän ympärille",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/city/rovaniemi": {
+  "title": "Rovaniemen yöelämä. Yökerhot, klubit ja pubit",
+  "description": "Rovaniemen baarit ja yökerhot Roy Clubista Oluthuoneeseen. Viikonloppuisin turistit jonottavat Koskikadun tuntumassa, arki-illat kuuluvat paikallisille.",
+  "h1": "Rovaniemen yöelämä",
+  "h2": {
+   "retket": "Tämän illan retket Rovaniemellä",
+   "baarit": "Baarit ja yökerhot Rovaniemellä",
+   "tieto": "Paikallinen tieto",
+   "oppaat": "Rovaniemi yöllä, teemoittain",
+   "verkosto": "Lisää Rovaniemi LaplandVibes-verkostossa",
+   "lahella": "Yhdistä Rovaniemi toisen illan kanssa",
+   "majoitus": "Yöpyminen Rovaniemellä",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/": {
+  "title": "Lapin yöelämä, Levin ja Rovaniemen yökerhot ja klubit",
+  "description": "Hullu Poron 1 700 hengen tanssilattialta Saariselän lasikattoiseen iglubaariin. Baarit, klubit ja tapahtumat 14 pohjoisen paikkakunnalla.",
+  "h1": "Lapin yöelämä",
+  "h2": {
+   "sovellus": "Nälkä perillä? Lähimmät ravintolat taskussa.",
+   "kausi": "Älä missaa kauden ikkunaa.",
+   "retket": "Tämän illan ja huomisen retket",
+   "skenet": "Lapin yöelämä ei ole yksi asia.",
+   "varaus": "Varaa sänky ennen baaria.",
+   "yhteys": "Hoida netti kuntoon ennen kuin ilta alkaa",
+   "airalo": "Saavu Lappiin niin, että netti on jo puhelimessa. Airalo on eSIM, jonka asennat valmiiksi ennen lentoa.",
+   "paikat": "Lapin yöelämä paikkakunnittain",
+   "tapahtumat": "Illat, joilla on merkitystä",
+   "vinkit": "Hyvä tietää ennen iltaa.",
+   "ukk": "Kysymykset, jotka kaikki kysyvät.",
+   "uutiskirje": "Älä missaa ainuttakaan iltaa.",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/city/levi": {
+  "title": "Levin yöelämä ja after ski, Hullu Poro Areena ja Ihku",
+  "description": "Hullu Poro Areenassa on tilaa 1 700 hengelle kahdessa kerroksessa ja kymmenen baaria. After skille mennään myös Ihkuun rinteen juurelle.",
+  "h1": "Levin yöelämä",
+  "h2": {
+   "retket": "Tämän illan retket Levillä",
+   "baarit": "Baarit ja yökerhot Levillä",
+   "tieto": "Paikallinen tieto",
+   "oppaat": "Levi yöllä, teemoittain",
+   "verkosto": "Lisää Levi LaplandVibes-verkostossa",
+   "lahella": "Yhdistä Levi toisen illan kanssa",
+   "majoitus": "Yöpyminen Levillä",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/cities": {
+  "title": "Yöelämä Lapissa ja pohjoisessa kaupungeittain",
+  "description": "Neljätoista paikkakuntaa ja viisi erilaista iltaa Oulun Rotuaarin kävelykaduilta Sallan hiihtokeskukseen. Jokainen yöelämäkohde rehellisesti arvioituna.",
+  "h1": "Yöelämä Lapissa ja pohjoisessa kaupungeittain",
+  "h2": {
+   "lista": "Miten tätä listaa luetaan",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/nightclubs": {
+  "title": "Yökerhot ja livemusiikki Lapissa. Levi, Rovaniemi ja Oulu",
+  "description": "Neljä tapaa lähteä ulos pohjoisessa. Hullu Poro Areenan 1 700 hengen lattia Levillä, Oulun ja Rovaniemen klubikierrokset sekä tunturikylien hotellibaarit.",
+  "h1": "Yökerhot ja livemusiikki Lapissa",
+  "h2": {
+   "t1": "Megaklubi",
+   "t2": "Oikean skenen klubit",
+   "t3": "Pohjoisimmat hotellibaarit",
+   "t4": "Hotellibaarikierros",
+   "luettelo": "Käsin valittu lista",
+   "retket": "Yhdistä ilta ja retki",
+   "majoitus": "Yövy lähellä toimintaa",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/city/yllas": {
+  "title": "Ylläksen yöelämä ja after ski. Pirtukellari ja Äkäslompolo",
+  "description": "Ylläksen illanvietto jakautuu kahteen kylään, joiden välillä on 20 minuutin ajomatka. Äkäslompolossa on yökerho Pirtukellari, ravintola Otso on molemmissa.",
+  "h1": "Ylläksen yöelämä",
+  "h2": {
+   "retket": "Tämän illan retket Ylläksellä",
+   "baarit": "Baarit ja yökerhot Ylläksellä",
+   "tieto": "Paikallinen tieto",
+   "oppaat": "Ylläs yöllä, teemoittain",
+   "verkosto": "Lisää Ylläs LaplandVibes-verkostossa",
+   "lahella": "Yhdistä Ylläs toisen illan kanssa",
+   "majoitus": "Yöpyminen Ylläksellä",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/tips": {
+  "title": "Vinkit ja paikalliset säännöt Lapin iltaan",
+  "description": "Seitsemän tapaa, jotka erottavat paikallisen turistista. Anniskelu enintään klo 4 asti, tallennettava taksinumero, salmiakkirituaali ja neljä Suomen lakia.",
+  "h1": "Vinkit ja paikalliset säännöt Lapin iltaan",
+  "h2": {
+   "seitseman": "Seitsemän asiaa, jotka kannattaa tietää.",
+   "lait": "Suomi on tiukka. Hyvin tiukka.",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/city/ruka": {
+  "title": "Rukan yöelämä. Zone, Piste ja Colorado Bar",
+  "description": "Rukan after ski -paikat ovat Zone ja Piste, illan baarit Colorado Bar ja Hanki Baari. Ruka on virallisesti Kuusamoa eikä Lappia.",
+  "h1": "Rukan yöelämä",
+  "h2": {
+   "retket": "Tämän illan retket Rukalla",
+   "baarit": "Baarit ja yökerhot Rukalla",
+   "tieto": "Paikallinen tieto",
+   "oppaat": "Ruka yöllä, teemoittain",
+   "verkosto": "Lisää Ruka LaplandVibes-verkostossa",
+   "lahella": "Yhdistä Ruka toisen illan kanssa",
+   "majoitus": "Yöpyminen Rukalla",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/city/saariselka": {
+  "title": "Saariselän yöelämä. Igloo Bar, Panimo ja Teerenpesä",
+  "description": "Saariselän illat. Kakslauttasen lasikattoinen Igloo Bar, Local Pub Panimo, Riekonlinnan hotellibaari sekä Teerenpesän pubi ja yökerho kylän keskustassa.",
+  "h1": "Saariselän yöelämä",
+  "h2": {
+   "retket": "Tämän illan retket Saariselällä",
+   "baarit": "Baarit ja yökerhot Saariselällä",
+   "tieto": "Paikallinen tieto",
+   "oppaat": "Saariselkä yöllä, teemoittain",
+   "verkosto": "Lisää Saariselkä LaplandVibes-verkostossa",
+   "lahella": "Yhdistä Saariselkä toisen illan kanssa",
+   "majoitus": "Yöpyminen Saariselällä",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/city/oulu": {
+  "title": "Oulun yöelämä. Rotuaari ja yökerhot",
+  "description": "218 000 asukasta, opiskelijavetoinen klubiskene ja Rotuaarin kävelykatu, jonka varrelta löytyy valtaosa kaupungin menopaikoista lyhyen kävelyn säteellä.",
+  "h1": "Oulun yöelämä",
+  "h2": {
+   "retket": "Tämän illan retket Oulussa",
+   "baarit": "Baarit ja yökerhot Oulussa",
+   "tieto": "Paikallinen tieto",
+   "oppaat": "Oulu yöllä, teemoittain",
+   "verkosto": "Lisää Oulu LaplandVibes-verkostossa",
+   "lahella": "Yhdistä Oulu toisen illan kanssa",
+   "majoitus": "Yöpyminen Oulussa",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/aurora-bars": {
+  "title": "Revontulibaarit Lapissa. Iglubaari ja revontulilounget",
+  "description": "Lasikattoiset iglubaarit, revontuli-ikkunaiset cocktail-huoneet ja LumiLinnan jääbaari. Kuusi käsin valittua revontulijuomakohdetta Saariselältä Kemiin.",
+  "h1": "Revontulibaarit Lapissa",
+  "h2": {
+   "sovellus": "Revontulihälytys puhelimeesi",
+   "v1": "Kakslauttasen iglubaari",
+   "v2": "Santa's Hotel Aurora",
+   "v3": "LumiLinnan jääbaari",
+   "v4": "Arctic SnowHotelin jääbaari",
+   "v5": "KURU kitchen & bar, Nova Skyland",
+   "v6": "Hotel Riekonlinna Aurora Lobby",
+   "ilta": "Suunnittele ilta",
+   "retket": "Revontulijahti tänä iltana",
+   "majoitus": "Yövy siellä, missä revontulet ovat",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/city/kittila": {
+  "title": "Kittilän yöelämä. Kirkonkylän baarit",
+  "description": "Kittilän kirkonkylä on kuntakeskus. 6 500 asukasta, lentokenttä ja väki, joka pyörittää Leviä 18 kilometrin päässä. Iltaa istutaan Hotelli Kittilän baarissa.",
+  "h1": "Kittilän yöelämä",
+  "h2": {
+   "retket": "Tämän illan retket Kittilässä",
+   "baarit": "Baarit ja yökerhot Kittilässä",
+   "tieto": "Paikallinen tieto",
+   "oppaat": "Kittilä yöllä, teemoittain",
+   "verkosto": "Lisää Kittilä LaplandVibes-verkostossa",
+   "lahella": "Yhdistä Kittilä toisen illan kanssa",
+   "majoitus": "Yöpyminen Kittilässä",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/summer-nights": {
+  "title": "Kesäillat Lapissa. Terassit ja festivaalit yöttömässä yössä",
+  "description": "Kesäyöt, jolloin aurinko ei laske. Järvisaunat keskiyöllä, terassit valoisassa yössä ja festivaalit Sodankylän elokuvaviikosta Qstockiin.",
+  "h1": "Kesäillat Lapissa",
+  "h2": {
+   "kello": "Kello 18:00 tai 05:00. Sama taivas.",
+   "paikat": "Keskiyön aurinko kaupungeittain",
+   "tapahtumat": "Kesän kohokohdat",
+   "viisi": "Viisi asiaa keskiyöllä kesäkuussa.",
+   "retket": "Kesäaktiviteetit keskiyöllä",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/city/ivalo": {
+  "title": "Ivalon yöelämä. Kultahippu ja hotellien baarit",
+  "description": "Ivalossa on Suomen pohjoisin lentoasema, ja kylä on portti Inariin ja Saariselälle. Illat vietetään Kultahipun pubissa ja Hotelli Ivalon aulabaarissa.",
+  "h1": "Ivalon yöelämä",
+  "h2": {
+   "retket": "Tämän illan retket Ivalossa",
+   "baarit": "Baarit ja yökerhot Ivalossa",
+   "tieto": "Paikallinen tieto",
+   "oppaat": "Ivalo yöllä, teemoittain",
+   "verkosto": "Lisää Ivalo LaplandVibes-verkostossa",
+   "lahella": "Yhdistä Ivalo toisen illan kanssa",
+   "majoitus": "Yöpyminen Ivalossa",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/city/kemi": {
+  "title": "Kemin yöelämä. LumiLinnan jääbaari ja Sampo",
+  "description": "Kemin erikoisuudet ovat LumiLinnan jääbaari ja jäänmurtaja Sammon baari, joka palvelee koko risteilyn ajan. Kaupungissa iltaa vietetään myös Merihovissa.",
+  "h1": "Kemin yöelämä",
+  "h2": {
+   "retket": "Tämän illan retket Kemissä",
+   "baarit": "Baarit ja yökerhot Kemissä",
+   "tieto": "Paikallinen tieto",
+   "oppaat": "Kemi yöllä, teemoittain",
+   "verkosto": "Lisää Kemi LaplandVibes-verkostossa",
+   "lahella": "Yhdistä Kemi toisen illan kanssa",
+   "majoitus": "Yöpyminen Kemissä",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/city/sodankyla": {
+  "title": "Sodankylän yöelämä. Pubit ja elokuvajuhlat",
+  "description": "Sodankylän illat vietetään Piitsi Pubissa Kitisen rannalla, Olohuone Tähdessä ja hotellin baarissa. Kesäkuun puolivälissä kylän täyttävät elokuvajuhlat.",
+  "h1": "Sodankylän yöelämä",
+  "h2": {
+   "retket": "Tämän illan retket Sodankylässä",
+   "baarit": "Baarit ja yökerhot Sodankylässä",
+   "tieto": "Paikallinen tieto",
+   "oppaat": "Sodankylä yöllä, teemoittain",
+   "verkosto": "Lisää Sodankylä LaplandVibes-verkostossa",
+   "lahella": "Yhdistä Sodankylä toisen illan kanssa",
+   "majoitus": "Yöpyminen Sodankylässä",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/city/pyha-luosto": {
+  "title": "Pyhän ja Luoston yöelämä. Yökerho Karhu ja SportBar Pyhä",
+  "description": "Luostolla on yökerho Karhu ja Santa’s Hotel Auroran aulabaari, Pyhällä SportBar Pyhä. Tuntureilla on väliä 35 km samassa kansallispuistossa.",
+  "h1": "Pyhän ja Luoston yöelämä",
+  "h2": {
+   "retket": "Tämän illan retket Pyhällä ja Luostolla",
+   "baarit": "Baarit ja yökerhot Pyhällä ja Luostolla",
+   "tieto": "Paikallinen tieto",
+   "oppaat": "Pyhä & Luosto yöllä, teemoittain",
+   "verkosto": "Lisää Pyhä & Luosto LaplandVibes-verkostossa",
+   "lahella": "Yhdistä Pyhä & Luosto toisen illan kanssa",
+   "majoitus": "Yöpyminen Pyhällä ja Luostolla",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/city/inari": {
+  "title": "Inarin yöelämä. Hotellibaarit ja Aanaar",
+  "description": "Inarin illat vietetään hotellien baareissa ja Wilderness Hotel Juutuan ravintola Aanaarissa. Kylä on saamelaiskulttuurin keskus. Täällä ovat Sajos ja Siida.",
+  "h1": "Inarin yöelämä",
+  "h2": {
+   "retket": "Tämän illan retket Inarissa",
+   "baarit": "Baarit ja yökerhot Inarissa",
+   "tieto": "Paikallinen tieto",
+   "oppaat": "Inari yöllä, teemoittain",
+   "verkosto": "Lisää Inari LaplandVibes-verkostossa",
+   "lahella": "Yhdistä Inari toisen illan kanssa",
+   "majoitus": "Yöpyminen Inarissa",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/city/salla": {
+  "title": "Sallan yöelämä. Sallan Maja ja karaoke",
+  "description": "Sallassa illan paikka on ravintola Sallan Maja. Majan Pubissa lauletaan karaokea ja pelataan lautapelejä pikkutunneille asti.",
+  "h1": "Sallan yöelämä",
+  "h2": {
+   "retket": "Tämän illan retket Sallassa",
+   "baarit": "Baarit ja yökerhot Sallassa",
+   "tieto": "Paikallinen tieto",
+   "oppaat": "Salla yöllä, teemoittain",
+   "verkosto": "Lisää Salla LaplandVibes-verkostossa",
+   "lahella": "Yhdistä Salla toisen illan kanssa",
+   "majoitus": "Yöpyminen Sallassa",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/photography": {
+  "title": "Yövalokuvaus Suomen Lapissa",
+  "description": "Kuinka kuvata Lappia pimeällä. Revontulten asetukset, iglubaarin sekavalo, klubikuvaus, keskiyön aurinko. Paikat, jotka antavat kuvausluvan.",
+  "h1": "Yövalokuvaus Suomen Lapissa",
+  "h2": {
+   "asetukset": "Asetukset muistilappuna",
+   "paikat": "Kuusi käsin valittua kuvauspaikkaa",
+   "tavat": "Kuvausetiketti",
+   "retket": "Valokuvaajavetoiset revontuliretket",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/city/muonio": {
+  "title": "Muonion yöelämä. Harriniva ja Jeris",
+  "description": "Muonion illat vietetään hotellien baareissa Harrinivassa ja Jeris Lakeside Resortissa. Muonio on yksi Pallas-Yllästunturin kansallispuiston porteista.",
+  "h1": "Muonion yöelämä",
+  "h2": {
+   "retket": "Tämän illan retket Muoniossa",
+   "baarit": "Baarit ja yökerhot Muoniossa",
+   "tieto": "Paikallinen tieto",
+   "oppaat": "Muonio yöllä, teemoittain",
+   "verkosto": "Lisää Muonio LaplandVibes-verkostossa",
+   "lahella": "Yhdistä Muonio toisen illan kanssa",
+   "majoitus": "Yöpyminen Muoniossa",
+   "kuvat": "Kuvat ja lisenssit"
+  }
+ },
+ "/cookie-policy": {
+  "title": "Evästekäytäntö",
+  "description": "Näin LaplandNightlife käyttää evästeitä. GDPR-yhteensopiva. Suostumus oletuksena estetty. Ylläpitäjänä LaPeso Oy.",
+  "h1": "Evästekäytäntö"
+ },
+ "/privacy": {
+  "title": "Tietosuojaseloste",
+  "description": "Näin LaplandNightlife käsittelee tietojasi. GDPR-yhteensopiva. Ylläpitäjänä LaPeso Oy.",
+  "h1": "Tietosuojaseloste"
+ },
+ "/terms": {
+  "title": "Käyttöehdot",
+  "description": "LaplandNightlifen käyttöehdot. Toimitukselliset periaatteet, affiliate-ilmoitus, sisällön lisensointi. Ylläpitäjänä LaPeso Oy.",
+  "h1": "Käyttöehdot"
+ }
+}

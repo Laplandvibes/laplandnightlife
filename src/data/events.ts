@@ -86,7 +86,7 @@ const CALENDAR: CalendarEvent[] = [
   // rukanordic.com: "Ruka Nordic - 27.-29.11.2026", "juhlii 25-vuotista taivaltaan"; aikataulu pe 18:15, la 17:30;
   // "Alueella on useita anniskelupisteitä" (16.10.2026).
   { id: 'ruka-nordic', start: '2026-11-27', end: '2026-11-29', t: {
-    en: { name: 'Ruka Nordic World Cup opening', city: 'Ruka', body: 'The World Cup in cross-country, Nordic combined and ski jumping starts in Ruka. Ski jumping goes on into the evening, and the stadium has bars.' },
+    en: { name: 'Ruka Nordic World Cup opening', city: 'Ruka', body: 'The World Cup in cross-country, Nordic combined and ski jumping starts in Ruka. Ski jumping goes on into the evening, and alcohol is served at the stadium.' },
     fi: { name: 'Ruka Nordic, maailmancupin avaus', city: 'Ruka', body: 'Maastohiihdon, yhdistetyn ja mäkihypyn maailmancup alkaa Rukalta. Mäkihyppy jatkuu iltaan, ja stadionilla on anniskelua.' },
     de: { name: 'Ruka Nordic, Weltcup-Auftakt', city: 'Ruka', body: 'Der Weltcup im Skilanglauf, in der Nordischen Kombination und im Skispringen beginnt in Ruka. Das Skispringen dauert bis in den Abend, und im Stadion wird Alkohol ausgeschenkt.' },
     ja: { name: 'ルカ・ノルディック（ワールドカップ開幕戦）', city: 'ルカ', body: 'クロスカントリー、ノルディック複合、スキージャンプのワールドカップがルカで開幕します。ジャンプは夜まで続き、スタジアムではお酒も販売されます。' },

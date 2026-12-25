@@ -336,7 +336,7 @@ const overlay: Record<string, CityOverlay> = {
       '살라는 농담 삼아 2032년 하계 대회 유치에 나섰습니다. 지구 온난화를 이야기하려는 것이 목적이었습니다.',
     ],
     quickFacts: {
-      'Population': { label: '인구', value: '3,231' },
+      'Population': { label: '인구', value: '약 3,200' },
       'Closest airport': { label: '가장 가까운 공항', value: 'KAO · 1시간 30분' },
       'Last call': { label: '라스트 콜', value: '04:00 금 (Majan Pubi)' },
       'Best season': { label: '최적 시즌', value: '12월~4월' },

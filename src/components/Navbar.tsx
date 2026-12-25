@@ -1,139 +1,126 @@
-import { useState, useEffect} from 'react';
-import { Link, useLocation} from 'react-router-dom';
-import { Menu, X} from 'lucide-react';
-import Logo from './Logo';
-import { useLang, useLocalePath } from '../i18n/useLang';
-import { COPY } from '../locales/copy';
+import { useEffect, useState, type CSSProperties } from 'react';
+import { createPortal } from 'react-dom';
+import { Link, useLocation } from 'react-router-dom';
+import { Menu, X } from 'lucide-react';
 import EcosystemMenu from '../shared/EcosystemMenu';
 import LanguageSwitcher from '../i18n/LanguageSwitcher';
+import { useLang, useLocalePath } from '../i18n/useLang';
+import { COPY } from '../locales/copy';
+import { useUudet } from '../locales/uusi';
+import '../shared/uusiIlme/ylapalkki.css';
+import './ylaosa.css';
 
-/** Sama sivu loppukauttaviivasta riippumatta: sisääntulo on `/x/`, linkki voi olla `/x` (18.9.2026). */
-const samePath = (a: string, b: string) => a.replace(/\/+$/, '') === b.replace(/\/+$/, '');
+/* Valkoinen yläpalkki ja sininen vasen pää kuten verkoston muilla uuden ilmeen sivustoilla. Sanamerkki on virallinen tiedosto
+   (public/brand, 1441 x 143). Leveys em-yksiköissä, koko puhelimella ja tabletilla vapaan tilan mukaan (index.css LV-NAV-SANAMERKKI). */
+const SANAMERKKI_SUHDE = 5.82;
+const WM_STYLE = { '--lv-wm-k': SANAMERKKI_SUHDE } as CSSProperties;
+
+/** Sama sivu loppukauttaviivasta riippumatta: sisääntulo on `/x/`, linkki voi olla `/x`. */
+const samaSivu = (a: string, b: string) => a.replace(/\/+$/, '') === b.replace(/\/+$/, '');
 
 export default function Navbar() {
-  const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
-  // LV-VALIKKO-VAAKA (8.10.2026): Escape sulkee mobiilivalikon.
-  useEffect(() => {
-    if (!open) return;
-    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false); };
-    document.addEventListener('keydown', onKey);
-    return () => document.removeEventListener('keydown', onKey);
-  }, [open]);
-  const location = useLocation();
+  const [auki, setAuki] = useState(false);
+  const [vieritetty, setVieritetty] = useState(false);
+  const { pathname } = useLocation();
   const lang = useLang();
   const to = useLocalePath();
   const c = COPY[lang].nav;
+  const t = useUudet();
 
-  const navLinks = [
-    { label: c.cities, to: to('/cities') },
-    { label: c.nightclubs, to: to('/nightclubs') },
-    { label: c.auroraBars, to: to('/aurora-bars') },
-    { label: c.events, to: to('/events') },
-    { label: c.photography, to: to('/photography') },
-    { label: c.summer, to: to('/summer-nights') },
+  const linkit = [
+    { nimi: c.cities, to: to('/cities') },
+    { nimi: c.nightclubs, to: to('/nightclubs') },
+    { nimi: c.auroraBars, to: to('/aurora-bars') },
+    { nimi: c.events, to: to('/events') },
+    { nimi: c.photography, to: to('/photography') },
+    { nimi: c.summer, to: to('/summer-nights') },
+    { nimi: c.tips, to: to('/tips') },
   ];
+  const puhelimen = [...linkit, { nimi: c.newYear, to: to('/new-year') }];
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40);
-    window.addEventListener('scroll', onScroll);
-    return () => window.removeEventListener('scroll', onScroll);
+    const kun = () => setVieritetty(window.scrollY > 40);
+    kun();
+    window.addEventListener('scroll', kun, { passive: true });
+    return () => window.removeEventListener('scroll', kun);
   }, []);
-
-  useEffect(() => { setOpen(false); }, [location.pathname]);
-
-
-
-
-
-  const LangDropdown = () => (
-    <div className="relative">
-      <LanguageSwitcher tone={'dark'} />
-    </div>
-  );
+  useEffect(() => { setAuki(false); }, [pathname]);
+  // Puhelimen valikko: sivu ei vieri takana ja Esc sulkee.
+  useEffect(() => {
+    if (!auki) return;
+    const ennen = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const kun = (e: KeyboardEvent) => { if (e.key === 'Escape') setAuki(false); };
+    document.addEventListener('keydown', kun);
+    return () => { document.body.style.overflow = ennen; document.removeEventListener('keydown', kun); };
+  }, [auki]);
 
   return (
-    <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-      scrolled ? 'bg-night/95 backdrop-blur-md border-b border-white/10 shadow-lg' : 'bg-night/95 backdrop-blur-md border-b border-white/10'
-    }`}>
-      <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="lv-navrivi flex items-center h-16 gap-4">
-          {/* Not `shrink-0`: the menu button is the last item in this row, so any
-              overflow evicted it off a `fixed` bar — invisible to horizontal
-              scroll, fatal to navigation on a 375px phone. The wordmark yields
-              first now. */}
-          <div className="lv-navvasen flex items-center gap-2 sm:gap-5 min-w-0">
-            <EcosystemMenu lang={lang} currentDomain="laplandnightlife.com" />
-            <div className="lv-wm-paikka">
-              <Link
-                to={to('/')}
-                className="no-underline flex items-center min-h-11"
-                onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-              >
-                <Logo nav />
-              </Link>
-            </div>
+    <header className={`yp${vieritetty ? ' yp--vieritetty' : ''} fixed top-0 inset-x-0 z-50`}>
+      <div className="lv-navrivi max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-6 h-16">
+        <div className="lv-navvasen flex items-center gap-2 sm:gap-5 min-w-0">
+          <EcosystemMenu lang={lang} currentDomain="laplandnightlife.com" variant="light" />
+          <div className="lv-wm-paikka">
+            <Link to={to('/')} className="flex items-center shrink-0 xl:mr-2 min-h-11 no-underline" onClick={() => window.scrollTo({ top: 0 })}>
+              <span translate="no" className="notranslate lv-wm text-3xl leading-none inline-block" data-lv-sanamerkki="" style={WM_STYLE}>
+                <img src="/brand/laplandnightlife-tummalle.svg" alt="" width={1441} height={143} style={{ width: `${SANAMERKKI_SUHDE}em`, maxWidth: 'none', height: 'auto', display: 'inline-block', verticalAlign: 'middle' }} />
+                <span className="sr-only">#LAPLANDNIGHTLIFE</span>
+              </span>
+            </Link>
           </div>
+        </div>
 
-          {/* Centered between logo and lang switch so the bar reads balanced
-              instead of one right-packed cluster (Vesa 2026-07-06). */}
-          <div className="hidden xl:flex flex-1 items-center justify-center gap-5">
-            {navLinks.map((link) => (
-              <Link
-                key={link.to}
-                to={link.to}
-                // inline-flex + min-h-11 (23.9.2026): leading-none teki osuma-alueesta 12 px
-                // korkean (navi-portti, 216 loydosta 12 kielta x 3 leveytta). Ulkoasu ei muutu,
-                // kosketusalue kasvaa 44 px:iin — sama korjaus kuin snowmobilella 21.9.
-                className={`inline-flex items-center min-h-11 font-body font-medium text-sm leading-none whitespace-nowrap transition-colors duration-200 no-underline ${
-                  samePath(location.pathname, link.to) ? 'text-pink' : 'text-white/90 hover:text-pink'
-                }`}
-              >
-                {link.label}
-              </Link>
-            ))}
-          </div>
-
-          <div className="hidden xl:flex items-center shrink-0">
-            <LangDropdown />
-          </div>
-
-          <div className="xl:hidden ml-auto flex items-center gap-2 shrink-0">
-            <div className="relative inline-flex items-center">
-              <LanguageSwitcher tone={'dark'} />
-            </div>
-            <button
-              onClick={() => setOpen(!open)}
-              className="shrink-0 flex h-11 w-11 items-center justify-center text-white hover:text-pink transition-colors"
-              aria-label={c.menu}
-              aria-expanded={open}
+        <nav className="hidden xl:flex items-center gap-0.5">
+          {linkit.map((l) => (
+            <Link
+              key={l.to}
+              to={l.to}
+              aria-current={samaSivu(pathname, l.to) ? 'page' : undefined}
+              className={`inline-flex min-h-9 items-center whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-medium no-underline transition-colors ${samaSivu(pathname, l.to) ? 'yp-linkki yp-nyt' : 'yp-linkki'}`}
             >
-              {open ? <X size={24} /> : <Menu size={24} />}
-            </button>
-          </div>
+              {l.nimi}
+            </Link>
+          ))}
+          <div className="ml-1.5"><LanguageSwitcher tone="light" /></div>
+        </nav>
+
+        <div className="xl:hidden flex items-center gap-2 shrink-0">
+          <LanguageSwitcher tone="light" />
+          <button
+            type="button"
+            className="yp-nappi shrink-0 flex h-11 w-11 items-center justify-center rounded-full transition-colors"
+            onClick={() => setAuki(!auki)}
+            aria-label={auki ? t.suljeValikko : t.avaaValikko}
+            aria-expanded={auki}
+          >
+            {auki ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+          </button>
         </div>
       </div>
 
-      {/* LV-VALIKKO-VAAKA (8.10.2026): laatikko oli kiinteän navin sisällä ilman korkeusrajaa, joten vaakapuhelimessa
-          alimmat linkit jäivät ruudun ulkopuolelle. Nyt enintään näkyvän ruudun korkuinen ja vierittyvä,
-          ≥ 640 px linkit palstoina; z-[45] verkostovalikon vihjeen (z 40) yli. */}
-      {open && (
-        <div className="xl:hidden bg-night/98 backdrop-blur-md border-t border-white/10 max-h-[calc(100vh_-_4rem)] supports-[height:100dvh]:max-h-[calc(100dvh_-_4rem)] overflow-y-auto overscroll-contain relative z-[45]">
-          <div className="px-4 py-4 space-y-3 sm:space-y-0 sm:grid sm:grid-cols-2 md:grid-cols-3 sm:gap-x-4 sm:gap-y-1 sm:content-start">
-            {navLinks.map((link) => (
+      {auki && createPortal(
+        <>
+          <button
+            type="button"
+            aria-label={t.suljeValikko}
+            onClick={() => setAuki(false)}
+            className="xl:hidden fixed inset-x-0 top-[67px] bottom-0 z-[45] hidden bg-[#002F6C]/40 md:block"
+          />
+          <nav className="xl:hidden fixed inset-x-0 top-[67px] bottom-0 z-[45] yp-peite overflow-y-auto overscroll-contain py-3 pb-10 md:left-auto md:w-[400px] md:border-l md:border-[#B4C7DD]">
+            {puhelimen.map((l) => (
               <Link
-                key={link.to}
-                to={link.to}
-                className={`block font-body font-medium text-sm py-2 no-underline ${
-                  samePath(location.pathname, link.to) ? 'text-pink' : 'text-white/90 hover:text-pink'
-                }`}
+                key={l.to}
+                to={l.to}
+                aria-current={samaSivu(pathname, l.to) ? 'page' : undefined}
+                className={`flex min-h-14 items-center border-l-[3px] pl-[17px] pr-4 text-[18px] font-semibold text-[#0F172A] no-underline ${samaSivu(pathname, l.to) ? 'border-[#DB2777] bg-[#EAF2FB]' : 'border-transparent'}`}
               >
-                {link.label}
+                {l.nimi}
               </Link>
             ))}
-          </div>
-        </div>
+          </nav>
+        </>,
+        document.body,
       )}
-    </nav>
+    </header>
   );
 }

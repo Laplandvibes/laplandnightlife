@@ -1,280 +1,96 @@
-/* Self-hosted Google Fonts (Bebas Neue + DM Sans variable), 2026-07-26.
-   The old CSS @import to fonts.googleapis.com failed intermittently per
-   page load, rendering whole documents in the fallback sans (Vesa saw blog
-   pages without Bebas). Files live in public/fonts/; rules below are
-   Google's own css2 output with URLs rewritten. */
-/* latin-ext */
-@font-face {
-  font-family: 'Bebas Neue';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(/fonts/v16-JTUSjIg69CK48gW7PXoo9Wdhyzbi.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Bebas Neue';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(/fonts/v16-JTUSjIg69CK48gW7PXoo9Wlhyw.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: italic;
-  font-weight: 100 1000;
-  font-display: swap;
-  src: url(/fonts/v17-rP2Fp2ywxg089UriCZa4ET-DNl0.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: italic;
-  font-weight: 100 1000;
-  font-display: swap;
-  src: url(/fonts/v17-rP2Fp2ywxg089UriCZa4Hz-D.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: normal;
-  font-weight: 100 1000;
-  font-display: swap;
-  src: url(/fonts/v17-rP2Hp2ywxg089UriCZ2IHSeH.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: normal;
-  font-weight: 100 1000;
-  font-display: swap;
-  src: url(/fonts/v17-rP2Hp2ywxg089UriCZOIHQ.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
 @import "tailwindcss";
 
-/* CRITICAL: Tailwind v4 must scan the in-repo vendored shared/ copy for class
-   names used by the shared Footer/CookieBanner/NewsletterPopup/Legal components.
-   The path is src/shared/ (vendored). Do NOT point this at ../../shared/: that
-   resolves outside this repo to the monorepo copy, which exists only on local
-   dev machines, so local builds shipped ~13.7 kB of CSS that CI never built. */
+/* Tailwind v4 lukee myös vendoroidut yhteiset osat (footer, uutiskirje, lakisivut, sovelluskortti). */
 @source "./shared/**/*.{ts,tsx}";
 
+@source not "../scripts";
+@source not "../public";
+@source not "../dist";
+@source not "../node_modules";
+
 @theme {
-  /* Verkoston standardi (NETWORK RULE 2026-07-24). Space Grotesk + Inter
-     olivat 27.4.2026 hyväksytty per-site-ilme, mutta nightlife jäi ainoaksi
-     sivustoksi jota 24.7. yhtenäistys ei koskenut — mitattu livestä 8.9.2026:
-     h1 Space Grotesk, runko Inter, ja sanamerkki #Lapland·Nightlife Interillä,
-     mikä rikkoi verkkosääntöä joka koskee myös fonttivarianttisivustoja. */
-  --font-heading: 'Bebas Neue', 'Arial Narrow', sans-serif;
-  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-heading: "Schibsted Grotesk", sans-serif;
+  --font-body: "Schibsted Grotesk", sans-serif;
 
-  /* Site-specific palette: deep-night base + violet/purple glow + vibe-pink CTA + arctic-cyan accent */
-  --color-night: #0F172A;
-  --color-night-light: #1E293B;
-  --color-night-lighter: #334155;
-  /* Kermanvaalea tehosteväri raameille (Vesa 2026-09-09: "kyllä tänne sopisi
-     tehosteväriksi kerman vaalea reunuksille jotenkin"). Käytetään VAIN
-     reunuksissa ja hiusviivoissa — ei tekstissä eikä pintana, jottei sivusto
-     lakkaa olemasta deep-night. */
-  --color-cream: #EFE6D2;
-  --color-pink: #EC4899;
-  --color-pink-dark: #BE185D;
-  --color-purple: #7C3AED;
-  --color-purple-dark: #5B21B6;
-  --color-purple-light: #A78BFA;
-  --color-aurora-blue: #38BDF8;
-  --color-neon-yellow: #FACC15;
-
-  /* Canonical LV ecosystem tokens — required so shared/ components
-     (Footer, CookieBanner, NewsletterPopup, Legal/*) render correctly.
-     Do NOT use these in laplandnightlife page code; keep using
-     pink/purple/night for this site's own surfaces. */
-  --color-deep-night: #0F172A;
-  --color-snow: #F9FAFB;
-  --color-vibe-pink: #EC4899;
-  --color-arctic-cyan: #06B6D4;
+  /* LaplandVibesin värit (BRANDIKITTI.md 23.12.2026) */
+  --color-deep-night:   #F1F6FC;
+  --color-vibe-pink:    #DB2777;
+  --color-hero-pink:    #F9A8D4;
+  --color-snow:         #0F172A;
+  --color-arctic-cyan:  #002F6C;
   --color-finland-blue: #002F6C;
-  --color-aurora-green: #10B981;
+  --color-aurora-green: #047857;
+  --color-asphalt:      #DCE9F7;
+
+  /* Vaaleat pinnat */
+  --color-surface:   #FFFFFF;
+  --color-surface-2: #E4EDF8;
+  --color-surface-3: #DCE9F7;
+
+  /* Vanhat nimet samoihin väreihin */
+  --color-pink:  #DB2777;
+  --color-cyan:  #002F6C;
+  --color-night: #002F6C;
+  --color-ice:   #E4EDF8;
 }
 
-/* ── RAUHALLINEN VÄRILINJA ───────────────────────────────────────────────────
-   Kirkas väri tummalla pohjalla ei ole tekstin väri. Pinkki jää logoon ja
-   varausnappiin. Muu korostus on vaaleaa jäänsinistä, lämmintä vaaleaa tai
-   valkoista, reunat neutraaleja (kerma pysyy raamien tehostevärinä), hehkuja ei ole.
-
-   Miten: luokat (text-pink, border-neon-yellow/30, bg-purple/10 …) pysyvät koodissa,
-   mutta teksti, reuna ja täyttö saavat kukin oman arvonsa. Arvo on muuttuja, jonka
-   lähin pinta tai rooli asettaa (alla @layer base). inline on pakollinen: ilman sitä
-   muuttuja ratkeaisi :rootissa eikä elementissä, jossa sitä käytetään. */
 @theme inline {
-  --text-color-pink:         var(--lv-ink-pink);
   --text-color-vibe-pink:    var(--lv-ink-pink);
-  --text-color-pink-300:     var(--lv-ink-pink);
-  --text-color-purple-light: var(--lv-ink-violet);
-  --text-color-violet-300:   var(--lv-ink-violet);
-  --text-color-aurora-blue:  var(--lv-ink-cyan);
+  --text-color-pink:         var(--lv-ink-pink);
   --text-color-arctic-cyan:  var(--lv-ink-cyan);
-  --text-color-blue-300:     var(--lv-ink-cyan);
-  --text-color-neon-yellow:  var(--lv-ink-warm);
-  --text-color-amber-300:    var(--lv-ink-warm);
+  --text-color-cyan:         var(--lv-ink-cyan);
   --text-color-aurora-green: var(--lv-ink-green);
-  --text-color-emerald-300:  var(--lv-ink-green);
-  --text-color-rose-400:     var(--lv-ink-rose);
 
-  --border-color-pink:         var(--lv-line);
   --border-color-vibe-pink:    var(--lv-line);
-  --border-color-purple:       var(--lv-line);
-  --border-color-neon-yellow:  var(--lv-line);
-  --border-color-aurora-blue:  var(--lv-line);
+  --border-color-pink:         var(--lv-line);
   --border-color-arctic-cyan:  var(--lv-line);
+  --border-color-cyan:         var(--lv-line);
   --border-color-aurora-green: var(--lv-line);
-  --border-color-emerald-500:  var(--lv-line);
-  --border-color-amber-500:    var(--lv-line);
-  --border-color-violet-500:   var(--lv-line);
-  --border-color-blue-500:     var(--lv-line);
 
-  --ring-color-pink:        var(--lv-line);
   --ring-color-vibe-pink:   var(--lv-line);
   --ring-color-arctic-cyan: var(--lv-line);
 
-  --background-color-pink:        var(--lv-fill-lasi);
-  --background-color-purple:      var(--lv-fill-lasi);
-  --background-color-aurora-blue: var(--lv-fill-lasi);
-  --background-color-neon-yellow: var(--lv-fill-lasi);
-  --background-color-emerald-500: var(--lv-fill-lasi);
-  --background-color-amber-500:   var(--lv-fill-lasi);
-  --background-color-amber-400:   var(--lv-fill-lasi);
-  --background-color-amber-300:   var(--lv-fill-lasi);
-  --background-color-violet-500:  var(--lv-fill-lasi);
-  --background-color-blue-500:    var(--lv-fill-lasi);
-  --background-color-vibe-pink:   var(--lv-fill-pink);
+  --background-color-vibe-pink: var(--lv-fill-pink);
+  --background-color-pink:      var(--lv-fill-pink);
   --background-color-arctic-cyan: var(--lv-fill-cyan);
+  --background-color-cyan:        var(--lv-fill-cyan);
 }
 
 @layer base {
-  /* RAUHALLINEN VÄRILINJA: oletus = tumma pohja. */
   :root {
-    --lv-ink-pink:   #BAE6FD;   /* linkki, kuvake, korostus: jäänsininen */
-    --lv-ink-cyan:   #BAE6FD;
-    --lv-ink-violet: #DDD6FE;   /* violetti merkki pastellina */
-    --lv-ink-warm:   #F8E3B0;   /* aurinko, tähti, varoitus: lämmin vaalea */
-    --lv-ink-green:  #A7F3D0;   /* tilaväri pastellina */
-    --lv-ink-rose:   #FECDD3;
-    --lv-line:       #94A3B8;   /* korostusreuna neutraalina; läpikuultavuus tulee luokasta (/30) */
-    --lv-fill-lasi:  #CBD5E1;   /* sävytetty merkki tai laatta: neutraali lasi (/10–/25) */
-    --lv-fill-pink:  #DB2777;   /* sivun ainoa pinkki täyttö: varausnappi */
-    --lv-fill-cyan:  #E2E8F0;
+    --lv-ink-pink:  #BE185D;
+    --lv-ink-cyan:  #002F6C;
+    --lv-ink-green: #047857;
+    --lv-line:      #9DB4D2;
+    --lv-fill-pink: #DB2777;
+    --lv-fill-cyan: #002F6C;
   }
-  /* Jaettujen osien sävylasi (bg-vibe-pink/12 …) on neutraali; umpinainen bg-vibe-pink on varausnappi. */
-  :where([class~="bg-vibe-pink/12"], [class~="hover:bg-vibe-pink/10"], [class~="bg-vibe-pink/10"], [class~="bg-vibe-pink/20"]) {
-    --lv-fill-pink: #CBD5E1;
-  }
-  /* Pieni versaaliyläotsikko: himmennetty versio ympäröivästä tekstiväristä, joten sama
-     sääntö käy tummalle ja vaalealle pinnalle. Linkissä ja napissa vahvempi. */
-  :where(.uppercase) {
-    --lv-ink-pink:   color-mix(in oklab, currentColor 66%, transparent);
-    --lv-ink-cyan:   color-mix(in oklab, currentColor 66%, transparent);
-    --lv-ink-violet: color-mix(in oklab, currentColor 66%, transparent);
-    --lv-ink-warm:   color-mix(in oklab, currentColor 66%, transparent);
-  }
-  :where(a.uppercase, button.uppercase, a .uppercase, button .uppercase) {
-    --lv-ink-pink:   color-mix(in oklab, currentColor 86%, transparent);
-    --lv-ink-cyan:   color-mix(in oklab, currentColor 86%, transparent);
-    --lv-ink-violet: color-mix(in oklab, currentColor 86%, transparent);
-    --lv-ink-warm:   color-mix(in oklab, currentColor 86%, transparent);
-  }
-  /* Otsikon korostussana ja otsikkofontilla ladottu iso luku ovat ympäröivän tekstin väriä:
-     ei kaksivärisiä otsikoita eikä värillisiä lukuja.
-     Tämän pitää olla versaalisäännön JÄLKEEN (versaaliotsikko on otsikko). */
   :where(h1, h2, h3, h4, h5, h6, .font-heading) {
-    --lv-ink-pink:   currentColor;
-    --lv-ink-cyan:   currentColor;
-    --lv-ink-violet: currentColor;
-    --lv-ink-warm:   currentColor;
+    --lv-ink-pink: currentColor;
+    --lv-ink-cyan: currentColor;
   }
-  /* Vaalea pinta: korostus on syvä sävy. */
-  :where(.bg-white, .bg-snow, .bg-cream, .lv-vaalea) {
-    --lv-ink-pink:   #BE185D;
-    --lv-ink-cyan:   #0E7490;
-    --lv-ink-violet: #6D28D9;
-    --lv-ink-warm:   #92400E;
-    --lv-ink-green:  #047857;
-    --lv-ink-rose:   #BE123C;
-    --lv-line:       #64748B;
-    --lv-fill-lasi:  #64748B;
-  }
-  /* Tumma esine vaalean pinnan sisällä palauttaa tumman oletuksen. */
-  :where(.bg-deep-night, .bg-night, .bg-night-light, .bg-night-lighter, .lv-yo) {
-    --lv-ink-pink:   #BAE6FD;
-    --lv-ink-cyan:   #BAE6FD;
-    --lv-ink-violet: #DDD6FE;
-    --lv-ink-warm:   #F8E3B0;
-    --lv-ink-green:  #A7F3D0;
-    --lv-ink-rose:   #FECDD3;
-    --lv-line:       #94A3B8;
-    --lv-fill-lasi:  #CBD5E1;
-  }
-  /* Logo pitää pinkkinsä (yläpalkin piirros, heron ja tekstin sanamerkit). */
   [data-lv-sanamerkki], .notranslate {
     --lv-ink-pink: #EC4899;
   }
 
   body {
     font-family: var(--font-body);
-    background-color: var(--color-night);
-    color: #E2E8F0;
+    font-weight: 450;
+    color: #0F172A;
+    background-color: #F1F6FC;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    /* Pitkä yhdyssana katkeaa ennemmin kuin leikkautuu reunaan (auditti 4.8.:
-       "Tietosuojaseloste" 411 px 311 px:n laatikossa @375). hyphens tuottaa
-       tavurajan siellä missä selaimella on sanakirja, break-word on verkko. */
     overflow-wrap: break-word;
-    hyphens: auto;
-    /* 🔴 Mitattu blogiarkki-portilla 19.9. (transport) ja 20.9. (hubi): selaimen
-       tavutussanakirja katkoi 375 px:lla LYHYITA sanoja otsikoissa — "Nacht-zug",
-       "Rei-sende", "Lap-pland", "ve-rano". Tavutus on pitkan yhdyssanan hatavara,
-       ei ladontakeino: vain >= 12-merkkinen sana saa katketa ja kummallekin
-       riville jaa >= 5 merkkia. Selaimet jotka eivat tue tata kayttaytyvat
-       kuten ennen — ei huonone. */
+    hyphens: manual;
     hyphenate-limit-chars: 12 5 5;
-    font-family: var(--font-heading);
-    /* 🔴 EI negatiivista kirjainväliä: Bebas Neue on jo kondensoitu, ja
-       tiivistys tekee siitä lukukelvottoman. Brändisääntö kieltää
-       tracking-tightin Bebasilla — sama koskee tätä globaalia sääntöä. */
-    letter-spacing: 0.01em;
+    font-family: var(--font-body);
+    font-weight: 740;
   }
 
-  ::selection {
-    background-color: var(--color-pink);
-    color: #fff;
-  }
-
-  ::-webkit-scrollbar { width: 6px; }
-  ::-webkit-scrollbar-track { background: var(--color-night); }
-  ::-webkit-scrollbar-thumb { background: #475569; border-radius: 3px; }
-
-  .scrollbar-hide::-webkit-scrollbar { display: none; }
-  .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
-}
-
-@keyframes neon-pulse {
-  0%, 100% { opacity: 0.6; }
-  50% { opacity: 1; }
-}
-
-.animate-neon-pulse {
-  animation: neon-pulse 3s ease-in-out infinite;
+  ::selection { background-color: #002F6C; color: #fff; }
 }
 
 /* LV-ORPOSANA:alku
@@ -314,17 +130,7 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
 }
 /* LV-ORPOSANA:loppu */
 
-/* ── KOSKETUSKOKO: pieni tekstilinkki ─────────────────────────────────────────
-   Mitattu 14.9.2026 (768 px): kortin lopun tekstilinkit ("Katso kaikki",
-   "Lue lisaa") ovat 15-24 px korkeita, koska laatikko on tasan tekstirivin
-   korkuinen. WCAG 2.5.5 vaatii 44x44.
-
-   🔴 Korkeutta EI kasvateta: se tyontaisi kaiken alla olevan 24 px alaspain
-   196 paikassa. Sen sijaan piirretaan nakymaton 44 px korkea osuma-alue
-   linkin paalle. Nakyva koko ja asettelu pysyvat tasmalleen ennallaan.
-
-   🔴 Vain alle 1024 px: tyopoydalla osoitin osuu 20 px:n linkkiin hyvin, eika
-   ylimaaraista osuma-aluetta kannata jattaa sinne missa se voi peittaa muuta. */
+/* Pienen tekstilinkin napautusala 44 px puhelimella ja tabletilla. Näkyvä koko ei muutu. */
 @media (max-width: 1023px) {
   .lv-tap { position: relative; }
   .lv-tap::after {
@@ -343,7 +149,7 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
    ohjainten välissä, koko --lv-wm-max (28 px; 768 px:stä --lv-wm-max-md, 30 px) tai pienempi vain sen
    verran, että väli kumpaankin naapuriin on vähintään 11 px.
    Rakenne: rivi .lv-navrivi > vasen ryhmä .lv-navvasen > [verkostonappi, .lv-wm-paikka > linkki > .lv-wm].
-   --lv-wm-k = sanamerkin leveys 1 px:n fontilla (Bebas Neue + tracking-wide), asetetaan .lv-wm:lle.
+   --lv-wm-k = sanamerkin leveys 1 px:n fontilla, asetetaan .lv-wm:lle.
    Valitsimissa kaksi luokkaa: ne voittavat Tailwindin yhden luokan apuluokat (text-*, gap-*, shrink-0)
    myös sivustoilla, joiden @tailwind utilities tulostuu tämän lohkon jälkeen.
    Leikkausraja 1280 px = tämän navin hampurilaisraja. */
@@ -365,19 +171,39 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
 }
 /* LV-NAV-SANAMERKKI:loppu */
 
-/* LV-LOGO:alku  Uusi logo (Vesa 20.12.2026 "logo kyllä"). Sama korkeus kaikilla sivustoilla: puhelin 19 px, 768 px:stä 22,3 px,
-   linkkirivin kanssa 18,6 px (ei leveämpi kuin entinen merkki) ja 1720 px:stä 22,3 px. --lv-wm-s = kuvan leveys / korkeus.
-   Kuvan alareunassa on p-kirjaimen häntä, joten L-kirjain siirretään nappien keskilinjalle. Virallinen logo on ilman varjoa. */
-.lv-wm.lv-wm { display: inline-flex; align-items: center; gap: 0; filter: none; --lv-wm-k: calc(var(--lv-wm-s) * .679); }
-.lv-wm .lv-merkki { width: calc(var(--lv-wm-k) * 1em); max-width: none; height: auto; transform: translateY(6.3%); }
-@media (min-width: 768px) { .lv-wm.lv-wm { --lv-wm-k: calc(var(--lv-wm-s) * .7433); --lv-wm-max-md: 30px; } }
-@media (min-width: 1280px) and (max-width: 1719.98px) { .lv-wm.lv-wm { --lv-wm-k: calc(var(--lv-wm-s) * .62); } }
-/* LV-LOGO:loppu */
+/* ── Vaalea pinta (BRANDIKITTI.md) ── */
+.lv-light {
+  --color-deep-night: #F1F6FC;
+  --color-night: #002F6C;
+  --color-snow: #0F172A;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #E4EDF8;
+  --color-surface-3: #DCE9F7;
+  --color-asphalt: #DCE9F7;
+  --lv-ink-pink: #BE185D;
+  --lv-ink-cyan: #002F6C;
+  --lv-ink-green: #047857;
+  --lv-line: #9DB4D2;
+  --lv-fill-cyan: #002F6C;
+  background-color: #F1F6FC;
+  color: #0F172A;
+}
 
-/* Evästelipun fontti (src/shared/evasteet). Haetaan vasta, kun lippu tulee näkyviin. */
-@font-face {
-  font-family: 'Schibsted Grotesk';
-  font-weight: 400 900;
-  font-display: swap;
-  src: url('/kirje/schibsted-grotesk-latin.woff2') format('woff2');
+/* Jaettujen osien (lakisivut, työpaikat) vanhat border-white- ja bg-white-luokat vaalealle pohjalle. */
+.lv-light :is([class~="border-white/5"], [class~="border-white/8"], [class~="border-white/10"], [class~="border-white/12"], [class~="divide-white/10"] > *) {
+  border-color: #C9DAEE;
+}
+.lv-light :is([class~="border-white/15"], [class~="border-white/20"], [class~="border-white/25"]) {
+  border-color: #B4C7DD;
+}
+.lv-light :is([class~="border-white/30"], [class~="border-white/35"], [class~="border-white/40"], [class~="border-white/45"], [class~="border-white/50"], [class~="border-white/60"]) {
+  border-color: #9DB4D2;
+}
+.lv-light :is([class~="bg-white/5"], [class~="bg-white/8"], [class~="bg-white/10"], [class~="bg-white/[0.05]"], [class~="bg-white/[0.04]"], [class~="bg-white/[0.06]"]) {
+  background-color: #EFF5FC;
+}
+.lv-light :is([class~="bg-white/[0.03]"], [class~="bg-white/[0.02]"]) {
+  background-color: #FFFFFF;
+  border-color: #B4C7DD;
+  box-shadow: 0 1px 2px rgb(15 23 42 / .06), 0 14px 28px -18px rgb(0 47 108 / .42);
 }

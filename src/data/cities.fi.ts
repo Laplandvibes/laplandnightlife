@@ -72,7 +72,7 @@ const overlay: Record<string, CityOverlay> = {
       'Hiihtokauden ulkopuolella moni baari on kiinni. Tarkista aukiolo ennen lähtöä.',
       'Alppihiihdon maailmancup on marraskuussa. Varaa huone silloin ajoissa.',
       'Katso Hullu Poro Areenan keikat etukäteen, sillä se ei ole auki joka ilta.',
-      'Ihkuun voi mennä laskukengissä. Muualta kannattaa kysyä.',
+      'Ihkuun voi mennä laskukengissä. Muualla kannattaa kysyä.',
     ],
     quickFacts: {
       'Beds in resort': { label: 'Vuodepaikkoja keskuksessa', value: '24 000' },
@@ -350,7 +350,7 @@ const overlay: Record<string, CityOverlay> = {
       'Salla haki leikillään vuoden 2032 kesäkisoja. Tarkoitus oli puhua ilmaston lämpenemisestä.',
     ],
     quickFacts: {
-      'Population': { label: 'Asukasluku', value: '3 231' },
+      'Population': { label: 'Asukasluku', value: 'noin 3 200' },
       'Closest airport': { label: 'Lähin lentoasema', value: 'KAO · 1 h 30' },
       'Last call': { label: 'Anniskelu loppuu', value: '04:00 pe (Majan Pubi)' },
       'Best season': { label: 'Paras kausi', value: 'Joulukuusta huhtikuuhun' },

@@ -335,7 +335,7 @@ const overlay: Record<string, CityOverlay> = {
       'Salla se presentó en broma a los Juegos de verano de 2032. El objetivo era hablar del calentamiento global.',
     ],
     quickFacts: {
-      'Population': { label: 'Población', value: '3.231' },
+      'Population': { label: 'Población', value: 'unos 3.200' },
       'Closest airport': { label: 'Aeropuerto más cercano', value: 'KAO · 1h30' },
       'Last call': { label: 'Último servicio', value: '04:00 vie (Majan Pubi)' },
       'Best season': { label: 'Mejor temporada', value: 'De diciembre a abril' },

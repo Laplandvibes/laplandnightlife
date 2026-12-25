@@ -349,7 +349,7 @@ const overlay: Record<string, CityOverlay> = {
       '萨拉曾开玩笑地申办 2032 年夏季运动会，目的是让大家谈论全球变暖。',
     ],
     quickFacts: {
-      'Population': { label: '人口', value: '3,231' },
+      'Population': { label: '人口', value: '约3,200' },
       'Closest airport': { label: '最近机场', value: 'KAO · 1 小时 30 分' },
       'Last call': { label: '最后点单', value: '04:00 周五（Majan Pubi）' },
       'Best season': { label: '最佳季节', value: '12 月至 4 月' },
