@@ -1,9 +1,10 @@
 import { Link } from 'react-router-dom';
 import AffiliateCTA from '../components/AffiliateCTA';
+import Avattavat from '../components/Avattavat';
 import GygWidget from '../components/GygWidget';
 import PageHero from '../components/PageHero';
 import PageSeo, { articleSchema, pillarBreadcrumb } from '../components/PageSeo';
-import { Kehotus, Tietokortit } from '../components/Tietokortit';
+import { Kehotus } from '../components/Tietokortit';
 import { Kysymykset, Nuoli, OsionOtsikko, taustat } from '../components/evOsat';
 import { IMG } from '../data/images';
 import { LANG_PREFIX, useLang, useLocalePath } from '../i18n/useLang';
@@ -62,10 +63,10 @@ export default function NewYear() {
         </p>
       </PageHero>
 
-      <section className="ev-osio" style={{ ...taustat('jaa', 'jaa'), paddingTop: 0 }}>
+      <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
           <OsionOtsikko otsikko={h2.ilotulitus} johdanto={c.fwBody} />
-          <Tietokortit
+          <Avattavat
             palstat={3}
             rivit={paikat.map((p) => ({
               h: p.name,
@@ -80,7 +81,7 @@ export default function NewYear() {
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
           <OsionOtsikko otsikko={h2.baarit} johdanto={c.barsBody} />
-          <Tietokortit palstat={4} rivit={c.bars.map((b) => ({ h: b.h, p: b.body }))} />
+          <Avattavat palstat={4} rivit={c.bars.map((b) => ({ h: b.h, p: b.body }))} />
         </div>
       </section>
 
@@ -116,7 +117,7 @@ export default function NewYear() {
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
           <OsionOtsikko otsikko={h2.saannot} />
-          <Tietokortit palstat={4} rivit={c.rules.map((r) => ({ h: r.h, p: r.body }))} />
+          <Avattavat palstat={2} rivit={c.rules.map((r) => ({ h: r.h, p: r.body }))} />
         </div>
       </section>
 
@@ -152,10 +153,9 @@ export default function NewYear() {
         </div>
       </section>
 
-      <Kehotus otsikko={h2.majoitus} teksti={c.ctaBody}>
+      <Kehotus otsikko={h2.majoitus} teksti={<>{c.ctaBody} <Link to={to('/events')} className="sk-linkki">{ilmanNuolta(c.eventsLink)}</Link></>}>
         <AffiliateCTA partner="hotels" sid="newyear_rovaniemi" destination="Rovaniemi" className="ev-nappi ev-nappi--teko">{ilmanNuolta(c.ctaRov)}<Nuoli suunta="ulos" /></AffiliateCTA>
         <AffiliateCTA partner="hotels" sid="newyear_levi" destination="Levi" className="ev-nappi ev-nappi--toinen">{ilmanNuolta(c.ctaLevi)}<Nuoli suunta="ulos" /></AffiliateCTA>
-        <Link to={to('/events')} className="ev-nappi ev-nappi--toinen">{ilmanNuolta(c.eventsLink)}<Nuoli /></Link>
       </Kehotus>
     </div>
   );

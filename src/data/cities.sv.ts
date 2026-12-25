@@ -35,13 +35,13 @@ const overlay: Record<string, CityOverlay> = {
       'Rovaniemen Oluthuone': { type: 'Ölhak', note: 'Många ölsorter på fat och en stor terrass på gågatan.' },
       "Oliver's Corner": { type: 'Pub', note: 'Pub på gågatan.' },
       'Kansan Pubi': { type: 'Karaokepub', note: 'Biljard, spel och karaoke.' },
-      'Roy Club': { type: 'Nattklubb', note: 'Nattklubb och karaokebar. Öppet varje natt klockan 22:00–04:30.' },
+      'Roy Club': { type: 'Nattklubb', note: 'Nattklubb och karaokebar. Öppet varje natt klockan 22:00⁠–⁠04:30.' },
       'Bull Bar': { type: 'Sportbar', note: 'Fotboll och annan sport på skärm, terrass och mat.' },
       'Kauppayhtiö': { type: 'Kafé och bar', note: 'Gamla möbler, hamburgare och cocktails.' },
     },
     knowList: [
       'Koskikatu och gågatan ligger bredvid varandra. Du behöver ingen taxi mellan barerna.',
-      'Roy Club har öppet varje natt klockan 22:00–04:30 och slutar servera klockan 04:00.',
+      'Roy Club har öppet varje natt klockan 22:00⁠–⁠04:30 och slutar servera klockan 04:00.',
       'Numret till Taksi Rovaniemi är 0600 14000. Även Uber fungerar i staden.',
       'Om du vill se norrsken, kolla prognosen innan du går på klubb.',
     ],
@@ -80,9 +80,9 @@ const overlay: Record<string, CityOverlay> = {
     pageTagline: 'En liten by, en pub och en nattklubb.',
     intro: 'I byn finns två ställen som har öppet sent. Local Pub Panimo har på vintern öppet till 02:00 och på helgen till 03:00. Teerenpesä har restaurang, pub och nattklubb i samma hus. Kakslauttanens Igloo Bar med glastak ligger utanför byn, så boka skjuts.',
     venues: {
-      'Local Pub Panimo': { type: 'Pub', note: 'På vintern öppet söndag till torsdag klockan 12:00–02:00, fredag och lördag till 03:00. Karaoke, bingo och livemusik.' },
+      'Local Pub Panimo': { type: 'Pub', note: 'På vintern öppet söndag till torsdag klockan 12:00⁠–⁠02:00, fredag och lördag till 03:00. Karaoke, bingo och livemusik.' },
       'Hotel Riekonlinna Bar': { type: 'Hotellbar', note: 'Hotellets lobbybar med en stor öppen spis.' },
-      'Teerenpesä': { type: 'Pub och nattklubb', note: 'Disco varje kväll klockan 21:00–01:30 på vintern. Puben har biljard, dart och burgare.' },
+      'Teerenpesä': { type: 'Pub och nattklubb', note: 'Disco varje kväll klockan 21:00⁠–⁠01:30 på vintern. Puben har biljard, dart och burgare.' },
       'Igloo Bar': { type: 'Bar med glastak', note: 'Bar med glastak i Kakslauttanens västra by.' },
     },
     knowList: [

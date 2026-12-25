@@ -77,11 +77,11 @@ const CALENDAR: CalendarEvent[] = [
     es: { name: 'Festival de Navidad de Saariselkä', city: 'Saariselkä', body: 'El municipio de Inari cierra su año del 150.º aniversario en la plaza de Saariselkä, de 10:00 a 23:00, con actuación de Ailu Valle.' },
     'pt-BR': { name: 'Festival de Natal de Saariselkä', city: 'Saariselkä', body: 'O município de Inari encerra o ano do seu 150º aniversário na praça de Saariselkä, das 10:00 às 23:00, com show de Ailu Valle.' },
     'zh-CN': { name: 'Saariselkä 圣诞庆典', city: 'Saariselkä', body: '伊纳里市在 Saariselkä 广场为建市 150 周年画上句号，10:00 至 23:00，Ailu Valle 登台演出。' },
-    ko: { name: '사리셀카 크리스마스 페스티벌', city: '사리셀카', body: '이나리 지자체가 150주년 기념의 해를 사리셀카 광장에서 마무리합니다. 10:00–23:00, Ailu Valle가 공연합니다.' },
+    ko: { name: '사리셀카 크리스마스 페스티벌', city: '사리셀카', body: '이나리 지자체가 150주년 기념의 해를 사리셀카 광장에서 마무리합니다. 10:00⁠–⁠23:00, Ailu Valle가 공연합니다.' },
     fr: { name: 'Festival de Noël de Saariselkä', city: 'Saariselkä', body: "La commune d'Inari clôt l'année de ses 150 ans sur la place de Saariselkä, de 10 h à 23 h, avec un concert d'Ailu Valle." },
     it: { name: 'Festival di Natale di Saariselkä', city: 'Saariselkä', body: 'Il comune di Inari chiude il suo anno del 150º anniversario sulla piazza di Saariselkä, dalle 10:00 alle 23:00, con Ailu Valle sul palco.' },
     nl: { name: 'Kerstfestival Saariselkä', city: 'Saariselkä', body: 'De gemeente Inari sluit haar 150-jarige jubileumjaar af op het plein van Saariselkä, van 10:00 tot 23:00, met een optreden van Ailu Valle.' },
-    sv: { name: 'Julfestivalen i Saariselkä', city: 'Saariselkä', body: 'Inari kommun avslutar sitt 150-årsjubileum på torget i Saariselkä, 10:00–23:00, och Ailu Valle uppträder.' },
+    sv: { name: 'Julfestivalen i Saariselkä', city: 'Saariselkä', body: 'Inari kommun avslutar sitt 150-årsjubileum på torget i Saariselkä, 10:00⁠–⁠23:00, och Ailu Valle uppträder.' },
   } },
   // rukanordic.com: "Ruka Nordic - 27.-29.11.2026", "juhlii 25-vuotista taivaltaan"; aikataulu pe 18:15, la 17:30;
   // "Alueella on useita anniskelupisteitä" (16.10.2026).
@@ -308,7 +308,7 @@ const CALENDAR: CalendarEvent[] = [
   // Juutua klo 22, ohjelma Sajoksessa (16.10.2026).
   { id: 'ijahis-idja', start: '2027-08-20', end: '2027-08-21', t: {
     en: { name: 'Ijahis Idja Sámi Music Festival', city: 'Inari', body: 'Music by indigenous peoples at Sajos, the Sámi cultural centre, in August.' },
-    fi: { name: 'Ijahis Idja -saamelaismusiikkifestivaali', city: 'Inari', body: 'Alkuperäiskansojen musiikkia saamelaiskulttuurikeskus Sajoksessa elokuussa.' },
+    fi: { name: 'Ijahis Idja -saamelais\u00ADmusiikki\u00ADfestivaali', city: 'Inari', body: 'Alkuperäiskansojen musiikkia saamelaiskulttuurikeskus Sajoksessa elokuussa.' },
     de: { name: 'Ijahis Idja: Samisches Musikfestival', city: 'Inari', body: 'Musik indigener Völker im August im samischen Kulturzentrum Sajos.' },
     ja: { name: 'Ijahis Idjaサーミ音楽フェスティバル', city: 'イナリ', body: '8月に、サーミ文化センターSajosで先住民の音楽が演奏されます。' },
     es: { name: 'Festival de música sami Ijahis Idja', city: 'Inari', body: 'Música de pueblos indígenas en Sajos, el centro cultural sami, en agosto.' },
@@ -433,7 +433,7 @@ export function eventWhen(lang: Lang, id: string): string {
   if (next) return formatDays(lang, next.start, next.end);
   const p = PENDING.find((e) => e.id === id);
   const c = COPY[lang]?.events ?? COPY.en.events;
-  return p ? `${c.pendingH} · ${c.lastEdition}${labelSep(lang)}${formatDays(lang, p.lastStart, p.lastEnd)}` : '';
+  return p ? `${c.lastEdition}${labelSep(lang)}${formatDays(lang, p.lastStart, p.lastEnd)}` : '';
 }
 
 export { EVENTS, EVENT_COUNT, PENDING, todayLocalIso, pastFlags };

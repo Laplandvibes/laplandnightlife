@@ -136,7 +136,7 @@ export const CITIES: City[] = [
     pageTagline: 'Everything is within walking distance.',
     intro: "Rovaniemi's bars are in the centre along Koskikatu and the pedestrian street. Go to Cafe & Bar 21 for cocktails and Oluthuone for beer. Bull Bar shows sport. Roy Club is open every night until 04:30. You may have to queue at weekends, but weekdays are quiet.",
     venues: [
-      { name: 'Roy Club', type: 'Nightclub', note: 'A nightclub and karaoke bar. Open every night 22:00–04:30.' },
+      { name: 'Roy Club', type: 'Nightclub', note: 'A nightclub and karaoke bar. Open every night 22:00⁠–⁠04:30.' },
       { name: 'Bull Bar', type: 'Sports bar', note: 'Football and other sport on screen, a terrace and food.' },
       { name: 'Cafe & Bar 21', type: 'Cocktail bar', note: 'Cocktails and food in the centre.' },
       { name: 'Rovaniemen Oluthuone', type: 'Beer pub', note: 'Many beers on tap and a big terrace on the pedestrian street.' },
@@ -146,7 +146,7 @@ export const CITIES: City[] = [
     ],
     knowList: [
       'Koskikatu and the pedestrian street are next to each other. You do not need a taxi between bars.',
-      'Roy Club is open every night 22:00–04:30 and stops serving at 04:00.',
+      'Roy Club is open every night 22:00⁠–⁠04:30 and stops serving at 04:00.',
       'The number for Taxi Rovaniemi is 0600 14000. Uber works in the city too.',
       'If you want to see the northern lights, check the forecast before you go to a club.',
     ],
@@ -186,9 +186,9 @@ export const CITIES: City[] = [
     intro: "Two places in the village stay open late. In winter Local Pub Panimo is open until 02:00, and until 03:00 at weekends. Teerenpesä has a restaurant, a pub and a nightclub in one building. Kakslauttanen's glass-roofed Igloo Bar is outside the village, so book a ride.",
     venues: [
       { name: 'Igloo Bar', type: 'Glass-roof bar', note: "A glass-roofed bar in Kakslauttanen's West Village." },
-      { name: 'Local Pub Panimo', type: 'Pub', note: 'In winter open Sunday to Thursday 12:00–02:00, Friday and Saturday until 03:00. Karaoke, bingo and live music.' },
+      { name: 'Local Pub Panimo', type: 'Pub', note: 'In winter open Sunday to Thursday 12:00⁠–⁠02:00, Friday and Saturday until 03:00. Karaoke, bingo and live music.' },
       { name: 'Hotel Riekonlinna Bar', type: 'Hotel bar', note: 'A hotel lobby bar with a big fireplace.' },
-      { name: 'Teerenpesä', type: 'Pub and nightclub', note: 'A disco every night 21:00–01:30 in winter. The pub has pool, darts and burgers.' },
+      { name: 'Teerenpesä', type: 'Pub and nightclub', note: 'A disco every night 21:00⁠–⁠01:30 in winter. The pub has pool, darts and burgers.' },
     ],
     knowList: [
       'Teerenpesä has a disco every night until 01:30 in winter.',

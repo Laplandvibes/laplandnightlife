@@ -38,7 +38,7 @@ export default function AiraloAd({ sid = 'connectivity_esim', otsikko }: { sid?:
           <p className="mt-3 max-w-[62ch] text-[17px] leading-relaxed">{T.sub[lang]}</p>
         </div>
         <div>
-          <ul className="sk-pallot max-sm:hidden">
+          <ul className="sk-pallot yo-ei-puhelimella">
             {[T.etu1[lang], T.etu2[lang], T.etu3[lang]].map((e) => <li key={e}>{e}</li>)}
           </ul>
           <a

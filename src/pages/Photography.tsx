@@ -22,7 +22,7 @@ export default function Photography() {
       <PageSeo title={seo.title} description={seo.description} path={path} jsonLd={[articleSchema(seo.title, seo.description, path), pillarBreadcrumb(seo.h1, path)]} />
       <PageHero kuva={IMG.pillarPhotography} kohta="62% 50%" johdanto={c.heroIntro} />
 
-      <section className="ev-osio" style={{ ...taustat('jaa', 'jaa'), paddingTop: 0 }}>
+      <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
           <OsionOtsikko otsikko={h2.asetukset} />
           <Tietokortit
@@ -58,7 +58,7 @@ export default function Photography() {
         <div className="ev-sisus">
           <div className="sk-paneeli">
             <h2>{h2.tavat}</h2>
-            <ul className="sk-pallot lg:grid-cols-2 lg:gap-x-12">
+            <ul className="sk-pallot sk-pallot--2">
               <li><b>{c.e1L}</b> {c.e1}</li>
               <li><b>{c.e2L}</b> {c.e2}</li>
               <li><b>{c.e3L}</b> {c.e3}</li>

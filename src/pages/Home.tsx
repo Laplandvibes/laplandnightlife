@@ -101,7 +101,7 @@ export default function Home() {
           <ul className="ev-ruudukko ev-laatat ev-laatat--kaikki yo-kahdeksan">
             {CITIES.map((city, i) => (
               <li key={city.slug} className={i < 2 ? 'ev-leve' : undefined}>
-                <CityCard city={localizeCity(city, lang)} leve={i < 2} />
+                <CityCard city={localizeCity(city, lang)} sizes="(min-width: 1024px) 370px, 50vw" />
               </li>
             ))}
           </ul>

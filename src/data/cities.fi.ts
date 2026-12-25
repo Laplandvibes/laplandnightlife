@@ -34,13 +34,13 @@ const overlay: Record<string, CityOverlay> = {
       'Rovaniemen Oluthuone': { type: 'Olutravintola', note: 'Paljon hanaoluita ja iso terassi kävelykadulla.' },
       "Oliver's Corner": { type: 'Pubi', note: 'Pubi kävelykadulla.' },
       'Kansan Pubi': { type: 'Karaokepubi', note: 'Biljardia, pelejä ja karaokea.' },
-      'Roy Club': { type: 'Yökerho', note: 'Yökerho ja karaokebaari. Auki joka yö klo 22.00–4.30.' },
+      'Roy Club': { type: 'Yökerho', note: 'Yökerho ja karaokebaari. Auki joka yö klo 22.00⁠–⁠4.30.' },
       'Bull Bar': { type: 'Urheilubaari', note: 'Jalkapalloa ja muuta urheilua ruudulta, terassi ja ruokaa.' },
       'Kauppayhtiö': { type: 'Kahvila ja baari', note: 'Vanhoja huonekaluja, hampurilaisia ja cocktaileja.' },
     },
     knowList: [
       'Koskikatu ja kävelykatu ovat vierekkäin. Et tarvitse taksia baarien välillä.',
-      'Roy Club on auki joka yö klo 22.00–4.30, ja anniskelu päättyy klo 4.00.',
+      'Roy Club on auki joka yö klo 22.00⁠–⁠4.30, ja anniskelu päättyy klo 4.00.',
       'Taksi Rovaniemen numero on 0600 14000. Myös Uber toimii kaupungissa.',
       'Jos haluat nähdä revontulia, katso ennuste ennen kuin menet klubille.',
     ],
@@ -79,9 +79,9 @@ const overlay: Record<string, CityOverlay> = {
     pageTagline: 'Pieni kylä, pubi ja yökerho.',
     intro: 'Kylässä on kaksi paikkaa, jotka ovat auki myöhään. Local Pub Panimo on talvella auki klo 2.00 asti ja viikonloppuna klo 3.00 asti. Teerenpesässä on ravintola, pubi ja yökerho samassa talossa. Kakslauttasen lasikattoinen Igloo Bar on kylän ulkopuolella, joten varaa kyyti.',
     venues: {
-      'Local Pub Panimo': { type: 'Pubi', note: 'Talvella auki sunnuntaista torstaihin klo 12.00–2.00, perjantaina ja lauantaina klo 3.00 asti. Karaokea, bingoa ja livemusiikkia.' },
+      'Local Pub Panimo': { type: 'Pubi', note: 'Talvella auki sunnuntaista torstaihin klo 12.00⁠–⁠2.00, perjantaina ja lauantaina klo 3.00 asti. Karaokea, bingoa ja livemusiikkia.' },
       'Hotel Riekonlinna Bar': { type: 'Hotellibaari', note: 'Hotellin aulabaari, jossa on iso takka.' },
-      'Teerenpesä': { type: 'Pubi ja yökerho', note: 'Disko joka ilta klo 21.00–1.30 talvella. Pubissa on biljardia, tikkaa ja burgereita.' },
+      'Teerenpesä': { type: 'Pubi ja yökerho', note: 'Disko joka ilta klo 21.00⁠–⁠1.30 talvella. Pubissa on biljardia, tikkaa ja burgereita.' },
       'Igloo Bar': { type: 'Lasikattobaari', note: 'Lasikattoinen baari Kakslauttasen länsikylässä.' },
     },
     knowList: [

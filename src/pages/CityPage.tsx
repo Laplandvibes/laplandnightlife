@@ -194,7 +194,7 @@ export default function CityPage() {
         <div className="ev-sisus grid gap-5">
           <div className="sk-paneeli">
             <h2>{h2.tieto}</h2>
-            <ul className="sk-pallot md:grid-cols-2 md:gap-x-12">{city.knowList.map((k) => <li key={k}>{k}</li>)}</ul>
+            <ul className="sk-pallot sk-pallot--2">{city.knowList.map((k) => <li key={k}>{k}</li>)}</ul>
           </div>
           <div className="sk-paneeli">
             <h2>{h2.retket}</h2>

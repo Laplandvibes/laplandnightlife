@@ -20,7 +20,7 @@ export function Tietokortit({ rivit, palstat = 2, otsikko: Otsikko = 'h3' }: { r
 }
 
 /** Sivun viimeinen kehotus: otsikko, lause ja nappi samalla rivillä. */
-export function Kehotus({ otsikko, teksti, children }: { otsikko?: string; teksti: string; children: ReactNode }) {
+export function Kehotus({ otsikko, teksti, children }: { otsikko?: string; teksti: ReactNode; children: ReactNode }) {
   return (
     <section className="ev-osio" style={taustat('jaa', 'jaa')}>
       <div className="ev-sisus">

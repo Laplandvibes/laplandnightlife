@@ -79,9 +79,9 @@ const overlay: Record<string, CityOverlay> = {
     pageTagline: 'Ein kleines Dorf mit Pub und Nachtclub.',
     intro: 'Im Dorf haben zwei Lokale bis spät geöffnet. Der Local Pub Panimo ist im Winter bis 02:00 Uhr offen, am Wochenende bis 03:00 Uhr. Im Teerenpesä sind Restaurant, Pub und Nachtclub in einem Haus. Die Igloo Bar von Kakslauttanen mit ihrem Glasdach liegt außerhalb des Dorfes, buchen Sie also eine Fahrt.',
     venues: {
-      'Local Pub Panimo': { type: 'Pub', note: 'Im Winter von Sonntag bis Donnerstag 12:00–02:00 Uhr geöffnet, freitags und samstags bis 03:00 Uhr. Karaoke, Bingo und Livemusik.' },
+      'Local Pub Panimo': { type: 'Pub', note: 'Im Winter von Sonntag bis Donnerstag 12:00⁠–⁠02:00 Uhr geöffnet, freitags und samstags bis 03:00 Uhr. Karaoke, Bingo und Livemusik.' },
       'Hotel Riekonlinna Bar': { type: 'Hotelbar', note: 'Lobbybar des Hotels mit großem Kamin.' },
-      'Teerenpesä': { type: 'Pub und Nachtclub', note: 'Im Winter jeden Abend Disco, 21:00–01:30 Uhr. Im Pub gibt es Billard, Darts und Burger.' },
+      'Teerenpesä': { type: 'Pub und Nachtclub', note: 'Im Winter jeden Abend Disco, 21:00⁠–⁠01:30 Uhr. Im Pub gibt es Billard, Darts und Burger.' },
       'Igloo Bar': { type: 'Bar unter Glasdach', note: 'Bar mit Glasdach im West Village von Kakslauttanen.' },
     },
     knowList: [

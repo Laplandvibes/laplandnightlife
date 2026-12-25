@@ -36,13 +36,13 @@ const overlay: Record<string, CityOverlay> = {
       'Rovaniemen Oluthuone': { type: '啤酒馆', note: '生啤种类很多，步行街上有大露台。' },
       "Oliver's Corner": { type: '酒馆', note: '步行街上的酒馆。' },
       'Kansan Pubi': { type: '卡拉OK酒馆', note: '台球、游戏和卡拉OK。' },
-      'Roy Club': { type: '夜店', note: '夜店兼卡拉OK酒吧。每晚 22:00–04:30 营业。' },
+      'Roy Club': { type: '夜店', note: '夜店兼卡拉OK酒吧。每晚 22:00⁠–⁠04:30 营业。' },
       'Bull Bar': { type: '体育酒吧', note: '可以在屏幕上看足球和其他体育比赛，有露台，也供应餐食。' },
       'Kauppayhtiö': { type: '咖啡馆兼酒吧', note: '旧家具、汉堡和鸡尾酒。' },
     },
     knowList: [
       'Koskikatu 和步行街紧挨着。酒吧之间往来不需要出租车。',
-      'Roy Club 每晚 22:00–04:30 营业，04:00 停止售酒。',
+      'Roy Club 每晚 22:00⁠–⁠04:30 营业，04:00 停止售酒。',
       'Taksi Rovaniemi 的电话是 0600 14000。市内也可以用 Uber。',
       '想看极光的话，去夜店之前请先查看预报。',
     ],
@@ -83,9 +83,9 @@ const overlay: Record<string, CityOverlay> = {
     pageTagline: '一座小村子，有酒馆和夜店。',
     intro: '村里有两家店营业到很晚。Local Pub Panimo 冬天营业到 02:00，周末到 03:00。Teerenpesä 的餐厅、酒馆和夜店在同一栋楼里。Kakslauttanen 的 Igloo Bar 有玻璃屋顶，位于村外，请先订好车。',
     venues: {
-      'Local Pub Panimo': { type: '酒馆', note: '冬天周日至周四 12:00–02:00 营业，周五和周六营业到 03:00。有卡拉OK、宾果和现场音乐。' },
+      'Local Pub Panimo': { type: '酒馆', note: '冬天周日至周四 12:00⁠–⁠02:00 营业，周五和周六营业到 03:00。有卡拉OK、宾果和现场音乐。' },
       'Hotel Riekonlinna Bar': { type: '酒店酒吧', note: '酒店的大堂酒吧，有一个大壁炉。' },
-      'Teerenpesä': { type: '酒馆和夜店', note: '冬天每晚 21:00–01:30 有迪斯科。酒馆里有台球、飞镖和汉堡。' },
+      'Teerenpesä': { type: '酒馆和夜店', note: '冬天每晚 21:00⁠–⁠01:30 有迪斯科。酒馆里有台球、飞镖和汉堡。' },
       'Igloo Bar': { type: '玻璃顶酒吧', note: '玻璃屋顶酒吧，位于 Kakslauttanen 的 West Village。' },
     },
     knowList: [

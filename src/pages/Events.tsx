@@ -52,12 +52,12 @@ export default function Events() {
       ))}
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
-        <div className="ev-sisus yo-jako">
+        <div className="ev-sisus grid gap-5">
           {PENDING.length > 0 && (
             <div className="sk-paneeli">
               <h2>{h2.odottaa}</h2>
               <p className="text-[16.5px] leading-relaxed">{c.pendingBody}</p>
-              <ul className="sk-pallot mt-4">
+              <ul className="sk-pallot sk-pallot--3">
                 {PENDING.map((p) => (
                   <li key={p.id}>
                     <b>{p.t[lang].name}</b>, {p.t[lang].city}<br />
@@ -67,10 +67,12 @@ export default function Events() {
               </ul>
             </div>
           )}
-          <div className="sk-paneeli flex flex-col items-start">
-            <h2>{h2.liput}</h2>
-            <p className="text-[16.5px] leading-relaxed">{c.ticketsBody}</p>
-            <a href="https://go.laplandvibes.com/go/ticketmaster?sid=events_tickets_fi" target="_blank" rel="sponsored nofollow noopener" className="ev-nappi mt-5">
+          <div className="sk-paneeli flex flex-col items-start gap-5 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
+            <div>
+              <h2>{h2.liput}</h2>
+              <p className="max-w-[80ch] text-[16.5px] leading-relaxed">{c.ticketsBody}</p>
+            </div>
+            <a href="https://go.laplandvibes.com/go/ticketmaster?sid=events_tickets_fi" target="_blank" rel="sponsored nofollow noopener" className="ev-nappi shrink-0">
               {ilmanNuolta(c.ticketsCta)}<Nuoli suunta="ulos" />
             </a>
           </div>

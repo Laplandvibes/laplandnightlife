@@ -15,7 +15,7 @@ const overlay: Record<string, CityOverlay> = {
     knowList: [
       'Il n’y a pas de voitures sur Rotuaari, et les bars sont accessibles à pied.',
       'Pendant les festivals d’été, il n’y a plus de chambres libres, réservez donc à temps.',
-      "Les bars cessent de servir de l’alcool à 1 h 30 s’ils n’ont pas de prolongation. L’heure la plus tardive est 4 h.",
+      "Les bars cessent de servir de l’alcool à 1 h 30 s’ils n’ont pas de prolongation. L’heure la plus tardive est 4 h.",
       'Le dimanche, vous pouvez vous installer dans les cafés autour de Rotuaari.',
     ],
     quickFacts: {

@@ -58,7 +58,7 @@ const ja = {
   },
   nightclubs: {
     heroIntro: '大きなクラブはレヴィにあります。ロヴァニエミとオウルには、一年中ナイトクラブがあります。ほかの町では、ホテルのバーやパブで夜を過ごします。', tier1Where: 'レヴィ', tier1Body: 'Hullu Poro Areenaは1,700人を収容し、10のバーがあります。ライブのある夜に営業します。入場は18歳以上です。', tier2Where: 'オウル · ロヴァニエミ', tier2Body: 'オウルのバーは、歩行者専用通りRotuaariの周りにあります。ロヴァニエミのRoy Clubは毎晩22:00〜04:30に営業しています。', tier3Where: 'イヴァロ', tier3Body: 'Hotel Ivaloにはロビーバーとレストランがあります。Hotel Kultahippuにはパブがあります。イヴァロにナイトクラブはありません。', tier4Where: 'サーリセルカ · ユッラス · ルオスト', tier4Body: '踊れる店が1、2軒ある町です。サーリセルカはTeerenpesä、ユッラスはPirtukellari、ルオストはKarhuです。',
-    tVenue: '会場', tCity: '都市', tOpen: '営業日',
+    tVenue: '店', tCity: '町', tOpen: '営業日',
     gygBody: 'オーロラツアー、スノーモービル、犬ぞりがあります。スノーモービルを運転する前に、お酒を飲まないでください。基準値は0.5パーミルです。',
     ctaBody: 'ホテルがクラブの近くにあれば、夜にタクシーはいりません。',
     ctaBtn: 'ホテルを見る →',

@@ -132,8 +132,13 @@ export const vali = ([a, b]: number[], lang: Lang): string => `${kello(a, lang)}
 /** "Saaristonkatu 12, 90100 Oulu": osoite ilman maata. */
 export const lyhytOsoite = (osoite?: string): string | undefined => osoite?.replace(/,\s*Finland$/i, '').trim() || undefined;
 
-/** Osoite Googlesta tai paikan omalta sivulta. */
-export const paikanOsoite = (slug: string, nimi: string): string | undefined => lyhytOsoite(paikanTiedot(slug, nimi)?.address) ?? OSOITTEET[`${slug}|${nimi}`];
+/** Osoite Googlesta tai paikan omalta sivulta: katu ja postitoimipaikka ilman numeroa. Sivun oma paikkakunta jää pois ("Maakuntakatu 24"). */
+export function paikanOsoite(slug: string, nimi: string): string | undefined {
+  const [katu, ...loput] = (lyhytOsoite(paikanTiedot(slug, nimi)?.address) ?? OSOITTEET[`${slug}|${nimi}`] ?? '').split(/,\s*/);
+  if (!katu) return undefined;
+  const paikka = loput.join(', ').replace(/^\d{5}\s*/, '');
+  return paikka && paikka !== nimiLauseessa(slug, 'en') ? `${katu}, ${paikka}` : katu;
+}
 
 /** Karttalinkki: paikan oma Google-merkintä, sen puuttuessa haku nimellä ja osoitteella (`haku` = ei varma merkintä). */
 export function karttalinkki(slug: string, nimi: string): { href: string; haku: boolean } {

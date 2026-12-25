@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom';
 import { creditFor, type PhotoCredit as Credit } from '../data/photoCredits';
 import { useLang, type Lang } from '../i18n/useLang';
 import { altTeksti } from '../locales/alt';
+import { seoTeksti } from '../locales/seo';
 import AffiliateDisclosure from './AffiliateDisclosure';
 
 /**
@@ -52,7 +53,7 @@ export function PhotoCreditList({ etusivulla = false }: { etusivulla?: boolean }
   const rivit = (reg?.keys ?? [])
     .map((k) => creditFor(k))
     .filter((c): c is Credit => !!c && !nahty.has(c.sourceUrl) && !!nahty.add(c.sourceUrl));
-  const kumppanit = !EI_KUMPPANEITA.test(pathname);
+  const kumppanit = !EI_KUMPPANEITA.test(pathname) && !!seoTeksti(pathname).h1; // virhesivulla ei ole kumppanilinkkejä
   if (!rivit.length && !kumppanit) return null;
   const vali = lang === 'ja' || lang === 'zh-CN' ? '、' : ', ';
   return (

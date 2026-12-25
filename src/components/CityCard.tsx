@@ -7,13 +7,13 @@ import { Nuoli } from './evOsat';
 import Kuva from './Kuva';
 
 /** Paikkakuntakortti: kuva, nimi ja yksi lause. Koko kortti on linkki. */
-export default function CityCard({ city, otsikko: Otsikko = 'h3', leve = false }: { city: City; otsikko?: 'h2' | 'h3'; leve?: boolean }) {
+export default function CityCard({ city, otsikko: Otsikko = 'h3', leve = false, sizes }: { city: City; otsikko?: 'h2' | 'h3'; leve?: boolean; sizes?: string }) {
   const lang = useLang();
   const to = useLocalePath();
   return (
     <Link to={to(`/city/${city.slug}`)} className="ev-kortti">
       <div className="ev-kortti-kuva">
-        <Kuva src={city.img} kohta={city.kohta} sizes={leve ? '(min-width: 1024px) 370px, 100vw' : '(min-width: 1024px) 350px, 50vw'} />
+        <Kuva src={city.img} kohta={city.kohta} sizes={sizes ?? (leve ? '(min-width: 1024px) 370px, 100vw' : '(min-width: 1024px) 350px, 50vw')} />
       </div>
       <div className="ev-kortti-teksti">
         <Otsikko>{localizedCityName(city, lang)}</Otsikko>

@@ -5,6 +5,7 @@ import PageSeo from '../components/PageSeo';
 import { Tietokortit } from '../components/Tietokortit';
 import { OsionOtsikko, taustat } from '../components/evOsat';
 import { useLang, useLocalePath } from '../i18n/useLang';
+import { ilmanNuolta } from '../lib/teksti';
 import { COPY } from '../locales/copy';
 import { useSeo } from '../locales/seo';
 
@@ -20,7 +21,7 @@ export default function Tips() {
       <PageSeo title={seo.title} description={seo.description} path={to('/tips')} />
       <PageHero kuva="/images/ilta/rovaniemi-taksi.webp" kohta="50% 55%" johdanto={c.heroIntro} />
 
-      <section className="ev-osio" style={{ ...taustat('jaa', 'jaa'), paddingTop: 0 }}>
+      <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
           <OsionOtsikko otsikko={h2.seitseman} />
           <div>
@@ -52,7 +53,7 @@ export default function Tips() {
               { h: c.r4H, p: c.r4Body },
             ]}
           />
-          <p className="yo-lahde">{c.footer} <Link to={to('/terms')} className="sk-linkki">{c.footerLink}</Link></p>
+          <p className="yo-lahde">{c.footer} <Link to={to('/terms')} className="sk-linkki">{ilmanNuolta(c.footerLink)}</Link></p>
         </div>
       </section>
     </div>
