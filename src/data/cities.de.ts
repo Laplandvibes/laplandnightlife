@@ -323,8 +323,8 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Ostlappland',
     blurb: 'Mitten im Nirgendwo. Finnlands ruhigstes Skigebiet.',
     pageTagline: 'Mitten im Nirgendwo.',
-    intro: '3 300 Einwohner und eine Skipiste. Der Slogan des Ortes lautet wörtlich „In the Middle of Nowhere“, und er ist als Kompliment gemeint. Am längsten hat der Majan Pubi im Ravintola Sallan Maja geöffnet: freitags 22–04, samstags 22–02 und manchmal bis 04 Uhr. Außerhalb des Winters: Stille. Die augenzwinkernde „Salla 2032“-Winterspiele-Kampagne brachte den Ort auf die Landkarte. Die Szene selbst blieb gleich. Kommen Sie nicht wegen der Clubs.',
-    metaDescription: 'Mitten im Nirgendwo. 3 300 Einwohner und eine Skipiste. Finnlands ruhigstes Skigebiet.',
+    intro: '3 300 Einwohner und ein Skigebiet mit 15 Pisten. Der Slogan des Ortes lautet wörtlich „In the Middle of Nowhere“, und er ist als Kompliment gemeint. Am längsten hat der Majan Pubi im Ravintola Sallan Maja geöffnet: freitags 22–04, samstags 22–02 und manchmal bis 04 Uhr. Außerhalb des Winters: Stille. Die augenzwinkernde „Salla 2032“-Winterspiele-Kampagne brachte den Ort auf die Landkarte. Die Szene selbst blieb gleich. Kommen Sie nicht wegen der Clubs.',
+    metaDescription: 'In Salla trifft man sich abends im Restaurant Sallan Maja, am Wochenende mit Karaoke und Brettspielen. Die Gemeinde hat 3.300 Einwohner.',
     venues: {
       'Ravintola Sallan Maja': { type: 'Restaurant + Pub', note: 'Im Majan Pubi gibt es Karaoke und Brettspiele: geöffnet Fr 22–04 und Sa 22–02 (manchmal bis 04), ab 22:00 Uhr nur für Gäste ab 18 Jahren.' },
       'Salla Wilderness Park': { type: 'Tages-Location', note: 'Mittagessen + Tagescafé für Parkbesucher.' },
