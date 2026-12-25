@@ -529,3 +529,4 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 
 /* Tekijärivin tausta ulottuu alaosan lumihangen alle: sivun lopussa ei ole vaaleaa raitaa. */
 .lv-light > .sk-loppu:last-child { margin-bottom: calc(-1 * var(--hanki, 0px)); padding-bottom: calc(28px + var(--hanki, clamp(30px, 4.4vw, 64px))); }
+.yo-laki .font-mono { overflow-wrap: anywhere; }

@@ -1,8 +1,8 @@
 import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from 'react';
 import { useLocation } from 'react-router-dom';
-import { creditFor, photoKey, type PhotoCredit as Credit } from '../data/photoCredits';
-import { PHOTO_ALT_I18N } from '../data/photoAltI18n';
+import { creditFor, type PhotoCredit as Credit } from '../data/photoCredits';
 import { useLang, type Lang } from '../i18n/useLang';
+import { altTeksti } from '../locales/alt';
 import AffiliateDisclosure from './AffiliateDisclosure';
 
 /**
@@ -33,15 +33,9 @@ export function CreditsProvider({ children }: { children: ReactNode }) {
   return <KuvatCtx.Provider value={value}>{children}</KuvatCtx.Provider>;
 }
 
-/** Avaimet normalisoidaan: version-images.mjs kirjoittaa `?v=`-version myös tämän taulun avaimiin. */
-const ALT_BY_KEY = Object.fromEntries(Object.entries(PHOTO_ALT_I18N).map(([k, v]) => [photoKey(k), v]));
-
 /** Kuvan kuvaus sivun kielellä, tai annettu varateksti. */
-export function photoAlt(src: string | null | undefined, fallback: string, lang?: Lang): string {
-  const oma = ALT_BY_KEY[photoKey(src)] as Partial<Record<Lang, string>> | undefined;
-  const c = creditFor(src);
-  if (lang && lang !== 'en' && oma?.[lang]) return oma[lang] as string;
-  return c?.alt ?? oma?.en ?? fallback;
+export function photoAlt(src: string | null | undefined, fallback: string, lang: Lang = 'en'): string {
+  return (lang === 'en' ? creditFor(src)?.alt : undefined) ?? altTeksti(src, lang) ?? creditFor(src)?.alt ?? fallback;
 }
 
 const ETUSIVU = /^\/(?:(?:fi|de|ja|es|br|cn|kr|fr|it|nl|sv)\/?)?$/;

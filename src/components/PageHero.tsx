@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { useSeo } from '../locales/seo';
-import Kuva from './Kuva';
+import Kuva, { ylakuvanKoko } from './Kuva';
 import PageBreadcrumb from './PageBreadcrumb';
 
 /**
@@ -14,7 +14,7 @@ export default function PageHero({ kuva, kohta, johdanto, children }: { kuva: st
       <div className="ev-sisus">
         <div className="sk-hero-kortti">
           <div className="sk-hero-kuva">
-            <Kuva src={kuva} kohta={kohta} eager sizes="(min-width: 1024px) 790px, 100vw" />
+            <Kuva src={kuva} kohta={kohta} eager sizes={ylakuvanKoko(kuva)} />
           </div>
           <div className="sk-levy">
             <div className="sk-murut"><PageBreadcrumb /></div>

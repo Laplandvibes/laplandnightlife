@@ -51,6 +51,7 @@ const en = {
       leadP1: 'Oulu and Rovaniemi have nightclubs all year. Levi, Ylläs and Ruka are busy in the ski season. In Saariselkä, Luosto and Inari evenings are spent in hotels and small pubs.',
       leadP2: 'The order shows where bars are open most often. A small town can rank above a big ski resort if its bar opens every week of the year.',
       leadP3: 'Small towns may have only one bar. The page tells you if there is no nightclub.',
+      leadP4: 'The table shows which bar stays open latest in a normal week. The time comes from Google or the bar’s own website. If there is no time, ask the bar or the hotel.',
     },
     nightclubs: {
       heroIntro: 'The big club is in Levi. Rovaniemi and Oulu have nightclubs all year. Elsewhere you spend the evening in a hotel bar or a pub.', tier1Where: 'Levi', tier1Body: 'Hullu Poro Areena holds 1,700 people and has ten bars. It opens on gig nights. The age limit is 18.', tier2Where: 'Oulu · Rovaniemi', tier2Body: "In Oulu the bars are around the Rotuaari pedestrian street. In Rovaniemi Roy Club is open every night from 22:00 to 04:30.", tier3Where: 'Ivalo', tier3Body: 'Hotel Ivalo has a lobby bar and a restaurant. Hotel Kultahippu has a pub. There is no nightclub in Ivalo.', tier4Where: 'Saariselkä · Ylläs · Luosto', tier4Body: 'These have one or two places to dance. In Saariselkä it is Teerenpesä, in Ylläs Pirtukellari and in Luosto Karhu.',

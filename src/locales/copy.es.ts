@@ -54,6 +54,7 @@ const es = {
     leadP1: 'En Oulu y Rovaniemi hay discotecas todo el año. En Levi, Ylläs y Ruka hay ambiente en la temporada de esquí. En Saariselkä, Luosto e Inari la vida nocturna está en los hoteles y en pubs pequeños.',
     leadP2: 'El orden indica dónde abren los bares con más frecuencia. Una ciudad pequeña puede estar por encima de una gran estación de esquí si su bar abre todas las semanas del año.',
     leadP3: 'En las localidades pequeñas puede haber un solo bar. La página indica si no hay discoteca.',
+    leadP4: 'La tabla muestra qué bar cierra más tarde en una semana normal. La hora procede de Google o de la web del bar. Si no aparece, pregunte en el bar o en el hotel.',
   },
   nightclubs: {
     heroIntro: 'El club grande está en Levi. En Rovaniemi y Oulu hay discotecas todo el año. En los demás lugares se sale al bar de un hotel o a un pub.', tier1Where: 'Levi', tier1Body: 'En Hullu Poro Areena caben 1.700 personas y hay diez bares. Abre las noches de concierto. La edad mínima es de 18 años.', tier2Where: 'Oulu · Rovaniemi', tier2Body: 'En Oulu los bares están alrededor de la calle peatonal Rotuaari. En Rovaniemi, Roy Club abre todas las noches de 22:00 a 04:30.', tier3Where: 'Ivalo', tier3Body: 'El Hotel Ivalo tiene un bar en el vestíbulo y un restaurante. El Hotel Kultahippu tiene un pub. En Ivalo no hay discoteca.', tier4Where: 'Saariselkä · Ylläs · Luosto', tier4Body: 'En estas localidades hay uno o dos sitios para bailar. En Saariselkä es Teerenpesä, en Ylläs es Pirtukellari y en Luosto es Karhu.',

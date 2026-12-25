@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react';
 import { Link } from 'react-router-dom';
 import AiraloAd from '../components/AiraloAd';
 import { AppPromoHero } from '../components/AppPromo';
@@ -22,12 +23,11 @@ import { useLang, useLocalePath } from '../i18n/useLang';
 import { ilmanNuolta } from '../lib/teksti';
 import { COPY } from '../locales/copy';
 import { useSeo } from '../locales/seo';
-import HomeAdSlots from '../shared/HomeAdSlots';
-import PartnerSlot from '../shared/PartnerSlot';
-import ProductRail, { type RailLang } from '../shared/ads/ProductRail';
-import makiaPicks from '../shared/ads/data/makiaPicks';
-import makiaRail from '../shared/ads/rails/makia';
 
+/** Mainospaikkojen koodi ladataan vain, kun paikka on myyty, ja tuoterivi vasta muun sivun jälkeen. */
+const HomeAdSlots = lazy(() => import('../shared/HomeAdSlots'));
+const PartnerSlot = lazy(() => import('../shared/PartnerSlot'));
+const Tuoterivi = lazy(() => import('../components/Tuoterivi'));
 
 export default function Home() {
   const lang = useLang();
@@ -59,6 +59,7 @@ export default function Home() {
   ];
   const tapahtumat = upcomingEvents(lang, 6);
   const paakumppani = AD_SLOTS.mainPartner ?? AD_SLOTS.sponsors?.[0] ?? null;
+  const kortitMyyty = [...(AD_SLOTS.cards ?? []), ...(AD_SLOTS.sponsors ?? []).slice(1)].some(Boolean);
 
   return (
     <>
@@ -88,10 +89,10 @@ export default function Home() {
       {/* Myyty pääkumppani näkyy heti ylhäällä. Tyhjää paikkaa ei näytetä kävijälle. */}
       {paakumppani && (
         <div className="ev-osio" style={taustat('lumi', 'lumi')}>
-          <div className="ev-sisus"><PartnerSlot partner={paakumppani} variant="banner" locale={lang} surface="light" /></div>
+          <div className="ev-sisus"><Suspense fallback={null}><PartnerSlot partner={paakumppani} variant="banner" locale={lang} surface="light" /></Suspense></div>
         </div>
       )}
-      <HomeAdSlots config={AD_SLOTS} locale={lang} surface="light" />
+      {kortitMyyty && <Suspense fallback={null}><HomeAdSlots config={AD_SLOTS} locale={lang} surface="light" /></Suspense>}
 
       <section className="ev-osio" style={taustat('lumi', 'jaa')}>
         <div className="ev-sisus">
@@ -155,9 +156,7 @@ export default function Home() {
         <div className="ev-sisus">
           <OsionOtsikko otsikko={h2.yhteys} />
           <AiraloAd sid="home_connectivity" otsikko={h2.airalo} />
-          <div className="mt-10 empty:hidden">
-            <ProductRail partner={makiaRail} snapshot={makiaPicks} lang={lang as RailLang} sid="home_helsinki_wear" variant="light" />
-          </div>
+          <div className="mt-10 empty:hidden"><Suspense fallback={null}><Tuoterivi /></Suspense></div>
         </div>
       </section>
 

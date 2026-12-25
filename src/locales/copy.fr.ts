@@ -60,6 +60,7 @@ const fr = {
     leadP1: 'Oulu et Rovaniemi ont des boîtes de nuit toute l’année. Levi, Ylläs et Ruka s’animent pendant la saison de ski. À Saariselkä, Luosto et Inari, on passe la soirée dans les hôtels et les petits pubs.',
     leadP2: 'L’ordre indique où les bars sont ouverts le plus souvent. Une petite ville peut passer devant une grande station de ski si son bar ouvre chaque semaine, toute l’année.',
     leadP3: 'Dans les petites localités, il n’y a parfois qu’un seul bar. S’il n’y a pas de boîte de nuit, la page le précise.',
+    leadP4: 'Le tableau indique quel bar ferme le plus tard une semaine normale. L’heure vient de Google ou du site du bar. Si elle manque, demandez au bar ou à l’hôtel.',
   },
   nightclubs: {
     ...en.nightclubs,

@@ -52,6 +52,7 @@ const fi = {
       leadP1: 'Oulussa ja Rovaniemellä on yökerhoja ympäri vuoden. Levillä, Ylläksellä ja Rukalla menoa on hiihtokaudella. Saariselällä, Luostolla ja Inarissa illat vietetään hotelleissa ja pienissä pubeissa.',
       leadP2: 'Järjestys kertoo, missä baari on auki useimmin. Pieni kaupunki voi olla isoa hiihtokeskusta ylempänä, jos sen baari on auki joka viikko ympäri vuoden.',
       leadP3: 'Pienillä paikkakunnilla voi olla vain yksi baari. Sivulla kerrotaan, jos yökerhoa ei ole.',
+      leadP4: 'Taulukosta näet, mikä baari on auki myöhimpään tavallisena viikkona. Aika tulee Googlesta tai baarin omalta sivulta. Jos aikaa ei ole, kysy se baarista tai hotellista.',
     },
     nightclubs: {
       heroIntro: 'Iso klubi on Levillä. Rovaniemellä ja Oulussa on yökerhoja ympäri vuoden. Muualla ilta vietetään hotellin baarissa tai pubissa.', tier1Where: 'Levi', tier1Body: 'Hullu Poro Areenaan mahtuu 1 700 ihmistä, ja siellä on kymmenen baaria. Se on auki keikkailtoina. Ikäraja on 18.', tier2Where: 'Oulu · Rovaniemi', tier2Body: 'Oulussa baarit ovat Rotuaarin kävelykadun ympärillä. Rovaniemellä Roy Club on auki joka yö klo 22.00–4.30.', tier3Where: 'Ivalo', tier3Body: 'Hotel Ivalossa on aulabaari ja ravintola. Hotel Kultahipussa on pubi. Yökerhoa Ivalossa ei ole.', tier4Where: 'Saariselkä · Ylläs · Luosto', tier4Body: 'Näissä on yksi tai kaksi paikkaa, joissa voi tanssia. Saariselällä se on Teerenpesä, Ylläksellä Pirtukellari ja Luostolla Karhu.',

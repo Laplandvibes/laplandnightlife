@@ -1,5 +1,6 @@
 import { useLocation } from 'react-router-dom';
 import type { Lang } from '../i18n/useLang';
+import { lataaAlt } from './alt';
 import en from './seo/en.json';
 
 /**
@@ -36,7 +37,8 @@ export const onSeoLadattu = (lang: Lang): boolean => !!TEKSTIT[lang];
 export async function lataaSeo(lang: Lang): Promise<void> {
   const lataa = LATAAJAT[lang];
   if (TEKSTIT[lang] || !lataa) return;
-  TEKSTIT[lang] = (await lataa()).default as Kartta;
+  const [seo] = await Promise.all([lataa(), lataaAlt(lang)]);
+  TEKSTIT[lang] = seo.default as Kartta;
 }
 
 const KIELI: Record<string, Lang> = {

@@ -60,6 +60,7 @@ const nl = {
     leadP1: 'In Oulu en Rovaniemi zijn er het hele jaar nachtclubs. In Levi, Ylläs en Ruka is er in het skiseizoen veel te doen. In Saariselkä, Luosto en Inari brengt men de avond door in hotels en kleine pubs.',
     leadP2: 'De volgorde laat zien waar de bars het vaakst open zijn. Een kleine plaats kan boven een groot skigebied staan als de bar er het hele jaar elke week open is.',
     leadP3: 'In kleine plaatsen is er soms maar één bar. Als er geen nachtclub is, staat dat op de pagina.',
+    leadP4: 'In de tabel ziet u welke bar in een gewone week het langst open is. De tijd komt van Google of van de website van de bar. Staat er geen tijd, vraag het dan bij de bar of het hotel.',
   },
   nightclubs: {
     ...en.nightclubs,

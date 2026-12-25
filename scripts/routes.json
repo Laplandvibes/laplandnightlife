@@ -16,7 +16,8 @@
     "ogCard": {
       "hero": "/images/hero/cities-rovaniemi-bridge.webp",
       "line": "Going out in Rovaniemi, Levi and Oulu"
-    }
+    },
+    "harvestMinLen": 24
   },
   {
     "path": "/nightclubs",
@@ -39,7 +40,8 @@
     "ogCard": {
       "hero": "/images/drive/iceCastle.webp",
       "line": "Glass-roof bars and ice bars"
-    }
+    },
+    "harvestMinLen": 24
   },
   {
     "path": "/events",
@@ -49,7 +51,11 @@
     "ogCard": {
       "hero": "/images/drive/eventRockFestival.webp",
       "line": "Festivals and gigs, month by month"
-    }
+    },
+    "harvestMinLen": 24,
+    "harvestFiles": [
+      "src/data/events.ts"
+    ]
   },
   {
     "path": "/new-year",
@@ -64,7 +70,8 @@
   {
     "path": "/photography",
     "copyKey": "photo",
-    "fallbackTitle": "Night Photography in Lapland"
+    "fallbackTitle": "Night Photography in Lapland",
+    "harvestMinLen": 24
   },
   {
     "path": "/summer-nights",
@@ -74,7 +81,8 @@
   {
     "path": "/tips",
     "copyKey": "tips",
-    "fallbackTitle": "Going Out in Lapland: Tips & Etiquette"
+    "fallbackTitle": "Going Out in Lapland: Tips & Etiquette",
+    "harvestMinLen": 24
   },
   {
     "path": "/privacy",
@@ -100,141 +108,239 @@
   {
     "path": "/city/oulu",
     "fallbackTitle": "Oulu Nightlife & Bars",
-    "harvestRecord": {
-      "file": "src/data/cities.{lang}.ts",
-      "key": "oulu",
-      "baseFile": "src/data/cities.ts",
-      "by": "slug"
-    }
+    "harvestRecord": [
+      {
+        "file": "src/data/cities.{lang}.ts",
+        "key": "oulu",
+        "baseFile": "src/data/cities.ts",
+        "by": "slug"
+      },
+      {
+        "file": "src/locales/copy.{lang}.ts",
+        "key": "cityPage"
+      }
+    ],
+    "harvestMinLen": 24
   },
   {
     "path": "/city/rovaniemi",
     "fallbackTitle": "Rovaniemi Nightlife & Bars",
-    "harvestRecord": {
-      "file": "src/data/cities.{lang}.ts",
-      "key": "rovaniemi",
-      "baseFile": "src/data/cities.ts",
-      "by": "slug"
-    }
+    "harvestRecord": [
+      {
+        "file": "src/data/cities.{lang}.ts",
+        "key": "rovaniemi",
+        "baseFile": "src/data/cities.ts",
+        "by": "slug"
+      },
+      {
+        "file": "src/locales/copy.{lang}.ts",
+        "key": "cityPage"
+      }
+    ],
+    "harvestMinLen": 24
   },
   {
     "path": "/city/levi",
     "fallbackTitle": "Levi Nightlife & Après-Ski Bars",
-    "harvestRecord": {
-      "file": "src/data/cities.{lang}.ts",
-      "key": "levi",
-      "baseFile": "src/data/cities.ts",
-      "by": "slug"
-    }
+    "harvestRecord": [
+      {
+        "file": "src/data/cities.{lang}.ts",
+        "key": "levi",
+        "baseFile": "src/data/cities.ts",
+        "by": "slug"
+      },
+      {
+        "file": "src/locales/copy.{lang}.ts",
+        "key": "cityPage"
+      }
+    ],
+    "harvestMinLen": 24
   },
   {
     "path": "/city/saariselka",
     "fallbackTitle": "Saariselkä Nightlife & Bars",
-    "harvestRecord": {
-      "file": "src/data/cities.{lang}.ts",
-      "key": "saariselka",
-      "baseFile": "src/data/cities.ts",
-      "by": "slug"
-    }
+    "harvestRecord": [
+      {
+        "file": "src/data/cities.{lang}.ts",
+        "key": "saariselka",
+        "baseFile": "src/data/cities.ts",
+        "by": "slug"
+      },
+      {
+        "file": "src/locales/copy.{lang}.ts",
+        "key": "cityPage"
+      }
+    ],
+    "harvestMinLen": 24
   },
   {
     "path": "/city/inari",
     "fallbackTitle": "Inari Nightlife & Bars",
-    "harvestRecord": {
-      "file": "src/data/cities.{lang}.ts",
-      "key": "inari",
-      "baseFile": "src/data/cities.ts",
-      "by": "slug"
-    }
+    "harvestRecord": [
+      {
+        "file": "src/data/cities.{lang}.ts",
+        "key": "inari",
+        "baseFile": "src/data/cities.ts",
+        "by": "slug"
+      },
+      {
+        "file": "src/locales/copy.{lang}.ts",
+        "key": "cityPage"
+      }
+    ],
+    "harvestMinLen": 24
   },
   {
     "path": "/city/kemi",
     "fallbackTitle": "Kemi Nightlife & Bars",
-    "harvestRecord": {
-      "file": "src/data/cities.{lang}.ts",
-      "key": "kemi",
-      "baseFile": "src/data/cities.ts",
-      "by": "slug"
-    }
+    "harvestRecord": [
+      {
+        "file": "src/data/cities.{lang}.ts",
+        "key": "kemi",
+        "baseFile": "src/data/cities.ts",
+        "by": "slug"
+      },
+      {
+        "file": "src/locales/copy.{lang}.ts",
+        "key": "cityPage"
+      }
+    ],
+    "harvestMinLen": 24
   },
   {
     "path": "/city/yllas",
     "fallbackTitle": "Ylläs Nightlife & Après-Ski Bars",
-    "harvestRecord": {
-      "file": "src/data/cities.{lang}.ts",
-      "key": "yllas",
-      "baseFile": "src/data/cities.ts",
-      "by": "slug"
-    }
+    "harvestRecord": [
+      {
+        "file": "src/data/cities.{lang}.ts",
+        "key": "yllas",
+        "baseFile": "src/data/cities.ts",
+        "by": "slug"
+      },
+      {
+        "file": "src/locales/copy.{lang}.ts",
+        "key": "cityPage"
+      }
+    ],
+    "harvestMinLen": 24
   },
   {
     "path": "/city/ruka",
     "fallbackTitle": "Ruka Nightlife & Après-Ski Bars",
-    "harvestRecord": {
-      "file": "src/data/cities.{lang}.ts",
-      "key": "ruka",
-      "baseFile": "src/data/cities.ts",
-      "by": "slug"
-    }
+    "harvestRecord": [
+      {
+        "file": "src/data/cities.{lang}.ts",
+        "key": "ruka",
+        "baseFile": "src/data/cities.ts",
+        "by": "slug"
+      },
+      {
+        "file": "src/locales/copy.{lang}.ts",
+        "key": "cityPage"
+      }
+    ],
+    "harvestMinLen": 24
   },
   {
     "path": "/city/pyha-luosto",
     "fallbackTitle": "Pyhä-Luosto Nightlife & Bars",
-    "harvestRecord": {
-      "file": "src/data/cities.{lang}.ts",
-      "key": "pyha-luosto",
-      "baseFile": "src/data/cities.ts",
-      "by": "slug"
-    }
+    "harvestRecord": [
+      {
+        "file": "src/data/cities.{lang}.ts",
+        "key": "pyha-luosto",
+        "baseFile": "src/data/cities.ts",
+        "by": "slug"
+      },
+      {
+        "file": "src/locales/copy.{lang}.ts",
+        "key": "cityPage"
+      }
+    ],
+    "harvestMinLen": 24
   },
   {
     "path": "/city/sodankyla",
     "fallbackTitle": "Sodankylä Nightlife & Bars",
-    "harvestRecord": {
-      "file": "src/data/cities.{lang}.ts",
-      "key": "sodankyla",
-      "baseFile": "src/data/cities.ts",
-      "by": "slug"
-    }
+    "harvestRecord": [
+      {
+        "file": "src/data/cities.{lang}.ts",
+        "key": "sodankyla",
+        "baseFile": "src/data/cities.ts",
+        "by": "slug"
+      },
+      {
+        "file": "src/locales/copy.{lang}.ts",
+        "key": "cityPage"
+      }
+    ],
+    "harvestMinLen": 24
   },
   {
     "path": "/city/kittila",
     "fallbackTitle": "Kittilä Nightlife & Bars",
-    "harvestRecord": {
-      "file": "src/data/cities.{lang}.ts",
-      "key": "kittila",
-      "baseFile": "src/data/cities.ts",
-      "by": "slug"
-    }
+    "harvestRecord": [
+      {
+        "file": "src/data/cities.{lang}.ts",
+        "key": "kittila",
+        "baseFile": "src/data/cities.ts",
+        "by": "slug"
+      },
+      {
+        "file": "src/locales/copy.{lang}.ts",
+        "key": "cityPage"
+      }
+    ],
+    "harvestMinLen": 24
   },
   {
     "path": "/city/ivalo",
     "fallbackTitle": "Ivalo Nightlife & Bars",
-    "harvestRecord": {
-      "file": "src/data/cities.{lang}.ts",
-      "key": "ivalo",
-      "baseFile": "src/data/cities.ts",
-      "by": "slug"
-    }
+    "harvestRecord": [
+      {
+        "file": "src/data/cities.{lang}.ts",
+        "key": "ivalo",
+        "baseFile": "src/data/cities.ts",
+        "by": "slug"
+      },
+      {
+        "file": "src/locales/copy.{lang}.ts",
+        "key": "cityPage"
+      }
+    ],
+    "harvestMinLen": 24
   },
   {
     "path": "/city/muonio",
     "fallbackTitle": "Muonio Nightlife & Bars",
-    "harvestRecord": {
-      "file": "src/data/cities.{lang}.ts",
-      "key": "muonio",
-      "baseFile": "src/data/cities.ts",
-      "by": "slug"
-    }
+    "harvestRecord": [
+      {
+        "file": "src/data/cities.{lang}.ts",
+        "key": "muonio",
+        "baseFile": "src/data/cities.ts",
+        "by": "slug"
+      },
+      {
+        "file": "src/locales/copy.{lang}.ts",
+        "key": "cityPage"
+      }
+    ],
+    "harvestMinLen": 24
   },
   {
     "path": "/city/salla",
     "fallbackTitle": "Salla Nightlife & Bars",
-    "harvestRecord": {
-      "file": "src/data/cities.{lang}.ts",
-      "key": "salla",
-      "baseFile": "src/data/cities.ts",
-      "by": "slug"
-    }
+    "harvestRecord": [
+      {
+        "file": "src/data/cities.{lang}.ts",
+        "key": "salla",
+        "baseFile": "src/data/cities.ts",
+        "by": "slug"
+      },
+      {
+        "file": "src/locales/copy.{lang}.ts",
+        "key": "cityPage"
+      }
+    ],
+    "harvestMinLen": 24
   }
 ]

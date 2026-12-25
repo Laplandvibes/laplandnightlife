@@ -10,6 +10,13 @@ const TAULU = KOOT as Record<string, Koko>;
 /** Kuvan polku ilman päätettä ja versiota: kokojen taulun avain ja tiedostonimien alku. */
 export const kuvanRunko = (src: string): string => photoKey(src).replace(/\.\w+$/, '');
 
+/** Alasivun yläkuvan `sizes`: leveä panoraamakuva täyttää korkean laatikon, joten se tarvitsee leveämmän tiedoston. Sama laskenta: scripts/esilataa-ylakuvat.mjs. */
+export function ylakuvanKoko(src: string): string {
+  const k = TAULU[kuvanRunko(src)];
+  const suhde = k ? k.w / k.h : 1.5;
+  return `(min-width: 1024px) ${Math.max(790, Math.round(445 * suhde))}px, ${suhde > 1.8 ? Math.round(69 * suhde) : 100}vw`;
+}
+
 /**
  * Valokuva oikeassa koossa (AVIF, varalla WebP). Ilmoittaa itsensä sivun lopun "Kuvien tekijät" -riviin, joten
  * CC BY -merkintä ei voi unohtua. Kuvan päälle ei tule tekstiä (sääntö 121).

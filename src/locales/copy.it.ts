@@ -60,6 +60,7 @@ const it = {
     leadP1: "A Oulu e Rovaniemi ci sono discoteche tutto l'anno. A Levi, Ylläs e Ruka c'è movimento nella stagione sciistica. A Saariselkä, Luosto e Inari le serate si passano negli hotel e nei piccoli pub.",
     leadP2: "L'ordine indica dove i bar sono aperti più spesso. Una piccola città può stare sopra una grande stazione sciistica, se il suo bar è aperto ogni settimana tutto l'anno.",
     leadP3: "Nelle località piccole può esserci un solo bar. La pagina indica se non c'è una discoteca.",
+    leadP4: 'La tabella mostra quale bar chiude più tardi in una settimana normale. L’orario viene da Google o dal sito del bar. Se manca, lo chieda al bar o in hotel.',
   },
   nightclubs: {
     ...en.nightclubs,

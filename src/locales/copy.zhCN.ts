@@ -54,6 +54,7 @@ const zhCN = {
     leadP1: '奥卢和罗瓦涅米全年有夜店。莱维、于拉斯和鲁卡在滑雪季很热闹。在萨利色尔卡、卢奥斯托和伊纳里，人们在酒店和小酒馆里度过夜晚。',
     leadP2: '排序依据是哪里的酒吧开门最频繁。如果一座小城镇的酒吧全年每周都营业，它就可能排在大型滑雪场前面。',
     leadP3: '小城镇可能只有一家酒吧。如果没有夜店，页面上会写明。',
+    leadP4: '表格显示平常一周里哪家酒吧营业到最晚。时间来自 Google 或酒吧官网。如果没有时间，请向酒吧或酒店询问。',
   },
   nightclubs: {
     heroIntro: '大型夜店在莱维。罗瓦涅米和奥卢全年有夜店。在其他地方，人们在酒店酒吧或酒馆里度过夜晚。', tier1Where: '莱维', tier1Body: 'Hullu Poro Areena 可容纳 1,700 人，有 10 个酒吧。演出之夜营业。年满 18 岁才能入场。', tier2Where: '奥卢 · 罗瓦涅米', tier2Body: '奥卢的酒吧分布在 Rotuaari 步行街周围。罗瓦涅米的 Roy Club 每晚 22:00–04:30 营业。', tier3Where: '伊瓦洛', tier3Body: 'Hotel Ivalo 有大堂酒吧和餐厅。Hotel Kultahippu 有一家酒馆。伊瓦洛没有夜店。', tier4Where: '萨利色尔卡 · 于拉斯 · 卢奥斯托', tier4Body: '这些地方有一两处可以跳舞。萨利色尔卡是 Teerenpesä，于拉斯是 Pirtukellari，卢奥斯托是 Karhu。',

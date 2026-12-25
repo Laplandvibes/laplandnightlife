@@ -53,6 +53,7 @@ export default function Cities() {
               <p>{c.leadP1}</p>
               <p>{c.leadP2}</p>
               <p>{c.leadP3}</p>
+              <p>{c.leadP4}</p>
             </div>
             <table className="yo-taulu mt-8">
               <thead>

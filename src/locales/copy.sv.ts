@@ -60,6 +60,7 @@ const sv = {
     leadP1: 'I Uleåborg och Rovaniemi finns nattklubbar året runt. I Levi, Ylläs och Ruka är det liv och rörelse under skidsäsongen. I Saariselkä, Luosto och Inari tillbringar man kvällarna på hotell och små pubar.',
     leadP2: 'Ordningen visar var barerna har öppet oftast. En liten ort kan ligga högre upp än en stor skidort om baren där har öppet varje vecka året runt.',
     leadP3: 'På små orter finns det kanske bara en bar. På sidan står det om det inte finns någon nattklubb.',
+    leadP4: 'I tabellen ser du vilken bar som har öppet längst en vanlig vecka. Tiden kommer från Google eller barens egen webbplats. Om tiden saknas kan du fråga baren eller hotellet.',
   },
   nightclubs: {
     ...en.nightclubs,
