@@ -81,7 +81,7 @@
  },
  "/cities": {
   "title": "Vida nocturna en Laponia y el norte, ciudad a ciudad",
-  "description": "Catorce localidades y cinco tipos de noche, de las calles peatonales de Rotuaari en Oulu a la estación de esquí de Salla. Todo valorado con franqueza.",
+  "description": "Catorce localidades y cinco tipos de noche, de las calles peatonales de Rotuaari en Oulu a la estación de esquí de Salla. Con el último servicio de cada una.",
   "h1": "Vida nocturna en Laponia y el norte, ciudad a ciudad",
   "h2": {
    "lista": "Cómo leer esta lista",
@@ -97,7 +97,7 @@
    "t2": "Las discotecas de escena real",
    "t3": "Los bares de hotel más al norte",
    "t4": "El circuito de bares de hotel",
-   "luettelo": "La lista verificada",
+   "luettelo": "Cuándo abren las discotecas",
    "retket": "Combine la noche con un tour",
    "majoitus": "Aloje cerca de la acción",
    "kuvat": "Créditos fotográficos"
@@ -175,7 +175,7 @@
  },
  "/aurora-bars": {
   "title": "Bares para ver auroras en Laponia. Iglú y salones",
-  "description": "Bares iglú con techo de cristal, salas de cóctel con ventana a la aurora y el bar de hielo del SnowCastle. Seis lugares verificados de Saariselkä a Kemi.",
+  "description": "Bares iglú con techo de cristal, salas de cóctel con ventana a la aurora y el bar de hielo del SnowCastle. Seis bares de Saariselkä a Kemi.",
   "h1": "Bares para ver auroras en Laponia",
   "h2": {
    "sovellus": "Alertas de auroras en su móvil",
@@ -311,11 +311,11 @@
  },
  "/photography": {
   "title": "Fotografía nocturna en la Laponia finlandesa",
-  "description": "Ajustes para aurora, luz de discoteca, bares iglú y sol de medianoche. Seis localizaciones probadas de Levi a Kemi y la etiqueta de pedir permiso.",
+  "description": "Ajustes para aurora, luz de discoteca, bares iglú y sol de medianoche. Seis localizaciones de Levi a Kemi y la etiqueta de pedir permiso.",
   "h1": "Fotografía nocturna en la Laponia finlandesa",
   "h2": {
    "asetukset": "Chuleta de ajustes",
-   "paikat": "Seis lugares verificados para fotografía",
+   "paikat": "Seis lugares para fotografiar",
    "tavat": "Etiqueta al fotografiar",
    "retket": "Tours de aurora guiados por fotógrafos",
    "kuvat": "Créditos fotográficos"

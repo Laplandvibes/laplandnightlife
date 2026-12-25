@@ -81,7 +81,7 @@
  },
  "/cities": {
   "title": "Vita notturna in Lapponia e al nord, città per città",
-  "description": "Quattordici località e cinque tipi di serata, dalle vie pedonali di Rotuaari a Oulu fino alla stazione sciistica di Salla. Giudizi sinceri.",
+  "description": "Quattordici località e cinque tipi di serata, dalle vie pedonali di Rotuaari a Oulu fino alla stazione sciistica di Salla. Con l’ultimo giro di ogni località.",
   "h1": "Vita notturna in Lapponia e al nord, città per città",
   "h2": {
    "lista": "Come leggere questa lista",
@@ -97,7 +97,7 @@
    "t2": "I club della scena vera",
    "t3": "I bar d'hotel più a nord",
    "t4": "Il circuito dei bar d'hotel",
-   "luettelo": "L'elenco verificato",
+   "luettelo": "Quando sono aperti i club",
    "retket": "Unisci la serata a un'escursione",
    "majoitus": "Dorma vicino all'azione",
    "kuvat": "Crediti fotografici"
@@ -175,7 +175,7 @@
  },
  "/aurora-bars": {
   "title": "Bar per l’aurora in Lapponia. Igloo bar e lounge",
-  "description": "Bar igloo a tetto di vetro, sale cocktail con finestre sull'aurora e il bar di ghiaccio dello SnowCastle. Sei locali verificati da Saariselkä a Kemi.",
+  "description": "Bar igloo a tetto di vetro, sale cocktail con finestre sull'aurora e il bar di ghiaccio dello SnowCastle. Sei bar da Saariselkä a Kemi.",
   "h1": "Bar per l’aurora in Lapponia",
   "h2": {
    "sovellus": "Avviso aurore sul telefono",
@@ -311,11 +311,11 @@
  },
  "/photography": {
   "title": "Fotografia notturna nella Lapponia finlandese",
-  "description": "Impostazioni per aurora, luci da club, bar igloo e sole di mezzanotte. Sei location provate da Levi a Kemi e il galateo del chiedere prima.",
+  "description": "Impostazioni per aurora, luci da club, bar igloo e sole di mezzanotte. Sei location da Levi a Kemi e il galateo del chiedere prima.",
   "h1": "Fotografia notturna nella Lapponia finlandese",
   "h2": {
    "asetukset": "Impostazioni in breve",
-   "paikat": "Sei location verificate per scattare",
+   "paikat": "Sei luoghi da fotografare",
    "tavat": "Il galateo fotografico",
    "retket": "Tour aurora guidati da fotografi",
    "kuvat": "Crediti fotografici"

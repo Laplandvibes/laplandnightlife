@@ -81,7 +81,7 @@
  },
  "/cities": {
   "title": "Nachtleben in Lappland und im Norden, Ort für Ort",
-  "description": "Vierzehn Orte und fünf Arten auszugehen, von Oulus Fußgängerzone am Rotuaari bis zum Skigebiet in Salla. Jeder Ort ehrlich bewertet.",
+  "description": "Vierzehn Orte und fünf Arten auszugehen, von Oulus Fußgängerzone am Rotuaari bis zum Skigebiet in Salla. Mit letzter Runde und bester Saison für jeden Ort.",
   "h1": "Nachtleben in Lappland und im Norden, Ort für Ort",
   "h2": {
    "lista": "Wie diese Liste zu lesen ist",
@@ -97,7 +97,7 @@
    "t2": "Die Clubs der echten Szene",
    "t3": "Die nördlichsten Hotelbars",
    "t4": "Der Hotelbar-Kreis",
-   "luettelo": "Die handverlesene Liste",
+   "luettelo": "Wann die Clubs geöffnet haben",
    "retket": "Den Abend mit einer Tour verbinden",
    "majoitus": "In Gehweite des Geschehens übernachten",
    "kuvat": "Bildnachweise"
@@ -175,7 +175,7 @@
  },
  "/aurora-bars": {
   "title": "Polarlicht-Bars in Lappland. Iglu-Bar und Lounges",
-  "description": "Iglu-Bars mit Glasdach, Cocktailräume mit Polarlicht-Fenster und die Eisbar des SnowCastle. Sechs handverlesene Polarlicht-Lokale von Saariselkä bis Kemi.",
+  "description": "Iglu-Bars mit Glasdach, Cocktailräume mit Polarlicht-Fenster und die Eisbar des SnowCastle. Sechs Polarlicht-Bars von Saariselkä bis Kemi.",
   "h1": "Polarlicht-Bars in Lappland",
   "h2": {
    "sovellus": "Polarlicht-Alarm aufs Handy",
@@ -315,7 +315,7 @@
   "h1": "Nachtfotografie in Finnisch-Lappland",
   "h2": {
    "asetukset": "Spickzettel für die Einstellungen",
-   "paikat": "Sechs handverlesene Aufnahmeorte",
+   "paikat": "Sechs Orte zum Fotografieren",
    "tavat": "Foto-Etikette",
    "retket": "Fotografengeführte Polarlichttouren",
    "kuvat": "Bildnachweise"

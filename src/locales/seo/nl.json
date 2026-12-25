@@ -81,7 +81,7 @@
  },
  "/cities": {
   "title": "Uitgaan in Lapland en het noorden, plaats voor plaats",
-  "description": "Veertien plaatsen en vijf soorten avonden, van de voetgangersstraten rond Rotuaari in Oulu tot het skigebied in Salla. Eerlijk beoordeeld.",
+  "description": "Veertien plaatsen en vijf soorten avonden, van de voetgangersstraten rond Rotuaari in Oulu tot het skigebied in Salla. Met laatste ronde per plaats.",
   "h1": "Uitgaan in Lapland en het noorden, plaats voor plaats",
   "h2": {
    "lista": "Hoe u deze lijst leest",
@@ -97,7 +97,7 @@
    "t2": "De echte-scene clubs",
    "t3": "De noordelijkste hotelbars",
    "t4": "Het hotelbar-circuit",
-   "luettelo": "De geverifieerde lijst",
+   "luettelo": "Wanneer de clubs open zijn",
    "retket": "Combineer de nacht met een tour",
    "majoitus": "Slaap dichtbij de actie",
    "kuvat": "Fotoverantwoording"
@@ -175,7 +175,7 @@
  },
  "/aurora-bars": {
   "title": "Noorderlichtbars in Lapland. Iglobar en lounges",
-  "description": "Iglobars met glazen dak, cocktailzalen met noorderlicht-ramen en de ijsbar in het SnowCastle. Zes geverifieerde plekken van Saariselkä tot Kemi.",
+  "description": "Iglobars met glazen dak, cocktailzalen met noorderlicht-ramen en de ijsbar in het SnowCastle. Zes noorderlichtbars van Saariselkä tot Kemi.",
   "h1": "Noorderlichtbars in Lapland",
   "h2": {
    "sovellus": "Noorderlichtmelding op uw telefoon",
@@ -311,11 +311,11 @@
  },
  "/photography": {
   "title": "Nachtfotografie in Fins Lapland",
-  "description": "Camera-instellingen voor noorderlicht, clublicht, iglobars en de middernachtzon. Zes bewezen fotolocaties van Levi tot Kemi, en eerst even vragen.",
+  "description": "Camera-instellingen voor noorderlicht, clublicht, iglobars en de middernachtzon. Zes fotolocaties van Levi tot Kemi, en eerst even vragen.",
   "h1": "Nachtfotografie in Fins Lapland",
   "h2": {
    "asetukset": "Instellingen-spiekkaart",
-   "paikat": "Zes geverifieerde shoot-locaties",
+   "paikat": "Zes plekken om te fotograferen",
    "tavat": "Foto-etiquette",
    "retket": "Noorderlichttours met fotograaf",
    "kuvat": "Fotoverantwoording"

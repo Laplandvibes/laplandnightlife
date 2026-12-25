@@ -81,7 +81,7 @@
  },
  "/cities": {
   "title": "Yöelämä Lapissa ja pohjoisessa kaupungeittain",
-  "description": "Neljätoista paikkakuntaa ja viisi erilaista iltaa Oulun Rotuaarin kävelykaduilta Sallan hiihtokeskukseen. Jokainen yöelämäkohde rehellisesti arvioituna.",
+  "description": "Neljätoista paikkakuntaa ja viisi erilaista iltaa Oulun Rotuaarin kävelykaduilta Sallan hiihtokeskukseen. Katso, milloin anniskelu loppuu ja milloin on paras kausi.",
   "h1": "Yöelämä Lapissa ja pohjoisessa kaupungeittain",
   "h2": {
    "lista": "Miten tätä listaa luetaan",
@@ -97,7 +97,7 @@
    "t2": "Oikean skenen klubit",
    "t3": "Pohjoisimmat hotellibaarit",
    "t4": "Hotellibaarikierros",
-   "luettelo": "Käsin valittu lista",
+   "luettelo": "Milloin yökerhot ovat auki",
    "retket": "Yhdistä ilta ja retki",
    "majoitus": "Yövy lähellä toimintaa",
    "kuvat": "Kuvat ja lisenssit"
@@ -175,7 +175,7 @@
  },
  "/aurora-bars": {
   "title": "Revontulibaarit Lapissa. Iglubaari ja revontulilounget",
-  "description": "Lasikattoiset iglubaarit, revontuli-ikkunaiset cocktail-huoneet ja LumiLinnan jääbaari. Kuusi käsin valittua revontulijuomakohdetta Saariselältä Kemiin.",
+  "description": "Lasikattoiset iglubaarit, revontuli-ikkunaiset cocktail-huoneet ja LumiLinnan jääbaari. Kuusi revontulibaaria Saariselältä Kemiin.",
   "h1": "Revontulibaarit Lapissa",
   "h2": {
    "sovellus": "Revontulihälytys puhelimeesi",
@@ -311,11 +311,11 @@
  },
  "/photography": {
   "title": "Yövalokuvaus Suomen Lapissa",
-  "description": "Kuinka kuvata Lappia pimeällä. Revontulten asetukset, iglubaarin sekavalo, klubikuvaus, keskiyön aurinko. Paikat, jotka antavat kuvausluvan.",
+  "description": "Kuinka kuvata Lappia pimeällä. Revontulten asetukset, iglubaarin sekavalo, klubikuvaus, keskiyön aurinko. Kuusi kuvauspaikkaa Leviltä Kemiin.",
   "h1": "Yövalokuvaus Suomen Lapissa",
   "h2": {
    "asetukset": "Asetukset muistilappuna",
-   "paikat": "Kuusi käsin valittua kuvauspaikkaa",
+   "paikat": "Kuusi kuvauspaikkaa",
    "tavat": "Kuvausetiketti",
    "retket": "Valokuvaajavetoiset revontuliretket",
    "kuvat": "Kuvat ja lisenssit"

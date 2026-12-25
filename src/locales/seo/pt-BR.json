@@ -81,7 +81,7 @@
  },
  "/cities": {
   "title": "Vida noturna na Lapônia e no norte, cidade a cidade",
-  "description": "Catorze cidades e cinco tipos de noite, das ruas de pedestres de Rotuaari, em Oulu, à estação de esqui de Salla. Tudo avaliado com franqueza.",
+  "description": "Catorze cidades e cinco tipos de noite, das ruas de pedestres de Rotuaari, em Oulu, à estação de esqui de Salla. Com o último pedido e a melhor época.",
   "h1": "Vida noturna na Lapônia e no norte, cidade a cidade",
   "h2": {
    "lista": "Como ler esta lista",
@@ -97,7 +97,7 @@
    "t2": "As baladas de cena real",
    "t3": "Os bares de hotel mais ao norte",
    "t4": "O circuito de bar de hotel",
-   "luettelo": "A lista verificada",
+   "luettelo": "Quando as baladas abrem",
    "retket": "Combine a noite com um tour",
    "majoitus": "Fique perto da ação",
    "kuvat": "Créditos das fotos"
@@ -175,7 +175,7 @@
  },
  "/aurora-bars": {
   "title": "Bares para ver a aurora na Lapônia. Bar iglu e lounges",
-  "description": "Bares iglu com teto de vidro, salas de coquetel com janela para a aurora e o bar de gelo do SnowCastle. Seis pontos verificados de Saariselkä a Kemi.",
+  "description": "Bares iglu com teto de vidro, salas de coquetel com janela para a aurora e o bar de gelo do SnowCastle. Seis bares de Saariselkä a Kemi.",
   "h1": "Bares para ver a aurora na Lapônia",
   "h2": {
    "sovellus": "Alerta de aurora no seu celular",
@@ -311,11 +311,11 @@
  },
  "/photography": {
   "title": "Fotografia noturna na Lapônia finlandesa",
-  "description": "Ajustes para aurora, luz de balada, bares iglu e sol da meia-noite. Seis locações comprovadas de Levi a Kemi e a etiqueta de pedir antes.",
+  "description": "Ajustes para aurora, luz de balada, bares iglu e sol da meia-noite. Seis locações de Levi a Kemi e a etiqueta de pedir antes.",
   "h1": "Fotografia noturna na Lapônia finlandesa",
   "h2": {
    "asetukset": "Colinha de ajustes",
-   "paikat": "Seis locais verificados para fotografar",
+   "paikat": "Seis locais para fotografar",
    "tavat": "Etiqueta para fotografar",
    "retket": "Tours de aurora guiados por fotógrafos",
    "kuvat": "Créditos das fotos"

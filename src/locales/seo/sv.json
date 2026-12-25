@@ -81,7 +81,7 @@
  },
  "/cities": {
   "title": "Nattliv i Lappland och norra Finland, ort för ort",
-  "description": "Fjorton orter och fem sorters kvällar, från gågatorna vid Rotuaari i Uleåborg till skidorten i Salla. Varje ort ärligt bedömd.",
+  "description": "Fjorton orter och fem sorters kvällar, från gågatorna vid Rotuaari i Uleåborg till skidorten i Salla. Med sista beställning och bästa säsong för varje ort.",
   "h1": "Nattliv i Lappland och norra Finland, ort för ort",
   "h2": {
    "lista": "Så läser du listan",
@@ -97,7 +97,7 @@
    "t2": "Klubbarna med äkta scen",
    "t3": "De nordligaste hotellbarerna",
    "t4": "Hotellbarrundan",
-   "luettelo": "Den verifierade listan",
+   "luettelo": "När klubbarna har öppet",
    "retket": "Kombinera natten med en tur",
    "majoitus": "Bo nära det som händer",
    "kuvat": "Bildkällor"
@@ -175,7 +175,7 @@
  },
  "/aurora-bars": {
   "title": "Norrskensbarer i Lappland. Igloobar och lounger",
-  "description": "Igloobarer med glastak, cocktailrum med norrskensfönster och isbaren i SnowCastle. Sex verifierade norrskensställen från Saariselkä till Kemi.",
+  "description": "Igloobarer med glastak, cocktailrum med norrskensfönster och isbaren i SnowCastle. Sex norrskensbarer från Saariselkä till Kemi.",
   "h1": "Norrskensbarer i Lappland",
   "h2": {
    "sovellus": "Norrskensvarning i mobilen",
@@ -311,11 +311,11 @@
  },
  "/photography": {
   "title": "Nattfotografering i finska Lappland",
-  "description": "Kamerainställningar för norrsken, klubbljus, igloobarer och midnattssol. Sex beprövade fotoplatser från Levi till Kemi, och etiketten att fråga först.",
+  "description": "Kamerainställningar för norrsken, klubbljus, igloobarer och midnattssol. Sex fotoplatser från Levi till Kemi, och etiketten att fråga först.",
   "h1": "Nattfotografering i finska Lappland",
   "h2": {
    "asetukset": "Fusklapp för inställningar",
-   "paikat": "Sex verifierade fotoplatser",
+   "paikat": "Sex platser att fotografera",
    "tavat": "Fotoetikett",
    "retket": "Norrskensturer med fotograf",
    "kuvat": "Bildkällor"

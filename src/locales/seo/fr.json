@@ -81,7 +81,7 @@
  },
  "/cities": {
   "title": "Vie nocturne en Laponie et dans le Nord, ville par ville",
-  "description": "Quatorze localités et cinq façons de sortir, des rues piétonnes de Rotuaari à Oulu jusqu’à la station de ski de Salla. Chaque ville, en toute franchise.",
+  "description": "Quatorze localités et cinq façons de sortir, des rues piétonnes de Rotuaari à Oulu jusqu’à la station de ski de Salla. Avec le dernier service de chaque ville.",
   "h1": "Vie nocturne en Laponie et dans le Nord, ville par ville",
   "h2": {
    "lista": "Comment lire cette liste",
@@ -97,7 +97,7 @@
    "t2": "Les vraies boîtes de la scène",
    "t3": "Les bars d'hôtel les plus au nord",
    "t4": "Le circuit des bars d'hôtel",
-   "luettelo": "La liste vérifiée",
+   "luettelo": "Quand les clubs sont ouverts",
    "retket": "Combinez la nuit et une excursion",
    "majoitus": "Dormez près de l'action",
    "kuvat": "Crédits photo"
@@ -175,7 +175,7 @@
  },
  "/aurora-bars": {
   "title": "Bars à aurores boréales en Laponie. Bar igloo et salons",
-  "description": "Bars igloos au toit en verre, salons à cocktails avec fenêtre aurores, et le bar de glace du SnowCastle. Six adresses vérifiées de Saariselkä à Kemi.",
+  "description": "Bars igloos au toit en verre, salons à cocktails avec fenêtre aurores, et le bar de glace du SnowCastle. Six bars de Saariselkä à Kemi.",
   "h1": "Bars à aurores boréales en Laponie",
   "h2": {
    "sovellus": "Alerte aurores sur votre téléphone",
@@ -315,7 +315,7 @@
   "h1": "Photographie de nuit en Laponie finlandaise",
   "h2": {
    "asetukset": "Réglages express",
-   "paikat": "Six lieux vérifiés pour shooter",
+   "paikat": "Six lieux à photographier",
    "tavat": "Le savoir-vivre photo",
    "retket": "Sorties aurores menées par un photographe",
    "kuvat": "Crédits photo"

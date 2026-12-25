@@ -81,7 +81,7 @@
  },
  "/cities": {
   "title": "Nightlife in Lapland and the North, Town by Town",
-  "description": "Fourteen towns and five kinds of night, from Oulu’s Rotuaari pedestrian streets to the ski resort in Salla. Every nightlife town, honestly assessed.",
+  "description": "Fourteen towns and five kinds of night, from Oulu’s Rotuaari pedestrian streets to the ski resort in Salla. See last call and the best season for each town.",
   "h1": "Nightlife in Lapland and the North, town by town",
   "h2": {
    "lista": "How to read this list",
@@ -97,7 +97,7 @@
    "t2": "The real-scene clubs",
    "t3": "The northernmost hotel bars",
    "t4": "The hotel-bar circuit",
-   "luettelo": "The verified list",
+   "luettelo": "When the clubs are open",
    "retket": "Combine the night with a tour",
    "majoitus": "Stay near the action",
    "kuvat": "Photo credits"
@@ -175,7 +175,7 @@
  },
  "/aurora-bars": {
   "title": "Aurora Bars in Lapland. Igloo Bar, Lounges and Ice Bar",
-  "description": "Glass-roof igloo bars, aurora-window cocktail rooms, and the SnowCastle ice bar. Six verified northern-lights drinking spots from Saariselkä to Kemi.",
+  "description": "Glass-roof igloo bars, aurora-window cocktail rooms, and the SnowCastle ice bar. Six northern lights bars from Saariselkä to Kemi.",
   "h1": "Aurora bars in Lapland",
   "h2": {
    "sovellus": "Aurora alerts on your phone",
@@ -311,11 +311,11 @@
  },
  "/photography": {
   "title": "Night Photography in Finnish Lapland",
-  "description": "Camera settings for aurora, club light, igloo bars and the midnight sun. Six proven shoot locations from Levi to Kemi, and the etiquette of asking first.",
+  "description": "Camera settings for aurora, club light, igloo bars and the midnight sun. Six shoot locations from Levi to Kemi, and the etiquette of asking first.",
   "h1": "Night photography in Finnish Lapland",
   "h2": {
    "asetukset": "Settings cheat-sheet",
-   "paikat": "Six verified shoot locations",
+   "paikat": "Six places to photograph",
    "tavat": "Photo etiquette",
    "retket": "Photographer-led aurora tours",
    "kuvat": "Photo credits"
