@@ -352,7 +352,7 @@ const overlay: Record<string, CityOverlay> = {
       'Population': { label: '人口', value: '3 159' },
       'Closest airport': { label: '最近机场', value: 'KAO · 1 小时 30 分' },
       'Last call': { label: '最后点单', value: '04:00 周五（Majan Pubi）' },
-      'Best season': { label: '最佳季节', value: '12 月–4 月（滑雪 · 申办 2032 奥运）' },
+      'Best season': { label: '最佳季节', value: '12 月–4 月（滑雪）' },
     },
   },
 };

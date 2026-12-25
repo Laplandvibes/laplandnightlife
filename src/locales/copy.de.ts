@@ -198,7 +198,7 @@ const de = {
       stat1V: '32', stat1L: 'Tage ohne Sonnenuntergang in Rovaniemi (6.6.–7.7.)',
       stat2V: '01:30', stat2L: 'Uhr endet der Ausschank normalerweise',
       stat3V: '18 °C', stat3L: 'Seewasser im Juli',
-      stat4V: '8', stat4L: 'Festivals von Juni bis August',
+      stat4V: '6', stat4L: 'Festivals von Juni bis August',
       timeEyebrow: 'Ein Tag, der nicht endet',
       timeH: 'Von 18:00 bis 05:00 Uhr, derselbe Himmel.',
       t1L: 'Sonne steht hoch', t1Body: 'Die Seeterrassen füllen sich. Der See bei 18 °C gilt offiziell als „warm“.',

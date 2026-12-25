@@ -353,7 +353,7 @@ const overlay: Record<string, CityOverlay> = {
       'Population': { label: 'Asukasluku', value: '3 159' },
       'Closest airport': { label: 'Lähin lentoasema', value: 'KAO · 1 h 30' },
       'Last call': { label: 'Anniskelu loppuu', value: '04:00 pe (Majan Pubi)' },
-      'Best season': { label: 'Paras kausi', value: 'Joulu–huhti (hiihto · 2032 olympiahakemus)' },
+      'Best season': { label: 'Paras kausi', value: 'Joulu–huhti (hiihto)' },
     },
   },
 };

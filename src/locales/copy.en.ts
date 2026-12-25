@@ -197,7 +197,7 @@ const en = {
       stat1V: '32', stat1L: 'days without a sunset in Rovaniemi (Jun 6 – Jul 7)',
       stat2V: '01:30', stat2L: 'when bars normally stop serving',
       stat3V: '18 °C', stat3L: 'lake water in July',
-      stat4V: '8', stat4L: 'festivals, June to August',
+      stat4V: '6', stat4L: 'festivals, June to August',
       timeEyebrow: "A day that doesn't end",
       timeH: 'From 18:00 to 05:00, same sky.',
       t1L: 'Sun is high', t1Body: 'Lakeside terraces fill. The lake at 18 °C is officially "warm".',

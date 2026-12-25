@@ -352,7 +352,7 @@ const overlay: Record<string, CityOverlay> = {
       'Population': { label: '人口', value: '3 159' },
       'Closest airport': { label: '最寄り空港', value: 'KAO · 1時間30分' },
       'Last call': { label: 'ラストオーダー', value: '04:00 金（Majan Pubi）' },
-      'Best season': { label: 'ベストシーズン', value: '12〜4月（スキー · 2032年五輪招致）' },
+      'Best season': { label: 'ベストシーズン', value: '12〜4月（スキー）' },
     },
   },
 };

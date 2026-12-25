@@ -339,7 +339,7 @@ const overlay: Record<string, CityOverlay> = {
       'Population': { label: 'Popolazione', value: '3.159' },
       'Closest airport': { label: 'Aeroporto più vicino', value: 'KAO · 1h30' },
       'Last call': { label: 'Ultimo giro', value: '04:00 ven (Majan Pubi)' },
-      'Best season': { label: 'Stagione migliore', value: 'dic–apr (sci · candidatura Olimpiadi 2032)' },
+      'Best season': { label: 'Stagione migliore', value: 'dic–apr (sci)' },
     },
   },
 };

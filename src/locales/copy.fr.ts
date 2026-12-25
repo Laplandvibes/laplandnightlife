@@ -211,7 +211,7 @@ const fr = {
     stat1V: '32', stat1L: 'jours sans coucher de soleil à Rovaniemi (6/6 – 7/7)',
     stat2V: '01:30', stat2L: 'fin habituelle du service dans les bars',
     stat3V: '18 °C', stat3L: 'eau du lac en juillet',
-    stat4V: '8', stat4L: 'festivals de juin à août',
+    stat4V: '6', stat4L: 'festivals de juin à août',
     timeEyebrow: 'Une journée sans fin',
     timeH: 'De 18 h à 5 h, le même ciel.',
     t1L: 'Le soleil est haut', t1Body: 'Les terrasses au bord des lacs se remplissent. Le lac à 18 °C est officiellement « chaud ».',

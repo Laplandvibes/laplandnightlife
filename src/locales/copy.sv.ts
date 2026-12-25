@@ -211,7 +211,7 @@ const sv = {
     stat1V: '32', stat1L: 'dagar utan solnedgång i Rovaniemi (6/6 – 7/7)',
     stat2V: '01:30', stat2L: 'då slutar barerna normalt servera',
     stat3V: '18 °C', stat3L: 'sjövatten i juli',
-    stat4V: '8', stat4L: 'festivaler, juni till augusti',
+    stat4V: '6', stat4L: 'festivaler, juni till augusti',
     timeEyebrow: 'En dag som inte tar slut',
     timeH: 'Från 18:00 till 05:00, samma himmel.',
     t1L: 'Solen står högt', t1Body: 'Terrasserna vid sjön fylls. Sjön på 18 °C är officiellt "varm".',

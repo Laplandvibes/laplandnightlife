@@ -200,7 +200,7 @@ const es = {
     stat1V: '32', stat1L: 'días sin puesta de sol en Rovaniemi (6 jun – 7 jul)',
     stat2V: '01:30', stat2L: 'hora en que los bares suelen dejar de servir',
     stat3V: '18 °C', stat3L: 'agua del lago en julio',
-    stat4V: '8', stat4L: 'festivales de junio a agosto',
+    stat4V: '6', stat4L: 'festivales de junio a agosto',
     timeEyebrow: 'Un día que no termina',
     timeH: 'De las 18:00 a las 05:00, el mismo cielo.',
     t1L: 'Sol alto', t1Body: 'Las terrazas junto al lago se llenan. El lago a 18 °C está oficialmente «caliente».',

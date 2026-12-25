@@ -339,7 +339,7 @@ const overlay: Record<string, CityOverlay> = {
       'Population': { label: '인구', value: '3,159' },
       'Closest airport': { label: '가장 가까운 공항', value: 'KAO · 1시간 30분' },
       'Last call': { label: '라스트 콜', value: '04:00 금 (Majan Pubi)' },
-      'Best season': { label: '최적 시즌', value: '12월~4월 (스키 · 2032 올림픽 유치)' },
+      'Best season': { label: '최적 시즌', value: '12월~4월 (스키)' },
     },
   },
 };

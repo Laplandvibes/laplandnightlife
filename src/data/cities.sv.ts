@@ -339,7 +339,7 @@ const overlay: Record<string, CityOverlay> = {
       'Population': { label: 'Invånare', value: '3 159' },
       'Closest airport': { label: 'Närmaste flygplats', value: 'KAO · 1 h 30' },
       'Last call': { label: 'Sista beställning', value: '04:00 fre (Majan Pubi)' },
-      'Best season': { label: 'Bästa säsong', value: 'dec–apr (skidåkning · OS-bud 2032)' },
+      'Best season': { label: 'Bästa säsong', value: 'dec–apr (skidåkning)' },
     },
   },
 };

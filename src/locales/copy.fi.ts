@@ -198,7 +198,7 @@ const fi = {
       stat1V: '32', stat1L: 'päivää ilman auringonlaskua Rovaniemellä (6.6.–7.7.)',
       stat2V: '01:30', stat2L: 'anniskelu päättyy tavallisena yönä',
       stat3V: '18 °C', stat3L: 'järvivesi heinäkuussa',
-      stat4V: '8', stat4L: 'festivaalia kesä–elokuussa',
+      stat4V: '6', stat4L: 'festivaalia kesä–elokuussa',
       timeEyebrow: 'Päivä joka ei lopu',
       timeH: 'Kello 18:00 tai 05:00: sama taivas.',
       t1L: 'Aurinko on korkealla', t1Body: 'Järvenrantaterassit täyttyvät. Järvi 18 °C:ssa on virallisesti "lämmin".',

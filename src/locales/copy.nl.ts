@@ -211,7 +211,7 @@ const nl = {
     stat1V: '32', stat1L: 'dagen zonder zonsondergang in Rovaniemi (6/6 – 7/7)',
     stat2V: '01:30', stat2L: 'dan stoppen bars normaal gesproken met schenken',
     stat3V: '18 °C', stat3L: 'meerwater in juli',
-    stat4V: '8', stat4L: 'festivals van juni t/m augustus',
+    stat4V: '6', stat4L: 'festivals van juni t/m augustus',
     timeEyebrow: 'Een dag die niet eindigt',
     timeH: 'Van 18:00 tot 05:00, dezelfde hemel.',
     t1L: 'De zon staat hoog', t1Body: 'De terrassen aan het meer lopen vol. Het meer op 18 °C is officieel "warm".',

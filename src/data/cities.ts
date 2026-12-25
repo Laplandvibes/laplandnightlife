@@ -115,7 +115,7 @@ export const CITY_QUICK_FACTS: Record<string, { label: string; value: string }[]
     { label: 'Population', value: '3 159' },
     { label: 'Closest airport', value: 'KAO · 1h30' },
     { label: 'Last call', value: '04:00 Fri (Majan Pubi)' },
-    { label: 'Best season', value: 'Dec–Apr (skiing · 2032 Olympics bid)' },
+    { label: 'Best season', value: 'Dec–Apr (skiing)' },
   ],
 };
 

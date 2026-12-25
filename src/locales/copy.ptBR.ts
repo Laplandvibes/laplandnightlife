@@ -200,7 +200,7 @@ const ptBR = {
     stat1V: '32', stat1L: 'dias sem pôr do sol em Rovaniemi (6/6 – 7/7)',
     stat2V: '01:30', stat2L: 'quando os bares normalmente param de servir',
     stat3V: '18 °C', stat3L: 'água do lago em julho',
-    stat4V: '8', stat4L: 'festivais de junho a agosto',
+    stat4V: '6', stat4L: 'festivais de junho a agosto',
     timeEyebrow: 'Um dia que não termina',
     timeH: 'Das 18:00 às 05:00 o mesmo céu.',
     t1L: 'Sol alto', t1Body: 'Os terraços à beira do lago enchem. O lago a 18 °C está oficialmente "quente".',
