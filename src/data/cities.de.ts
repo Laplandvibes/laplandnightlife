@@ -6,7 +6,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Die meisten Bars und Nachtclubs, das ganze Jahr über.',
     pageTagline: 'Bars rund um die Rotuaari.',
     intro: 'Die Bars von Oulu liegen im Zentrum rund um die Fußgängerzone Rotuaari. Sie können zu Fuß von einer zur nächsten gehen. In der Stadt leben viele Studierende, deshalb ist auch unter der Woche etwas los. 45 Special und Kaarlenholvi haben bis spät geöffnet, und im St Michael gibt es Livemusik. Im Sommer finden in der Stadt Qstock, Elojazz und die Luftgitarren-WM statt.',
-    metaDescription: '218 000 Einwohner, eine studentisch geprägte Clubszene und die Fußgängerzone Rotuaari, an der die meisten Adressen der Stadt in kurzer Gehdistanz liegen.',
     venues: {
       'St Michael': { type: 'Irish Pub', note: 'Livemusik und Coverbands nahe der Fußgängerzone Rotuaari.' },
       "Hemingway's": { type: 'Bar', note: 'Craft-Bier in der Kirkkokatu.' },
@@ -31,7 +30,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Bars im Zentrum und ein Nachtclub, der jede Nacht geöffnet hat.',
     pageTagline: 'Alles ist zu Fuß erreichbar.',
     intro: 'Die Bars von Rovaniemi liegen im Zentrum an der Koskikatu und in der Fußgängerzone. Cocktails gibt es im Cafe & Bar 21 und Bier im Oluthuone. In der Bull Bar läuft Sport. Der Roy Club hat jede Nacht bis 04:30 Uhr geöffnet. Am Wochenende müssen Sie vielleicht anstehen, unter der Woche ist es ruhig.',
-    metaDescription: 'Zwei Geschwindigkeiten in einer Stadt: Touristenwochenenden mit Schlangen und ruhige Werktage, die nur den Einheimischen gehören.',
     venues: {
       'Cafe & Bar 21': { type: 'Cocktailbar', note: 'Cocktails und Essen im Zentrum.' },
       'Rovaniemen Oluthuone': { type: 'Bierlokal', note: 'Viele Biere vom Fass und eine große Terrasse in der Fußgängerzone.' },
@@ -59,7 +57,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Die Hullu Poro Areena fasst 1.700 Personen.',
     pageTagline: 'Tanzen direkt neben der Piste.',
     intro: 'Die Hullu Poro Areena fasst 1.700 Personen und hat zehn Bars. Sie öffnet an Konzertabenden. Am Fuß der Piste liegt das Ihku, wo Sie in Skischuhen tanzen können. Von der Panorama Sky Bar blicken Sie auf den Fjäll. Am meisten los ist in den Winterferien von Februar bis April. Im Sommer und Herbst haben viele Lokale am Wochenanfang geschlossen.',
-    metaDescription: 'Finnlands größte Skigebiets-Party. Herzstück ist die Hullu Poro Areena: Platz für 1 700 Gäste auf zwei Etagen, zehn Bars und eine große Tanzfläche.',
     venues: {
       'Panorama Sky Bar': { type: 'Aussichtsbar', note: 'Bar in einem Hotel an der Bergstation der Gondelbahn. Aus den Fenstern sehen Sie den Fjäll.' },
       'Hullu Poro Areena': { type: 'Nachtclub', note: 'Platz für 1.700 Personen, zehn Bars. An Konzertabenden geöffnet. Einlass ist ab 18 Jahren.' },
@@ -83,7 +80,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Igloo Bar, Local Pub Panimo und der Nachtclub im Teerenpesä.',
     pageTagline: 'Ein kleines Dorf mit Pub und Nachtclub.',
     intro: 'Im Dorf haben zwei Lokale bis spät geöffnet. Der Local Pub Panimo ist im Winter bis 02:00 Uhr offen, am Wochenende bis 03:00 Uhr. Im Teerenpesä sind Restaurant, Pub und Nachtclub in einem Haus. Die Igloo Bar von Kakslauttanen mit ihrem Glasdach liegt außerhalb des Dorfes, buchen Sie also eine Fahrt.',
-    metaDescription: 'Wildnis-Premium: das Dorf der Iglu-Bars. Kakslauttanens Igloo Bar, der Local Pub Panimo und der Nachtclub im Teerenpesä.',
     venues: {
       'Local Pub Panimo': { type: 'Pub', note: 'Im Winter von Sonntag bis Donnerstag 12:00–02:00 Uhr geöffnet, freitags und samstags bis 03:00 Uhr. Karaoke, Bingo und Livemusik.' },
       'Hotel Riekonlinna Bar': { type: 'Hotelbar', note: 'Lobbybar des Hotels mit großem Kamin.' },
@@ -108,7 +104,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Samische Kultur, Festivals und Hotelbars.',
     pageTagline: 'Festivals und ruhige Abende.',
     intro: 'In Inari gibt es keinen Nachtclub. Den Abend können Sie in den Hotelbars verbringen, die spätestens um 23:00 Uhr schließen. Tagsüber können Sie das Museum Siida und das samische Kulturzentrum Sajos besuchen. Im Januar ist das Filmfestival Skábmagovat und im August das Musikfestival Ijahis Idja. Im Dezember geht die Sonne nicht auf, deshalb können Sie Polarlichter schon am Nachmittag sehen.',
-    metaDescription: 'Inari ist der kulturelle Sitz des samischen Parlaments (Sajos) und Heimat des Siida, des Museums, das alles erklärt, was man über Sápmi nicht wusste.',
     venues: {
       'Hotel Inari Bar': { type: 'Hotelbar', note: 'Lobbybar des Hotels. Fragen Sie an der Rezeption nach den Öffnungszeiten am Abend.' },
       'Wilderness Hotel Inari': { type: 'Hotelbar', note: 'Bar neben dem Restaurant Ukko.' },
@@ -133,7 +128,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Eisbar, Eisbrecher Sampo und die Bars im Hotel Merihovi.',
     pageTagline: 'Eine Eisbar am Meer.',
     intro: 'In Kemi können Sie eine Eisbar besuchen und mit einem Eisbrecher fahren. Die Eisbar liegt drinnen in der Schneewelt. Diese hat das ganze Jahr über geöffnet, schließt aber vor dem Abend. Der Eisbrecher Sampo fährt im Winter und hat eine Bar an Bord. Abends hat im Zentrum das Hotel Merihovi geöffnet.',
-    metaDescription: 'Kemi ist das Tor zwischen der Bahn aus Helsinki und Lappland und hat einen Trick: das SnowCastle-Areal, wo seit 1996 jeden Winter etwas aus Schnee entsteht.',
     venues: {
       'SnowCastle Ice Bar': { type: 'Eisbar', note: 'Eisbar in der Schneewelt. Dort sind es rund −5 °C. Tagsüber geöffnet.' },
       'Sampo Icebreaker': { type: 'Bar auf dem Schiff', note: 'Die Bar ist während der ganzen Fahrt geöffnet. Das Schiff fährt im Winter.' },
@@ -157,7 +151,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Zwei Dörfer auf verschiedenen Seiten des Fjälls und ein Nachtclub in Äkäslompolo.',
     pageTagline: 'Ruhiger als Levi.',
     intro: 'Ylläs hat zwei Dörfer, Äkäslompolo und Ylläsjärvi. Die Fahrt dazwischen dauert etwa 20 Minuten. In Äkäslompolo gibt es im Äkäshotelli den Nachtclub Pirtukellari. In Ylläsjärvi können Sie den Abend im Taiga verbringen. Es ist weniger los als in Levi. Ylläs passt also zu Ihnen, wenn Sie auch schlafen möchten.',
-    metaDescription: 'Ylläs hat 63 Pisten in zwei Dörfern, Äkäslompolo (Nord) und Ylläsjärvi (Süd), die durch Abfahrten verbunden, aber 20 Fahrminuten voneinander entfernt sind.',
     venues: {
       'Pirtukellari Night Club': { type: 'Nachtclub', note: 'Nachtclub im Äkäshotelli in Äkäslompolo. Fragen Sie im Hotel nach den Öffnungszeiten.' },
       'Taiga Pub': { type: 'Pub', note: 'Bier und an manchen Abenden Livemusik in Ylläsjärvi.' },
@@ -181,7 +174,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Skiort in Kuusamo, nahe der Grenze zu Lappland.',
     pageTagline: 'Bars direkt neben den Pisten.',
     intro: 'In Ruka beginnen die Abende neben den Pisten. Das Zone liegt am Fuß des Hangs, und dort gibt es Konzerte. Die Bar Piste und die Colorado Bar haben länger geöffnet. Am meisten los ist Ende November, wenn der Weltcup beginnt, und in den Skiferien. Im Sommer und Herbst ist das Dorf ruhig. Ruka liegt in Kuusamo, südlich der Grenze zu Lappland.',
-    metaDescription: 'Ruka gehört offiziell zu Kuusamo, nicht zu Lappland, doch das ist Skifahrern egal: Es ist eines der meistbesuchten Skigebiete Finnlands.',
     venues: {
       'Restaurant Zone': { type: 'Après-Ski', note: 'Am Fuß des Hangs. Konzerte und Tanz nach dem Skitag.' },
       'Piste': { type: 'Après-Ski und Bar', note: 'Bar direkt am Hang, bis in den Abend geöffnet.' },
@@ -207,7 +199,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Zwei kleine Fjälls und ein Nachtclub.',
     pageTagline: 'Ruhige Abende und Tanz im Karhu.',
     intro: 'Pyhä und Luosto liegen auf verschiedenen Seiten desselben Nationalparks. Der Nachtclub Karhu ist in einem Hotel in Luosto. Dort gibt es Karaoke, Bands und im Frühjahr Tanzabende. In Pyhä können Sie den Abend in der SportBar Pyhä verbringen, die um Mitternacht schließt. Sonst ist es in den Dörfern ruhig.',
-    metaDescription: 'Zwei kleine Fjells, 35 km voneinander entfernt, die sich einen Nationalpark teilen.',
     venues: {
       'Nightclub Karhu': { type: 'Nachtclub', note: 'Nachtclub im Lapland Hotels Luostotunturi. Karaoke, Bands und im Frühjahr Tanzabende.' },
       "Santa's Hotel Aurora": { type: 'Hotelbar', note: 'Bar und Restaurant eines Hotels am Waldrand in Luosto.' },
@@ -231,7 +222,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Filmfestival im Juni, sonst ein paar Pubs.',
     pageTagline: 'Heimat des Midnight Sun Film Festival.',
     intro: 'Im Juni findet in Sodankylä das Midnight Sun Film Festival statt. Fünf Tage lang laufen Filme, auch nachts, und draußen ist es die ganze Zeit hell. Zu anderen Zeiten können Sie den Abend in der Hotelbar, im Piitsi Pub am Fluss oder im Olohuone Tähti verbringen.',
-    metaDescription: 'Sodankylä ist ein Dorf am Fluss Kitinen, und einmal im Jahr, Mitte Juni, wird es zum surrealsten Filmfestival der Welt.',
     venues: {
       'Hotel Sodankylä Bar': { type: 'Hotelbar', note: 'Hotelbar im Zentrum.' },
       'Piitsi Pub': { type: 'Pub', note: 'Terrasse am Ufer des Kitinen. Im Sommer gibt es Auftritte.' },
@@ -256,7 +246,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Ein ruhiger Ort in der Nähe von Levi.',
     pageTagline: 'Ein ruhiger Abend nahe Levi.',
     intro: 'Im Ortskern von Kittilä gibt es eine Hotelbar und kleine Pubs. Einen Nachtclub gibt es nicht. Der Flughafen ist nah, deshalb können Sie hier vor einem Morgenflug bequem übernachten. Die Fahrt nach Levi dauert etwa 20 Minuten.',
-    metaDescription: 'Kittilä ist der Hauptort der Gemeinde: 6 500 Einwohner, der Flughafen und die Menschen, die das 18 km entfernte Levi am Laufen halten.',
     venues: {
       'Hotel Kittilä Bar': { type: 'Hotelbar', note: 'Hotelbar im Ortskern.' },
     },
@@ -278,7 +267,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Der Pub im Hotel Kultahippu und die Lobbybar im Hotel Ivalo.',
     pageTagline: 'Ein Pub und Hotelbars.',
     intro: 'Ivalo hat einen Flughafen, von dem aus man nach Saariselkä und Inari weiterreist. Im Dorf gibt es keinen Nachtclub. Das Hotel Kultahippu hat einen Pub, das Hotel Ivalo eine Lobbybar und ein Restaurant.',
-    metaDescription: 'Ivalo ist der nördlichste Flughafen Finnlands und das Tor zu Inari, Saariselkä und dem Heimatgebiet der Samen.',
     venues: {
       'Hotel Kultahippu Pub': { type: 'Pub', note: 'Der Dorfpub am Ufer des Ivalojoki.' },
       'Hotel Ivalo Lobby Bar': { type: 'Hotelbar', note: 'Ruhige Bar neben dem Restaurant.' },
@@ -301,7 +289,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Hotelbars in der Nähe des Nationalparks.',
     pageTagline: 'Ein ruhiger Abend in der Nähe der Fjälls.',
     intro: 'In Muonio leben gut 2.300 Menschen. Einen Nachtclub gibt es nicht. Den Abend können Sie im Harriniva oder im Jeris Lakeside Resort verbringen, beide haben eine Sauna und eine Bar. Außerhalb des Dorfes ist es dunkel, deshalb sind Polarlichter in klaren Nächten gut zu sehen.',
-    metaDescription: 'Muonio hat 2 300 Einwohner und ist eines der Tore zum Nationalpark Pallas-Yllästunturi (1 020 km², der drittgrößte Finnlands).',
     venues: {
       'Jeris Lakeside Resort': { type: 'Hotelbar', note: 'Restaurant und Bar am Ufer des Jerisjärvi.' },
       'Harriniva Wilderness Hotel': { type: 'Hotelbar', note: 'Sauna, Restaurant und Bar am Fluss.' },
@@ -324,7 +311,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Ein kleiner Skiort und ein Pub, in dem Karaoke gesungen wird.',
     pageTagline: 'Karaoke mitten im Nirgendwo.',
     intro: 'In Salla leben etwa 3.200 Menschen. Die Gemeinde wirbt damit, mitten im Nirgendwo zu liegen. Am Wochenende geht man in den Pub von Sallan Maja, singt Karaoke und spielt Brettspiele. An anderen Abenden ist es ruhig. Einen Nachtclub gibt es nicht.',
-    metaDescription: 'In Salla trifft man sich abends im Restaurant Sallan Maja. In dessen Kneipe Majan Pubi gibt es Karaoke und Brettspiele bis in die frühen Morgenstunden.',
     venues: {
       'Ravintola Sallan Maja': { type: 'Restaurant und Pub', note: 'Karaoke und Brettspiele am Freitag und Samstag. Abends ist der Einlass ab 18 Jahren.' },
       'Salla Wilderness Park': { type: 'Café', note: 'Tagsüber Mittagessen und Kaffee.' },

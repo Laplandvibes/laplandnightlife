@@ -6,7 +6,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Flest barer och nattklubbar året runt.',
     pageTagline: 'Barer runt Rotuaari.',
     intro: 'Barerna i Oulu ligger i centrum runt gågatan Rotuaari. Du kan gå från det ena stället till det andra. Staden har många studenter, så det händer saker även på vardagar. 45 Special och Kaarlenholvi har öppet sent, och St Michael har livemusik. På sommaren har staden Qstock, Elojazz och Air Guitar World Championships.',
-    metaDescription: '218 000 invånare, en studentdriven klubbscen och gågatan Rotuaari, där de flesta av stadens adresser ligger inom en kort promenad.',
     venues: {
       'St Michael': { type: 'Irländsk pub', note: 'Livemusik och coverband nära Rotuaari.' },
       "Hemingway's": { type: 'Bar', note: 'Hantverksöl på Kirkkokatu.' },
@@ -31,7 +30,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Barer i centrum och en nattklubb som har öppet varje natt.',
     pageTagline: 'Allt ligger på gångavstånd.',
     intro: 'Barerna i Rovaniemi ligger i centrum längs Koskikatu och gågatan. Cocktails får du på Cafe & Bar 21 och öl på Oluthuone. På Bull Bar tittar man på sport. Roy Club har öppet varje natt till 04:30. På helgen kan du få köa, på vardagar är det lugnt.',
-    metaDescription: 'Två hastigheter i en och samma stad. Den arktiska huvudstaden, delad mellan turisthelger och vardagskvällar för lokalbor.',
     venues: {
       'Cafe & Bar 21': { type: 'Cocktailbar', note: 'Cocktails och mat i centrum.' },
       'Rovaniemen Oluthuone': { type: 'Ölhak', note: 'Många ölsorter på fat och en stor terrass på gågatan.' },
@@ -59,7 +57,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Hullu Poro Areena rymmer 1 700 personer.',
     pageTagline: 'Dans bredvid pisterna.',
     intro: 'Hullu Poro Areena rymmer 1 700 personer och har tio barer. Det är öppet på spelningskvällar. Vid foten av backen ligger Ihku, där du kan dansa i pjäxor. Från Panorama Sky Bar har du utsikt mot fjället. Mest folk är det under vinterloven från februari till april. På sommaren och hösten har många ställen stängt i början av veckan.',
-    metaDescription: 'Hullu Poro Areena är navet: plats för 1 700 på två våningar, tio barer och ett stort dansgolv.',
     venues: {
       'Panorama Sky Bar': { type: 'Utsiktsbar', note: 'Bar i hotellet vid gondolliftens toppstation. Från fönstren ser du fjället.' },
       'Hullu Poro Areena': { type: 'Nattklubb', note: 'Rymmer 1 700 personer, tio barer. Öppet på spelningskvällar. Åldersgränsen är 18 år.' },
@@ -83,7 +80,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Igloo Bar, Local Pub Panimo och nattklubben Teerenpesä.',
     pageTagline: 'En liten by, en pub och en nattklubb.',
     intro: 'I byn finns två ställen som har öppet sent. Local Pub Panimo har på vintern öppet till 02:00 och på helgen till 03:00. Teerenpesä har restaurang, pub och nattklubb i samma hus. Kakslauttanens Igloo Bar med glastak ligger utanför byn, så boka skjuts.',
-    metaDescription: 'Vildmarkspremium: igloobarernas by. Kakslauttanens Igloo Bar, Local Pub Panimo och nattklubben på Teerenpesä.',
     venues: {
       'Local Pub Panimo': { type: 'Pub', note: 'På vintern öppet söndag till torsdag klockan 12:00–02:00, fredag och lördag till 03:00. Karaoke, bingo och livemusik.' },
       'Hotel Riekonlinna Bar': { type: 'Hotellbar', note: 'Hotellets lobbybar med en stor öppen spis.' },
@@ -108,7 +104,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Samisk kultur, festivaler och hotellbarer.',
     pageTagline: 'Festivaler och lugna kvällar.',
     intro: 'I Inari finns ingen nattklubb. Kvällen kan du tillbringa i hotellens barer, som stänger senast klockan 23:00. På dagen kan du besöka museet Siida och det samiska kulturcentret Sajos. I januari är det filmfestivalen Skábmagovat och i augusti musikfestivalen Ijahis Idja. I december går solen inte upp, så du kan se norrsken redan på eftermiddagen.',
-    metaDescription: 'Inari är sameparlamentets kulturella säte (Sajos) och hemvist för Siida, museet som förklarar allt du inte visste om Sápmi.',
     venues: {
       'Hotel Inari Bar': { type: 'Hotellbar', note: 'Hotellets lobbybar. Fråga i receptionen om kvällens öppettider.' },
       'Wilderness Hotel Inari': { type: 'Hotellbar', note: 'Bar bredvid restaurang Ukko.' },
@@ -133,7 +128,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'En isbar, isbrytaren Sampo och barerna på Hotel Merihovi.',
     pageTagline: 'En isbar vid havet.',
     intro: 'I Kemi kan du besöka en isbar och åka på kryssning med en isbrytare. Isbaren ligger inomhus i en snövärld som har öppet året runt, men den stänger före kvällen. Isbrytaren Sampo gör kryssningar på vintern och har en bar ombord. På kvällen är Hotel Merihovi öppet i centrum.',
-    metaDescription: 'Kemi är porten mellan tåget från Helsingfors och Lappland, med ett trumfkort: SnowCastle-området, där något har byggts av snö varje vinter sedan 1996.',
     venues: {
       'SnowCastle Ice Bar': { type: 'Isbar', note: 'Isbar i snövärlden. Där är det omkring −5 °C. Öppet på dagen.' },
       'Sampo Icebreaker': { type: 'Bar på fartyg', note: 'Baren är öppen under hela kryssningen. Fartyget går på vintern.' },
@@ -157,7 +151,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Två byar på olika sidor av fjället och en nattklubb i Äkäslompolo.',
     pageTagline: 'Lugnare än Levi.',
     intro: 'Ylläs har två byar, Äkäslompolo och Ylläsjärvi. Det tar ungefär 20 minuter att köra mellan dem. I Äkäslompolo ligger nattklubben Pirtukellari i Äkäshotelli. I Ylläsjärvi kan du tillbringa kvällen på Taiga. Det händer mindre än i Levi, så Ylläs passar dig som också vill sova.',
-    metaDescription: 'Ylläs har 63 nedfarter, fördelade på två byar, Äkäslompolo (norr) och Ylläsjärvi (söder), sammanbundna via backarna men åtskilda av 20 minuters bilväg.',
     venues: {
       'Pirtukellari Night Club': { type: 'Nattklubb', note: 'Nattklubb i Äkäshotelli i Äkäslompolo. Fråga hotellet om öppettiderna.' },
       'Taiga Pub': { type: 'Pub', note: 'Öl och vissa kvällar livemusik i Ylläsjärvi.' },
@@ -181,7 +174,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Skidort i Kuusamo, nära gränsen till Lappland.',
     pageTagline: 'Barer bredvid pisterna.',
     intro: 'I Ruka börjar kvällarna bredvid pisterna. Zone ligger vid foten av backen och har spelningar. Piste och Colorado Bar har öppet längre. Mest folk är det i slutet av november, när världscupen börjar, och under sportloven. På sommaren och hösten är det lugnt i byn. Ruka ligger i Kuusamo, söder om gränsen till Lappland.',
-    metaDescription: 'Ruka är tekniskt sett Kuusamo, inte Lappland, men för skidåkare spelar det ingen roll: det är ett av Finlands mest välbesökta skidområden.',
     venues: {
       'Restaurant Zone': { type: 'Après ski', note: 'Vid foten av backen. Spelningar och dans efter dagen i backen.' },
       'Piste': { type: 'Après ski och bar', note: 'Bar bredvid backen, öppen in på kvällen.' },
@@ -207,7 +199,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Två små fjäll och en nattklubb.',
     pageTagline: 'Lugna kvällar och dans på Karhu.',
     intro: 'Pyhä och Luosto ligger på olika sidor av samma nationalpark. Nattklubben Karhu ligger på ett hotell i Luosto. Där är det karaoke, band och på våren danskvällar. I Pyhä kan du tillbringa kvällen på SportBar Pyhä, som stänger vid midnatt. Annars är det tyst i byarna.',
-    metaDescription: 'Ametistfjällen. Två små fjäll, 35 km isär, tillsammans en nationalpark.',
     venues: {
       'Nightclub Karhu': { type: 'Nattklubb', note: 'Nattklubb på Lapland Hotels Luostotunturi. Karaoke, band och på våren danskvällar.' },
       "Santa's Hotel Aurora": { type: 'Hotellbar', note: 'Hotellets bar och restaurang i skogsbrynet i Luosto.' },
@@ -231,7 +222,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Filmfestival i juni, annars ett par pubar.',
     pageTagline: 'Hemstad för Midnight Sun Film Festival.',
     intro: 'I juni är det filmfestival i Sodankylä. Filmer visas i fem dagar, även på natten, och ute är det ljust hela tiden. Under resten av året kan du tillbringa kvällen i hotellbaren, på Piitsi Pub vid älven eller på Olohuone Tähti.',
-    metaDescription: 'Sodankylä är en by vid älven Kitinen, och en gång om året, i mitten av juni, blir den världens mest surrealistiska filmfestival.',
     venues: {
       'Hotel Sodankylä Bar': { type: 'Hotellbar', note: 'Hotellbar i centrum.' },
       'Piitsi Pub': { type: 'Pub', note: 'Terrass vid älven Kitinen. På sommaren uppträder artister.' },
@@ -256,7 +246,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Lugn kyrkby nära Levi.',
     pageTagline: 'En lugn kväll nära Levi.',
     intro: 'I Kittilä kyrkby finns en hotellbar och små pubar. Det finns ingen nattklubb. Flygplatsen ligger nära, så det är lätt att övernatta här före ett morgonflyg. Till Levi kör du på ungefär 20 minuter.',
-    metaDescription: 'Kittilä är kommunens centralort: 6 500 invånare, flygplatsen och de människor som håller i gång Levi 18 km bort.',
     venues: {
       'Hotel Kittilä Bar': { type: 'Hotellbar', note: 'Hotellbar i kyrkbyn.' },
     },
@@ -278,7 +267,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Puben på Kultahippu och lobbybaren på Hotel Ivalo.',
     pageTagline: 'En pub och hotellbarer.',
     intro: 'Ivalo har en flygplats, och därifrån reser man till Saariselkä och Inari. Det finns ingen nattklubb i byn. Hotel Kultahippu har en pub, och Hotel Ivalo har en lobbybar och en restaurang.',
-    metaDescription: 'Ivalo är Finlands nordligaste flygplats och porten till Inari, Saariselkä och sameland.',
     venues: {
       'Hotel Kultahippu Pub': { type: 'Pub', note: 'Byns pub vid älven Ivalojoki.' },
       'Hotel Ivalo Lobby Bar': { type: 'Hotellbar', note: 'Lugn bar bredvid restaurangen.' },
@@ -301,7 +289,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Hotellbarer nära nationalparken.',
     pageTagline: 'En lugn kväll nära fjällen.',
     intro: 'I Muonio bor drygt 2 300 personer. Det finns ingen nattklubb. Kvällen kan du tillbringa på Harriniva eller Jeris Lakeside Resort, som har bastu och bar. Utanför byn är det mörkt, så norrskenet syns bra en klar natt.',
-    metaDescription: 'Muonio har 2 300 invånare och är en av portarna till nationalparken Pallas-Yllästunturi (1 020 km², Finlands tredje största).',
     venues: {
       'Jeris Lakeside Resort': { type: 'Hotellbar', note: 'Restaurang och bar vid sjön Jerisjärvi.' },
       'Harriniva Wilderness Hotel': { type: 'Hotellbar', note: 'Bastu, restaurang och bar vid älven.' },
@@ -324,7 +311,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'En liten skidort och en pub där man sjunger karaoke.',
     pageTagline: 'Karaoke mitt i ingenstans.',
     intro: 'I Salla bor omkring 3 200 personer. Kommunen gör reklam för att den ligger mitt i ingenstans. På helgen går man till puben på Sallan Maja för att sjunga karaoke och spela brädspel. Andra kvällar är det lugnt. Det finns ingen nattklubb.',
-    metaDescription: 'I Salla går man ut på restaurangen Sallan Maja. I puben Majan Pubi sjunger man karaoke och spelar brädspel långt in på småtimmarna.',
     venues: {
       'Ravintola Sallan Maja': { type: 'Restaurang och pub', note: 'Karaoke och brädspel på fredagar och lördagar. Åldersgränsen är 18 år på kvällen.' },
       'Salla Wilderness Park': { type: 'Kafé', note: 'Lunch och kaffe på dagen.' },

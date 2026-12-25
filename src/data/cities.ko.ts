@@ -6,7 +6,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '일 년 내내 바와 나이트클럽이 가장 많은 곳입니다.',
     pageTagline: 'Rotuaari 주변에 바가 있습니다.',
     intro: '오울루의 바는 시내 중심의 보행자 거리 Rotuaari 주변에 있습니다. 바와 바 사이를 걸어서 다닐 수 있습니다. 학생이 많은 도시라 평일에도 활기찹니다. 45 Special과 Kaarlenholvi는 늦게까지 열고, St Michael에서는 라이브 음악을 들을 수 있습니다. 여름에는 Qstock, Elojazz, 에어 기타 세계 선수권이 열립니다.',
-    metaDescription: '인구 21만 8천 명, 학생들이 이끄는 클럽 씬, 그리고 도시 대부분의 명소가 짧은 도보 거리에 모여 있는 보행자 거리 로투아리.',
     venues: {
       'St Michael': { type: '아이리시 펍', note: 'Rotuaari 근처에서 라이브 음악과 커버 밴드 공연을 들을 수 있습니다.' },
       "Hemingway's": { type: '바', note: 'Kirkkokatu에서 크래프트 맥주를 냅니다.' },
@@ -31,7 +30,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '시내 중심의 바와 매일 밤 여는 나이트클럽이 있습니다.',
     pageTagline: '모두 걸어갈 수 있는 거리에 있습니다.',
     intro: '로바니에미의 바는 시내 중심의 Koskikatu와 보행자 거리에 있습니다. 칵테일은 Cafe & Bar 21, 맥주는 Oluthuone에서 팝니다. Bull Bar에서는 스포츠 중계를 볼 수 있습니다. Roy Club은 매일 밤 04:30까지 엽니다. 주말에는 줄을 설 수도 있지만 평일은 한산합니다.',
-    metaDescription: '한 도시, 두 개의 속도: 주말 관광객은 코스키카투 주변에 줄을 서고, 현지인들은 보행자 거리를 따라 흩어집니다. 평일엔 조용하고 현지인 위주입니다.',
     venues: {
       'Cafe & Bar 21': { type: '칵테일 바', note: '시내 중심에서 칵테일과 음식을 냅니다.' },
       'Rovaniemen Oluthuone': { type: '비어 펍', note: '생맥주 종류가 많고, 보행자 거리에 큰 테라스가 있습니다.' },
@@ -59,7 +57,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Hullu Poro Areena는 1,700명을 수용합니다.',
     pageTagline: '슬로프 옆에서 춤출 수 있습니다.',
     intro: 'Hullu Poro Areena는 1,700명을 수용하고 바가 열 개 있습니다. 공연이 있는 밤에 문을 엽니다. 슬로프 아래에는 스키 부츠를 신고 춤출 수 있는 Ihku가 있습니다. Panorama Sky Bar에서는 펠이 보입니다. 2월부터 4월까지 겨울 휴가철에 가장 붐빕니다. 여름과 가을에는 주 초반에 문을 닫는 곳이 많습니다.',
-    metaDescription: '핀란드 최대의 스키 리조트 파티. 중심은 Hullu Poro Areena로, 2개 층에 1,700명이 들어가고 바 10곳과 넓은 댄스플로어가 있습니다.',
     venues: {
       'Panorama Sky Bar': { type: '전망 바', note: '곤돌라 상부 역의 호텔에 있는 바입니다. 창밖으로 펠이 보입니다.' },
       'Hullu Poro Areena': { type: '나이트클럽', note: '1,700명을 수용하고 바가 열 개 있습니다. 공연이 있는 밤에 엽니다. 18세 이상만 입장할 수 있습니다.' },
@@ -83,7 +80,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Igloo Bar, Local Pub Panimo, Teerenpesä 나이트클럽이 있습니다.',
     pageTagline: '펍과 나이트클럽이 있는 작은 마을입니다.',
     intro: '마을에는 늦게까지 여는 곳이 두 곳 있습니다. Local Pub Panimo는 겨울에 02:00까지, 주말에는 03:00까지 엽니다. Teerenpesä는 레스토랑, 펍, 나이트클럽이 한 건물에 있습니다. 유리 천장이 있는 Kakslauttanen의 Igloo Bar는 마을 밖에 있으니 차편을 예약하세요.',
-    metaDescription: '자연 속 프리미엄, 이글루 바의 마을. Kakslauttanen의 Igloo Bar, Local Pub Panimo, 그리고 Teerenpesä의 나이트클럽이 있습니다.',
     venues: {
       'Local Pub Panimo': { type: '펍', note: '겨울에는 일요일부터 목요일까지 12:00~02:00, 금요일과 토요일에는 03:00까지 엽니다. 노래방과 빙고, 라이브 음악이 있습니다.' },
       'Hotel Riekonlinna Bar': { type: '호텔 바', note: '큰 벽난로가 있는 호텔 로비 바입니다.' },
@@ -108,7 +104,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '사미 문화, 페스티벌, 호텔 바가 있습니다.',
     pageTagline: '페스티벌과 조용한 저녁이 있습니다.',
     intro: '이나리에는 나이트클럽이 없습니다. 저녁은 호텔 바에서 보낼 수 있으며, 늦어도 23:00에 문을 닫습니다. 낮에는 Siida 박물관과 사미 문화 센터 Sajos에 가 볼 수 있습니다. 1월에는 영화제 Skábmagovat가, 8월에는 음악 페스티벌 Ijahis Idja가 열립니다. 12월에는 해가 뜨지 않아 오후부터 오로라를 볼 수도 있습니다.',
-    metaDescription: '이나리는 사미 의회(Sajos)가 자리한 문화의 중심이자, 사프미(Sápmi)에 대해 미처 몰랐던 모든 것을 설명해 주는 박물관 Siida가 있는 곳입니다.',
     venues: {
       'Hotel Inari Bar': { type: '호텔 바', note: '호텔 로비 바입니다. 저녁 영업시간은 리셉션에 물어보세요.' },
       'Wilderness Hotel Inari': { type: '호텔 바', note: '레스토랑 Ukko 옆에 있는 바입니다.' },
@@ -133,7 +128,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '아이스 바, 쇄빙선 Sampo, Hotel Merihovi의 바가 있습니다.',
     pageTagline: '바닷가에 있는 아이스 바입니다.',
     intro: '케미에서는 아이스 바에 가고 쇄빙선 크루즈를 탈 수 있습니다. 아이스 바는 일 년 내내 여는 실내 스노우 월드 안에 있지만, 저녁이 되기 전에 문을 닫습니다. 쇄빙선 Sampo는 겨울에 운항하며 배 안에 바가 있습니다. 저녁에는 시내 중심의 Hotel Merihovi가 열려 있습니다.',
-    metaDescription: 'Kemi는 헬싱키 철도와 라플란드를 잇는 관문이자, 단 하나의 카드를 쥔 도시입니다: 1996년 이래 매년 겨울 눈으로 무언가를 지어 온 SnowCastle 구역.',
     venues: {
       'SnowCastle Ice Bar': { type: '아이스 바', note: '스노우 월드에 있는 아이스 바입니다. 온도는 약 영하 5도입니다. 낮에 엽니다.' },
       'Sampo Icebreaker': { type: '선상 바', note: '바는 크루즈 내내 열려 있습니다. 배는 겨울에 운항합니다.' },
@@ -157,7 +151,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '펠 양쪽에 마을이 하나씩 있고, 애캐슬롬폴로에 나이트클럽이 있습니다.',
     pageTagline: '레비보다 조용합니다.',
     intro: '윌래스에는 애캐슬롬폴로와 윌래스야르비, 두 마을이 있습니다. 두 마을 사이는 차로 약 20분입니다. 애캐슬롬폴로의 Äkäshotelli에는 나이트클럽 Pirtukellari가 있습니다. 윌래스야르비에서는 Taiga에서 저녁을 보낼 수 있습니다. 레비보다 덜 북적이니 잠도 자고 싶다면 윌래스가 잘 맞습니다.',
-    metaDescription: '핀란드에서 손꼽히는 규모의 스키 구역. 윌래스에는 63개의 슬로프가 두 마을, 애캐슬롬폴로(북)와 윌래스야르비(남)에 나뉘어 있습니다.',
     venues: {
       'Pirtukellari Night Club': { type: '나이트클럽', note: '애캐슬롬폴로의 Äkäshotelli에 있는 나이트클럽입니다. 영업시간은 호텔에 물어보세요.' },
       'Taiga Pub': { type: '펍', note: '윌래스야르비에서 맥주를 팔며, 저녁에 라이브 음악이 있는 날도 있습니다.' },
@@ -181,7 +174,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '라플란드 경계와 가까운 쿠사모의 스키 리조트입니다.',
     pageTagline: '슬로프 옆에 바가 있습니다.',
     intro: '루카의 저녁은 슬로프 옆에서 시작됩니다. Zone은 슬로프 아래에 있고 공연이 열립니다. Piste와 Colorado Bar는 더 늦게까지 엽니다. 월드컵이 시작되는 11월 말과 겨울 스키 휴가철에 가장 붐빕니다. 여름과 가을에는 마을이 조용합니다. 루카는 라플란드 경계 남쪽의 쿠사모에 있습니다.',
-    metaDescription: '곰의 땅, 스키 리조트. 루카는 엄밀히는 쿠사모이고 엄밀히는 라플란드가 아니지만, 스키어들은 개의치 않습니다.',
     venues: {
       'Restaurant Zone': { type: '아프레스키', note: '슬로프 아래에 있습니다. 스키를 탄 뒤 공연과 춤을 즐길 수 있습니다.' },
       'Piste': { type: '아프레스키 & 바', note: '슬로프 옆에 있는 바입니다. 저녁까지 엽니다.' },
@@ -207,7 +199,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '작은 펠 두 개와 나이트클럽 하나가 있습니다.',
     pageTagline: '저녁이 조용하고, Karhu에서 춤출 수 있습니다.',
     intro: '퓌해와 루오스토는 같은 국립공원의 서로 다른 쪽에 있습니다. 나이트클럽 Karhu는 루오스토의 호텔 안에 있습니다. 노래방과 밴드 공연이 있고, 봄에는 댄스 행사가 열립니다. 퓌해에서는 SportBar Pyhä에서 저녁을 보낼 수 있으며, 자정에 문을 닫습니다. 그 밖에는 마을이 조용합니다.',
-    metaDescription: '35km 떨어진 두 개의 작은 펠이 하나의 국립공원을 공유합니다. 자수정, 펠(fell), 그리고 라플란드에서 가장 조용한 스키.',
     venues: {
       'Nightclub Karhu': { type: '나이트클럽', note: 'Lapland Hotels Luostotunturi에 있는 나이트클럽입니다. 노래방과 밴드 공연이 있고, 봄에는 댄스 행사가 열립니다.' },
       "Santa's Hotel Aurora": { type: '호텔 바', note: '루오스토의 숲 가장자리에 있는 호텔 바와 레스토랑입니다.' },
@@ -231,7 +222,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '6월에는 영화제가 열리고, 다른 때는 펍이 두어 곳 있습니다.',
     pageTagline: '미드나이트 선 영화제.',
     intro: '6월에 소단퀼래에서 백야 영화제가 열립니다. 5일 동안 밤에도 영화를 상영하며, 밖은 내내 환합니다. 다른 때는 호텔 바나 강가의 Piitsi Pub, Olohuone Tähti에서 저녁을 보낼 수 있습니다.',
-    metaDescription: '소단퀼래는 키티넨 강가의 마을로, 해마다 6월 중순이면 밤낮없이 상영이 이어지는 세계에서 가장 초현실적인 영화제의 무대가 됩니다.',
     venues: {
       'Hotel Sodankylä Bar': { type: '호텔 바', note: '마을 중심에 있는 호텔 바입니다.' },
       'Piitsi Pub': { type: '펍', note: 'Kitinen 강가에 테라스가 있습니다. 여름에는 공연이 있습니다.' },
@@ -256,7 +246,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '레비 근처의 조용한 마을입니다.',
     pageTagline: '레비 근처에서 보내는 조용한 저녁입니다.',
     intro: '키틸래 마을에는 호텔 바와 작은 펍들이 있습니다. 나이트클럽은 없습니다. 공항이 가까워 아침 비행기를 타기 전에 묵기 편합니다. 레비까지는 차로 약 20분입니다.',
-    metaDescription: 'Levi 현지인이 실제로 사는 곳. 키틸래는 지자체의 중심지입니다: 인구 6,500명, 공항, 그리고 18km 떨어진 레비를 움직이는 사람들.',
     venues: {
       'Hotel Kittilä Bar': { type: '호텔 바', note: '마을에 있는 호텔 바입니다.' },
     },
@@ -278,7 +267,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Kultahippu의 펍과 Hotel Ivalo의 로비 바가 있습니다.',
     pageTagline: '펍과 호텔 바가 있습니다.',
     intro: '이발로에는 사리셀카와 이나리로 갈 때 이용하는 공항이 있습니다. 마을에 나이트클럽은 없습니다. Hotel Kultahippu에는 펍이, Hotel Ivalo에는 로비 바와 레스토랑이 있습니다.',
-    metaDescription: '최북단 공항, 밤은 호텔 바뿐. Ivalo는 핀란드 최북단 공항이자 Inari, Saariselkä, 사미 본향으로 가는 관문입니다.',
     venues: {
       'Hotel Kultahippu Pub': { type: '펍', note: 'Ivalojoki 강가에 있는 마을 펍입니다.' },
       'Hotel Ivalo Lobby Bar': { type: '호텔 바', note: '레스토랑 옆에 있는 조용한 바입니다.' },
@@ -301,7 +289,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '국립공원 근처에 호텔 바가 있습니다.',
     pageTagline: '펠 근처에서 보내는 조용한 저녁입니다.',
     intro: '무오니오에는 2,300명이 조금 넘는 사람이 삽니다. 나이트클럽은 없습니다. 사우나와 바가 있는 Harriniva나 Jeris Lakeside Resort에서 저녁을 보낼 수 있습니다. 마을 밖은 어두워서 맑은 밤에는 오로라가 잘 보입니다.',
-    metaDescription: '무오니오는 인구 2,300명으로, 팔라스-윌래스툰투리 국립공원(1,020km², 핀란드 3위)으로 가는 관문 중 하나입니다.',
     venues: {
       'Jeris Lakeside Resort': { type: '호텔 바', note: 'Jerisjärvi 호숫가에 있는 레스토랑 겸 바입니다.' },
       'Harriniva Wilderness Hotel': { type: '호텔 바', note: '강가에 사우나, 레스토랑, 바가 있습니다.' },
@@ -324,7 +311,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '작은 스키 리조트와 노래방이 있는 펍이 있습니다.',
     pageTagline: '아무것도 없는 곳 한가운데의 노래방입니다.',
     intro: '살라에는 약 3,200명이 삽니다. 지자체는 살라가 아무것도 없는 곳 한가운데에 있다고 홍보합니다. 주말이면 사람들이 Sallan Maja의 펍에 가서 노래방 기계로 노래를 부르고 보드게임을 합니다. 다른 날 저녁은 조용합니다. 나이트클럽은 없습니다.',
-    metaDescription: '살라의 저녁은 레스토랑 Sallan Maja에서 보냅니다. 이곳의 Majan Pubi에서는 새벽까지 노래방과 보드게임을 즐길 수 있습니다.',
     venues: {
       'Ravintola Sallan Maja': { type: '레스토랑 겸 펍', note: '금요일과 토요일에는 노래방과 보드게임이 있습니다. 저녁에는 18세 이상만 입장할 수 있습니다.' },
       'Salla Wilderness Park': { type: '카페', note: '낮에 점심과 커피를 냅니다.' },

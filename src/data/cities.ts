@@ -20,11 +20,6 @@ export interface City {
   pageTagline: string;
   /** Body intro: one paragraph describing the scene honestly. */
   intro: string;
-  /** Meta description of the city page, read by the page (cityMeta in cityI18n.ts) AND by
-   *  scripts/generate-prerender-meta.mjs for the prerendered HTML. 70-160 characters (CJK: 100-200 width
-   *  units), whole sentences: outside that window the prerenderer would rewrite it and the browser would not.
-   *  The build stops if any language is missing or out of the window. */
-  metaDescription: string;
   /** Verified venues at this city (the spine of each city page). */
   venues: { name: string; type: string; note: string }[];
   /** What to know — practical local rules / tips specific to this town. */
@@ -131,7 +126,6 @@ export const CITIES: City[] = [
     img: '/images/card/city-oulu.webp', kohta: '50% 60%',
     pageTagline: 'Bars around Rotuaari.',
     intro: "Oulu's bars are in the centre around the Rotuaari pedestrian street. You can walk from one to the next. The city has many students, so weekdays are lively too. 45 Special and Kaarlenholvi stay open late, and St Michael has live music. In summer the city has Qstock, Elojazz and the Air Guitar World Championships.",
-    metaDescription: '218 000 people, a student-driven club scene, and the Rotuaari pedestrian strip with most of the city\'s venues inside a short walk.',
     venues: [
       { name: '45 Special', type: 'Nightclub', note: 'A rock club popular with students. Open Wednesday to Saturday.' },
       { name: 'St Michael', type: 'Irish pub', note: 'Live music and cover bands near Rotuaari.' },
@@ -155,7 +149,6 @@ export const CITIES: City[] = [
     img: '/images/hero/koskikatu-night.webp', kohta: '50% 62%',
     pageTagline: 'Everything is within walking distance.',
     intro: "Rovaniemi's bars are in the centre along Koskikatu and the pedestrian street. Go to Cafe & Bar 21 for cocktails and Oluthuone for beer. Bull Bar shows sport. Roy Club is open every night until 04:30. You may have to queue at weekends, but weekdays are quiet.",
-    metaDescription: 'Two speeds inside one city. The Arctic capital, split between tourist weekends and locals-only weekdays.',
     venues: [
       { name: 'Roy Club', type: 'Nightclub', note: 'A nightclub and karaoke bar. Open every night 22:00–04:30.' },
       { name: 'Bull Bar', type: 'Sports bar', note: 'Football and other sport on screen, a terrace and food.' },
@@ -182,7 +175,6 @@ export const CITIES: City[] = [
     img: '/images/ilta/levi-keskusta.webp',
     pageTagline: 'Dancing next to the slopes.',
     intro: 'Hullu Poro Areena holds 1,700 people and has ten bars. It opens on gig nights. At the foot of the slope is Ihku, where you can dance in ski boots. Panorama Sky Bar has a view of the fell. It is busiest from February to April. In summer and autumn many places close early in the week.',
-    metaDescription: 'Hullu Poro Areena is the centrepiece: room for 1 700 across two floors, ten bars and a large dance floor.',
     venues: [
       { name: 'Hullu Poro Areena', type: 'Nightclub', note: 'Room for 1,700 people and ten bars. Open on gig nights. The age limit is 18.' },
       { name: 'Ihku', type: 'Après-ski', note: 'A log cabin at the foot of the slope. You can dance in ski boots.' },
@@ -205,7 +197,6 @@ export const CITIES: City[] = [
     img: '/images/ilta/saariselka-panimo.webp', kohta: '50% 40%',
     pageTagline: 'A small village with a pub and a nightclub.',
     intro: "Two places in the village stay open late. In winter Local Pub Panimo is open until 02:00, and until 03:00 at weekends. Teerenpesä has a restaurant, a pub and a nightclub in one building. Kakslauttanen's glass-roofed Igloo Bar is outside the village, so book a ride.",
-    metaDescription: 'Kakslauttanen\'s Igloo Bar, Local Pub Panimo and the Teerenpesä nightclub.',
     venues: [
       { name: 'Igloo Bar', type: 'Glass-roof bar', note: "A glass-roofed bar in Kakslauttanen's West Village." },
       { name: 'Local Pub Panimo', type: 'Pub', note: 'In winter open Sunday to Thursday 12:00–02:00, Friday and Saturday until 03:00. Karaoke, bingo and live music.' },
@@ -229,7 +220,6 @@ export const CITIES: City[] = [
     img: '/images/card/city-inari.webp', kohta: '60% 60%',
     pageTagline: 'Festivals and quiet evenings.',
     intro: 'Inari has no nightclub. You can spend the evening in hotel bars, which close by 23:00. By day you can visit the Siida museum and Sajos, the Sámi cultural centre. The Skábmagovat film festival is in January and the Ijahis Idja music festival in August. In December the sun does not rise, so you may see the northern lights in the afternoon.',
-    metaDescription: 'Inari is the cultural seat of the Sámi parliament (Sajos) and home to Siida, the museum that explains everything you didn\'t know about Sápmi.',
     venues: [
       { name: 'Hotel Inari Bar', type: 'Hotel bar', note: 'A hotel lobby bar. Ask reception about evening hours.' },
       { name: 'Wilderness Hotel Inari', type: 'Hotel bar', note: 'A bar next to Restaurant Ukko.' },
@@ -253,7 +243,6 @@ export const CITIES: City[] = [
     img: '/images/ilta/kemi-yokatu.webp', kohta: '50% 62%',
     pageTagline: 'An ice bar by the sea.',
     intro: 'In Kemi you can visit an ice bar and take an icebreaker cruise. The ice bar is inside a snow world that is open all year, but it closes before the evening. Icebreaker Sampo sails in winter and has a bar on board. In the evening Hotel Merihovi is open in the centre.',
-    metaDescription: 'Kemi is the gateway between Helsinki rail and Lapland, and a town with one trick: the SnowCastle Area, building something from snow every winter since 1996.',
     venues: [
       { name: 'SnowCastle Ice Bar', type: 'Ice bar', note: 'An ice bar in the snow world. It is about −5 °C. Open in the daytime.' },
       { name: 'Hotel Merihovi', type: 'Hotel bar', note: 'A lobby bar, a terrace and a restaurant in one building.' },
@@ -276,7 +265,6 @@ export const CITIES: City[] = [
     img: '/images/card/city-yllas.webp', kohta: '50% 70%',
     pageTagline: 'Quieter than Levi.',
     intro: 'Ylläs has two villages, Äkäslompolo and Ylläsjärvi. The drive between them takes about 20 minutes. Äkäslompolo has the Pirtukellari nightclub in Äkäshotelli. In Ylläsjärvi you can spend the evening at Taiga. There is less going on than in Levi, so Ylläs suits you if you also want to sleep.',
-    metaDescription: 'Ylläs has 63 slopes split between two villages, Äkäslompolo (north) and Ylläsjärvi (south), connected by ski runs but separated by a 20-minute drive.',
     venues: [
       { name: 'Pirtukellari Night Club', type: 'Nightclub', note: 'A nightclub in Äkäshotelli in Äkäslompolo. Ask the hotel about opening hours.' },
       { name: 'Taiga Pub', type: 'Pub', note: 'Beer and live music on some nights in Ylläsjärvi.' },
@@ -299,7 +287,6 @@ export const CITIES: City[] = [
     img: '/images/card/city-ruka.webp', kohta: '50% 60%',
     pageTagline: 'Bars next to the slopes.',
     intro: 'In Ruka evenings start next to the slopes. Zone is at the foot of the slope and has gigs. Piste and Colorado Bar stay open later. It is busiest in late November, when the World Cup starts, and in the winter holidays. In summer and autumn the village is quiet. Ruka is in Kuusamo, just south of Lapland.',
-    metaDescription: 'Ruka is technically Kuusamo, technically not in Lapland, but skiers don\'t care; it\'s one of the busiest resorts in Finland.',
     venues: [
       { name: 'Restaurant Zone', type: 'Après-ski', note: 'At the foot of the slope. Gigs and dancing after skiing.' },
       { name: 'Piste', type: 'Après-ski and bar', note: 'A bar next to the slope, open into the evening.' },
@@ -324,7 +311,6 @@ export const CITIES: City[] = [
     img: '/images/ilta/pyha-rinne.webp', kohta: '50% 46%',
     pageTagline: 'Quiet evenings and dancing at Karhu.',
     intro: 'Pyhä and Luosto are on different sides of the same national park. The Karhu nightclub is in a hotel in Luosto. It has karaoke, bands and dances in spring. In Pyhä you can go to SportBar Pyhä, which closes at midnight. Otherwise the villages are quiet.',
-    metaDescription: 'The amethyst fells. Two small fells, 35 km apart, sharing a national park.',
     venues: [
       { name: 'Nightclub Karhu', type: 'Nightclub', note: 'A nightclub in Lapland Hotels Luostotunturi. Karaoke, bands and dances in spring.' },
       { name: 'Santa\'s Hotel Aurora', type: 'Hotel bar', note: 'A hotel bar and restaurant by the forest in Luosto.' },
@@ -347,7 +333,6 @@ export const CITIES: City[] = [
     img: '/images/ilta/lappi-mannyt.webp', kohta: '50% 60%',
     pageTagline: 'Midnight Sun Film Festival.',
     intro: 'In June Sodankylä has the Midnight Sun Film Festival. Films are shown for five days, at night too, and it is light outside the whole time. At other times you can spend the evening in the hotel bar, at Piitsi Pub by the river or at Olohuone Tähti.',
-    metaDescription: 'Sodankylä is a village on the Kitinen river, and once a year, in mid-June, it becomes the most surreal cinema festival in the world.',
     venues: [
       { name: 'Hotel Sodankylä Bar', type: 'Hotel bar', note: 'A hotel bar in the centre.' },
       { name: 'Piitsi Pub', type: 'Pub', note: 'A terrace by the Kitinen river. There are performers in summer.' },
@@ -370,7 +355,6 @@ export const CITIES: City[] = [
     img: '/images/card/venue-street-bar.webp', kohta: '60% 70%',
     pageTagline: 'A quiet evening near Levi.',
     intro: 'Kittilä village has a hotel bar and small pubs. There is no nightclub. The airport is close, so it is an easy place to stay before a morning flight. The drive to Levi takes about 20 minutes.',
-    metaDescription: 'Kittilä is the municipal seat: 6 500 residents, the airport, and the people who staff Levi 18 km away.',
     venues: [
       { name: 'Hotel Kittilä Bar', type: 'Hotel bar', note: 'A hotel bar in the village.' },
     ],
@@ -391,7 +375,6 @@ export const CITIES: City[] = [
     img: '/images/ilta/ivalo-kultahippu.webp', kohta: '50% 60%',
     pageTagline: 'A pub and hotel bars.',
     intro: 'Ivalo has the airport for Saariselkä and Inari. There is no nightclub in the village. Hotel Kultahippu has a pub, and Hotel Ivalo has a lobby bar and a restaurant.',
-    metaDescription: 'Ivalo is the northernmost airport in Finland and the gateway to Inari, Saariselkä and the Sámi Homeland.',
     venues: [
       { name: 'Hotel Kultahippu Pub', type: 'Pub', note: 'The village pub by the Ivalojoki river.' },
       { name: 'Hotel Ivalo Lobby Bar', type: 'Hotel bar', note: 'A quiet bar next to the restaurant.' },
@@ -413,7 +396,6 @@ export const CITIES: City[] = [
     img: '/images/card/city-muonio.webp', kohta: '30% 50%',
     pageTagline: 'A quiet evening near the fells.',
     intro: 'Just over 2,300 people live in Muonio. There is no nightclub. You can spend the evening at Harriniva or Jeris Lakeside Resort, which have a sauna and a bar. It is dark outside the village, so the northern lights show well on a clear night.',
-    metaDescription: 'Muonio is 2 300 people and one of the gateways to Pallas-Yllästunturi National Park (1 020 km², third-biggest in Finland).',
     venues: [
       { name: 'Harriniva Wilderness Hotel', type: 'Hotel bar', note: 'A sauna, a restaurant and a bar by the river.' },
       { name: 'Jeris Lakeside Resort', type: 'Hotel bar', note: 'A restaurant and bar by Lake Jerisjärvi.' },
@@ -435,7 +417,6 @@ export const CITIES: City[] = [
     img: '/images/ilta/salla-keselmajarvi.webp', kohta: '50% 60%',
     pageTagline: 'Karaoke in the middle of nowhere.',
     intro: 'About 3,200 people live in Salla. The town advertises itself as being in the middle of nowhere. At weekends people go to the pub at Sallan Maja to sing karaoke and play board games. Other evenings are quiet. There is no nightclub.',
-    metaDescription: 'In Salla the place for the evening is the restaurant Sallan Maja. Its pub, Majan Pubi, has karaoke and board games into the small hours.',
     venues: [
       { name: 'Ravintola Sallan Maja', type: 'Restaurant and pub', note: 'Karaoke and board games on Friday and Saturday. The age limit in the evening is 18.' },
       { name: 'Salla Wilderness Park', type: 'Café', note: 'Lunch and coffee in the daytime.' },

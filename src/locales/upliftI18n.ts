@@ -1,13 +1,6 @@
 import type { Lang } from '../i18n/useLang';
 
-/**
- * Small UI strings for the 2026-07 visual uplift (skiresorts recipe):
- * - Nightclubs stat tiles + venue-table opening-hours values (were hardcoded EN,
- *   an i18n leak on 11 locales)
- * - Cities data-derived stat band (values computed from CITIES at render time,
- *   so the numbers can never drift from the data)
- * Kept out of copy.*.ts on purpose: dedicated file, no copy-blob bloat.
- */
+/** Yökerholuettelon aukiolot sanoina kaikilla 12 kielellä (pages/Nightclubs.tsx). */
 
 export type OpenKey =
   | 'gigNights'
@@ -20,8 +13,6 @@ export type OpenKey =
 
 export interface UpliftDict {
   open: Record<OpenKey, string>;
-  clubStats: { capacity: string; venues: string; royClub: string; lastCall: string };
-  cityStats: { cities: string; venues: string; scenes: string; ski: string };
 }
 
 export const UPLIFT: Record<Lang, UpliftDict> = {
@@ -35,18 +26,6 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       dailySeason: 'Daily in season',
       seasonal: 'Seasonal',
     },
-    clubStats: {
-      capacity: 'Biggest club capacity, Levi',
-      venues: 'Venues listed across 14 cities',
-      royClub: 'Year Roy Club opened, Rovaniemi',
-      lastCall: 'Latest legal serving time',
-    },
-    cityStats: {
-      cities: 'Towns',
-      venues: 'Venues listed',
-      scenes: 'Cities with nightclubs all year',
-      ski: 'Ski resorts',
-    },
   },
   fi: {
     open: {
@@ -57,18 +36,6 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       friSatDisco: 'Pe–la disko',
       dailySeason: 'Päivittäin sesongissa',
       seasonal: 'Sesonkiaikaan',
-    },
-    clubStats: {
-      capacity: 'Suurimman klubin kapasiteetti, Levi',
-      venues: 'Listattua paikkaa 14 kaupungissa',
-      royClub: 'Roy Clubin avausvuosi, Rovaniemi',
-      lastCall: 'Myöhäisin sallittu anniskeluaika',
-    },
-    cityStats: {
-      cities: 'Paikkakuntaa',
-      venues: 'Listattua paikkaa',
-      scenes: 'Kaupunkia, joissa on yökerhoja ympäri vuoden',
-      ski: 'Hiihtokeskusta',
     },
   },
   de: {
@@ -81,18 +48,6 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       dailySeason: 'Täglich in der Saison',
       seasonal: 'Saisonal',
     },
-    clubStats: {
-      capacity: 'Kapazität des größten Clubs, Levi',
-      venues: 'Gelistete Locations in 14 Städten',
-      royClub: 'Gründungsjahr des Roy Club, Rovaniemi',
-      lastCall: 'Späteste erlaubte Ausschankzeit',
-    },
-    cityStats: {
-      cities: 'Orte',
-      venues: 'Gelistete Locations',
-      scenes: 'Städte mit Nachtclubs das ganze Jahr über',
-      ski: 'Skiorte',
-    },
   },
   ja: {
     open: {
@@ -103,18 +58,6 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       friSatDisco: '金・土はディスコ',
       dailySeason: 'シーズン中は毎日',
       seasonal: '季節営業',
-    },
-    clubStats: {
-      capacity: '最大クラブの収容人数（レヴィ）',
-      venues: '14都市の掲載ベニュー',
-      royClub: 'Roy Club開業の年（ロヴァニエミ）',
-      lastCall: '法律上の提供終了の上限',
-    },
-    cityStats: {
-      cities: '掲載している町',
-      venues: '掲載ベニュー',
-      scenes: '一年中ナイトクラブがある都市',
-      ski: 'スキーリゾート',
     },
   },
   es: {
@@ -127,18 +70,6 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       dailySeason: 'A diario en temporada',
       seasonal: 'Estacional',
     },
-    clubStats: {
-      capacity: 'Aforo del club más grande, Levi',
-      venues: 'Locales listados en 14 ciudades',
-      royClub: 'Año de apertura del Roy Club, Rovaniemi',
-      lastCall: 'Hora límite legal de servicio',
-    },
-    cityStats: {
-      cities: 'Localidades',
-      venues: 'Locales listados',
-      scenes: 'Ciudades con discotecas todo el año',
-      ski: 'Estaciones de esquí',
-    },
   },
   'pt-BR': {
     open: {
@@ -149,18 +80,6 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       friSatDisco: 'Sex–sáb discoteca',
       dailySeason: 'Diariamente na temporada',
       seasonal: 'Sazonal',
-    },
-    clubStats: {
-      capacity: 'Capacidade do maior clube, Levi',
-      venues: 'Locais listados em 14 cidades',
-      royClub: 'Ano de abertura do Roy Club, Rovaniemi',
-      lastCall: 'Horário-limite legal de serviço',
-    },
-    cityStats: {
-      cities: 'Localidades',
-      venues: 'Locais listados',
-      scenes: 'Cidades com baladas o ano todo',
-      ski: 'Estações de esqui',
     },
   },
   'zh-CN': {
@@ -173,18 +92,6 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       dailySeason: '雪季每天营业',
       seasonal: '季节性营业',
     },
-    clubStats: {
-      capacity: '最大夜店容量（莱维）',
-      venues: '14 座城市的收录场所',
-      royClub: 'Roy Club 开业年份，罗瓦涅米',
-      lastCall: '法定最晚供酒时间',
-    },
-    cityStats: {
-      cities: '收录城镇',
-      venues: '收录场所',
-      scenes: '全年有夜店的城市',
-      ski: '滑雪场',
-    },
   },
   ko: {
     open: {
@@ -195,18 +102,6 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       friSatDisco: '금–토 디스코',
       dailySeason: '시즌 중 매일',
       seasonal: '시즌 한정',
-    },
-    clubStats: {
-      capacity: '최대 클럽 수용 인원, 레비',
-      venues: '14개 도시의 등재 베뉴',
-      royClub: 'Roy Club 개업 연도, 로바니에미',
-      lastCall: '법정 주류 판매 마감 시각',
-    },
-    cityStats: {
-      cities: '지역',
-      venues: '등재된 베뉴',
-      scenes: '일 년 내내 나이트클럽이 있는 도시',
-      ski: '스키 리조트',
     },
   },
   fr: {
@@ -219,18 +114,6 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       dailySeason: 'Tous les jours en saison',
       seasonal: 'Saisonnier',
     },
-    clubStats: {
-      capacity: 'Capacité du plus grand club, Levi',
-      venues: 'Adresses répertoriées dans 14 villes',
-      royClub: "Année d'ouverture du Roy Club, Rovaniemi",
-      lastCall: 'Heure légale maximale de service',
-    },
-    cityStats: {
-      cities: 'Localités',
-      venues: 'Lieux répertoriés',
-      scenes: "Villes avec des boîtes de nuit toute l’année",
-      ski: 'Stations de ski',
-    },
   },
   it: {
     open: {
@@ -241,18 +124,6 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       friSatDisco: 'Ven–sab disco',
       dailySeason: 'Tutti i giorni in stagione',
       seasonal: 'Stagionale',
-    },
-    clubStats: {
-      capacity: 'Capienza del club più grande, Levi',
-      venues: 'Locali elencati in 14 città',
-      royClub: 'Anno di apertura del Roy Club, Rovaniemi',
-      lastCall: 'Orario massimo di mescita per legge',
-    },
-    cityStats: {
-      cities: 'Località',
-      venues: 'Locali elencati',
-      scenes: "Città con discoteche tutto l'anno",
-      ski: 'Stazioni sciistiche',
     },
   },
   nl: {
@@ -265,18 +136,6 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       dailySeason: 'Dagelijks in het seizoen',
       seasonal: 'Seizoensgebonden',
     },
-    clubStats: {
-      capacity: 'Capaciteit grootste club, Levi',
-      venues: 'Vermelde locaties in 14 steden',
-      royClub: 'Openingsjaar van Roy Club, Rovaniemi',
-      lastCall: 'Uiterste wettelijke schenktijd',
-    },
-    cityStats: {
-      cities: 'Plaatsen',
-      venues: 'Vermelde locaties',
-      scenes: 'Steden met nachtclubs, het hele jaar door',
-      ski: 'Skigebieden',
-    },
   },
   sv: {
     open: {
@@ -287,18 +146,6 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       friSatDisco: 'Fre–lör disco',
       dailySeason: 'Dagligen under säsongen',
       seasonal: 'Säsongsöppet',
-    },
-    clubStats: {
-      capacity: 'Största klubbens kapacitet, Levi',
-      venues: 'Listade ställen i 14 städer',
-      royClub: 'Roy Clubs öppningsår, Rovaniemi',
-      lastCall: 'Senaste tillåtna serveringstid',
-    },
-    cityStats: {
-      cities: 'Orter',
-      venues: 'Listade ställen',
-      scenes: 'Städer med nattklubbar året runt',
-      ski: 'Skidorter',
     },
   },
 };

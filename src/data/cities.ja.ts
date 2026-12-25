@@ -7,7 +7,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '一年を通して、バーとナイトクラブがいちばん多い街です。',
     pageTagline: 'Rotuaariの周りにバーがあります。',
     intro: 'オウルのバーは中心部、歩行者専用通りRotuaariの周りにあります。店から店へ歩いて行けます。学生の多い街なので、平日もにぎわいます。45 SpecialとKaarlenholviは遅くまで開いていて、St Michaelでは生演奏があります。夏にはQstock、Elojazz、エアギター世界選手権が開かれます。',
-    metaDescription: '人口21万8千人、学生が牽引するクラブシーン、そして市内の主要スポットの大半が徒歩圏内に収まる歩行者天国ロトゥアーリ通り。',
     venues: {
       'St Michael': { type: 'アイリッシュパブ', note: 'Rotuaariの近くにあり、生演奏やカバーバンドのライブがあります。' },
       "Hemingway's": { type: 'バー', note: 'Kirkkokatuにあり、クラフトビールを出しています。' },
@@ -33,7 +32,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '中心部にバーがあり、毎晩開いているナイトクラブもあります。',
     pageTagline: 'どこへでも歩いて行けます。',
     intro: 'ロヴァニエミのバーは中心部、Koskikatuと歩行者専用通り沿いにあります。カクテルならCafe & Bar 21、ビールならOluthuoneです。Bull Barではスポーツを観戦できます。Roy Clubは毎晩04:30まで開いています。週末は並ぶこともありますが、平日は静かです。',
-    metaDescription: 'ひとつの街にふたつの速度。週末はコスキカトゥ周辺のバーに観光客の列ができ、平日の夜は静かになって地元の人だけの街に戻る。',
     venues: {
       'Cafe & Bar 21': { type: 'カクテルバー', note: '中心部でカクテルと食事を出しています。' },
       'Rovaniemen Oluthuone': { type: 'ビアパブ', note: '生ビールの種類が多く、歩行者専用通りに大きなテラスがあります。' },
@@ -62,7 +60,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Hullu Poro Areenaは1,700人を収容します。',
     pageTagline: 'スロープのすぐ隣で踊れます。',
     intro: 'Hullu Poro Areenaは1,700人を収容し、10のバーがあります。ライブのある夜に営業します。スロープのふもとにはIhkuがあり、スキーブーツのまま踊れます。Panorama Sky Barからはフェルが見えます。いちばんにぎわうのは、2月から4月までの冬休みの時期です。夏と秋は、週の前半に閉まる店が多くあります。',
-    metaDescription: 'フィンランド最大のスキーリゾート・パーティー。中心はHullu Poro Areenaで、2フロアに1,700人を収容し、バーは10か所、広いダンスフロアがあります。',
     venues: {
       'Panorama Sky Bar': { type: '展望バー', note: 'ゴンドラの山頂駅にあるホテルのバーです。窓からフェルが見えます。' },
       'Hullu Poro Areena': { type: 'ナイトクラブ', note: '1,700人を収容し、10のバーがあります。ライブのある夜に営業します。入場は18歳以上です。' },
@@ -87,7 +84,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Igloo Bar、Local Pub Panimo、ナイトクラブのTeerenpesäがあります。',
     pageTagline: 'パブとナイトクラブのある小さな村です。',
     intro: '村には、遅くまで開いている店が2軒あります。Local Pub Panimoは、冬は02:00まで、週末は03:00まで営業します。Teerenpesäでは、レストラン、パブ、ナイトクラブが同じ建物に入っています。Kakslauttanenにあるガラス屋根のIgloo Barは村の外にあるので、車を予約してください。',
-    metaDescription: '大自然のプレミアム、イグルーバーの村。KakslauttanenのIgloo Bar、Local Pub Panimo、そしてTeerenpesäのナイトクラブがあります。',
     venues: {
       'Local Pub Panimo': { type: 'パブ', note: '冬の営業時間は、日曜から木曜が12:00〜02:00、金曜と土曜が03:00までです。カラオケ、ビンゴ、生演奏があります。' },
       'Hotel Riekonlinna Bar': { type: 'ホテルバー', note: '大きな暖炉のある、ホテルのロビーバーです。' },
@@ -113,7 +109,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'サーミ文化、フェスティバル、ホテルのバーがあります。',
     pageTagline: 'フェスティバルと静かな夜があります。',
     intro: 'イナリにナイトクラブはありません。夜はホテルのバーで過ごせますが、遅くとも23:00には閉まります。昼はSiida博物館とサーミ文化センターSajosを訪れることができます。1月には映画祭Skábmagovat、8月には音楽フェスティバルIjahis Idjaがあります。12月は太陽が昇らないので、午後のうちからオーロラが見えることもあります。',
-    metaDescription: 'Inariはサーミ議会（Sajos）が置かれた文化の拠点であり、Sápmi（サーミの地）について知らなかったすべてを教えてくれる博物館Siidaのある町だ。',
     venues: {
       'Hotel Inari Bar': { type: 'ホテルバー', note: 'ホテルのロビーバーです。夜の営業時間はフロントで聞いてください。' },
       'Wilderness Hotel Inari': { type: 'ホテルバー', note: 'レストランUkkoの隣にあるバーです。' },
@@ -139,7 +134,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'アイスバー、砕氷船Sampo、Hotel Merihoviのバーがあります。',
     pageTagline: '海辺にアイスバーがあります。',
     intro: 'ケミでは、アイスバーを訪れたり、砕氷船のクルーズに参加したりできます。アイスバーは、一年中開いている屋内のスノーワールドの中にありますが、夜になる前に閉まります。砕氷船Sampoは冬に運航し、船内にバーがあります。夜は、中心部のHotel Merihoviが開いています。',
-    metaDescription: 'Kemiはヘルシンキからの鉄道とラップランドをつなぐ玄関口であり、ひとつの切り札を持つ町だ：1996年以来、毎冬なにかを雪で建て続けているSnowCastleエリア。',
     venues: {
       'SnowCastle Ice Bar': { type: 'アイスバー', note: 'スノーワールドの中にあるアイスバーです。室温は約−5 °Cです。昼間に営業しています。' },
       'Sampo Icebreaker': { type: '船内のバー', note: 'バーはクルーズの間ずっと開いています。船は冬に運航します。' },
@@ -164,7 +158,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'フェルの両側に2つの村があり、アカスロンポロにはナイトクラブがあります。',
     pageTagline: 'レヴィより静かです。',
     intro: 'ユッラスには、アカスロンポロとユッラスヤルヴィという2つの村があります。村の間は車で約20分です。アカスロンポロのÄkäshotelliには、ナイトクラブのPirtukellariがあります。ユッラスヤルヴィでは、Taigaで夜を過ごせます。レヴィほどにぎやかではないので、睡眠もとりたい方にはユッラスが合います。',
-    metaDescription: 'ユッラスには63本のゲレンデがあり、アカスロンポロ（北）とユッラスヤルヴィ（南）の2つの村に分かれています。',
     venues: {
       'Pirtukellari Night Club': { type: 'ナイトクラブ', note: 'アカスロンポロのÄkäshotelliにあるナイトクラブです。営業時間はホテルに聞いてください。' },
       'Taiga Pub': { type: 'パブ', note: 'ユッラスヤルヴィでビールを出しています。生演奏のある夜もあります。' },
@@ -189,7 +182,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'クーサモのスキーリゾートです。ラップランドとの境の近くにあります。',
     pageTagline: 'スロープの隣にバーがあります。',
     intro: 'ルカの夜はスロープの隣で始まります。Zoneはスロープのふもとにあり、ライブを開いています。PisteとColorado Barは、もっと遅くまで開いています。いちばんにぎわうのは、ワールドカップが開幕する11月末と、冬休みの時期です。夏と秋の村は静かです。ルカはクーサモにあり、ラップランドとの境の南側です。',
-    metaDescription: 'クマの国のスキーリゾート。ルカは正確にはクーサモ、正確にはラップランドではありませんが、スキーヤーは気にしません。',
     venues: {
       'Restaurant Zone': { type: 'アフタースキー', note: 'スロープのふもとにあります。スキーのあとに、ライブやダンスを楽しめます。' },
       'Piste': { type: 'アフタースキー&バー', note: 'スロープの隣にあるバーで、夜まで開いています。' },
@@ -216,7 +208,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '2つの小さなフェルと、1軒のナイトクラブがあります。',
     pageTagline: '静かな夜を過ごすことも、Karhuで踊ることもできます。',
     intro: 'ピュハとルオストは、同じ国立公園を挟んだ両側にあります。ナイトクラブのKarhuは、ルオストのホテルの中にあります。カラオケやバンドの演奏があり、春にはダンスの夜もあります。ピュハでは、SportBar Pyhäで夜を過ごせます。閉店は午前0時です。そのほかは静かな村です。',
-    metaDescription: '35 km離れた二つの小さなフェルが、ひとつの国立公園を分け合っている。アメジスト、フェル（丘）、そしてラップランドで最も静かなスキー。',
     venues: {
       'Nightclub Karhu': { type: 'ナイトクラブ', note: 'Lapland Hotels Luostotunturiの中にあるナイトクラブです。カラオケやバンドの演奏があり、春にはダンスの夜もあります。' },
       "Santa's Hotel Aurora": { type: 'ホテルバー', note: 'ルオストの森のそばにある、ホテルのバー兼レストランです。' },
@@ -241,7 +232,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '6月は映画祭があり、それ以外の時期はパブが数軒あるだけです。',
     pageTagline: '真夜中の太陽映画祭。',
     intro: '6月に、ソダンキュラでミッドナイトサン映画祭が開かれます。5日間、夜も映画が上映され、外はずっと明るいままです。ほかの時期は、ホテルのバー、川辺のPiitsi Pub、Olohuone Tähtiで夜を過ごせます。',
-    metaDescription: 'ソダンキュラはキティネン川沿いの村。年に一度、6月中旬になると、昼夜を問わず上映が続く世界で最もシュールな映画祭の舞台になります。',
     venues: {
       'Hotel Sodankylä Bar': { type: 'ホテルバー', note: '中心部にあるホテルのバーです。' },
       'Piitsi Pub': { type: 'パブ', note: 'Kitinen川のほとりにテラスがあります。夏にはパフォーマーが出演します。' },
@@ -266,7 +256,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'レヴィに近い静かな町です。',
     pageTagline: 'レヴィの近くで静かな夜を過ごせます。',
     intro: 'キッティラの町には、ホテルのバーと小さなパブがあります。ナイトクラブはありません。空港が近いので、朝の便に乗る前の宿泊に便利です。レヴィまでは車で約20分です。',
-    metaDescription: 'Leviの地元民が実際に暮らす場所。キッティラは自治体の中心地：人口6,500人、空港、そして18km先のレヴィを支える人々の街です。',
     venues: {
       'Hotel Kittilä Bar': { type: 'ホテルバー', note: '町の中にあるホテルのバーです。' },
     },
@@ -289,7 +278,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Kultahippuのパブと、Hotel Ivaloのロビーバーがあります。',
     pageTagline: 'パブとホテルのバーがあります。',
     intro: 'イヴァロには、サーリセルカやイナリへ向かう人が使う空港があります。村にナイトクラブはありません。Hotel Kultahippuにはパブが、Hotel Ivaloにはロビーバーとレストランがあります。',
-    metaDescription: '最北の空港。夜はホテルバーだけ。Ivaloはフィンランド最北の空港であり、Inari、Saariselkä、そしてサーミの故郷への玄関口だ。',
     venues: {
       'Hotel Kultahippu Pub': { type: 'パブ', note: 'Ivalojoki川のほとりにある村のパブです。' },
       'Hotel Ivalo Lobby Bar': { type: 'ホテルバー', note: 'レストランの隣にある静かなバーです。' },
@@ -313,7 +301,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '国立公園の近くにホテルのバーがあります。',
     pageTagline: 'フェルの近くで静かな夜を過ごせます。',
     intro: 'ムオニオには2,300人あまりが住んでいます。ナイトクラブはありません。夜は、サウナとバーのあるHarrinivaかJeris Lakeside Resortで過ごせます。村の外は暗いので、晴れた夜はオーロラがよく見えます。',
-    metaDescription: 'ムオニオは人口2,300人、パッラス=ユッラストゥントゥリ国立公園（1,020 km²、フィンランド第3の広さ）への玄関口のひとつです。',
     venues: {
       'Jeris Lakeside Resort': { type: 'ホテルバー', note: 'Jerisjärvi湖のほとりにあるレストラン兼バーです。' },
       'Harriniva Wilderness Hotel': { type: 'ホテルバー', note: '川のほとりに、サウナ、レストラン、バーがあります。' },
@@ -337,7 +324,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '小さなスキーリゾートと、カラオケのできるパブがあります。',
     pageTagline: '何もない場所の真ん中でカラオケができます。',
     intro: 'サッラには約3,200人が住んでいます。自治体は「何もない場所の真ん中」にあると宣伝しています。週末は、Sallan Majaのパブへ行き、カラオケを歌ったりボードゲームをしたりします。ほかの夜は静かです。ナイトクラブはありません。',
-    metaDescription: 'スキーリゾートのある町サッラの夜は、レストランSallan Majaへ。併設のMajan Pubiでは、夜更けまでカラオケやボードゲームを楽しめます。',
     venues: {
       'Ravintola Sallan Maja': { type: 'レストラン&パブ', note: '金曜と土曜にカラオケとボードゲームがあります。夜は18歳以上のみ入場できます。' },
       'Salla Wilderness Park': { type: 'カフェ', note: '昼間にランチとコーヒーを出しています。' },

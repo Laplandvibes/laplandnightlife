@@ -7,7 +7,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '酒吧和夜店最多，全年如此。',
     pageTagline: 'Rotuaari 周围的酒吧。',
     intro: '奥卢的酒吧在市中心，分布在 Rotuaari 步行街周围。可以从一家步行到另一家。城里学生很多，所以平日也热闹。45 Special 和 Kaarlenholvi 营业到很晚，St Michael 有现场音乐。夏天这里有 Qstock、Elojazz 和空气吉他世锦赛。',
-    metaDescription: '21.8万人口、由学生撑起的俱乐部场景，以及步行街罗图阿里（Rotuaari），城里大多数好去处都在一小段步行范围内。',
     venues: {
       'St Michael': { type: '爱尔兰酒馆', note: '在 Rotuaari 附近，有现场音乐和翻唱乐队。' },
       "Hemingway's": { type: '酒吧', note: '在 Kirkkokatu，供应精酿啤酒。' },
@@ -33,7 +32,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '市中心有酒吧，还有一家每晚营业的夜店。',
     pageTagline: '所有地方都步行可到。',
     intro: '罗瓦涅米的酒吧在市中心，沿 Koskikatu 和步行街分布。鸡尾酒在 Cafe & Bar 21，啤酒在 Oluthuone。Bull Bar 播放体育比赛。Roy Club 每晚营业到 04:30。周末可能要排队，平日很安静。',
-    metaDescription: '一座城，两种节奏：周末游客在科斯基卡图（Koskikatu）一带的酒吧门口排队，工作日的夜晚则安静下来，只属于本地人。',
     venues: {
       'Cafe & Bar 21': { type: '鸡尾酒吧', note: '在市中心供应鸡尾酒和餐食。' },
       'Rovaniemen Oluthuone': { type: '啤酒馆', note: '生啤种类很多，步行街上有大露台。' },
@@ -62,7 +60,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Hullu Poro Areena 可容纳 1,700 人。',
     pageTagline: '在雪道旁跳舞。',
     intro: 'Hullu Poro Areena 可容纳 1,700 人，有 10 个酒吧。演出之夜营业。雪道脚下是 Ihku，可以穿着滑雪靴跳舞。从 Panorama Sky Bar 能看到山丘。2 月到 4 月的冬季假期最热闹。夏天和秋天，很多地方在一周的前几天不营业。',
-    metaDescription: '芬兰最大的滑雪度假区派对。核心是 Hullu Poro Areena：两层楼可容纳 1,700 人，有十个吧台和一个大舞池，有演出的晚上营业到 03:30。',
     venues: {
       'Panorama Sky Bar': { type: '观景酒吧', note: '酒吧在缆车山顶站的酒店里。从窗户能看到山丘。' },
       'Hullu Poro Areena': { type: '夜店', note: '可容纳 1,700 人，有 10 个酒吧。演出之夜营业。年满 18 岁才能入场。' },
@@ -87,7 +84,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Igloo Bar、Local Pub Panimo 和 Teerenpesä 夜店。',
     pageTagline: '一座小村子，有酒馆和夜店。',
     intro: '村里有两家店营业到很晚。Local Pub Panimo 冬天营业到 02:00，周末到 03:00。Teerenpesä 的餐厅、酒馆和夜店在同一栋楼里。Kakslauttanen 的 Igloo Bar 有玻璃屋顶，位于村外，请先订好车。',
-    metaDescription: '荒野里的高端之选：冰屋酒吧之村。这里有 Kakslauttanen 的 Igloo Bar、Local Pub Panimo 和 Teerenpesä 的夜店。',
     venues: {
       'Local Pub Panimo': { type: '酒馆', note: '冬天周日至周四 12:00–02:00 营业，周五和周六营业到 03:00。有卡拉OK、宾果和现场音乐。' },
       'Hotel Riekonlinna Bar': { type: '酒店酒吧', note: '酒店的大堂酒吧，有一个大壁炉。' },
@@ -113,7 +109,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '萨米文化、节庆活动和酒店酒吧。',
     pageTagline: '节庆活动和安静的夜晚。',
     intro: '伊纳里没有夜店。晚上可以待在酒店酒吧，它们最晚 23:00 关门。白天可以参观 Siida 博物馆和萨米文化中心 Sajos。1 月有 Skábmagovat 电影节，8 月有 Ijahis Idja 音乐节。12 月太阳不升起，所以下午就可能看到极光。',
-    metaDescription: 'Inari 是萨米议会（Sajos）的文化所在地，也是 Siida 的所在地，这座博物馆会把你对萨普米（Sápmi）一无所知的一切讲清楚。',
     venues: {
       'Hotel Inari Bar': { type: '酒店酒吧', note: '酒店的大堂酒吧。晚上的营业时间请询问前台。' },
       'Wilderness Hotel Inari': { type: '酒店酒吧', note: 'Ukko 餐厅旁边的酒吧。' },
@@ -139,7 +134,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '冰吧、Sampo 破冰船和 Hotel Merihovi 的酒吧。',
     pageTagline: '海边的冰吧。',
     intro: '在凯米可以去冰吧，也可以坐破冰船出海。冰吧在室内冰雪世界里，那里全年开放，但冰吧在傍晚前就关门。Sampo 破冰船冬天出航，船上有酒吧。晚上，市中心的 Hotel Merihovi 营业。',
-    metaDescription: 'Kemi 是赫尔辛基铁路与拉普兰之间的门户，一座只有一招的城镇：雪堡园区（SnowCastle Area），自 1996 年起每年冬天都用雪建造新东西。',
     venues: {
       'SnowCastle Ice Bar': { type: '冰吧', note: '冰雪世界里的冰吧。里面约 −5 °C。白天营业。' },
       'Sampo Icebreaker': { type: '船上的酒吧', note: '整个航程中酒吧都营业。船在冬天出航。' },
@@ -164,7 +158,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '山丘两侧各有一个村子，阿卡斯隆波洛有一家夜店。',
     pageTagline: '比莱维安静。',
     intro: '于拉斯有两个村子，阿卡斯隆波洛和于拉斯耶尔维。两村之间开车约 20 分钟。阿卡斯隆波洛的 Äkäshotelli 里有 Pirtukellari 夜店。在于拉斯耶尔维，晚上可以去 Taiga。这里不如莱维热闹，如果您也想好好睡觉，于拉斯很合适。',
-    metaDescription: '于拉斯有63条雪道，分属两个村子，北边的阿卡斯隆波洛（Äkäslompolo）和南边的于拉斯耶尔维（Ylläsjärvi），雪道相连，开车却要20分钟。',
     venues: {
       'Pirtukellari Night Club': { type: '夜店', note: '阿卡斯隆波洛 Äkäshotelli 里的夜店。营业时间请询问酒店。' },
       'Taiga Pub': { type: '酒馆', note: '在于拉斯耶尔维，供应啤酒，有些晚上有现场音乐。' },
@@ -189,7 +182,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '位于库萨莫的滑雪场，靠近拉普兰边界。',
     pageTagline: '雪道旁的酒吧。',
     intro: '在鲁卡，夜晚从雪道旁开始。Zone 在雪道脚下，有演出。Piste 和 Colorado Bar 营业得更晚。11 月底世界杯揭幕时和冬季假期最热闹。夏天和秋天村子很安静。鲁卡在库萨莫，位于拉普兰边界以南。',
-    metaDescription: '鲁卡严格说属于库萨莫，严格说不算拉普兰，但滑雪的人不在乎，它是芬兰最热闹的雪场之一，11月开板周最为喧腾。雪道下的 Zone 是滑雪后的中心，Piste 和 Colorado Bar 接力撑起夜晚。',
     venues: {
       'Restaurant Zone': { type: '滑雪后', note: '在雪道脚下。滑完雪可以看演出、跳舞。' },
       'Piste': { type: '滑雪后酒吧', note: '雪道旁的酒吧，营业到晚上。' },
@@ -216,7 +208,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '两座小山丘和一家夜店。',
     pageTagline: '安静的夜晚，还可以在 Karhu 跳舞。',
     intro: '皮哈和卢奥斯托在同一座国家公园的两侧。Karhu 夜店在卢奥斯托的一家酒店里。那里有卡拉OK和乐队演出，春天还有舞会。在皮哈，晚上可以去 SportBar Pyhä，它午夜关门。除此之外，村里很安静。',
-    metaDescription: '两座相距 35 公里的小山峰，共享一座国家公园。紫水晶、群峰，以及拉普兰最安静的滑雪。Pyhä 的滑雪区更大；Luosto 则有一座可以在午夜、极光之下参观的紫水晶矿。',
     venues: {
       'Nightclub Karhu': { type: '夜店', note: 'Lapland Hotels Luostotunturi 里的夜店。有卡拉OK和乐队演出，春天还有舞会。' },
       "Santa's Hotel Aurora": { type: '酒店酒吧', note: '卢奥斯托森林边上的酒店酒吧兼餐厅。' },
@@ -241,7 +232,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '6 月有电影节，其他时间只有几家酒馆。',
     pageTagline: '午夜阳光电影节。',
     intro: '6 月，索丹屈莱举办午夜阳光电影节。连续五天放映电影，夜里也有场次，外面始终是亮的。其他时间，晚上可以去酒店酒吧、河边的 Piitsi Pub 或 Olohuone Tähti。',
-    metaDescription: '索丹屈莱是基蒂宁河畔的村庄。每年 6 月中旬，这里会变成世界上最超现实的电影节现场：午夜阳光电影节连续五天昼夜放映，没人睡觉，因为太阳不落。',
     venues: {
       'Hotel Sodankylä Bar': { type: '酒店酒吧', note: '镇中心的酒店酒吧。' },
       'Piitsi Pub': { type: '酒馆', note: 'Kitinen 河边的露台。夏天有表演。' },
@@ -266,7 +256,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '莱维附近的安静小镇。',
     pageTagline: '在莱维附近度过安静的夜晚。',
     intro: '基蒂莱镇有一家酒店酒吧和几家小酒馆。没有夜店。机场很近，赶早班飞机前住在这里很方便。开车到莱维约 20 分钟。',
-    metaDescription: '基蒂莱是市镇中心，6500名居民、机场，以及支撑着18公里外莱维运转的人们。酒吧生活规模小而本地化：一家酒店酒吧和几间村酒馆，没有旅游项目。大多数游客径直路过。',
     venues: {
       'Hotel Kittilä Bar': { type: '酒店酒吧', note: '镇上的酒店酒吧。' },
     },
@@ -289,7 +278,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Kultahippu 的酒馆和 Hotel Ivalo 的大堂酒吧。',
     pageTagline: '酒馆和酒店酒吧。',
     intro: '伊瓦洛有机场，人们从这里前往萨利色尔卡和伊纳里。村里没有夜店。Hotel Kultahippu 有一家酒馆，Hotel Ivalo 有大堂酒吧和餐厅。',
-    metaDescription: '最北的机场，夜生活只有酒店酒吧。Ivalo 是芬兰最北的机场，也是通往 Inari、Saariselkä 和萨米故土的门户。',
     venues: {
       'Hotel Kultahippu Pub': { type: '酒馆', note: '村里的酒馆，在 Ivalojoki 河边。' },
       'Hotel Ivalo Lobby Bar': { type: '酒店酒吧', note: '餐厅旁边的安静酒吧。' },
@@ -313,7 +301,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '国家公园附近的酒店酒吧。',
     pageTagline: '在山丘附近度过安静的夜晚。',
     intro: '穆奥尼奥有 2,300 多名居民。没有夜店。晚上可以去 Harriniva 或 Jeris Lakeside Resort，那里有桑拿和酒吧。村外很暗，晴朗的夜里能清楚地看到极光。',
-    metaDescription: '国家公园门户。穆奥尼奥有2300名居民，是帕拉斯-于拉斯通图里国家公园（1020平方公里，芬兰第三大）的门户之一。',
     venues: {
       'Jeris Lakeside Resort': { type: '酒店酒吧', note: 'Jerisjärvi 湖边的餐厅兼酒吧。' },
       'Harriniva Wilderness Hotel': { type: '酒店酒吧', note: '河边的桑拿、餐厅和酒吧。' },
@@ -337,7 +324,6 @@ const overlay: Record<string, CityOverlay> = {
     blurb: '一座小型滑雪场，还有一家可以唱卡拉OK的酒馆。',
     pageTagline: '在前不着村、后不着店的地方唱卡拉OK。',
     intro: '萨拉约有 3,200 名居民。当地政府宣传说，这里前不着村、后不着店。周末大家去 Sallan Maja 的酒馆唱卡拉OK、玩桌游。其他晚上很安静。没有夜店。',
-    metaDescription: '在滑雪小镇萨拉，晚上的去处是Sallan Maja餐厅。餐厅里的Majan Pubi酒吧可以唱卡拉OK、玩桌游，一直营业到凌晨。',
     venues: {
       'Ravintola Sallan Maja': { type: '餐厅兼酒馆', note: '周五和周六有卡拉OK和桌游。晚上年满 18 岁才能入场。' },
       'Salla Wilderness Park': { type: '咖啡馆', note: '白天供应午餐和咖啡。' },

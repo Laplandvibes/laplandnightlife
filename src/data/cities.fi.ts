@@ -5,9 +5,7 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Pohjois-Pohjanmaa',
     blurb: 'Eniten baareja ja yökerhoja ympäri vuoden.',
     pageTagline: 'Baareja Rotuaarin ympärillä.',
-    seoTitle: 'Oulun yöelämä. Rotuaari ja yökerhot',
     intro: 'Oulun baarit ovat keskustassa Rotuaarin kävelykadun ympärillä. Voit kävellä paikasta toiseen. Kaupungissa on paljon opiskelijoita, joten menoa on myös arkena. 45 Special ja Kaarlenholvi ovat auki myöhään, ja St Michaelissa on livemusiikkia. Kesällä kaupungissa on Qstock, Elojazz ja ilmakitaransoiton MM-kisat.',
-    metaDescription: '218 000 asukasta, opiskelijavetoinen klubiskene ja Rotuaarin kävelykatu, jonka varrelta löytyy valtaosa kaupungin menopaikoista lyhyen kävelyn säteellä.',
     venues: {
       'St Michael': { type: 'Irlantilainen pubi', note: 'Livemusiikkia ja cover-bändejä Rotuaarin lähellä.' },
       "Hemingway's": { type: 'Baari', note: 'Pienpanimoiden olutta Kirkkokadulla.' },
@@ -31,9 +29,7 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Lappi',
     blurb: 'Baareja keskustassa ja yökerho, joka on auki joka yö.',
     pageTagline: 'Kaikki on kävelymatkan päässä.',
-    seoTitle: 'Rovaniemen yöelämä. Yökerhot, klubit ja pubit',
     intro: 'Rovaniemen baarit ovat keskustassa Koskikadun ja kävelykadun varrella. Cocktaileja saa Cafe & Bar 21:stä ja olutta Oluthuoneesta. Bull Barissa katsotaan urheilua. Roy Club on auki joka yö klo 04:30 asti. Viikonloppuna voi joutua jonottamaan, arkena on rauhallista.',
-    metaDescription: 'Rovaniemen baarit ja yökerhot Roy Clubista Oluthuoneeseen. Viikonloppuisin turistit jonottavat Koskikadun tuntumassa, arki-illat kuuluvat paikallisille.',
     venues: {
       'Cafe & Bar 21': { type: 'Cocktailbaari', note: 'Cocktaileja ja ruokaa keskustassa.' },
       'Rovaniemen Oluthuone': { type: 'Olutravintola', note: 'Paljon hanaoluita ja iso terassi kävelykadulla.' },
@@ -60,9 +56,7 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Kittilän kunta',
     blurb: 'Hullu Poro Areenaan mahtuu 1 700 ihmistä.',
     pageTagline: 'Tanssia rinteiden vieressä.',
-    seoTitle: 'Levin yöelämä ja after ski, Hullu Poro Areena ja Ihku',
     intro: 'Hullu Poro Areenaan mahtuu 1 700 ihmistä, ja siellä on kymmenen baaria. Se on auki keikkailtoina. Rinteen juurella on Ihku, jossa voi tanssia laskukengissä. Panorama Sky Barista näkee tunturiin. Vilkkainta on talvilomilla helmikuusta huhtikuuhun. Kesällä ja syksyllä moni paikka on kiinni alkuviikosta.',
-    metaDescription: 'Levin illan keskipiste on Hullu Poro Areena: tilaa 1 700 hengelle kahdessa kerroksessa ja kymmenen baaria. After skille mennään myös Ihkuun rinteen juurelle.',
     venues: {
       'Panorama Sky Bar': { type: 'Näköalabaari', note: 'Baari hotellissa gondolihissin yläasemalla. Ikkunoista näkyy tunturi.' },
       'Hullu Poro Areena': { type: 'Yökerho', note: 'Mahtuu 1 700 ihmistä, kymmenen baaria. Auki keikkailtoina. Ikäraja on 18.' },
@@ -85,9 +79,7 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Inarin kunta',
     blurb: 'Igloo Bar, Local Pub Panimo ja Teerenpesän yökerho.',
     pageTagline: 'Pieni kylä, pubi ja yökerho.',
-    seoTitle: 'Saariselän yöelämä. Igloo Bar, Panimo ja Teerenpesä',
     intro: 'Kylässä on kaksi paikkaa, jotka ovat auki myöhään. Local Pub Panimo on talvella auki klo 02:00 asti ja viikonloppuna klo 03:00 asti. Teerenpesässä on ravintola, pubi ja yökerho samassa talossa. Kakslauttasen lasikattoinen Igloo Bar on kylän ulkopuolella, joten varaa kyyti.',
-    metaDescription: 'Saariselän illat: Kakslauttasen lasikattoinen Igloo Bar, Local Pub Panimo, Riekonlinnan hotellibaari sekä Teerenpesän pubi ja yökerho kylän keskustassa.',
     venues: {
       'Local Pub Panimo': { type: 'Pubi', note: 'Talvella auki sunnuntaista torstaihin klo 12:00–02:00, perjantaina ja lauantaina klo 03:00 asti. Karaokea, bingoa ja livemusiikkia.' },
       'Hotel Riekonlinna Bar': { type: 'Hotellibaari', note: 'Hotellin aulabaari, jossa on iso takka.' },
@@ -111,9 +103,7 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Inarin kunta',
     blurb: 'Saamelaiskulttuuria, festivaaleja ja hotellien baareja.',
     pageTagline: 'Festivaaleja ja rauhallisia iltoja.',
-    seoTitle: 'Inarin yöelämä. Hotellibaarit ja Aanaar',
     intro: "Inarissa ei ole yökerhoa. Illan voi viettää hotellien baareissa, jotka sulkevat viimeistään klo 23:00. Päivällä voit käydä Siidan museossa ja saamelaiskulttuurikeskus Sajoksessa. Tammikuussa on elokuvafestivaali Skábmagovat ja elokuussa musiikkifestivaali Ijahis Idja. Joulukuussa aurinko ei nouse, joten voit nähdä revontulia jo iltapäivällä.",
-    metaDescription: 'Inarin illat vietetään hotellien baareissa ja Wilderness Hotel Juutuan ravintola Aanaarissa. Kylä on saamelaiskulttuurin keskus: täällä ovat Sajos ja Siida.',
     venues: {
       'Hotel Inari Bar': { type: 'Hotellibaari', note: 'Hotellin aulabaari. Kysy illan aukiolo vastaanotosta.' },
       'Wilderness Hotel Inari': { type: 'Hotellibaari', note: 'Baari ravintola Ukon vieressä.' },
@@ -137,9 +127,7 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Meri-Lappi',
     blurb: 'Jääbaari, jäänmurtaja Sampo ja Hotel Merihovin baarit.',
     pageTagline: 'Jääbaari meren rannalla.',
-    seoTitle: 'Kemin yöelämä. LumiLinnan jääbaari ja Sampo',
     intro: 'Kemissä voit käydä jääbaarissa ja risteillä jäänmurtajalla. Jääbaari on sisällä lumimaailmassa, joka on auki ympäri vuoden, mutta se sulkee illaksi. Jäänmurtaja Sampo risteilee talvella, ja laivalla on baari. Illalla keskustassa on auki Hotel Merihovi.',
-    metaDescription: 'Kemin erikoisuudet ovat LumiLinnan jääbaari ja jäänmurtaja Sammon baari, joka palvelee koko risteilyn ajan. Kaupungissa iltaa vietetään myös Merihovissa.',
     venues: {
       'SnowCastle Ice Bar': { type: 'Jääbaari', note: 'Jääbaari lumimaailmassa. Siellä on noin −5 °C. Auki päivällä.' },
       'Sampo Icebreaker': { type: 'Laivan baari', note: 'Baari on auki koko risteilyn ajan. Laiva kulkee talvella.' },
@@ -162,9 +150,7 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Kolari / Muonio',
     blurb: 'Kaksi kylää tunturin eri puolilla ja yökerho Äkäslompolossa.',
     pageTagline: 'Rauhallisempi kuin Levi.',
-    seoTitle: 'Ylläksen yöelämä ja after ski. Pirtukellari ja Äkäslompolo',
     intro: 'Ylläksellä on kaksi kylää, Äkäslompolo ja Ylläsjärvi. Niiden välillä ajaa noin 20 minuuttia. Äkäslompolossa on yökerho Pirtukellari Äkäshotellissa. Ylläsjärvellä illan voi viettää Taigassa. Menoa on vähemmän kuin Levillä, joten Ylläs sopii sinulle, jos haluat myös nukkua.',
-    metaDescription: 'Ylläksen illanvietto jakautuu kahteen kylään, joiden välillä on 20 minuutin ajomatka. Äkäslompolossa on yökerho Pirtukellari, ravintola Otso on molemmissa.',
     venues: {
       'Pirtukellari Night Club': { type: 'Yökerho', note: 'Yökerho Äkäshotellissa Äkäslompolossa. Kysy aukiolo hotellista.' },
       'Taiga Pub': { type: 'Pubi', note: 'Olutta ja joinain iltoina livemusiikkia Ylläsjärvellä.' },
@@ -187,9 +173,7 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Koillis-Suomi',
     blurb: 'Hiihtokeskus Kuusamossa, lähellä Lapin rajaa.',
     pageTagline: 'Baareja rinteiden vieressä.',
-    seoTitle: 'Rukan yöelämä. Zone, Piste ja Colorado Bar',
     intro: 'Rukalla illat alkavat rinteiden vieressä. Zone on rinteen juurella, ja siellä on keikkoja. Piste ja Colorado Bar ovat auki pidempään. Vilkkainta on marraskuun lopussa, kun maailmancup alkaa, ja hiihtolomilla. Kesällä ja syksyllä kylä on hiljainen. Ruka on Kuusamossa, Lapin rajan eteläpuolella.',
-    metaDescription: 'Rukan after ski -paikat ovat Zone ja Piste, illan baarit Colorado Bar ja Hanki Baari. Ruka on virallisesti Kuusamoa eikä Lappia.',
     venues: {
       'Restaurant Zone': { type: 'After ski', note: 'Rinteen juurella. Keikkoja ja tanssia laskupäivän jälkeen.' },
       'Piste': { type: 'After ski ja baari', note: 'Baari rinteen vieressä, auki iltaan asti.' },
@@ -214,9 +198,7 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Pelkosenniemi / Sodankylä',
     blurb: 'Kaksi pientä tunturia ja yksi yökerho.',
     pageTagline: 'Hiljaisia iltoja ja tanssia Karhussa.',
-    seoTitle: 'Pyhän ja Luoston yöelämä. Yökerho Karhu ja SportBar Pyhä',
     intro: 'Pyhä ja Luosto ovat saman kansallispuiston eri puolilla. Yökerho Karhu on Luostolla hotellissa. Siellä on karaokea, bändejä ja keväällä tansseja. Pyhällä illan voi viettää SportBar Pyhässä, joka sulkee keskiyöllä. Muuten kylissä on hiljaista.',
-    metaDescription: "Luostolla on yökerho Karhu ja Santa's Hotel Auroran aulabaari, Pyhällä SportBar Pyhä. Tunturit ovat 35 km:n päässä toisistaan samassa kansallispuistossa.",
     venues: {
       'Nightclub Karhu': { type: 'Yökerho', note: 'Yökerho Lapland Hotels Luostotunturissa. Karaokea, bändejä ja keväällä tansseja.' },
       "Santa's Hotel Aurora": { type: 'Hotellibaari', note: 'Hotellin baari ja ravintola metsän reunassa Luostolla.' },
@@ -239,9 +221,7 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Keski-Lappi',
     blurb: 'Elokuvajuhlat kesäkuussa, muulloin pari pubia.',
     pageTagline: 'Sodankylän elokuvajuhlat.',
-    seoTitle: 'Sodankylän yöelämä. Pubit ja elokuvajuhlat',
     intro: 'Kesäkuussa Sodankylässä on elokuvajuhlat. Elokuvia näytetään viisi päivää, myös yöllä, ja ulkona on valoisaa koko ajan. Muina aikoina illan voi viettää hotellin baarissa, Piitsi Pubissa joen rannalla tai Olohuone Tähdessä.',
-    metaDescription: 'Sodankylän illat vietetään Piitsi Pubissa Kitisen rannalla, Olohuone Tähdessä ja hotellin baarissa. Kesäkuun puolivälissä kylän täyttävät elokuvajuhlat.',
     venues: {
       'Hotel Sodankylä Bar': { type: 'Hotellibaari', note: 'Hotellin baari keskustassa.' },
       'Piitsi Pub': { type: 'Pubi', note: 'Terassi Kitisen rannalla. Kesällä on esiintyjiä.' },
@@ -265,9 +245,7 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Kittilän kunta',
     blurb: 'Rauhallinen kirkonkylä Levin lähellä.',
     pageTagline: 'Hiljainen ilta lähellä Leviä.',
-    seoTitle: 'Kittilän yöelämä. Kirkonkylän baarit',
     intro: 'Kittilän kirkonkylässä on hotellin baari ja pieniä pubeja. Yökerhoa ei ole. Lentokenttä on lähellä, joten täällä on helppo yöpyä ennen aamulentoa. Leville ajaa noin 20 minuuttia.',
-    metaDescription: 'Kittilän kirkonkylä on kuntakeskus: 6 500 asukasta, lentokenttä ja väki, joka pyörittää Leviä 18 kilometrin päässä. Iltaa istutaan Hotelli Kittilän baarissa.',
     venues: {
       'Hotel Kittilä Bar': { type: 'Hotellibaari', note: 'Hotellin baari kirkonkylässä.' },
     },
@@ -288,9 +266,7 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Inarin kunta',
     blurb: 'Kultahipun pubi ja Hotel Ivalon aulabaari.',
     pageTagline: 'Pubi ja hotellien baareja.',
-    seoTitle: 'Ivalon yöelämä. Kultahippu ja hotellien baarit',
     intro: 'Ivalossa on lentokenttä, josta matkustetaan Saariselälle ja Inariin. Kylässä ei ole yökerhoa. Hotel Kultahipussa on pubi ja Hotel Ivalossa aulabaari ja ravintola.',
-    metaDescription: 'Ivalo on Suomen pohjoisin lentoasema ja portti Inariin ja Saariselälle. Illat vietetään hotellien baareissa: Kultahipun pubissa ja Hotelli Ivalon aulabaarissa.',
     venues: {
       'Hotel Kultahippu Pub': { type: 'Pubi', note: 'Kylän pubi Ivalojoen rannalla.' },
       'Hotel Ivalo Lobby Bar': { type: 'Hotellibaari', note: 'Rauhallinen baari ravintolan vieressä.' },
@@ -312,9 +288,7 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Länsi-Lappi',
     blurb: 'Hotellien baareja kansallispuiston lähellä.',
     pageTagline: 'Rauhallinen ilta tunturien lähellä.',
-    seoTitle: 'Muonion yöelämä. Harriniva ja Jeris',
     intro: 'Muoniossa asuu reilut 2 300 ihmistä. Yökerhoa ei ole. Illan voi viettää Harrinivassa tai Jeris Lakeside Resortissa, joissa on sauna ja baari. Kylän ulkopuolella on pimeää, joten revontulet näkyvät hyvin selkeänä yönä.',
-    metaDescription: 'Muonion illat vietetään hotellien baareissa Harrinivassa ja Jeris Lakeside Resortissa. Muonio on yksi Pallas-Yllästunturin kansallispuiston porteista.',
     venues: {
       'Jeris Lakeside Resort': { type: 'Hotellibaari', note: 'Ravintola ja baari Jerisjärven rannalla.' },
       'Harriniva Wilderness Hotel': { type: 'Hotellibaari', note: 'Sauna, ravintola ja baari joen rannalla.' },
@@ -336,9 +310,7 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Itä-Lappi',
     blurb: 'Pieni hiihtokeskus ja pubi, jossa lauletaan karaokea.',
     pageTagline: 'Karaokea keskellä ei mitään.',
-    seoTitle: 'Sallan yöelämä. Sallan Maja ja karaoke',
     intro: 'Sallassa asuu noin 3 200 ihmistä. Kunta mainostaa olevansa keskellä ei mitään. Viikonloppuna mennään Sallan Majan pubiin laulamaan karaokea ja pelaamaan lautapelejä. Muina iltoina on hiljaista. Yökerhoa ei ole.',
-    metaDescription: 'Sallassa illan paikka on ravintola Sallan Maja. Majan Pubissa lauletaan karaokea ja pelataan lautapelejä pikkutunneille asti.',
     venues: {
       'Ravintola Sallan Maja': { type: 'Ravintola ja pubi', note: 'Karaokea ja lautapelejä perjantaina ja lauantaina. Ikäraja on illalla 18.' },
       'Salla Wilderness Park': { type: 'Kahvila', note: 'Lounasta ja kahvia päivällä.' },

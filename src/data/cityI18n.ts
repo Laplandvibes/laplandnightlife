@@ -18,11 +18,6 @@ export interface CityOverlay {
   blurb?: string;
   pageTagline?: string;
   intro?: string;
-  /** Written <title> for this language (cityTitle uses it as such). Only cities.fi.ts has them (19.10.2026). */
-  seoTitle?: string;
-  /** Meta description in this language (see City.metaDescription). Optional in the type, but
-   *  scripts/generate-prerender-meta.mjs stops the build when a city lacks it, so no page falls back to English. */
-  metaDescription?: string;
   /** venue English name -> { type?, note? } */
   venues?: Record<string, { type?: string; note?: string }>;
   knowList?: string[];
