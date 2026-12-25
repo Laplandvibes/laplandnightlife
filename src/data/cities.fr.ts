@@ -123,22 +123,22 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Laponie maritime',
     blurb: 'Un bar de glace, le brise-glace Sampo et les bars de l’Hotel Merihovi.',
     pageTagline: 'Un bar de glace au bord de la mer.',
-    intro: 'À Kemi, vous pouvez visiter un bar de glace et faire une croisière en brise-glace. Le bar de glace se trouve à l’intérieur du monde de neige, qui est ouvert toute l’année mais ferme avant le soir. Le brise-glace Sampo navigue en hiver et a un bar à bord. Le soir, l’Hotel Merihovi est ouvert au centre-ville.',
+    intro: 'À Kemi, vous pouvez visiter un bar de glace et faire une croisière en brise-glace. Le bar de glace se trouve dans SnowExperience, une salle couverte de neige et de glace ouverte jusqu’à 22 h toute l’année. Le brise-glace Sampo navigue en hiver, le matin et l’après-midi, et a un restaurant et un bar à bord. Au centre-ville, vous pouvez passer la soirée à l’Hotel Merihovi.',
     venues: {
-      'SnowCastle Ice Bar': { type: 'Bar de glace', note: "Bar de glace dans le monde de neige. Il y fait environ −5 °C. Ouvert en journée." },
-      'Sampo Icebreaker': { type: 'Bar à bord du bateau', note: 'Le bar est ouvert pendant toute la croisière. Le bateau navigue en hiver.' },
+      'SnowCastle Ice Bar': { type: 'Bar de glace', note: 'Bar de glace et tables de glace dans la salle SnowExperience, où il fait toujours −5 °C. Vous achetez la boisson au café et vous l’emportez à l’intérieur. Ouvert du lundi au samedi de 6 h 30 à 22 h, le dimanche de 7 h à 22 h.' },
+      'Sampo Icebreaker': { type: 'Bar à bord du bateau', note: 'Le bar est ouvert pendant toute la croisière. Le bateau navigue en hiver, le matin et l’après-midi.' },
       'Hotel Merihovi': { type: 'Bar d’hôtel', note: 'Bar dans le hall, terrasse et restaurant dans le même bâtiment.' },
     },
     knowList: [
-      "Le grand château de neige n’est plus construit. En hiver, il y a un parc de neige sur le site.",
+      'Le château de neige n’est plus construit. Le parc d’hiver est ouvert de janvier à début avril.',
       'Réservez la croisière en brise-glace bien à l’avance.',
-      'Allez au bar de glace en journée, car il ferme avant le soir.',
+      'SnowExperience est ouvert jusqu’à 22 h, mais le café qui vend les boissons ferme souvent à 20 h.',
       'Des trains directs relient Helsinki à Kemi, y compris la nuit.',
     ],
     quickFacts: {
       'Population': { label: 'Population', value: '19 339' },
       'Closest airport': { label: 'Aéroport le plus proche', value: 'KEM, 5 min' },
-      'Best season': { label: 'Meilleure saison', value: 'De janvier à avril' },
+      'Best season': { label: 'Meilleure saison', value: 'De décembre à début avril' },
     },
   },
   yllas: {

@@ -852,7 +852,7 @@
   "/city/kemi": {
     "en": {
       "title": "Kemi Nightlife. SnowCastle Ice Bar and Sampo",
-      "description": "Kemi is the rail gateway from Helsinki to Lapland, with one big trick. At the SnowCastle Area something has been built from snow every winter since 1996."
+      "description": "Kemi has a year-round ice bar in the SnowCastle area, a bar on the icebreaker Sampo and evenings at Hotel Merihovi in town."
     },
     "fi": {
       "title": "Kemin yöelämä. LumiLinnan jääbaari ja Sampo",
@@ -860,43 +860,43 @@
     },
     "de": {
       "title": "Nachtleben in Kemi. Eisbar im SnowCastle und Sampo",
-      "description": "Kemi ist das Tor zwischen der Bahn aus Helsinki und Lappland und hat einen Trumpf. Das SnowCastle-Areal, wo seit 1996 jeden Winter etwas aus Schnee entsteht."
+      "description": "Kemi hat eine ganzjährige Eisbar auf dem SnowCastle-Areal, eine Bar an Bord des Eisbrechers Sampo und abends das Hotel Merihovi in der Stadt."
     },
     "ja": {
       "title": "ケミのナイトライフ｜SnowCastleのアイスバー",
-      "description": "ケミはヘルシンキからの鉄道とラップランドをつなぐ玄関口で、切り札をひとつ持つ町です。SnowCastleエリアでは1996年から毎冬、何かが雪で建てられています。"
+      "description": "ケミには、SnowCastleエリアの通年営業のアイスバー、砕氷船Sampoの船内バー、そして町で夜を過ごせるHotel Merihoviがあります。"
     },
     "es": {
       "title": "Vida nocturna en Kemi. Bar de hielo del SnowCastle",
-      "description": "Kemi es la puerta entre el tren de Helsinki y Laponia, con un as en la manga. El SnowCastle, donde cada invierno desde 1996 se construye algo con nieve."
+      "description": "Kemi tiene un bar de hielo todo el año en la zona del SnowCastle, un bar a bordo del rompehielos Sampo y las noches del Hotel Merihovi."
     },
     "pt-BR": {
       "title": "Vida noturna em Kemi. Bar de gelo do SnowCastle",
-      "description": "Kemi é a porta de entrada entre o trem de Helsinque e a Lapônia, com um trunfo. A área do SnowCastle, onde todo inverno desde 1996 se constrói algo de neve."
+      "description": "Kemi tem um bar de gelo aberto o ano todo na área do SnowCastle, um bar a bordo do quebra-gelo Sampo e as noites do Hotel Merihovi na cidade."
     },
     "zh-CN": {
       "title": "凯米夜生活，雪堡冰吧",
-      "description": "凯米是赫尔辛基铁路与拉普兰之间的门户，也有自己的一张王牌。自 1996 年起，雪堡园区（SnowCastle Area）每年冬天都用雪建造新东西。"
+      "description": "凯米有SnowCastle 园区里全年开放的冰吧、Sampo 破冰船上的酒吧，还有城里可以消磨夜晚的 Hotel Merihovi。"
     },
     "ko": {
       "title": "케미 나이트라이프, SnowCastle 아이스 바",
-      "description": "케미는 헬싱키 철도와 라플란드를 잇는 관문이자 확실한 카드 하나를 쥔 도시입니다. SnowCastle 구역에서는 1996년부터 겨울마다 눈으로 무언가를 짓습니다."
+      "description": "케미에는 SnowCastle 구역의 연중 운영 아이스 바, 쇄빙선 Sampo 선내 바, 그리고 시내에서 저녁을 보내기 좋은 Hotel Merihovi가 있습니다."
     },
     "fr": {
       "title": "Vie nocturne à Kemi. Bar de glace du SnowCastle",
-      "description": "Kemi, porte d'entrée entre le rail d'Helsinki et la Laponie, a un seul atout. Le site du SnowCastle, où l'on bâtit en neige chaque hiver depuis 1996."
+      "description": "Kemi a un bar de glace ouvert toute l'année sur le site du SnowCastle, un bar à bord du brise-glace Sampo et l'Hotel Merihovi pour la soirée."
     },
     "it": {
       "title": "Vita notturna a Kemi. Ice bar dello SnowCastle",
-      "description": "Kemi è la porta tra la ferrovia di Helsinki e la Lapponia, con un asso nella manica. Lo SnowCastle, dove dal 1996 ogni inverno si costruisce con la neve."
+      "description": "Kemi ha un bar di ghiaccio tutto l'anno nell'area dello SnowCastle, un bar a bordo del rompighiaccio Sampo e le serate dell'Hotel Merihovi."
     },
     "nl": {
       "title": "Uitgaan in Kemi. IJsbar van het SnowCastle",
-      "description": "Kemi is de poort tussen de trein uit Helsinki en Lapland, met één troef. Het SnowCastle-terrein, waar sinds 1996 elke winter iets van sneeuw wordt gebouwd."
+      "description": "Kemi heeft een ijsbar die het hele jaar open is op het SnowCastle-terrein, een bar aan boord van ijsbreker Sampo en avonden in Hotel Merihovi."
     },
     "sv": {
       "title": "Nattliv i Kemi. SnowCastle, isbar och Sampo",
-      "description": "Kemi är porten mellan tåget från Helsingfors och Lappland, med ett trumfkort. SnowCastle-området, där något har byggts av snö varje vinter sedan 1996."
+      "description": "Kemi har en isbar som är öppen året runt i SnowCastle-området, en bar ombord på isbrytaren Sampo och kvällsliv på Hotel Merihovi i centrum."
     }
   },
   "/city/yllas": {

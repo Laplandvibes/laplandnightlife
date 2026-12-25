@@ -123,22 +123,22 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Lapponia del Mare',
     blurb: "Un bar di ghiaccio, il rompighiaccio Sampo e i bar dell'Hotel Merihovi.",
     pageTagline: 'Un bar di ghiaccio in riva al mare.',
-    intro: "A Kemi può visitare un bar di ghiaccio e fare una crociera su un rompighiaccio. Il bar di ghiaccio è dentro un mondo di neve aperto tutto l'anno, ma chiude prima di sera. Il rompighiaccio Sampo naviga in inverno e ha un bar a bordo. La sera, in centro, è aperto l'Hotel Merihovi.",
+    intro: 'A Kemi può visitare un bar di ghiaccio e fare una crociera su un rompighiaccio. Il bar di ghiaccio è in SnowExperience, una sala al coperto con neve e ghiaccio aperta fino alle 22:00 tutto l\'anno. Il rompighiaccio Sampo naviga in inverno, al mattino e al pomeriggio, e ha un ristorante e un bar a bordo. In centro può passare la serata all\'Hotel Merihovi.',
     venues: {
-      'SnowCastle Ice Bar': { type: 'Ice bar', note: "Bar di ghiaccio in un mondo di neve. Ci sono circa −5 °C. Aperto di giorno." },
-      'Sampo Icebreaker': { type: 'Bar a bordo', note: 'Il bar è aperto per tutta la crociera. La nave naviga in inverno.' },
+      'SnowCastle Ice Bar': { type: 'Ice bar', note: 'Bar di ghiaccio e tavoli di ghiaccio nella sala SnowExperience, dove ci sono sempre −5 °C. La bevanda si compra al caffè e si porta dentro. Aperto lun–sab 6:30⁠–⁠22:00, dom 7:00⁠–⁠22:00.' },
+      'Sampo Icebreaker': { type: 'Bar a bordo', note: 'Il bar è aperto per tutta la crociera. La nave naviga in inverno, al mattino e al pomeriggio.' },
       'Hotel Merihovi': { type: "Bar d'hotel", note: 'Bar nella hall, terrazza e ristorante nello stesso edificio.' },
     },
     knowList: [
-      "Il grande castello di neve non si costruisce più. In inverno nella zona c'è un parco di neve.",
+      'Il castello di neve non si costruisce più. Il parco invernale è aperto da gennaio a inizio aprile.',
       'Prenoti la crociera sul rompighiaccio con largo anticipo.',
-      'Vada al bar di ghiaccio di giorno, perché chiude prima di sera.',
+      'SnowExperience è aperto fino alle 22:00, ma il caffè che vende le bevande chiude spesso alle 20:00.',
       'Da Helsinki a Kemi ci sono treni diretti, anche di notte.',
     ],
     quickFacts: {
       'Population': { label: 'Popolazione', value: '19.339' },
       'Closest airport': { label: 'Aeroporto più vicino', value: 'KEM, 5 min' },
-      'Best season': { label: 'Stagione migliore', value: 'Da gennaio ad aprile' },
+      'Best season': { label: 'Stagione migliore', value: 'Da dicembre a inizio aprile' },
     },
   },
   yllas: {

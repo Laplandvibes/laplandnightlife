@@ -8,7 +8,7 @@ import { COPY } from '../locales/copy';
 // how every other shared component is imported on this site.
 //
 // robots: SharedNotFound appends its own <meta name="robots" content="noindex">,
-// but that alone leaves a window open here. scripts/prerender.mjs prerenders the
+// but that alone leaves a window open here. scripts/_prerender_routes.mjs prerenders the
 // route '' straight over dist/index.html, so the SPA fallback that Cloudflare
 // Pages returns with 200 for EVERY nonexistent URL is the rendered home page —
 // PageSeo's <meta name="robots" content="index, follow, max-image-preview:large">

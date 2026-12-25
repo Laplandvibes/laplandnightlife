@@ -124,22 +124,22 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Havslappland',
     blurb: 'En isbar, isbrytaren Sampo och barerna på Hotel Merihovi.',
     pageTagline: 'En isbar vid havet.',
-    intro: 'I Kemi kan du besöka en isbar och åka på kryssning med en isbrytare. Isbaren ligger inomhus i en snövärld som har öppet året runt, men den stänger före kvällen. Isbrytaren Sampo gör kryssningar på vintern och har en bar ombord. På kvällen är Hotel Merihovi öppet i centrum.',
+    intro: 'I Kemi kan du besöka en isbar och åka på kryssning med en isbrytare. Isbaren finns i SnowExperience, en hall med snö och is inomhus som har öppet till 22.00 året runt. Isbrytaren Sampo går på vintern, på morgonen och på eftermiddagen, och har restaurang och bar ombord. I centrum kan du tillbringa kvällen på Hotel Merihovi.',
     venues: {
-      'SnowCastle Ice Bar': { type: 'Isbar', note: 'Isbar i snövärlden. Där är det omkring −5 °C. Öppet på dagen.' },
-      'Sampo Icebreaker': { type: 'Bar på fartyg', note: 'Baren är öppen under hela kryssningen. Fartyget går på vintern.' },
+      'SnowCastle Ice Bar': { type: 'Isbar', note: 'Isbar och isbord i hallen SnowExperience, där det alltid är −5 °C. Drycken köper du i kaféet och tar med dig in. Öppet mån–lör 6.30⁠–⁠22.00 och sön 7.00⁠–⁠22.00.' },
+      'Sampo Icebreaker': { type: 'Bar på fartyg', note: 'Baren är öppen under hela kryssningen. Fartyget går på vintern, på morgonen och på eftermiddagen.' },
       'Hotel Merihovi': { type: 'Hotellbar', note: 'Lobbybar, terrass och restaurang i samma hus.' },
     },
     knowList: [
-      'Det stora snöslottet byggs inte längre. På vintern finns det en snöpark på området.',
+      'Snöslottet byggs inte längre. Vinterparken har öppet från januari till början av april.',
       'Boka kryssningen med isbrytaren i god tid.',
-      'Besök isbaren på dagen, för den stänger före kvällen.',
+      'SnowExperience har öppet till 22.00, men kaféet som säljer dryckerna stänger ofta 20.00.',
       'Från Helsingfors går det direkttåg till Kemi, även på natten.',
     ],
     quickFacts: {
       'Population': { label: 'Invånare', value: '19 339' },
       'Closest airport': { label: 'Närmaste flygplats', value: 'KEM, 5 min' },
-      'Best season': { label: 'Bästa säsong', value: 'Januari till april' },
+      'Best season': { label: 'Bästa säsong', value: 'December till början av april' },
     },
   },
   yllas: {

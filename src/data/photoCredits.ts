@@ -53,12 +53,6 @@ export type PhotoCredit = {
 };
 
 export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
-  "/images/card/city-rovaniemi.webp": {
-    author: "Xepheid", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Koskikatu_and_Pohjanhovi.JPG", title: "Koskikatu and Pohjanhovi.JPG",
-    alt: "Koskikatu and Hotel Pohjanhovi in Rovaniemi on a December night",
-    taken: "2012-12-28 23:34:42", changes: "Pienennetty 3648×2736 → .webp 2560x1920, .avif 2560x1920; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
-  },
   "/images/card/city-levi.webp": {
     author: "Arkke", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Levi_Center_2.jpg", title: "Levi Center 2.jpg",
@@ -89,23 +83,11 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     alt: "The snowy main road through Inari village in February",
     taken: "2020-02-03 14:15:55", changes: "Pienennetty 3264×1836 → .webp 2560x1440, .avif 2560x1440; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
   },
-  "/images/card/city-kemi.webp": {
-    author: "Estormiz", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Lumilinna_Kemi_20120218.JPG", title: "Lumilinna Kemi 20120218.JPG",
-    alt: "The entrance to the LumiLinna SnowCastle snow hotel in Kemi in February",
-    taken: "18 February 2012", changes: "Pienennetty 3500×2283 → .webp 2560x1670, .avif 2560x1670; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
-  },
   "/images/card/city-ruka.webp": {
     author: "Timo Newton-Syms", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Ruka_Village_(8361909910).jpg", title: "Ruka Village (8361909910).jpg",
     alt: "Ruka village centre in the January blue hour, seen from the lookout tower",
     taken: "2013-01-04 12:41", changes: "Pienennetty 1600×1067 → .webp 1600x1067, .avif 1600x1067; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
-  },
-  "/images/card/city-sodankyla.webp": {
-    author: "Ultsi", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Sodankyl%C3%A4n_vanha_kirkko_kes%C3%A4kuussa.jpg", title: "Sodankylän vanha kirkko kesäkuussa.jpg",
-    alt: "The 17th-century old wooden church of Sodankylä",
-    taken: "2011-12-08 00:09:37", changes: "Pienennetty 4562×3049 → .webp 2560x1711, .avif 2560x1711; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
   },
   "/images/card/venue-street-bar.webp": {
     author: "Htm", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -119,35 +101,11 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     alt: "An aurora arch over the Pallastunturi fells in Muonio on a January night",
     taken: "2019-01-20", changes: "Pienennetty 4000×1491 → .webp 2560x954, .avif 2560x954; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
   },
-  "/images/card/city-ivalo.webp": {
-    author: "Nemo bis", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:2018-07_Ivalo_063.jpg", title: "2018-07 Ivalo 063.jpg",
-    alt: "The sun low over a misty pond in Ivalo on a July night",
-    taken: "2018-07-26 22:05:49", changes: "Pienennetty 4000×3000 → .webp 2560x1920, .avif 2560x1920; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
-  },
-  "/images/card/city-salla.webp": {
-    author: "Arto häkkilä", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Revontulentie_Salla_0015-2.jpg", title: "Revontulentie Salla 0015-2.jpg",
-    alt: "The road to the Salla ski resort with Sallatunturi fell behind, in August",
-    taken: "21 August 2019", changes: "Pienennetty 4500×2998 → .webp 2560x1706, .avif 2560x1706; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
-  },
-  "/images/hero/cities-rovaniemi-bridge.webp": {
-    author: "Estormiz", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Kirkkokatu_Oulu_20191229_02.jpg", title: "Kirkkokatu Oulu 20191229 02.jpg",
-    alt: "People walking on the Rotuaari pedestrian street in Oulu on a December night",
-    taken: "29 December 2019", changes: "Pienennetty 4500×2814 → .webp 2560x1601, .avif 2560x1601; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
-  },
   "/images/hero/koskikatu-night.webp": {
     author: "Hansjoerg Eberle", license: "CC BY 3.0", licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Rovaniemi,_Finland_-_panoramio_(15).jpg", title: "Rovaniemi, Finland - panoramio (15).jpg",
     alt: "Bar terraces on Koskikatu in central Rovaniemi at night",
     taken: "2 November 2015", changes: "Pienennetty 5184×3456 → .webp 2560x1707; ei rajausta, ei muita muutoksia.", fetched: '2026-12-06', cost: '0 €',
-  },
-  "/images/hero/aurora-bars-neon.webp": {
-    author: "YosemiteYamper", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Aurora_borealis,_Juoksenki.jpg", title: "Aurora borealis, Juoksenki.jpg",
-    alt: "Green and red northern lights over a forest in Juoksenki, Pello, in October",
-    taken: "2024-10-04 23:26:38", changes: "Pienennetty 4032×3024 → .webp 2560x1920, .avif 2560x1920; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
   },
   "/images/drive/pillarAuroraBars.webp": {
     author: "Ximonic (Simo Räsänen)", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -179,23 +137,11 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     alt: "A lake glowing through birches, seen from a cabin porch at half past midnight in Kuusamo in July",
     taken: "2022-07-09 00:33:07", changes: "Pienennetty 6198×4032 → .webp 2560x1665; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
   },
-  "/images/drive/sceneLevi.webp": {
-    author: "Евгений Гранат", license: "Public domain", licenseUrl: "",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Levi_-_Hullu_Poro_Hotel.JPG", title: "Levi - Hullu Poro Hotel.JPG",
-    alt: "Hotel Hullu Poro in Levi village in winter",
-    taken: "2007-12-30", changes: "Pienennetty 2560×1920 → .webp 1600x1200; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
-  },
   "/images/drive/pubScene.webp": {
     author: "Estormiz", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Kirkkokatu_10_Oulu_20111224.JPG", title: "Kirkkokatu 10 Oulu 20111224.JPG",
     alt: "Pub Oluthuone Leskinen on the Rotuaari pedestrian street in Oulu at night",
     taken: "24 December 2011", changes: "Pienennetty 3000×2369 → .webp 1600x1263; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
-  },
-  "/images/drive/pillarSummer.webp": {
-    author: "Tetz98", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Sodankyl%C3%A4%C2%B4s_old_church_in_Finland%C2%B4s_Lapland.jpg", title: "Sodankylä´s old church in Finland´s Lapland.jpg",
-    alt: "The old wooden church of Sodankylä, built in 1689",
-    taken: "2024-07-30 14:03:19", changes: "Pienennetty 3888×2592 → .webp 1600x1067; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
   },
   "/images/drive/eventLeviFis.webp": {
     author: "Hansjoerg Eberle", license: "CC BY 3.0", licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
@@ -209,12 +155,6 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     alt: "A lit cross-country ski track at night in Ruka, ski slopes behind",
     taken: "2016-02-27 18:40", changes: "Pienennetty 3072×1728 → .webp 1600x900; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
   },
-  "/images/drive/eventChristmas.webp": {
-    author: "Ulla", license: "Public domain", licenseUrl: "",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Rovaniemi_pajakyla.jpg", title: "Rovaniemi pajakyla.jpg",
-    alt: "Santa Claus Village in Rovaniemi under snow in late December",
-    taken: "December 2005", changes: "Pienennetty 2816×2112 → .webp 1600x1200; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
-  },
   "/images/drive/eventNewYear.webp": {
     author: "Estormiz", license: "Public domain", licenseUrl: "",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:New_year_fireworks_Oulu_2008.JPG", title: "New year fireworks Oulu 2008.JPG",
@@ -226,12 +166,6 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
       fr: 'Sur la photo : Oulu, 31 décembre 2007', it: 'Nella foto: Oulu, 31 dicembre 2007', nl: 'Op de foto: Oulu, 31 december 2007',
       ja: '撮影地：オウル（2007年12月31日）', ko: '촬영지: Oulu, 2007년 12월 31일', 'zh-CN': '拍摄地：奥卢，2007 年 12 月 31 日',
     },
-  },
-  "/images/drive/iceCastle.webp": {
-    author: "Estormiz", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Lumilinna_Kemi_20160409.JPG", title: "Lumilinna Kemi 20160409.JPG",
-    alt: "The walls of the LumiLinna SnowCastle in Kemi in April",
-    taken: "9 April 2016", changes: "Pienennetty 4500×3085 → .webp 1600x1097; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
   },
   "/images/drive/eventFilmFestival.webp": {
     author: "Kimberli Mäkäräinen", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -245,23 +179,11 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     alt: "Sajos, the Sámi cultural centre in Inari, on a June evening",
     taken: "15 June 2013", changes: "Pienennetty 3888×2592 → .webp 1600x1067; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
   },
-  "/images/drive/eventFrozenPeople.webp": {
-    author: "Estormiz", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Cityl%C3%A4tk%C3%A4_Oulu_Market_Square_20260204_02.jpg", title: "Citylätkä Oulu Market Square 20260204 02.jpg",
-    alt: "Oulu Market Square on a February night in 2026",
-    taken: "4 February 2026", changes: "Pienennetty 3800×2536 → .webp 1600x1068; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
-  },
   "/images/drive/eventCityRock.webp": {
     author: "Xepheid", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Ounaspaviljonki1.JPG", title: "Ounaspaviljonki1.JPG",
     alt: "The Ounaspaviljonki outdoor stage by the river in Rovaniemi",
     taken: "2014-08-16 15:56:39", changes: "Pienennetty 2272×1704 → .webp 1600x1200; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
-  },
-  "/images/drive/eventYllasSoikoon.webp": {
-    author: "dr.eros", license: "CC BY 3.0", licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Yll%C3%A4skammi_718_-_panoramio.jpg", title: "Ylläskammi 718 - panoramio.jpg",
-    alt: "Skiers at restaurant Ylläskammi 718 on top of Ylläs on an April day",
-    taken: "7 April 2007", changes: "Pienennetty 2592×1944 → .webp 1600x1200; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
   },
   "/images/drive/eventJazz.webp": {
     author: "Estormiz", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -299,12 +221,6 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     alt: "A Midsummer bonfire by lake Kilpisjärvi under the evening sun",
     taken: "2022-06-24 21:09", changes: "Pienennetty 6123×4082 → .webp 1600x1067; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
   },
-  "/images/drive/eventMidnightSun.webp": {
-    author: "Gouwenaar", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:1972_Midzomernacht_Kemij%C3%A4rvi.jpg", title: "1972 Midzomernacht Kemijärvi.jpg",
-    alt: "Midsummer night in Kemijärvi, photographed in June 1972",
-    taken: "1972-06", changes: "Pienennetty 3055×1109 → .webp 1600x581; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
-  },
   "/images/drive/summerOulu.webp": {
     author: "Estormiz", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Kuusisaari_Oulu_20220522.jpg", title: "Kuusisaari Oulu 20220522.jpg",
@@ -340,12 +256,6 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Hupisaaret_Bridge_Oulu_20150517.jpg", title: "Hupisaaret Bridge Oulu 20150517.jpg",
     alt: "A white footbridge in Hupisaaret park, Oulu",
     taken: "17 May 2015", changes: "Pienennetty 3500×2332 → .webp 1600x1066; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
-  },
-  "/images/drive/summerNordkapp.webp": {
-    author: "Ninara", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Teno_Road_in_Utsjoki_Finland.jpg", title: "Teno Road in Utsjoki Finland.jpg",
-    alt: "Teno Road, national road 970, along the river in Utsjoki",
-    taken: "2021-05-17 17:18:50", changes: "Pienennetty 5049×3366 → .webp 1600x1067; ei rajausta, ei muita muutoksia.", fetched: '2026-10-04', cost: '0 €',
   },
   "/images/drive/summerSwim.webp": {
     author: "Xepheid", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -409,11 +319,19 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     alt: "A floatplane on the shore of Lake Inari in July, the sun low over the lake",
     taken: "8 July 2014", changes: "Pienennetty 2816×2112 → .webp 1600x1200; ei rajausta, ei muita muutoksia.", fetched: '2026-12-06', cost: '0 €',
   },
-  "/images/ilta/kemi-yokatu.webp": {
-    author: "Lijonama80", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Y%C3%B6katu.jpg", title: "Yökatu.jpg",
-    alt: "The pedestrian street in Kemi at night, street lamps and a dark blue August sky",
-    taken: "2017-08-29 20:57:39", changes: "Pienennetty 5472×3648 → 1600×1067; ei rajausta, ei muita muutoksia. sha1 2d96c1e5a0d18965cc376f6507840175226d0954.", fetched: '2026-12-25', cost: '0 €',
+  "/images/ilta/kemi-sampo.webp": {
+    author: "Lionster", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Sampo_lapland.jpg", title: "Sampo lapland.jpg",
+    alt: "Icebreaker Sampo in the ice at night, the deck lights are on",
+    taken: "2017-02-16 20:46:49", changes: "Pienennetty 3264×2448 → 1600×1200; ei rajausta, ei muita muutoksia. SHA1", fetched: '2026-12-25', cost: '0 €',
+  },
+  // Kemin jakokortin kuva. Ei näy sivulla, mutta CC BY vaatii tekijän: rivi tulee Kemin sivun luetteloon (PhotoCredit.tsx JAKOKUVA).
+  "/images/jako/city-kemi.webp": {
+    author: "arcticroute.com", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:A_Finnish_icebreaker.jpg", title: "A Finnish icebreaker.jpg",
+    alt: "The bow of icebreaker Sampo on the sea ice",
+    taken: "2005-03-12 13:45", changes: "Rajattu jakokortin muotoon.", fetched: '2026-12-25', cost: '0 €',
+    pictured: { en: 'Share image, cropped', fi: 'Jakokuva, rajattu', sv: 'Delningsbild, beskuren', de: 'Vorschaubild, zugeschnitten', es: 'Imagen para compartir, recortada', fr: 'Image de partage, recadrée', it: 'Immagine di condivisione, ritagliata', nl: 'Deelafbeelding, bijgesneden', 'pt-BR': 'Imagem de compartilhamento, recortada', ja: '共有用画像、トリミング済み', ko: '공유용 이미지, 잘라냄', 'zh-CN': '分享图，已裁剪' },
   },
   "/images/ilta/salla-keselmajarvi.webp": {
     author: "MKFI", license: "Public domain", licenseUrl: "",

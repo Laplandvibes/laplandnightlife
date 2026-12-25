@@ -1,6 +1,5 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import type { CopyShape } from './types'
-
 const es = {
   nav: {
     cities: 'Ciudades',
@@ -64,7 +63,7 @@ const es = {
     ctaBtn: 'Ver hoteles →',
   },
   aurora: {
-    heroIntro: 'En cuatro lugares se mira el cielo desde dentro o desde el exterior. En los otros dos, el bar está hecho de hielo. No se pueden prometer auroras boreales, porque el cielo tiene que estar despejado.', v1Where: 'Saariselkä', v1Body: 'Bar con techo de cristal en la aldea oeste de Kakslauttanen, junto al restaurante Aurora.', v1Type: 'Bar de techo de cristal', v2Where: 'Luosto', v2Body: 'Hotel junto al bosque en Luosto. Desde las ventanas del restaurante se ve un bosque de abetos, y en el exterior hay iglús de cristal. Desde allí puede ir a una zona oscura para mirar el cielo.', v2Type: 'Bar de hotel', v3Where: 'Kemi', v3Body: 'Un bar hecho de hielo dentro de un mundo de nieve. Hay unos −5 °C, así que abríguese bien. Abre de día.', v3Type: 'Bar de hielo', v4Where: 'Sinettä (Rovaniemi)', v4Body: 'El bar está hecho de hielo y nieve, y las bebidas se sirven en vasos de hielo. Abierto del 15 de diciembre al 31 de marzo, de 11:00 a 22:00. Necesita la entrada al hotel de nieve. Desde Rovaniemi se tarda una media hora.', v4Type: 'Bar de hielo', v5Where: 'Rovaniemi', v5Body: 'Restaurante y bar del hotel, a 300 metros de la Aldea de Papá Noel. Sirven cócteles y comida. Consulte el horario en la web del restaurante.', v5Type: 'Bar de hotel', v6Where: 'Saariselkä', v6Body: 'Bar en el vestíbulo del hotel, con una gran chimenea. En el límite del pueblo encontrará un lugar oscuro para ver auroras boreales.', v6Type: 'Bar de hotel',
+    heroIntro: 'En cuatro lugares se mira el cielo desde dentro o desde el exterior. En los otros dos, el bar está hecho de hielo. No se pueden prometer auroras boreales, porque el cielo tiene que estar despejado.', v1Where: 'Saariselkä', v1Body: 'Bar con techo de cristal en la aldea oeste de Kakslauttanen, junto al restaurante Aurora.', v1Type: 'Bar de techo de cristal', v2Where: 'Luosto', v2Body: 'Hotel junto al bosque en Luosto. Desde las ventanas del restaurante se ve un bosque de abetos, y en el exterior hay iglús de cristal. Desde allí puede ir a una zona oscura para mirar el cielo.', v2Type: 'Bar de hotel', v3Where: 'Kemi', v3Body: 'Bar de hielo y mesas de hielo en SnowExperience, una sala cubierta de nieve y hielo. Siempre hay −5 °C, así que abríguese bien. La bebida se compra en la cafetería y se lleva dentro. Abre todo el año.', v3Type: 'Bar de hielo', v4Where: 'Sinettä (Rovaniemi)', v4Body: 'El bar está hecho de hielo y nieve, y las bebidas se sirven en vasos de hielo. Abierto del 15 de diciembre al 31 de marzo, de 11:00 a 22:00. Necesita la entrada al hotel de nieve. Desde Rovaniemi se tarda una media hora.', v4Type: 'Bar de hielo', v5Where: 'Rovaniemi', v5Body: 'Restaurante y bar del hotel, a 300 metros de la Aldea de Papá Noel. Sirven cócteles y comida. Consulte el horario en la web del restaurante.', v5Type: 'Bar de hotel', v6Where: 'Saariselkä', v6Body: 'Bar en el vestíbulo del hotel, con una gran chimenea. En el límite del pueblo encontrará un lugar oscuro para ver auroras boreales.', v6Type: 'Bar de hotel',
     plan1L: 'Temporada de aurora:', plan1: 'De finales de agosto a principios de abril. Necesita un cielo despejado y oscuro.',
     plan2L: 'Temporada de bares de hielo:', plan2: 'El bar de hielo de Arctic SnowHotel abre del 15 de diciembre al 31 de marzo. En Kemi hay un bar de hielo bajo techo todo el año.',
     plan3L: 'Reglas de reserva:', plan3: 'Llame a Kakslauttanen antes de ir si no se aloja allí. La web no dice si se puede entrar en el Igloo Bar sin ser huésped.',
@@ -89,7 +88,6 @@ const es = {
     pastLabel: 'Pasado',
     lastEdition: 'Última edición',
     pendingBody: 'Aún no se ha anunciado la próxima fecha. Puede ver cuándo se celebró el evento por última vez.',
-    pendingH: 'Fecha aún sin anunciar',
   },
   photo: {
     heroIntro: 'Las auroras boreales, un club oscuro y el sol de medianoche necesitan ajustes distintos. Aquí verá por dónde empezar y cuándo hay que pedir permiso.',
@@ -99,7 +97,7 @@ const es = {
     s4H: 'Sol de medianoche', s4Body: 'De noche hay tanta luz que puede hacer fotos como de día. El sol está bajo y la luz es cálida durante muchas horas.',
     pv1H: 'Bar iglú de Kakslauttanen', pv1City: 'Saariselkä', pv1Shot: 'El techo de cristal y las auroras boreales, si el cielo está despejado',
     pv2H: 'Midnight Sun Film Festival, 03:00', pv2City: 'Sodankylä', pv2Shot: 'Público delante de la carpa en una noche clara de verano',
-    pv3H: 'Bar de hielo del SnowCastle', pv3City: 'Kemi', pv3Shot: 'Vasos de hielo con luz azul',
+    pv3H: 'Bar de hielo del SnowCastle', pv3City: 'Kemi', pv3Shot: 'Esculturas y mesas de hielo',
     pv4H: 'Koskikatu, Rovaniemi', pv4City: 'Rovaniemi', pv4Shot: 'Las luces de los bares en la calle peatonal nevada',
     pv5H: 'Hullu Poro Areena', pv5City: 'Levi', pv5Shot: 'El escenario y el público desde la planta de arriba',
     pv6H: 'Rotuaari de noche, Oulu', pv6City: 'Oulu', pv6Shot: 'Las luces de la calle peatonal con una exposición larga',
@@ -259,19 +257,15 @@ const es = {
     depart: 'Ida',
     return: 'Vuelta',
     pickup: 'Aeropuerto de recogida',
-    drivers: 'Conductores',
     pickupDate: 'Recogida',
     dropoff: 'Devolución',
     g1: '1 huésped', g2: '2 huéspedes', g3: '3 huéspedes', g4: '4 huéspedes',
-    d1: '1 conductor', d2: '2 conductores',
     searchHotels: 'Buscar hoteles y cabañas', searchHotelsShort: 'Buscar alojamiento',
     searchFlights: 'Buscar vuelos',
     searchCars: 'Buscar coches',
     poweredExpedia: 'La reserva se hace en la web de nuestro socio.',
     poweredTrip: 'La reserva se hace en la web de Trip.com.',
     placeholderDest: 'Rovaniemi, Levi, Saariselkä…',
-    placeholderTo: 'Rovaniemi, Ivalo, Kittilä…',
-    placeholderPickup: 'RVN, IVL, KTT',
   },
   cityPage: {
     gygBody: 'Vea las horas disponibles y el precio. La reserva se hace en GetYourGuide.',
@@ -286,6 +280,5 @@ const es = {
     notFoundLink: 'Volver a las localidades →',
   },
 } as unknown as CopyShape
-
 const _default: CopyShape = es
 export default _default

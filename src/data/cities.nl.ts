@@ -123,22 +123,22 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Zee-Lapland',
     blurb: 'Een ijsbar, ijsbreker Sampo en de bars van Hotel Merihovi.',
     pageTagline: 'Een ijsbar aan zee.',
-    intro: 'In Kemi kunt u een ijsbar bezoeken en een cruise maken met een ijsbreker. De ijsbar ligt binnen in een sneeuwwereld die het hele jaar open is, maar hij sluit voor de avond. IJsbreker Sampo vaart in de winter en heeft een bar aan boord. ’s Avonds is in het centrum Hotel Merihovi open.',
+    intro: 'In Kemi kunt u een ijsbar bezoeken en een cruise maken met een ijsbreker. De ijsbar is in SnowExperience, een overdekte hal met sneeuw en ijs die het hele jaar tot 22:00 uur open is. IJsbreker Sampo vaart in de winter, ’s ochtends en ’s middags, en heeft een restaurant en een bar aan boord. In het centrum kunt u de avond doorbrengen in Hotel Merihovi.',
     venues: {
-      'SnowCastle Ice Bar': { type: 'IJsbar', note: 'IJsbar in de sneeuwwereld. Het is er ongeveer −5 °C. Overdag open.' },
-      'Sampo Icebreaker': { type: 'Bar aan boord', note: 'De bar is tijdens de hele cruise open. Het schip vaart in de winter.' },
+      'SnowCastle Ice Bar': { type: 'IJsbar', note: 'IJsbar en ijstafels in de hal SnowExperience, waar het altijd −5 °C is. Uw drankje koopt u in het café en neemt u mee naar binnen. Open ma–za 6:30⁠–⁠22:00 uur, zo 7:00⁠–⁠22:00 uur.' },
+      'Sampo Icebreaker': { type: 'Bar aan boord', note: 'De bar is tijdens de hele cruise open. Het schip vaart in de winter, ’s ochtends en ’s middags.' },
       'Hotel Merihovi': { type: 'Hotelbar', note: 'Lobbybar, terras en restaurant in één gebouw.' },
     },
     knowList: [
-      'Het grote sneeuwkasteel wordt niet meer gebouwd. In de winter is er op het terrein een sneeuwpark.',
+      'Het sneeuwkasteel wordt niet meer gebouwd. Het winterpark is open van januari tot begin april.',
       'Boek de cruise met de ijsbreker ruim op tijd.',
-      'Ga overdag naar de ijsbar, want die sluit voor de avond.',
+      'SnowExperience is open tot 22:00 uur, maar het café dat de drankjes verkoopt, sluit vaak om 20:00 uur.',
       'Vanuit Helsinki rijdt er een rechtstreekse trein naar Kemi, ook ’s nachts.',
     ],
     quickFacts: {
       'Population': { label: 'Inwoners', value: '19.339' },
       'Closest airport': { label: 'Dichtstbijzijnde luchthaven', value: 'KEM, 5 min' },
-      'Best season': { label: 'Beste seizoen', value: 'Januari tot en met april' },
+      'Best season': { label: 'Beste seizoen', value: 'December tot begin april' },
     },
   },
   yllas: {

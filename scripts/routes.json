@@ -6,7 +6,27 @@
     "fallbackDescription": "Where to go out after dark in Lapland: cocktail bars, ice bars, nightclubs, aurora-watching bars, live music and seasonal events across Finnish Lapland.",
     "harvestFiles": [
       "src/pages/Home.tsx"
-    ]
+    ],
+    "ogImage": "/og/etusivu-kortti.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/jako/etusivu.webp",
+      "heroKesa": "/images/jako/etusivu-kesa.webp",
+      "line": "Lapland nightlife\nBars and clubs in Rovaniemi and Levi",
+      "lineFi": "Lapin yöelämä\nLevin ja Rovaniemen yökerhot ja klubit",
+      "lines": {
+        "sv": "Lapplands nattliv\nBarer, klubbar och midnattssol",
+        "de": "Lapplands Nachtleben\nBars, Clubs und Mitternachtssonne",
+        "es": "La noche en Laponia\nBares, discotecas y sol de medianoche",
+        "fr": "Nuits de Laponie\nBars, clubs et soleil de minuit",
+        "it": "Notti in Lapponia\nBar, club e sole di mezzanotte",
+        "nl": "Nachtleven in Lapland\nBars, clubs en middernachtzon",
+        "pt-BR": "Noites na Lapônia\nBares, baladas e sol da meia-noite",
+        "ja": "ラップランドのナイトライフ\nバー・クラブと白夜",
+        "ko": "라플란드 나이트라이프\n바와 클럽, 백야",
+        "zh-CN": "拉普兰夜生活\n酒吧、夜店与午夜阳光"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/cities",
@@ -14,8 +34,22 @@
     "fallbackTitle": "Nightlife by City",
     "ogImage": "/og/cities.jpg",
     "ogCard": {
-      "hero": "/images/hero/cities-rovaniemi-bridge.webp",
-      "line": "Going out in Rovaniemi, Levi and Oulu"
+      "hero": "/images/jako/cities.webp",
+      "line": "Nightlife in Lapland and the North, town by town",
+      "lineFi": "Yöelämä Lapissa ja pohjoisessa kaupungeittain",
+      "lines": {
+        "sv": "Nattliv i Lappland och norra Finland, ort för ort",
+        "de": "Nachtleben in Lappland und im Norden, Ort für Ort",
+        "es": "Vida nocturna en Laponia y el norte, ciudad a ciudad",
+        "fr": "Vie nocturne en Laponie et dans le Nord, ville par ville",
+        "it": "Vita notturna in Lapponia e al nord, città per città",
+        "nl": "Uitgaan in Lapland en het noorden, plaats voor plaats",
+        "pt-BR": "Vida noturna na Lapônia e no norte, cidade a cidade",
+        "ja": "ラップランドと北部のナイトライフを町別に",
+        "ko": "라플란드와 북부의 나이트라이프, 도시별 안내",
+        "zh-CN": "拉普兰与芬兰北部夜生活，按城镇查看"
+      },
+      "focus": "50% 50%"
     },
     "harvestMinLen": 24
   },
@@ -28,8 +62,22 @@
     ],
     "ogImage": "/og/nightclubs.jpg",
     "ogCard": {
-      "hero": "/images/drive/sceneLevi.webp",
-      "line": "Clubs and live music, sorted by size"
+      "hero": "/images/jako/nightclubs.webp",
+      "line": "Nightclubs in Lapland\nRovaniemi, Levi, Ylläs and Oulu",
+      "lineFi": "Yökerhot ja livemusiikki Lapissa\nLevi, Rovaniemi ja Oulu",
+      "lines": {
+        "sv": "Nattklubbar och livemusik i Lappland\nLevi och Rovaniemi",
+        "de": "Nachtclubs und Livemusik in Lappland\nLevi und Rovaniemi",
+        "es": "Discotecas y música en vivo en Laponia\nLevi y Rovaniemi",
+        "fr": "Discothèques et concerts en Laponie\nLevi et Rovaniemi",
+        "it": "Discoteche e musica live in Lapponia\nLevi e Rovaniemi",
+        "nl": "Nachtclubs en livemuziek in Lapland\nLevi en Rovaniemi",
+        "pt-BR": "Casas noturnas e música ao vivo na Lapônia\nLevi e Rovaniemi",
+        "ja": "ラップランドのナイトクラブとライブ音楽\nレヴィとロヴァニエミ",
+        "ko": "라플란드 나이트클럽과 라이브 음악\n레비와 로바니에미",
+        "zh-CN": "拉普兰夜店与现场音乐\n莱维与罗瓦涅米"
+      },
+      "focus": "50% 50%"
     }
   },
   {
@@ -38,8 +86,22 @@
     "fallbackTitle": "Aurora Bars: Northern Lights with a Drink",
     "ogImage": "/og/aurora-bars.jpg",
     "ogCard": {
-      "hero": "/images/drive/iceCastle.webp",
-      "line": "Glass-roof bars and ice bars"
+      "hero": "/images/jako/aurora-bars.webp",
+      "line": "Aurora bars in Lapland\nSix places from Saariselkä to Kemi",
+      "lineFi": "Revontulibaarit Lapissa\nKuusi paikkaa Saariselältä Kemiin",
+      "lines": {
+        "sv": "Norrskensbarer i Lappland\nSex ställen från Saariselkä till Kemi",
+        "de": "Polarlicht-Bars in Lappland\nSechs Orte von Saariselkä bis Kemi",
+        "es": "Bares para ver auroras en Laponia\nSeis lugares de Saariselkä a Kemi",
+        "fr": "Bars à aurores boréales en Laponie\nSix adresses de Saariselkä à Kemi",
+        "it": "Bar per l’aurora in Lapponia\nSei locali da Saariselkä a Kemi",
+        "nl": "Noorderlichtbars in Lapland\nZes plekken van Saariselkä tot Kemi",
+        "pt-BR": "Bares para ver a aurora na Lapônia\nSeis lugares de Saariselkä a Kemi",
+        "ja": "ラップランドのオーロラバー\nサーリセルカからケミまで6か所",
+        "ko": "라플란드 오로라 바\n사리셀카부터 케미까지 여섯 곳",
+        "zh-CN": "拉普兰极光酒吧\n从萨利色尔卡到凯米的六个地方"
+      },
+      "focus": "50% 50%"
     },
     "harvestMinLen": 24
   },
@@ -49,8 +111,22 @@
     "fallbackTitle": "Nightlife Events & Festivals",
     "ogImage": "/og/events.jpg",
     "ogCard": {
-      "hero": "/images/drive/eventRockFestival.webp",
-      "line": "Festivals and gigs, month by month"
+      "hero": "/images/jako/events.webp",
+      "line": "Lapland events calendar\nFestivals and concerts by month",
+      "lineFi": "Lapin tapahtumat ja festivaalit\nKuukausittain, myös Oulu",
+      "lines": {
+        "sv": "Evenemang i Lappland\nFestivaler och konserter per månad",
+        "de": "Veranstaltungen in Lappland\nFestivals und Konzerte",
+        "es": "Eventos en Laponia\nFestivales y conciertos mes a mes",
+        "fr": "Événements en Laponie\nFestivals et concerts par mois",
+        "it": "Eventi in Lapponia\nFestival e concerti mese per mese",
+        "nl": "Evenementen in Lapland\nFestivals en concerten per maand",
+        "pt-BR": "Eventos na Lapônia\nFestivais e shows mês a mês",
+        "ja": "ラップランドのイベント\nフェスとコンサートを月別に",
+        "ko": "라플란드 행사 일정\n월별 축제와 콘서트",
+        "zh-CN": "拉普兰活动日历\n逐月节庆与音乐会"
+      },
+      "focus": "50% 50%"
     },
     "harvestMinLen": 24,
     "harvestFiles": [
@@ -63,26 +139,97 @@
     "fallbackTitle": "New Year's Eve in Lapland",
     "ogImage": "/og/new-year.jpg",
     "ogCard": {
-      "hero": "/images/drive/eventNewYear.webp",
-      "line": "Fireworks, late bars and getting home"
+      "hero": "/images/jako/new-year.webp",
+      "line": "New Year's Eve in Lapland\nFireworks in Rovaniemi and Levi",
+      "lineFi": "Uusivuosi Lapissa\nIlotulitukset Rovaniemellä ja Levillä",
+      "lines": {
+        "sv": "Nyårsafton i Lappland\nFyrverkerier i Rovaniemi och Levi",
+        "de": "Silvester in Lappland\nFeuerwerk in Rovaniemi und Levi",
+        "es": "Fin de Año en Laponia\nFuegos artificiales en Rovaniemi",
+        "fr": "Nouvel An en Laponie\nFeux d'artifice à Rovaniemi et Levi",
+        "it": "Capodanno in Lapponia\nFuochi a Rovaniemi e Levi",
+        "nl": "Oud en nieuw in Lapland\nVuurwerk in Rovaniemi en Levi",
+        "pt-BR": "Réveillon na Lapônia\nFogos em Rovaniemi e Levi",
+        "ja": "ラップランドの大晦日\nロヴァニエミとレヴィの花火",
+        "ko": "라플란드 새해 전야\n로바니에미와 레비의 불꽃놀이",
+        "zh-CN": "拉普兰跨年夜\n罗瓦涅米和莱维的烟花"
+      },
+      "focus": "50% 50%"
     }
   },
   {
     "path": "/photography",
     "copyKey": "photo",
     "fallbackTitle": "Night Photography in Lapland",
-    "harvestMinLen": 24
+    "harvestMinLen": 24,
+    "ogImage": "/og/photography.jpg",
+    "ogCard": {
+      "hero": "/images/jako/photography.webp",
+      "line": "Night photography in Finnish Lapland",
+      "lineFi": "Yövalokuvaus Suomen Lapissa",
+      "lines": {
+        "sv": "Nattfotografering i finska Lappland",
+        "de": "Nachtfotografie in Finnisch-Lappland",
+        "es": "Fotografía nocturna en la Laponia finlandesa",
+        "fr": "Photographie de nuit en Laponie finlandaise",
+        "it": "Fotografia notturna nella Lapponia finlandese",
+        "nl": "Nachtfotografie in Fins Lapland",
+        "pt-BR": "Fotografia noturna na Lapônia finlandesa",
+        "ja": "フィンランド・ラップランドの夜間撮影",
+        "ko": "핀란드 라플란드의 야간 사진",
+        "zh-CN": "芬兰拉普兰夜间摄影"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/summer-nights",
     "copyKey": "summer",
-    "fallbackTitle": "Midnight Sun Summer Nights"
+    "fallbackTitle": "Midnight Sun Summer Nights",
+    "ogImage": "/og/summer-nights.jpg",
+    "ogCard": {
+      "hero": "/images/jako/summer-nights.webp",
+      "line": "Summer nights in Lapland\nTerraces and festivals in daylight",
+      "lineFi": "Kesäillat Lapissa\nTerassit ja festivaalit yöttömässä yössä",
+      "lines": {
+        "sv": "Sommarnätter i Lappland\nUteserveringar och festivaler",
+        "de": "Sommernächte in Lappland\nTerrassen und Festivals",
+        "es": "Noches de verano en Laponia\nTerrazas y festivales",
+        "fr": "Nuits d’été en Laponie\nTerrasses et festivals",
+        "it": "Notti d’estate in Lapponia\nTerrazze e festival",
+        "nl": "Zomernachten in Lapland\nTerrassen en festivals",
+        "pt-BR": "Noites de verão na Lapônia\nTerraços e festivais",
+        "ja": "ラップランドの夏の夜\nテラスとフェスティバル",
+        "ko": "라플란드의 여름밤\n테라스와 축제",
+        "zh-CN": "拉普兰的夏夜\n露台与音乐节"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/tips",
     "copyKey": "tips",
     "fallbackTitle": "Going Out in Lapland: Tips & Etiquette",
-    "harvestMinLen": 24
+    "harvestMinLen": 24,
+    "ogImage": "/og/tips.jpg",
+    "ogCard": {
+      "hero": "/images/jako/tips.webp",
+      "line": "Tips and local rules for a night out in Lapland",
+      "lineFi": "Vinkit ja paikalliset säännöt Lapin iltaan",
+      "lines": {
+        "sv": "Tips och lokala regler för en utekväll i Lappland",
+        "de": "Tipps und lokale Regeln für Lapplands Nächte",
+        "es": "Consejos y reglas locales para salir en Laponia",
+        "fr": "Conseils et règles locales pour sortir en Laponie",
+        "it": "Consigli e regole locali per uscire in Lapponia",
+        "nl": "Tips en lokale regels voor uitgaan in Lapland",
+        "pt-BR": "Dicas e regras locais para sair na Lapônia",
+        "ja": "ラップランドの夜のヒントと現地ルール",
+        "ko": "라플란드 밤 외출 팁과 현지 규칙",
+        "zh-CN": "拉普兰夜生活贴士与本地规则"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/privacy",
@@ -120,7 +267,26 @@
         "key": "cityPage"
       }
     ],
-    "harvestMinLen": 24
+    "harvestMinLen": 24,
+    "ogImage": "/og/city-oulu.jpg",
+    "ogCard": {
+      "hero": "/images/jako/city-oulu.webp",
+      "line": "Oulu nightlife\nRotuaari bars and clubs",
+      "lineFi": "Oulun yöelämä\nRotuaari ja yökerhot",
+      "lines": {
+        "sv": "Nattliv i Uleåborg\nRotuaari, barer och klubbar",
+        "de": "Nachtleben in Oulu\nRotuaari, Bars und Clubs",
+        "es": "Vida nocturna en Oulu\nRotuaari, bares y discotecas",
+        "fr": "Vie nocturne à Oulu\nRotuaari, bars et clubs",
+        "it": "Vita notturna a Oulu\nRotuaari, bar e discoteche",
+        "nl": "Uitgaan in Oulu\nRotuaari, bars en clubs",
+        "pt-BR": "Vida noturna em Oulu\nRotuaari, bares e baladas",
+        "ja": "オウルのナイトライフ\nロトゥアーリのバーとクラブ",
+        "ko": "오울루 나이트라이프\n로투아리의 바와 클럽",
+        "zh-CN": "奥卢夜生活\n罗图阿里步行街的酒吧与夜店"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/city/rovaniemi",
@@ -137,7 +303,26 @@
         "key": "cityPage"
       }
     ],
-    "harvestMinLen": 24
+    "harvestMinLen": 24,
+    "ogImage": "/og/city-rovaniemi.jpg",
+    "ogCard": {
+      "hero": "/images/jako/city-rovaniemi.webp",
+      "line": "Rovaniemi nightlife\nNightclubs, bars and pubs",
+      "lineFi": "Rovaniemen yöelämä\nYökerhot, klubit ja pubit",
+      "lines": {
+        "sv": "Nattliv i Rovaniemi\nNattklubbar, barer och pubar",
+        "de": "Nachtleben in Rovaniemi\nClubs, Bars und Kneipen",
+        "es": "Vida nocturna en Rovaniemi\nDiscotecas, bares y pubs",
+        "fr": "Vie nocturne à Rovaniemi\nBoîtes de nuit, bars et pubs",
+        "it": "Vita notturna a Rovaniemi\nDiscoteche, bar e pub",
+        "nl": "Uitgaan in Rovaniemi\nClubs, bars en kroegen",
+        "pt-BR": "Vida noturna em Rovaniemi\nBaladas, bares e pubs",
+        "ja": "ロヴァニエミのナイトライフ\nクラブ、バー、パブ",
+        "ko": "로바니에미 나이트라이프\n클럽과 바와 펍",
+        "zh-CN": "罗瓦涅米夜生活\n夜店、酒吧与酒馆"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/city/levi",
@@ -154,7 +339,26 @@
         "key": "cityPage"
       }
     ],
-    "harvestMinLen": 24
+    "harvestMinLen": 24,
+    "ogImage": "/og/city-levi.jpg",
+    "ogCard": {
+      "hero": "/images/jako/city-levi.webp",
+      "line": "Levi nightlife\nHullu Poro Areena and Ihku",
+      "lineFi": "Levin yöelämä\nHullu Poro Areena ja Ihku",
+      "lines": {
+        "sv": "Nattliv i Levi\nHullu Poro Areena och Ihku",
+        "de": "Nachtleben in Levi\nHullu Poro Areena und Ihku",
+        "es": "Vida nocturna en Levi\nHullu Poro Areena e Ihku",
+        "fr": "Vie nocturne à Levi\nHullu Poro Areena et Ihku",
+        "it": "Vita notturna a Levi\nHullu Poro Areena e Ihku",
+        "nl": "Uitgaan in Levi\nHullu Poro Areena en Ihku",
+        "pt-BR": "Vida noturna em Levi\nHullu Poro Areena e Ihku",
+        "ja": "レヴィのナイトライフ\nHullu Poro AreenaとIhku",
+        "ko": "레비 나이트라이프\nHullu Poro Areena와 Ihku",
+        "zh-CN": "莱维夜生活\nHullu Poro Areena 和 Ihku"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/city/saariselka",
@@ -171,7 +375,26 @@
         "key": "cityPage"
       }
     ],
-    "harvestMinLen": 24
+    "harvestMinLen": 24,
+    "ogImage": "/og/city-saariselka.jpg",
+    "ogCard": {
+      "hero": "/images/jako/city-saariselka.webp",
+      "line": "Saariselkä nightlife\nIgloo Bar, Panimo and Teerenpesä",
+      "lineFi": "Saariselän yöelämä\nIgloo Bar, Panimo ja Teerenpesä",
+      "lines": {
+        "sv": "Nattliv i Saariselkä\nIgloo Bar, Panimo och Teerenpesä",
+        "de": "Nachtleben in Saariselkä\nIgloo Bar, Panimo und Teerenpesä",
+        "es": "Vida nocturna en Saariselkä\nIgloo Bar, Panimo y Teerenpesä",
+        "fr": "Vie nocturne à Saariselkä\nIgloo Bar, Panimo et Teerenpesä",
+        "it": "Vita notturna a Saariselkä\nIgloo Bar, Panimo e Teerenpesä",
+        "nl": "Uitgaan in Saariselkä\nIgloo Bar, Panimo en Teerenpesä",
+        "pt-BR": "Vida noturna em Saariselkä\nIgloo Bar, Panimo e Teerenpesä",
+        "ja": "サーリセルカのナイトライフ\nIgloo Bar、Panimo、Teerenpesä",
+        "ko": "사리셀카 나이트라이프\nIgloo Bar, Panimo, Teerenpesä",
+        "zh-CN": "萨利色尔卡夜生活\nIgloo Bar、Panimo、Teerenpesä"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/city/inari",
@@ -188,7 +411,26 @@
         "key": "cityPage"
       }
     ],
-    "harvestMinLen": 24
+    "harvestMinLen": 24,
+    "ogImage": "/og/city-inari.jpg",
+    "ogCard": {
+      "hero": "/images/jako/city-inari.webp",
+      "line": "Inari nightlife\nHotel bars and Aanaar",
+      "lineFi": "Inarin yöelämä\nHotellibaarit ja Aanaar",
+      "lines": {
+        "sv": "Nattliv i Enare\nHotellbarer och Aanaar",
+        "de": "Nachtleben in Inari\nHotelbars und Aanaar",
+        "es": "Vida nocturna en Inari\nBares de hotel y Aanaar",
+        "fr": "Vie nocturne à Inari\nBars d’hôtel et Aanaar",
+        "it": "Vita notturna a Inari\nBar degli hotel e Aanaar",
+        "nl": "Uitgaan in Inari\nHotelbars en Aanaar",
+        "pt-BR": "Vida noturna em Inari\nBares de hotel e Aanaar",
+        "ja": "イナリのナイトライフ\nホテルバーとAanaar",
+        "ko": "이나리 나이트라이프\n호텔 바와 Aanaar",
+        "zh-CN": "伊纳里夜生活\n酒店酒吧与Aanaar"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/city/kemi",
@@ -205,7 +447,26 @@
         "key": "cityPage"
       }
     ],
-    "harvestMinLen": 24
+    "harvestMinLen": 24,
+    "ogImage": "/og/city-kemi.jpg",
+    "ogCard": {
+      "hero": "/images/jako/city-kemi.webp",
+      "line": "Kemi nightlife\nIce bar and icebreaker Sampo",
+      "lineFi": "Kemin yöelämä\nJääbaari ja jäänmurtaja Sampo",
+      "lines": {
+        "sv": "Nattliv i Kemi\nIsbar och isbrytaren Sampo",
+        "de": "Nachtleben in Kemi\nEisbar und Eisbrecher Sampo",
+        "es": "Vida nocturna en Kemi\nBar de hielo y rompehielos Sampo",
+        "fr": "Vie nocturne à Kemi\nBar de glace et brise-glace Sampo",
+        "it": "Vita notturna a Kemi\nBar di ghiaccio e rompighiaccio Sampo",
+        "nl": "Uitgaan in Kemi\nIJsbar en ijsbreker Sampo",
+        "pt-BR": "Vida noturna em Kemi\nBar de gelo e quebra-gelo Sampo",
+        "ja": "ケミのナイトライフ\nアイスバーと砕氷船Sampo",
+        "ko": "케미 나이트라이프\n아이스 바와 쇄빙선 Sampo",
+        "zh-CN": "凯米夜生活\n冰吧和 Sampo 破冰船"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/city/yllas",
@@ -222,7 +483,26 @@
         "key": "cityPage"
       }
     ],
-    "harvestMinLen": 24
+    "harvestMinLen": 24,
+    "ogImage": "/og/city-yllas.jpg",
+    "ogCard": {
+      "hero": "/images/jako/city-yllas.webp",
+      "line": "Ylläs nightlife\nPirtukellari and Äkäslompolo",
+      "lineFi": "Ylläksen yöelämä\nPirtukellari ja Äkäslompolo",
+      "lines": {
+        "sv": "Nattliv i Ylläs\nPirtukellari och Äkäslompolo",
+        "de": "Nachtleben in Ylläs\nPirtukellari und Äkäslompolo",
+        "es": "Vida nocturna en Ylläs\nPirtukellari y Äkäslompolo",
+        "fr": "Vie nocturne à Ylläs\nPirtukellari et Äkäslompolo",
+        "it": "Vita notturna a Ylläs\nPirtukellari e Äkäslompolo",
+        "nl": "Uitgaan in Ylläs\nPirtukellari en Äkäslompolo",
+        "pt-BR": "Vida noturna em Ylläs\nPirtukellari e Äkäslompolo",
+        "ja": "ユッラスのナイトライフ\nPirtukellari、Äkäslompolo",
+        "ko": "윌래스 나이트라이프\nPirtukellari, Äkäslompolo",
+        "zh-CN": "于拉斯夜生活\nPirtukellari、Äkäslompolo"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/city/ruka",
@@ -239,7 +519,26 @@
         "key": "cityPage"
       }
     ],
-    "harvestMinLen": 24
+    "harvestMinLen": 24,
+    "ogImage": "/og/city-ruka.jpg",
+    "ogCard": {
+      "hero": "/images/jako/city-ruka.webp",
+      "line": "Ruka nightlife\nZone, Piste and Colorado Bar",
+      "lineFi": "Rukan yöelämä\nZone, Piste ja Colorado Bar",
+      "lines": {
+        "sv": "Nattliv i Ruka\nZone, Piste och Colorado Bar",
+        "de": "Nachtleben in Ruka\nZone, Piste und Colorado Bar",
+        "es": "Vida nocturna en Ruka\nZone, Piste y Colorado Bar",
+        "fr": "Vie nocturne à Ruka\nZone, Piste et Colorado Bar",
+        "it": "Vita notturna a Ruka\nZone, Piste e Colorado Bar",
+        "nl": "Uitgaan in Ruka\nZone, Piste en Colorado Bar",
+        "pt-BR": "Vida noturna em Ruka\nZone, Piste e Colorado Bar",
+        "ja": "ルカのナイトライフ\nZone、Piste、Colorado Bar",
+        "ko": "루카 나이트라이프\nZone, Piste, Colorado Bar",
+        "zh-CN": "鲁卡夜生活\nZone、Piste、Colorado Bar"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/city/pyha-luosto",
@@ -256,7 +555,26 @@
         "key": "cityPage"
       }
     ],
-    "harvestMinLen": 24
+    "harvestMinLen": 24,
+    "ogImage": "/og/city-pyha-luosto.jpg",
+    "ogCard": {
+      "hero": "/images/jako/city-pyha-luosto.webp",
+      "line": "Pyhä and Luosto nightlife\nKarhu and SportBar Pyhä",
+      "lineFi": "Pyhän ja Luoston yöelämä\nYökerho Karhu ja SportBar Pyhä",
+      "lines": {
+        "sv": "Nattliv i Pyhä och Luosto\nKarhu och SportBar Pyhä",
+        "de": "Nachtleben in Pyhä und Luosto\nKarhu und SportBar Pyhä",
+        "es": "Vida nocturna en Pyhä y Luosto\nKarhu y SportBar Pyhä",
+        "fr": "Vie nocturne à Pyhä et Luosto\nKarhu et SportBar Pyhä",
+        "it": "Vita notturna a Pyhä e Luosto\nKarhu e SportBar Pyhä",
+        "nl": "Uitgaan in Pyhä en Luosto\nKarhu en SportBar Pyhä",
+        "pt-BR": "Vida noturna em Pyhä e Luosto\nKarhu e SportBar Pyhä",
+        "ja": "ピュハとルオストのナイトライフ\nKarhu、SportBar Pyhä",
+        "ko": "퓌해와 루오스토 나이트라이프\nKarhu, SportBar Pyhä",
+        "zh-CN": "皮哈与卢奥斯托夜生活\nKarhu、SportBar Pyhä"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/city/sodankyla",
@@ -273,7 +591,26 @@
         "key": "cityPage"
       }
     ],
-    "harvestMinLen": 24
+    "harvestMinLen": 24,
+    "ogImage": "/og/city-sodankyla.jpg",
+    "ogCard": {
+      "hero": "/images/jako/city-sodankyla.webp",
+      "line": "Sodankylä nightlife\nPubs and the Midnight Sun Film Festival",
+      "lineFi": "Sodankylän yöelämä\nPubit ja elokuvajuhlat",
+      "lines": {
+        "sv": "Nattliv i Sodankylä\nPubar och filmfestivalen",
+        "de": "Nachtleben in Sodankylä\nKneipen und das Filmfestival",
+        "es": "Vida nocturna en Sodankylä\nPubs y festival de cine",
+        "fr": "Vie nocturne à Sodankylä\nPubs et festival de cinéma",
+        "it": "Vita notturna a Sodankylä\nPub e festival del cinema",
+        "nl": "Uitgaan in Sodankylä\nKroegen en het filmfestival",
+        "pt-BR": "Vida noturna em Sodankylä\nPubs e festival de cinema",
+        "ja": "ソダンキュラのナイトライフ\nパブと映画祭",
+        "ko": "소단퀼래 나이트라이프\n펍과 영화제",
+        "zh-CN": "索丹屈莱夜生活\n酒馆与电影节"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/city/kittila",
@@ -290,7 +627,26 @@
         "key": "cityPage"
       }
     ],
-    "harvestMinLen": 24
+    "harvestMinLen": 24,
+    "ogImage": "/og/city-kittila.jpg",
+    "ogCard": {
+      "hero": "/images/jako/city-kittila.webp",
+      "line": "Kittilä nightlife\nBars in the village centre",
+      "lineFi": "Kittilän yöelämä\nKirkonkylän baarit",
+      "lines": {
+        "sv": "Nattliv i Kittilä\nBarer i kyrkbyn",
+        "de": "Nachtleben in Kittilä\nBars im Ortskern",
+        "es": "Vida nocturna en Kittilä\nBares del pueblo",
+        "fr": "Vie nocturne à Kittilä\nLes bars du bourg",
+        "it": "Vita notturna a Kittilä\nI bar del centro",
+        "nl": "Uitgaan in Kittilä\nBars in het dorp",
+        "pt-BR": "Vida noturna em Kittilä\nBares do centro",
+        "ja": "キッティラのナイトライフ\n中心部のバー",
+        "ko": "키틸래 나이트라이프\n읍내의 바",
+        "zh-CN": "基蒂莱夜生活\n镇中心的酒吧"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/city/ivalo",
@@ -307,7 +663,26 @@
         "key": "cityPage"
       }
     ],
-    "harvestMinLen": 24
+    "harvestMinLen": 24,
+    "ogImage": "/og/city-ivalo.jpg",
+    "ogCard": {
+      "hero": "/images/jako/city-ivalo.webp",
+      "line": "Ivalo nightlife\nKultahippu and hotel bars",
+      "lineFi": "Ivalon yöelämä\nKultahippu ja hotellien baarit",
+      "lines": {
+        "sv": "Nattliv i Ivalo\nKultahippu och hotellbarer",
+        "de": "Nachtleben in Ivalo\nKultahippu und Hotelbars",
+        "es": "Vida nocturna en Ivalo\nKultahippu y bares de hotel",
+        "fr": "Vie nocturne à Ivalo\nKultahippu et bars d’hôtel",
+        "it": "Vita notturna a Ivalo\nKultahippu e bar degli hotel",
+        "nl": "Uitgaan in Ivalo\nKultahippu en hotelbars",
+        "pt-BR": "Vida noturna em Ivalo\nKultahippu e bares de hotel",
+        "ja": "イヴァロのナイトライフ\nKultahippuとホテルバー",
+        "ko": "이발로 나이트라이프\nKultahippu와 호텔 바",
+        "zh-CN": "伊瓦洛夜生活\nKultahippu与酒店酒吧"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/city/muonio",
@@ -324,7 +699,26 @@
         "key": "cityPage"
       }
     ],
-    "harvestMinLen": 24
+    "harvestMinLen": 24,
+    "ogImage": "/og/city-muonio.jpg",
+    "ogCard": {
+      "hero": "/images/jako/city-muonio.webp",
+      "line": "Muonio nightlife\nHotel bars at Harriniva and Jeris",
+      "lineFi": "Muonion yöelämä\nHarriniva ja Jeris",
+      "lines": {
+        "sv": "Nattliv i Muonio\nHotellbarer i Harriniva och Jeris",
+        "de": "Nachtleben in Muonio\nHotelbars in Harriniva und Jeris",
+        "es": "Vida nocturna en Muonio\nBares de hotel en Harriniva y Jeris",
+        "fr": "Vie nocturne à Muonio\nBars d’hôtel à Harriniva et Jeris",
+        "it": "Vita notturna a Muonio\nBar degli hotel a Harriniva e Jeris",
+        "nl": "Uitgaan in Muonio\nHotelbars in Harriniva en Jeris",
+        "pt-BR": "Vida noturna em Muonio\nBares de hotel em Harriniva e Jeris",
+        "ja": "ムオニオのナイトライフ\nHarrinivaとJerisのホテルバー",
+        "ko": "무오니오 나이트라이프\nHarriniva와 Jeris의 호텔 바",
+        "zh-CN": "穆奥尼奥夜生活\nHarriniva与Jeris的酒店酒吧"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/city/salla",
@@ -341,6 +735,25 @@
         "key": "cityPage"
       }
     ],
-    "harvestMinLen": 24
+    "harvestMinLen": 24,
+    "ogImage": "/og/city-salla.jpg",
+    "ogCard": {
+      "hero": "/images/jako/city-salla.webp",
+      "line": "Salla nightlife\nSallan Maja and karaoke",
+      "lineFi": "Sallan yöelämä\nSallan Maja ja karaoke",
+      "lines": {
+        "sv": "Nattliv i Salla\nSallan Maja och karaoke",
+        "de": "Nachtleben in Salla\nSallan Maja und Karaoke",
+        "es": "Vida nocturna en Salla\nSallan Maja y karaoke",
+        "fr": "Vie nocturne à Salla\nSallan Maja et karaoké",
+        "it": "Vita notturna a Salla\nSallan Maja e karaoke",
+        "nl": "Uitgaan in Salla\nSallan Maja en karaoke",
+        "pt-BR": "Vida noturna em Salla\nSallan Maja e karaokê",
+        "ja": "サッラのナイトライフ\nSallan Majaとカラオケ",
+        "ko": "살라 나이트라이프\nSallan Maja와 노래방",
+        "zh-CN": "萨拉夜生活\nSallan Maja与卡拉OK"
+      },
+      "focus": "50% 50%"
+    }
   }
 ]

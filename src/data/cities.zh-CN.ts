@@ -129,22 +129,22 @@ const overlay: Record<string, CityOverlay> = {
     region: '海拉普兰',
     blurb: '冰吧、Sampo 破冰船和 Hotel Merihovi 的酒吧。',
     pageTagline: '海边的冰吧。',
-    intro: '在凯米可以去冰吧，也可以坐破冰船出海。冰吧在室内冰雪世界里，那里全年开放，但冰吧在傍晚前就关门。Sampo 破冰船冬天出航，船上有酒吧。晚上，市中心的 Hotel Merihovi 营业。',
+    intro: '在凯米可以去冰吧，也可以坐破冰船出海。冰吧在室内冰雪展厅 SnowExperience 里，全年开放到 22:00。Sampo 破冰船冬天上午和下午出航，船上有餐厅和酒吧。晚上可以在市中心的 Hotel Merihovi 度过。',
     venues: {
-      'SnowCastle Ice Bar': { type: '冰吧', note: '冰雪世界里的冰吧。里面约 −5 °C。白天营业。' },
-      'Sampo Icebreaker': { type: '船上的酒吧', note: '整个航程中酒吧都营业。船在冬天出航。' },
+      'SnowCastle Ice Bar': { type: '冰吧', note: 'SnowExperience 展厅里的冰吧，还有冰桌。里面始终是 −5 °C。饮料在咖啡馆买，然后带进去。周一至周六 6:30⁠–⁠22:00，周日 7:00⁠–⁠22:00 开放。' },
+      'Sampo Icebreaker': { type: '船上的酒吧', note: '整个航程中酒吧都营业。船在冬天的上午和下午出航。' },
       'Hotel Merihovi': { type: '酒店酒吧', note: '大堂酒吧、露台和餐厅在同一栋楼里。' },
     },
     knowList: [
-      '大型雪城堡已不再建造。冬天园区里有雪地公园。',
+      '雪城堡已不再建造。冬季公园从 1 月开放到 4 月初。',
       '破冰船航程请尽早预订。',
-      '请白天去冰吧，因为它在傍晚前就关门。',
+      'SnowExperience 开到 22:00，但卖饮料的咖啡馆通常 20:00 关门。',
       '从赫尔辛基有直达火车到凯米，夜里也有车。',
     ],
     quickFacts: {
       'Population': { label: '人口', value: '19,339' },
       'Closest airport': { label: '最近机场', value: 'KEM，5 分钟' },
-      'Best season': { label: '最佳季节', value: '1 月至 4 月' },
+      'Best season': { label: '最佳季节', value: '12 月至 4 月初' },
     },
   },
   yllas: {

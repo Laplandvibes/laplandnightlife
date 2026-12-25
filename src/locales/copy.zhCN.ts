@@ -1,6 +1,5 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import type { CopyShape } from './types'
-
 const zhCN = {
   nav: {
     cities: '城市',
@@ -64,7 +63,7 @@ const zhCN = {
     ctaBtn: '查看酒店 →',
   },
   aurora: {
-    heroIntro: '其中四处可以从室内或院子里看天空。另外两处的酒吧是用冰做的。没有人能保证看到极光，因为天空必须晴朗。', v1Where: '萨利色尔卡', v1Body: '玻璃屋顶酒吧，位于 Kakslauttanen 的 West Village，与 Aurora 餐厅相连。', v1Type: '玻璃屋顶酒吧', v2Where: 'Luosto', v2Body: '卢奥斯托森林边上的酒店。从餐厅窗户能看到云杉林，院子里有玻璃冰屋。走到院子里，就能在暗处看天空。', v2Type: '酒店酒吧', v3Where: '凯米', v3Body: '室内冰雪世界里用冰做成的酒吧。里面约 −5 °C，请穿暖和些。白天营业。', v3Type: '冰吧', v4Where: 'Sinettä（罗瓦涅米）', v4Body: '酒吧用冰和雪建成，饮品装在冰杯里。12 月 15 日至 3 月 31 日 11:00⁠–⁠22:00 营业。需要雪酒店的门票。从罗瓦涅米过去约半小时。', v4Type: '冰吧', v5Where: '罗瓦涅米', v5Body: '酒店的餐厅兼酒吧，离圣诞老人村 300 米。供应鸡尾酒和餐食。营业时间请查看餐厅网站。', v5Type: '酒店酒吧', v6Where: '萨利色尔卡', v6Body: '酒店的大堂酒吧，有一个大壁炉。在村子边上能找到看极光的暗处。', v6Type: '酒店酒吧',
+    heroIntro: '其中四处可以从室内或院子里看天空。另外两处的酒吧是用冰做的。没有人能保证看到极光，因为天空必须晴朗。', v1Where: '萨利色尔卡', v1Body: '玻璃屋顶酒吧，位于 Kakslauttanen 的 West Village，与 Aurora 餐厅相连。', v1Type: '玻璃屋顶酒吧', v2Where: 'Luosto', v2Body: '卢奥斯托森林边上的酒店。从餐厅窗户能看到云杉林，院子里有玻璃冰屋。走到院子里，就能在暗处看天空。', v2Type: '酒店酒吧', v3Where: '凯米', v3Body: '室内冰雪展厅 SnowExperience 里的冰吧，还有冰桌。里面始终是 −5 °C，请穿暖和些。饮料在咖啡馆买，然后带进去。全年开放。', v3Type: '冰吧', v4Where: 'Sinettä（罗瓦涅米）', v4Body: '酒吧用冰和雪建成，饮品装在冰杯里。12 月 15 日至 3 月 31 日 11:00⁠–⁠22:00 营业。需要雪酒店的门票。从罗瓦涅米过去约半小时。', v4Type: '冰吧', v5Where: '罗瓦涅米', v5Body: '酒店的餐厅兼酒吧，离圣诞老人村 300 米。供应鸡尾酒和餐食。营业时间请查看餐厅网站。', v5Type: '酒店酒吧', v6Where: '萨利色尔卡', v6Body: '酒店的大堂酒吧，有一个大壁炉。在村子边上能找到看极光的暗处。', v6Type: '酒店酒吧',
     plan1L: '极光季：', plan1: '8 月底到 4 月初。需要晴朗而黑暗的天空。',
     plan2L: '冰吧季：', plan2: 'Arctic SnowHotel 的冰吧在 12 月 15 日至 3 月 31 日营业。凯米有一家全年开放的室内冰吧。',
     plan3L: '预订规则：', plan3: '如果您不住在 Kakslauttanen，出发前请先打电话。网站上没有说明非住客能否进入 Igloo Bar。',
@@ -89,7 +88,6 @@ const zhCN = {
     pastLabel: '已结束',
     lastEdition: '上一次',
     pendingBody: '下一次日期尚未公布。您可以看到上一次是什么时候举办的。',
-    pendingH: '日期尚未公布',
   },
   photo: {
     heroIntro: '极光、昏暗的夜店和午夜阳光需要不同的参数。在这里可以看到从哪组参数开始，以及什么时候要先征得同意。',
@@ -99,7 +97,7 @@ const zhCN = {
     s4H: '午夜阳光', s4Body: '夜里非常亮，可以像白天一样拍摄。太阳很低，暖色的光会持续好几个小时。',
     pv1H: 'Kakslauttanen 玻璃冰屋吧', pv1City: '萨利色尔卡', pv1Shot: '玻璃屋顶和极光（如果天空晴朗）',
     pv2H: '午夜阳光电影节，凌晨 3 点', pv2City: '索丹屈莱', pv2Shot: '明亮的夏夜，帐篷前的观众',
-    pv3H: 'SnowCastle 冰吧', pv3City: '凯米', pv3Shot: '蓝色灯光下的冰杯',
+    pv3H: 'SnowCastle 冰吧', pv3City: '凯米', pv3Shot: '冰雕和冰桌',
     pv4H: 'Koskikatu（罗瓦涅米）', pv4City: '罗瓦涅米', pv4Shot: '积雪步行街上的酒吧灯光',
     pv5H: 'Hullu Poro Areena', pv5City: '莱维', pv5Shot: '从楼上拍摄的舞台和观众',
     pv6H: '夜晚的 Rotuaari（奥卢）', pv6City: '奥卢', pv6Shot: '长曝光拍下的步行街灯光',
@@ -259,19 +257,15 @@ const zhCN = {
     depart: '出发',
     return: '返回',
     pickup: '取车机场',
-    drivers: '驾驶人数',
     pickupDate: '取车',
     dropoff: '还车',
     g1: '1 人', g2: '2 人', g3: '3 人', g4: '4 人',
-    d1: '1 名驾驶', d2: '2 名驾驶',
     searchHotels: '搜索酒店与木屋', searchHotelsShort: '搜索住宿',
     searchFlights: '搜索航班',
     searchCars: '搜索车辆',
     poweredExpedia: '在我们合作伙伴的网站上预订。',
     poweredTrip: '在 Trip.com 网站上预订。',
     placeholderDest: '罗瓦涅米、莱维、萨利色尔卡……',
-    placeholderTo: '罗瓦涅米、伊瓦洛、基蒂莱……',
-    placeholderPickup: 'RVN、IVL、KTT',
   },
   cityPage: {
     gygBody: '查看可预订的时间和价格。在 GetYourGuide 上预订。',
@@ -286,6 +280,5 @@ const zhCN = {
     notFoundLink: '返回城镇列表 →',
   },
 } as unknown as CopyShape
-
 const _default: CopyShape = zhCN
 export default _default

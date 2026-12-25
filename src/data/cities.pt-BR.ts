@@ -123,22 +123,22 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Lapônia do Mar',
     blurb: 'Bar de gelo, o navio quebra-gelo Sampo e os bares do Hotel Merihovi.',
     pageTagline: 'Um bar de gelo à beira-mar.',
-    intro: 'Em Kemi, você pode visitar um bar de gelo e fazer um cruzeiro em um navio quebra-gelo. O bar fica dentro do mundo de neve, um espaço coberto que abre o ano todo, mas que fecha antes da noite. O quebra-gelo Sampo navega no inverno e tem um bar a bordo. À noite, no centro, o Hotel Merihovi fica aberto.',
+    intro: 'Em Kemi, você pode visitar um bar de gelo e fazer um cruzeiro em um navio quebra-gelo. O bar fica no SnowExperience, um salão coberto de neve e gelo que abre até as 22:00 o ano todo. O quebra-gelo Sampo navega no inverno, de manhã e à tarde, e tem restaurante e bar a bordo. No centro, você pode passar a noite no Hotel Merihovi.',
     venues: {
-      'SnowCastle Ice Bar': { type: 'Bar de gelo', note: 'Bar de gelo no mundo de neve. Lá faz cerca de −5 °C. Abre durante o dia.' },
-      'Sampo Icebreaker': { type: 'Bar do navio', note: 'O bar fica aberto durante todo o cruzeiro. O navio navega no inverno.' },
+      'SnowCastle Ice Bar': { type: 'Bar de gelo', note: 'Bar de gelo e mesas de gelo no salão SnowExperience, sempre a −5 °C. Você compra a bebida no café e leva para dentro. Aberto de segunda a sábado das 6:30 às 22:00 e domingo das 7:00 às 22:00.' },
+      'Sampo Icebreaker': { type: 'Bar do navio', note: 'O bar fica aberto durante todo o cruzeiro. O navio navega no inverno, de manhã e à tarde.' },
       'Hotel Merihovi': { type: 'Bar de hotel', note: 'Bar no lobby, terraço e restaurante no mesmo prédio.' },
     },
     knowList: [
-      'O grande castelo de neve não é mais construído. No inverno, há um parque de neve no local.',
+      'O castelo de neve não é mais construído. O parque de inverno abre de janeiro ao início de abril.',
       'Reserve o cruzeiro no quebra-gelo com bastante antecedência.',
-      'Visite o bar de gelo de dia, pois ele fecha antes da noite.',
+      'O SnowExperience abre até as 22:00, mas o café que vende as bebidas costuma fechar às 20:00.',
       'De Helsinque a Kemi há trem direto, também à noite.',
     ],
     quickFacts: {
       'Population': { label: 'População', value: '19.339' },
       'Closest airport': { label: 'Aeroporto mais próximo', value: 'KEM, 5 min' },
-      'Best season': { label: 'Melhor época', value: 'De janeiro a abril' },
+      'Best season': { label: 'Melhor época', value: 'De dezembro ao início de abril' },
     },
   },
   yllas: {

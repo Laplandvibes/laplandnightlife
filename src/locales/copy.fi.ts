@@ -62,7 +62,7 @@ const fi = {
       ctaBtn: 'Katso hotellit →',
     },
     aurora: {
-      heroIntro: 'Neljässä paikassa katsot taivasta sisältä tai pihalta. Kahdessa baari on tehty jäästä. Revontulia ei voi luvata, sillä taivaan pitää olla selkeä.', v1Where: 'Saariselkä', v1Body: 'Lasikattoinen baari Kakslauttasen länsikylässä Aurora-ravintolan yhteydessä.', v1Type: 'Lasikattobaari', v2Where: 'Luosto', v2Body: 'Hotelli metsän reunassa Luostolla. Ravintolan ikkunoista näkyy kuusimetsä, ja pihalla on lasi-igluja. Pihalta pääset pimeään katsomaan taivasta.', v2Type: 'Hotellin baari', v3Where: 'Kemi', v3Body: 'Jäästä tehty baari sisällä lumimaailmassa. Siellä on noin −5 °C, joten pue lämpimästi. Se on auki päivällä.', v3Type: 'Jääbaari', v4Where: 'Sinettä (Rovaniemi)', v4Body: 'Baari on tehty jäästä ja lumesta, ja juomat saa jäälaseissa. Auki 15.12.⁠–⁠31.3. klo 11.00⁠–⁠22.00. Tarvitset lumihotellin pääsylipun. Matka Rovaniemeltä kestää noin puoli tuntia.', v4Type: 'Jääbaari', v5Where: 'Rovaniemi', v5Body: 'Hotellin ravintola ja baari 300 metrin päässä Joulupukin pajakylästä. Tarjolla on cocktaileja ja ruokaa. Tarkista aukiolo ravintolan sivulta.', v5Type: 'Hotellin baari', v6Where: 'Saariselkä', v6Body: 'Hotellin aulabaari, jossa on iso takka. Kylän reunalta löydät pimeän paikan revontulille.', v6Type: 'Hotellin baari',
+      heroIntro: 'Neljässä paikassa katsot taivasta sisältä tai pihalta. Kahdessa baari on tehty jäästä. Revontulia ei voi luvata, sillä taivaan pitää olla selkeä.', v1Where: 'Saariselkä', v1Body: 'Lasikattoinen baari Kakslauttasen länsikylässä Aurora-ravintolan yhteydessä.', v1Type: 'Lasikattobaari', v2Where: 'Luosto', v2Body: 'Hotelli metsän reunassa Luostolla. Ravintolan ikkunoista näkyy kuusimetsä, ja pihalla on lasi-igluja. Pihalta pääset pimeään katsomaan taivasta.', v2Type: 'Hotellin baari', v3Where: 'Kemi', v3Body: 'Jääbaari ja jääpöytiä SnowExperience-hallissa, joka on sisätiloissa. Siellä on aina −5 °C, joten pue lämpimästi. Juoman ostat kahvilasta ja viet mukanasi. Auki ympäri vuoden.', v3Type: 'Jääbaari', v4Where: 'Sinettä (Rovaniemi)', v4Body: 'Baari on tehty jäästä ja lumesta, ja juomat saa jäälaseissa. Auki 15.12.⁠–⁠31.3. klo 11.00⁠–⁠22.00. Tarvitset lumihotellin pääsylipun. Matka Rovaniemeltä kestää noin puoli tuntia.', v4Type: 'Jääbaari', v5Where: 'Rovaniemi', v5Body: 'Hotellin ravintola ja baari 300 metrin päässä Joulupukin pajakylästä. Tarjolla on cocktaileja ja ruokaa. Tarkista aukiolo ravintolan sivulta.', v5Type: 'Hotellin baari', v6Where: 'Saariselkä', v6Body: 'Hotellin aulabaari, jossa on iso takka. Kylän reunalta löydät pimeän paikan revontulille.', v6Type: 'Hotellin baari',
       plan1L: 'Revontulisesonki:', plan1: 'Elokuun lopusta huhtikuun alkuun. Tarvitset selkeän ja pimeän taivaan.',
       plan2L: 'Jääbaarisesonki:', plan2: 'Arctic SnowHotelin jääbaari on auki 15.12.⁠–⁠31.3. Kemissä on sisällä jääbaari ympäri vuoden.',
       plan3L: 'Varauskäytäntö:', plan3: 'Soita Kakslauttaseen ennen lähtöä, jos et yövy siellä. Sivulla ei kerrota, pääseekö Igloo Bariin muualta.',
@@ -87,7 +87,6 @@ const fi = {
       pastLabel: 'Pidetty',
       lastEdition: 'Viimeksi',
       pendingBody: 'Seuraavaa päivää ei ole vielä kerrottu. Näet, milloin tapahtuma oli viimeksi.',
-      pendingH: 'Päivämäärää ei ole vielä julkistettu',
     },
     photo: {
       heroIntro: 'Revontulet, hämärä klubi ja yöaurinko tarvitsevat eri asetukset. Täältä näet, mistä aloittaa ja milloin pitää kysyä lupa.',
@@ -97,7 +96,7 @@ const fi = {
       s4H: 'Yöaurinko', s4Body: 'Yöllä on niin valoisaa, että voit kuvata kuin päivällä. Aurinko on matalalla ja valo on lämmin monta tuntia.',
       pv1H: 'Kakslauttasen iglubaari', pv1City: 'Saariselkä', pv1Shot: 'Lasikatto ja revontulet, jos taivas on selkeä',
       pv2H: 'Sodankylän elokuvajuhlat, 3.00', pv2City: 'Sodankylä', pv2Shot: 'Yleisöä teltan edessä valoisana kesäyönä',
-      pv3H: 'LumiLinnan jääbaari', pv3City: 'Kemi', pv3Shot: 'Jäälaseja sinisessä valossa',
+      pv3H: 'LumiLinnan jääbaari', pv3City: 'Kemi', pv3Shot: 'Jääveistokset ja jääpöydät',
       pv4H: 'Koskikatu, Rovaniemi', pv4City: 'Rovaniemi', pv4Shot: 'Baarien valot lumisella kävelykadulla',
       pv5H: 'Hullu Poro Areena', pv5City: 'Levi', pv5Shot: 'Lava ja yleisö yläkerrasta kuvattuna',
       pv6H: 'Rotuaari illalla, Oulu', pv6City: 'Oulu', pv6Shot: 'Kävelykadun valot pitkällä valotuksella',
@@ -257,19 +256,15 @@ const fi = {
       depart: 'Lähtöpäivä',
       return: 'Paluupäivä',
       pickup: 'Noutokenttä',
-      drivers: 'Kuljettajat',
       pickupDate: 'Nouto',
       dropoff: 'Palautus',
       g1: '1 vieras', g2: '2 vierasta', g3: '3 vierasta', g4: '4 vierasta',
-      d1: '1 kuljettaja', d2: '2 kuljettajaa',
       searchHotels: 'Etsi hotelleja & mökkejä', searchHotelsShort: 'Etsi majoitusta',
       searchFlights: 'Etsi lentoja',
       searchCars: 'Etsi autoja',
       poweredExpedia: 'Varaat kumppanimme sivulla.',
       poweredTrip: 'Varaat Trip.comin sivulla.',
       placeholderDest: 'Rovaniemi, Levi, Saariselkä…',
-      placeholderTo: 'Rovaniemi, Ivalo, Kittilä…',
-      placeholderPickup: 'RVN, IVL, KTT',
     },
     cityPage: {
       gygBody: 'Katso vapaat ajat ja hinta. Varaat GetYourGuidessa.',
@@ -284,5 +279,4 @@ const fi = {
       notFoundLink: 'Takaisin paikkakuntiin →',
     },
 } as unknown as CopyShape
-
 export default fi

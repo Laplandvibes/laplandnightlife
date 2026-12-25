@@ -43,6 +43,9 @@ const ETUSIVU = /^\/(?:(?:fi|de|ja|es|br|cn|kr|fr|it|nl|sv)\/?)?$/;
 /** Lakisivuilla ja virhesivulla ei ole kumppanilinkkejä. */
 const EI_KUMPPANEITA = /\/(?:privacy|terms|cookie-policy)\/?$/;
 
+/** Jakokuva, jonka lisenssi vaatii tekijän mutta jota ei näy sivulla: merkintä tulee saman sivun luetteloon. */
+const JAKOKUVA: Record<string, string> = { '/city/kemi': '/images/jako/city-kemi.webp' };
+
 /** Etusivulla rivi on uutiskirjekortin yläpuolella, muilla sivuilla sivun lopussa (App.tsx). */
 export function PhotoCreditList({ etusivulla = false }: { etusivulla?: boolean }) {
   const { pathname } = useLocation();
@@ -50,7 +53,8 @@ export function PhotoCreditList({ etusivulla = false }: { etusivulla?: boolean }
   const reg = useContext(KuvatCtx);
   if (ETUSIVU.test(pathname) !== etusivulla) return null;
   const nahty = new Set<string>();
-  const rivit = (reg?.keys ?? [])
+  const jako = JAKOKUVA[pathname.replace(/^\/(?:fi|de|ja|es|br|cn|kr|fr|it|nl|sv)(?=\/)/, '').replace(/\/+$/, '')];
+  const rivit = [...(reg?.keys ?? []), ...(jako ? [jako] : [])]
     .map((k) => creditFor(k))
     .filter((c): c is Credit => !!c && !nahty.has(c.sourceUrl) && !!nahty.add(c.sourceUrl));
   const kumppanit = !EI_KUMPPANEITA.test(pathname) && !!seoTeksti(pathname).h1; // virhesivulla ei ole kumppanilinkkejä

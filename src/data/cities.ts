@@ -58,7 +58,7 @@ export const CITY_QUICK_FACTS: Record<string, { label: string; value: string }[]
   kemi: [
     { label: 'Population', value: '19,339' },
     { label: 'Closest airport', value: 'KEM, 5 min' },
-    { label: 'Best season', value: 'January to April' },
+    { label: 'Best season', value: 'December to early April' },
   ],
   yllas: [
     { label: 'Beds in resort', value: '23 000' },
@@ -227,18 +227,18 @@ export const CITIES: City[] = [
     tag: 'Cultural anchor',
     region: 'Sea Lapland',
     blurb: 'An ice bar, Icebreaker Sampo and the bars at Hotel Merihovi.',
-    img: '/images/ilta/kemi-yokatu.webp', kohta: '50% 62%',
+    img: '/images/ilta/kemi-sampo.webp', kohta: '50% 45%',
     pageTagline: 'An ice bar by the sea.',
-    intro: 'In Kemi you can visit an ice bar and take an icebreaker cruise. The ice bar is inside a snow world that is open all year, but it closes before the evening. Icebreaker Sampo sails in winter and has a bar on board. In the evening Hotel Merihovi is open in the centre.',
+    intro: 'In Kemi you can visit an ice bar and take an icebreaker cruise. The ice bar is in SnowExperience, an indoor hall of snow and ice that is open until 22:00 all year. Icebreaker Sampo sails in winter, in the morning and in the afternoon, and has a restaurant and a bar on board. In the centre you can spend the evening at Hotel Merihovi.',
     venues: [
-      { name: 'SnowCastle Ice Bar', type: 'Ice bar', note: 'An ice bar in the snow world. It is about −5 °C. Open in the daytime.' },
+      { name: 'SnowCastle Ice Bar', type: 'Ice bar', note: 'An ice bar and ice tables in the SnowExperience hall, always −5 °C. You buy the drink in the café and take it in. Open Mon–Sat 6:30⁠–⁠22:00, Sun 7:00⁠–⁠22:00.' },
       { name: 'Hotel Merihovi', type: 'Hotel bar', note: 'A lobby bar, a terrace and a restaurant in one building.' },
-      { name: 'Sampo Icebreaker', type: 'Bar on a ship', note: 'The bar is open for the whole cruise. The ship sails in winter.' },
+      { name: 'Sampo Icebreaker', type: 'Bar on a ship', note: 'The bar is open for the whole cruise. The ship sails in winter, in the morning and in the afternoon.' },
     ],
     knowList: [
-      'The big snow castle is no longer built. In winter there is a snow park.',
+      'The snow castle is no longer built. The winter park is open from January to early April.',
       'Book the icebreaker cruise well in advance.',
-      'Visit the ice bar by day, because it closes before the evening.',
+      'SnowExperience is open until 22:00, but the café that sells the drinks often closes at 20:00.',
       'You can take a direct train from Helsinki to Kemi, also at night.',
     ],
     priority: 0.8,

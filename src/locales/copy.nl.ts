@@ -1,7 +1,6 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import type { CopyShape } from './types'
 import en from './copy.en'
-
 const nl = {
   ...en,
   nav: {
@@ -72,7 +71,7 @@ const nl = {
   },
   aurora: {
     ...en.aurora,
-    heroIntro: 'Op vier plekken bekijkt u de hemel van binnen of vanaf het terrein. Op twee plekken is de bar van ijs. Niemand kan het noorderlicht beloven, want de hemel moet helder zijn.', v1Where: 'Saariselkä', v1Body: 'Bar met glazen dak in het westelijke dorp van Kakslauttanen, bij restaurant Aurora.', v1Type: 'Bar met glazen dak', v2Where: 'Luosto', v2Body: 'Een hotel aan de bosrand in Luosto. Door de ramen van het restaurant ziet u sparrenbos, en buiten staan glazen iglo’s. Op het terrein kunt u in het donker naar de hemel kijken.', v2Type: 'Hotelbar', v3Where: 'Kemi', v3Body: 'Een bar van ijs, binnen in een sneeuwwereld. Het is er ongeveer −5 °C, dus kleed u warm aan. De bar is overdag open.', v3Type: 'IJsbar', v4Where: 'Sinettä (Rovaniemi)', v4Body: 'De bar is gemaakt van ijs en sneeuw, en u krijgt uw drankje in een ijsglas. Open van 15 december tot en met 31 maart, van 11:00 tot 22:00 uur. U hebt een toegangskaartje voor het sneeuwhotel nodig. De rit vanuit Rovaniemi duurt ongeveer een half uur.', v4Type: 'IJsbar', v5Where: 'Rovaniemi', v5Body: 'Het restaurant en de bar van het hotel, op 300 meter van het Kerstmandorp. U kunt er terecht voor cocktails en eten. Bekijk de openingstijden op de website van het restaurant.', v5Type: 'Hotelbar', v6Where: 'Saariselkä', v6Body: 'De lobbybar van het hotel, met een grote open haard. Aan de rand van het dorp vindt u een donkere plek voor het noorderlicht.', v6Type: 'Hotelbar',
+    heroIntro: 'Op vier plekken bekijkt u de hemel van binnen of vanaf het terrein. Op twee plekken is de bar van ijs. Niemand kan het noorderlicht beloven, want de hemel moet helder zijn.', v1Where: 'Saariselkä', v1Body: 'Bar met glazen dak in het westelijke dorp van Kakslauttanen, bij restaurant Aurora.', v1Type: 'Bar met glazen dak', v2Where: 'Luosto', v2Body: 'Een hotel aan de bosrand in Luosto. Door de ramen van het restaurant ziet u sparrenbos, en buiten staan glazen iglo’s. Op het terrein kunt u in het donker naar de hemel kijken.', v2Type: 'Hotelbar', v3Where: 'Kemi', v3Body: 'IJsbar en ijstafels in SnowExperience, een overdekte hal met sneeuw en ijs. Het is er altijd −5 °C, dus kleed u warm aan. Uw drankje koopt u in het café en neemt u mee naar binnen. Het hele jaar open.', v3Type: 'IJsbar', v4Where: 'Sinettä (Rovaniemi)', v4Body: 'De bar is gemaakt van ijs en sneeuw, en u krijgt uw drankje in een ijsglas. Open van 15 december tot en met 31 maart, van 11:00 tot 22:00 uur. U hebt een toegangskaartje voor het sneeuwhotel nodig. De rit vanuit Rovaniemi duurt ongeveer een half uur.', v4Type: 'IJsbar', v5Where: 'Rovaniemi', v5Body: 'Het restaurant en de bar van het hotel, op 300 meter van het Kerstmandorp. U kunt er terecht voor cocktails en eten. Bekijk de openingstijden op de website van het restaurant.', v5Type: 'Hotelbar', v6Where: 'Saariselkä', v6Body: 'De lobbybar van het hotel, met een grote open haard. Aan de rand van het dorp vindt u een donkere plek voor het noorderlicht.', v6Type: 'Hotelbar',
     plan1L: 'Noorderlichtseizoen:', plan1: 'Van eind augustus tot begin april. U hebt een heldere, donkere hemel nodig.',
     plan2L: 'IJsbar-seizoen:', plan2: 'De ijsbar van Arctic SnowHotel is open van 15 december tot en met 31 maart. In Kemi is er het hele jaar een ijsbar binnen.',
     plan3L: 'Reserveringsregels:', plan3: 'Bel Kakslauttanen voordat u gaat als u daar niet overnacht. Op de website staat niet of de Igloo Bar ook open is voor anderen dan hotelgasten.',
@@ -98,7 +97,6 @@ const nl = {
     pastLabel: 'Voorbij',
     lastEdition: 'Laatst',
     pendingBody: 'De volgende datum is nog niet bekend. U ziet wanneer het evenement voor het laatst was.',
-    pendingH: 'Datum nog niet bekend',
   },
   photo: {
     ...en.photo,
@@ -109,7 +107,7 @@ const nl = {
     s4H: 'Middernachtzon', s4Body: '’s Nachts is het zo licht dat u net als overdag kunt fotograferen. De zon staat laag en het licht is urenlang warm.',
     pv1H: 'Iglobar Kakslauttanen', pv1City: 'Saariselkä', pv1Shot: 'Het glazen dak en het noorderlicht, als de hemel helder is',
     pv2H: 'Midnight Sun Film Festival, 03:00', pv2City: 'Sodankylä', pv2Shot: 'Publiek voor de tent in een lichte zomernacht',
-    pv3H: 'IJsbar SnowCastle', pv3City: 'Kemi', pv3Shot: 'IJsglazen in blauw licht',
+    pv3H: 'IJsbar SnowCastle', pv3City: 'Kemi', pv3Shot: 'IJssculpturen en ijstafels',
     pv4H: 'Koskikatu, Rovaniemi', pv4City: 'Rovaniemi', pv4Shot: 'Lichten van de bars in de besneeuwde voetgangersstraat',
     pv5H: 'Hullu Poro Areena', pv5City: 'Levi', pv5Shot: 'Het podium en het publiek, van boven gezien',
     pv6H: 'Rotuaari in de avond, Oulu', pv6City: 'Oulu', pv6Shot: 'De lichten van de voetgangersstraat met een lange sluitertijd',
@@ -284,21 +282,16 @@ const nl = {
     depart: 'Vertrek',
     return: 'Terugreis',
     pickup: 'Ophaalluchthaven',
-    drivers: 'Bestuurders',
     pickupDate: 'Ophalen',
     dropoff: 'Inleveren',
     g1: '1 gast', g2: '2 gasten', g3: '3 gasten', g4: '4 gasten',
-    d1: '1 bestuurder', d2: '2 bestuurders',
     searchHotels: 'Zoek hotels & cabines', searchHotelsShort: 'Zoek verblijven',
     searchFlights: 'Zoek vluchten',
     searchCars: 'Zoek auto\'s',
     poweredExpedia: 'U boekt op de website van onze partner.',
     poweredTrip: 'U boekt op Trip.com.',
     placeholderDest: 'Rovaniemi, Levi, Saariselkä…',
-    placeholderTo: 'Rovaniemi, Ivalo, Kittilä…',
-    placeholderPickup: 'RVN, IVL, KTT',
   },
 } as unknown as CopyShape
-
 const _default: CopyShape = nl
 export default _default

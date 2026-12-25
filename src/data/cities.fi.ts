@@ -123,22 +123,22 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Meri-Lappi',
     blurb: 'Jääbaari, jäänmurtaja Sampo ja Hotel Merihovin baarit.',
     pageTagline: 'Jääbaari meren rannalla.',
-    intro: 'Kemissä voit käydä jääbaarissa ja risteillä jäänmurtajalla. Jääbaari on sisällä lumimaailmassa, joka on auki ympäri vuoden, mutta se sulkee illaksi. Jäänmurtaja Sampo risteilee talvella, ja laivalla on baari. Illalla keskustassa on auki Hotel Merihovi.',
+    intro: 'Kemissä voit käydä jääbaarissa ja risteillä jäänmurtajalla. Jääbaari on SnowExperience-hallissa, joka on sisällä ja auki klo 22.00 asti ympäri vuoden. Jäänmurtaja Sampo risteilee talvella aamulla ja iltapäivällä, ja laivalla on ravintola ja baari. Keskustassa iltaa voi viettää Hotel Merihovissa.',
     venues: {
-      'SnowCastle Ice Bar': { type: 'Jääbaari', note: 'Jääbaari lumimaailmassa. Siellä on noin −5 °C. Auki päivällä.' },
-      'Sampo Icebreaker': { type: 'Laivan baari', note: 'Baari on auki koko risteilyn ajan. Laiva kulkee talvella.' },
+      'SnowCastle Ice Bar': { type: 'Jääbaari', note: 'Jääbaari ja jääpöytiä SnowExperience-hallissa, jossa on aina −5 °C. Juoman ostat kahvilasta ja viet mukanasi. Auki ma–la 6.30⁠–⁠22.00 ja su 7.00⁠–⁠22.00.' },
+      'Sampo Icebreaker': { type: 'Laivan baari', note: 'Baari on auki koko risteilyn ajan. Laiva lähtee talvella aamulla ja iltapäivällä.' },
       'Hotel Merihovi': { type: 'Hotellin baari', note: 'Aulabaari, terassi ja ravintola samassa talossa.' },
     },
     knowList: [
-      'Suurta lumilinnaa ei enää rakenneta. Talvella alueella on lumipuisto.',
+      'Lumilinnaa ei enää rakenneta. Talvipuisto on auki tammikuusta huhtikuun alkuun.',
       'Varaa jäänmurtajan risteily hyvissä ajoin.',
-      'Käy jääbaarissa päivällä, sillä se sulkee ennen iltaa.',
+      'SnowExperience on auki klo 22.00 asti, mutta juomat myyvä kahvila sulkeutuu usein klo 20.00.',
       'Kemiin pääsee Helsingistä suoralla junalla, myös yöllä.',
     ],
     quickFacts: {
       'Population': { label: 'Asukasluku', value: '19 339' },
       'Closest airport': { label: 'Lähin lentoasema', value: 'KEM, 5 min' },
-      'Best season': { label: 'Paras kausi', value: 'Tammikuusta huhtikuuhun' },
+      'Best season': { label: 'Paras kausi', value: 'Joulukuusta huhtikuun alkuun' },
     },
   },
   yllas: {

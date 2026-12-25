@@ -610,7 +610,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     getApp: 'アプリを入手',
     networkBadge: 'フィンランド・ラップランド・ネットワーク',
     websiteBy: 'サイト制作：Yrityspaketit.fi',
-    groups: { stay: '宿泊', eatDrink: '食事 & ドリンク', do: '遊ぶ', explore: '探検', essentials: '基本情報' },
+    groups: { stay: '宿泊', eatDrink: '食事', do: '遊ぶ', explore: '探検', essentials: '基本情報' },
     travelGuideKicker: 'ラップランド旅行ガイド',
     pillars: { northernLights: 'オーロラ', huskySafaris: 'ハスキーサファリ', skiResorts: 'スキー場', whereToStay: '宿泊', thingsToDo: 'アクティビティ', natureParks: '自然と公園', destinations: '目的地', categories: 'カテゴリー', snowmobileTours: 'スノーモービルツアー', hotels: 'ホテル', activities: 'アクティビティ', flights: 'フライト', cars: 'レンタカー', packages: 'パッケージ', summer: '夏', findJobs: '求人を探す', seasonalWork: '季節雇用', employers: '雇用主向け', movingToFinland: 'フィンランドへの移住', workingConditions: '労働条件', livingInLapland: 'ラップランドでの暮らし' },
     about: { eyebrow: 'LaplandVibesについて', body: 'オーロラから白夜まで、フィンランド・ラップランドの旅行ガイド。厳選した体験と現地の知恵、出典を明記した情報で、北極圏の旅の計画を支えます。', badge: '独立運営 · 出典明記' },

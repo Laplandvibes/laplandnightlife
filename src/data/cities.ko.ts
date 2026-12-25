@@ -129,22 +129,22 @@ const overlay: Record<string, CityOverlay> = {
     region: '바다 라플란드',
     blurb: '아이스 바, 쇄빙선 Sampo, Hotel Merihovi의 바가 있습니다.',
     pageTagline: '바닷가에 있는 아이스 바입니다.',
-    intro: '케미에서는 아이스 바에 가고 쇄빙선 크루즈를 탈 수 있습니다. 아이스 바는 일 년 내내 여는 실내 스노우 월드 안에 있지만, 저녁이 되기 전에 문을 닫습니다. 쇄빙선 Sampo는 겨울에 운항하며 배 안에 바가 있습니다. 저녁에는 시내 중심의 Hotel Merihovi가 열려 있습니다.',
+    intro: '케미에서는 아이스 바에 가고 쇄빙선 크루즈를 탈 수 있습니다. 아이스 바는 눈과 얼음으로 꾸민 실내 홀 SnowExperience 안에 있으며, 일 년 내내 22:00까지 엽니다. 쇄빙선 Sampo는 겨울 오전과 오후에 운항하며 배 안에 레스토랑과 바가 있습니다. 시내 중심에서는 Hotel Merihovi에서 저녁을 보낼 수 있습니다.',
     venues: {
-      'SnowCastle Ice Bar': { type: '아이스 바', note: '스노우 월드에 있는 아이스 바입니다. 온도는 약 영하 5도입니다. 낮에 엽니다.' },
-      'Sampo Icebreaker': { type: '선상 바', note: '바는 크루즈 내내 열려 있습니다. 배는 겨울에 운항합니다.' },
+      'SnowCastle Ice Bar': { type: '아이스 바', note: 'SnowExperience 홀 안에 있는 아이스 바로, 얼음 테이블도 있습니다. 온도는 항상 영하 5도입니다. 음료는 카페에서 사서 들고 들어갑니다. 월~토 6:30~22:00, 일 7:00~22:00에 엽니다.' },
+      'Sampo Icebreaker': { type: '선상 바', note: '바는 크루즈 내내 열려 있습니다. 배는 겨울 오전과 오후에 운항합니다.' },
       'Hotel Merihovi': { type: '호텔 바', note: '로비 바, 테라스, 레스토랑이 한 건물에 있습니다.' },
     },
     knowList: [
-      '대형 눈 성은 더 이상 짓지 않습니다. 겨울에는 그곳에 야외 눈 공원이 있습니다.',
+      '눈 성은 더 이상 짓지 않습니다. 겨울 공원은 1월부터 4월 초까지 엽니다.',
       '쇄빙선 크루즈는 여유 있게 미리 예약하세요.',
-      '아이스 바는 저녁 전에 문을 닫으니 낮에 가세요.',
+      'SnowExperience는 22:00까지 열지만, 음료를 파는 카페는 보통 20:00에 문을 닫습니다.',
       '헬싱키에서 케미까지 직행열차로 갈 수 있으며, 야간열차도 있습니다.',
     ],
     quickFacts: {
       'Population': { label: '인구', value: '19,339' },
       'Closest airport': { label: '가장 가까운 공항', value: 'KEM, 5분' },
-      'Best season': { label: '최적 시즌', value: '1월~4월' },
+      'Best season': { label: '최적 시즌', value: '12월~4월 초' },
     },
   },
   yllas: {

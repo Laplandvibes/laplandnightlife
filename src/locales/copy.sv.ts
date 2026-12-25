@@ -1,7 +1,6 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import type { CopyShape } from './types'
 import en from './copy.en'
-
 const sv = {
   ...en,
   nav: {
@@ -72,7 +71,7 @@ const sv = {
   },
   aurora: {
     ...en.aurora,
-    heroIntro: 'På fyra ställen ser du himlen inifrån eller från gården. På två är baren byggd av is. Ingen kan lova norrsken, för himlen måste vara klar.', v1Where: 'Saariselkä', v1Body: 'Bar med glastak i Kakslauttanens västra by, i anslutning till restaurang Aurora.', v1Type: 'Bar med glastak', v2Where: 'Luosto', v2Body: 'Ett hotell i skogsbrynet i Luosto. Från restaurangens fönster ser du granskog, och på gården finns glasigloor. Ute på gården kan du titta på himlen i mörkret.', v2Type: 'Hotellbar', v3Where: 'Kemi', v3Body: 'En bar av is inomhus i en snövärld. Där är det omkring −5 °C, så klä dig varmt. Den har öppet på dagen.', v3Type: 'Isbar', v4Where: 'Sinettä (Rovaniemi)', v4Body: 'Baren är byggd av is och snö, och dryckerna serveras i isglas. Öppet från 15 december till 31 mars klockan 11:00⁠–⁠22:00. Du behöver inträdesbiljett till snöhotellet. Resan från Rovaniemi tar ungefär en halvtimme.', v4Type: 'Isbar', v5Where: 'Rovaniemi', v5Body: 'Hotellets restaurang och bar, 300 meter från Santa Claus Village. Här serveras cocktails och mat. Kolla öppettiderna på restaurangens webbplats.', v5Type: 'Hotellbar', v6Where: 'Saariselkä', v6Body: 'Hotellets lobbybar med en stor öppen spis. I utkanten av byn hittar du en mörk plats för norrsken.', v6Type: 'Hotellbar',
+    heroIntro: 'På fyra ställen ser du himlen inifrån eller från gården. På två är baren byggd av is. Ingen kan lova norrsken, för himlen måste vara klar.', v1Where: 'Saariselkä', v1Body: 'Bar med glastak i Kakslauttanens västra by, i anslutning till restaurang Aurora.', v1Type: 'Bar med glastak', v2Where: 'Luosto', v2Body: 'Ett hotell i skogsbrynet i Luosto. Från restaurangens fönster ser du granskog, och på gården finns glasigloor. Ute på gården kan du titta på himlen i mörkret.', v2Type: 'Hotellbar', v3Where: 'Kemi', v3Body: 'Isbar och isbord i SnowExperience, en hall med snö och is inomhus. Där är det alltid −5 °C, så klä dig varmt. Drycken köper du i kaféet och tar med dig in. Öppet året runt.', v3Type: 'Isbar', v4Where: 'Sinettä (Rovaniemi)', v4Body: 'Baren är byggd av is och snö, och dryckerna serveras i isglas. Öppet från 15 december till 31 mars klockan 11:00⁠–⁠22:00. Du behöver inträdesbiljett till snöhotellet. Resan från Rovaniemi tar ungefär en halvtimme.', v4Type: 'Isbar', v5Where: 'Rovaniemi', v5Body: 'Hotellets restaurang och bar, 300 meter från Santa Claus Village. Här serveras cocktails och mat. Kolla öppettiderna på restaurangens webbplats.', v5Type: 'Hotellbar', v6Where: 'Saariselkä', v6Body: 'Hotellets lobbybar med en stor öppen spis. I utkanten av byn hittar du en mörk plats för norrsken.', v6Type: 'Hotellbar',
     plan1L: 'Norrskenssäsong:', plan1: 'Från slutet av augusti till början av april. Du behöver en klar och mörk himmel.',
     plan2L: 'Isbarsäsong:', plan2: 'Isbaren på Arctic SnowHotel har öppet från 15 december till 31 mars. I Kemi finns en isbar inomhus året runt.',
     plan3L: 'Bokningsregler:', plan3: 'Ring Kakslauttanen innan du åker om du inte bor där. På webbplatsen står det inte om Igloo Bar är öppen för andra än hotellets gäster.',
@@ -98,7 +97,6 @@ const sv = {
     pastLabel: 'Genomfört',
     lastEdition: 'Senast',
     pendingBody: 'Nästa datum är inte meddelat ännu. Du ser när evenemanget hölls senast.',
-    pendingH: 'Datum ännu inte meddelat',
   },
   photo: {
     ...en.photo,
@@ -109,7 +107,7 @@ const sv = {
     s4H: 'Midnattssol', s4Body: 'På natten är det så ljust att du kan fotografera som på dagen. Solen står lågt och ljuset är varmt i flera timmar.',
     pv1H: 'Igloo Bar', pv1City: 'Saariselkä', pv1Shot: 'Glastaket och norrskenet, om himlen är klar',
     pv2H: 'Midnight Sun Film Festival, 03:00', pv2City: 'Sodankylä', pv2Shot: 'Publik utanför tältet en ljus sommarnatt',
-    pv3H: 'SnowCastle Ice Bar', pv3City: 'Kemi', pv3Shot: 'Isglas i blått ljus',
+    pv3H: 'SnowCastle Ice Bar', pv3City: 'Kemi', pv3Shot: 'Isskulpturer och isbord',
     pv4H: 'Koskikatu, Rovaniemi', pv4City: 'Rovaniemi', pv4Shot: 'Barernas ljus på den snöiga gågatan',
     pv5H: 'Hullu Poro Areena', pv5City: 'Levi', pv5Shot: 'Scenen och publiken från övervåningen',
     pv6H: 'Rotuaari på kvällen, Uleåborg', pv6City: 'Uleåborg', pv6Shot: 'Gågatans ljus med lång slutartid',
@@ -284,21 +282,16 @@ const sv = {
     depart: 'Avresa',
     return: 'Återresa',
     pickup: 'Upphämtningsflygplats',
-    drivers: 'Förare',
     pickupDate: 'Upphämtning',
     dropoff: 'Återlämning',
     g1: '1 gäst', g2: '2 gäster', g3: '3 gäster', g4: '4 gäster',
-    d1: '1 förare', d2: '2 förare',
     searchHotels: 'Sök hotell & stugor', searchHotelsShort: 'Sök boenden',
     searchFlights: 'Sök flyg',
     searchCars: 'Sök bilar',
     poweredExpedia: 'Du bokar på vår partners webbplats.',
     poweredTrip: 'Du bokar på Trip.com.',
     placeholderDest: 'Rovaniemi, Levi, Saariselkä…',
-    placeholderTo: 'Rovaniemi, Ivalo, Kittilä…',
-    placeholderPickup: 'RVN, IVL, KTT',
   },
 } as unknown as CopyShape
-
 const _default: CopyShape = sv
 export default _default

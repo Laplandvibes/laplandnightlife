@@ -123,22 +123,22 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Meereslappland',
     blurb: 'Eisbar, Eisbrecher Sampo und die Bars im Hotel Merihovi.',
     pageTagline: 'Eine Eisbar am Meer.',
-    intro: 'In Kemi können Sie eine Eisbar besuchen und mit einem Eisbrecher fahren. Die Eisbar liegt drinnen in der Schneewelt. Diese hat das ganze Jahr über geöffnet, schließt aber vor dem Abend. Der Eisbrecher Sampo fährt im Winter und hat eine Bar an Bord. Abends hat im Zentrum das Hotel Merihovi geöffnet.',
+    intro: 'In Kemi können Sie eine Eisbar besuchen und mit einem Eisbrecher fahren. Die Eisbar liegt in SnowExperience, einer Halle mit Schnee und Eis, die das ganze Jahr über bis 22:00 Uhr geöffnet hat. Der Eisbrecher Sampo fährt im Winter vormittags und nachmittags und hat ein Restaurant und eine Bar an Bord. Im Zentrum können Sie den Abend im Hotel Merihovi verbringen.',
     venues: {
-      'SnowCastle Ice Bar': { type: 'Eisbar', note: 'Eisbar in der Schneewelt. Dort sind es rund −5 °C. Tagsüber geöffnet.' },
-      'Sampo Icebreaker': { type: 'Bar auf dem Schiff', note: 'Die Bar ist während der ganzen Fahrt geöffnet. Das Schiff fährt im Winter.' },
+      'SnowCastle Ice Bar': { type: 'Eisbar', note: 'Eisbar und Eistische in der Halle SnowExperience, in der immer −5 °C sind. Das Getränk kaufen Sie im Café und nehmen es mit hinein. Geöffnet Mo–Sa 6:30⁠–⁠22:00 Uhr, So 7:00⁠–⁠22:00 Uhr.' },
+      'Sampo Icebreaker': { type: 'Bar auf dem Schiff', note: 'Die Bar ist während der ganzen Fahrt geöffnet. Das Schiff fährt im Winter vormittags und nachmittags.' },
       'Hotel Merihovi': { type: 'Hotelbar', note: 'Lobbybar, Terrasse und Restaurant in einem Haus.' },
     },
     knowList: [
-      'Die große Schneeburg wird nicht mehr gebaut. Im Winter gibt es auf dem Gelände einen Schneepark.',
+      'Die Schneeburg wird nicht mehr gebaut. Der Winterpark hat von Januar bis Anfang April geöffnet.',
       'Buchen Sie die Fahrt mit dem Eisbrecher frühzeitig.',
-      'Gehen Sie tagsüber in die Eisbar, denn sie schließt vor dem Abend.',
+      'SnowExperience hat bis 22:00 Uhr geöffnet, das Café mit den Getränken schließt aber oft um 20:00 Uhr.',
       'Von Helsinki fahren direkte Züge nach Kemi, auch nachts.',
     ],
     quickFacts: {
       'Population': { label: 'Einwohner', value: '19.339' },
       'Closest airport': { label: 'Nächster Flughafen', value: 'KEM, 5 Min.' },
-      'Best season': { label: 'Beste Saison', value: 'Januar bis April' },
+      'Best season': { label: 'Beste Saison', value: 'Dezember bis Anfang April' },
     },
   },
   yllas: {

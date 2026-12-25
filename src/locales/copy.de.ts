@@ -62,7 +62,7 @@ const de = {
       ctaBtn: 'Hotels ansehen →',
     },
     aurora: {
-      heroIntro: 'An vier Orten beobachten Sie den Himmel von drinnen oder vom Hof aus. An zwei Orten ist die Bar aus Eis. Polarlichter kann niemand versprechen, denn der Himmel muss klar sein.', v1Where: 'Saariselkä', v1Body: 'Bar mit Glasdach im West Village von Kakslauttanen, beim Restaurant Aurora.', v1Type: 'Bar mit Glasdach', v2Where: 'Luosto', v2Body: 'Hotel am Waldrand in Luosto. Aus den Fenstern des Restaurants blicken Sie auf Fichtenwald, und im Hof stehen Glasiglus. Vom Hof aus kommen Sie ins Dunkle und können den Himmel beobachten.', v2Type: 'Hotelbar', v3Where: 'Kemi', v3Body: 'Eine Bar aus Eis, drinnen in einer Schneewelt. Dort sind es rund −5 °C, ziehen Sie sich also warm an. Geöffnet ist tagsüber.', v3Type: 'Eisbar', v4Where: 'Sinettä (Rovaniemi)', v4Body: 'Die Bar ist aus Eis und Schnee gebaut, und Getränke gibt es in Gläsern aus Eis. Geöffnet vom 15. Dezember bis 31. März von 11:00 bis 22:00 Uhr. Sie brauchen eine Eintrittskarte für das Schneehotel. Die Fahrt von Rovaniemi dauert etwa eine halbe Stunde.', v4Type: 'Eisbar', v5Where: 'Rovaniemi', v5Body: 'Restaurant und Bar des Hotels, 300 Meter vom Weihnachtsmanndorf entfernt. Es gibt Cocktails und Essen. Prüfen Sie die Öffnungszeiten auf der Website des Restaurants.', v5Type: 'Hotelbar', v6Where: 'Saariselkä', v6Body: 'Lobbybar des Hotels mit großem Kamin. Am Dorfrand finden Sie einen dunklen Platz für die Polarlichter.', v6Type: 'Hotelbar',
+      heroIntro: 'An vier Orten beobachten Sie den Himmel von drinnen oder vom Hof aus. An zwei Orten ist die Bar aus Eis. Polarlichter kann niemand versprechen, denn der Himmel muss klar sein.', v1Where: 'Saariselkä', v1Body: 'Bar mit Glasdach im West Village von Kakslauttanen, beim Restaurant Aurora.', v1Type: 'Bar mit Glasdach', v2Where: 'Luosto', v2Body: 'Hotel am Waldrand in Luosto. Aus den Fenstern des Restaurants blicken Sie auf Fichtenwald, und im Hof stehen Glasiglus. Vom Hof aus kommen Sie ins Dunkle und können den Himmel beobachten.', v2Type: 'Hotelbar', v3Where: 'Kemi', v3Body: 'Eisbar und Eistische in SnowExperience, einer Halle mit Schnee und Eis. Dort sind immer −5 °C, ziehen Sie sich also warm an. Das Getränk kaufen Sie im Café und nehmen es mit hinein. Das ganze Jahr über geöffnet.', v3Type: 'Eisbar', v4Where: 'Sinettä (Rovaniemi)', v4Body: 'Die Bar ist aus Eis und Schnee gebaut, und Getränke gibt es in Gläsern aus Eis. Geöffnet vom 15. Dezember bis 31. März von 11:00 bis 22:00 Uhr. Sie brauchen eine Eintrittskarte für das Schneehotel. Die Fahrt von Rovaniemi dauert etwa eine halbe Stunde.', v4Type: 'Eisbar', v5Where: 'Rovaniemi', v5Body: 'Restaurant und Bar des Hotels, 300 Meter vom Weihnachtsmanndorf entfernt. Es gibt Cocktails und Essen. Prüfen Sie die Öffnungszeiten auf der Website des Restaurants.', v5Type: 'Hotelbar', v6Where: 'Saariselkä', v6Body: 'Lobbybar des Hotels mit großem Kamin. Am Dorfrand finden Sie einen dunklen Platz für die Polarlichter.', v6Type: 'Hotelbar',
       plan1L: 'Polarlichtsaison:', plan1: 'Ende August bis Anfang April. Sie brauchen einen klaren und dunklen Himmel.',
       plan2L: 'Eisbar-Saison:', plan2: 'Die Eisbar im Arctic SnowHotel hat vom 15. Dezember bis 31. März geöffnet. In Kemi gibt es das ganze Jahr über eine Eisbar in einem Innenraum.',
       plan3L: 'Reservierungsregeln:', plan3: 'Rufen Sie vor der Fahrt in Kakslauttanen an, wenn Sie dort nicht übernachten. Auf der Website steht nicht, ob auch andere Gäste in die Igloo Bar können.',
@@ -87,7 +87,6 @@ const de = {
       pastLabel: 'Vorbei',
       lastEdition: 'Zuletzt',
       pendingBody: 'Der nächste Termin wurde noch nicht bekannt gegeben. Sie sehen, wann die Veranstaltung zuletzt stattfand.',
-      pendingH: 'Termin noch nicht bekannt',
     },
     photo: {
       heroIntro: 'Polarlichter, ein dunkler Club und die Mitternachtssonne brauchen unterschiedliche Einstellungen. Hier sehen Sie, womit Sie anfangen und wann Sie um Erlaubnis fragen müssen.',
@@ -97,7 +96,7 @@ const de = {
       s4H: 'Mitternachtssonne', s4Body: 'Nachts ist es so hell, dass Sie wie am Tag fotografieren können. Die Sonne steht tief, und das Licht ist mehrere Stunden lang warm.',
       pv1H: 'Kakslauttanen Iglu-Bar', pv1City: 'Saariselkä', pv1Shot: 'Glasdach und Polarlichter, wenn der Himmel klar ist',
       pv2H: 'Midnight Sun Film Festival, 03:00 Uhr', pv2City: 'Sodankylä', pv2Shot: 'Publikum vor dem Zelt in einer hellen Sommernacht',
-      pv3H: 'SnowCastle Eisbar', pv3City: 'Kemi', pv3Shot: 'Gläser aus Eis in blauem Licht',
+      pv3H: 'SnowCastle Eisbar', pv3City: 'Kemi', pv3Shot: 'Eisskulpturen und Eistische',
       pv4H: 'Koskikatu, Rovaniemi', pv4City: 'Rovaniemi', pv4Shot: 'Lichter der Bars in der verschneiten Fußgängerzone',
       pv5H: 'Hullu Poro Areena', pv5City: 'Levi', pv5Shot: 'Bühne und Publikum, vom Obergeschoss aus fotografiert',
       pv6H: 'Rotuaari am Abend, Oulu', pv6City: 'Oulu', pv6Shot: 'Lichter der Fußgängerzone mit langer Belichtung',
@@ -257,19 +256,15 @@ const de = {
       depart: 'Abflug',
       return: 'Rückflug',
       pickup: 'Abholflughafen',
-      drivers: 'Fahrer',
       pickupDate: 'Abholung',
       dropoff: 'Rückgabe',
       g1: '1 Gast', g2: '2 Gäste', g3: '3 Gäste', g4: '4 Gäste',
-      d1: '1 Fahrer', d2: '2 Fahrer',
       searchHotels: 'Hotels & Hütten suchen', searchHotelsShort: 'Unterkunft suchen',
       searchFlights: 'Flüge suchen',
       searchCars: 'Mietwagen suchen',
       poweredExpedia: 'Sie buchen auf der Website unseres Partners.',
       poweredTrip: 'Sie buchen auf der Website von Trip.com.',
       placeholderDest: 'Rovaniemi, Levi, Saariselkä…',
-      placeholderTo: 'Rovaniemi, Ivalo, Kittilä…',
-      placeholderPickup: 'RVN, IVL, KTT',
     },
     cityPage: {
       gygBody: 'Sehen Sie freie Termine und den Preis. Sie buchen bei GetYourGuide.',
@@ -284,5 +279,4 @@ const de = {
       notFoundLink: 'Zurück zu den Orten →',
     },
 } as unknown as CopyShape
-
 export default de

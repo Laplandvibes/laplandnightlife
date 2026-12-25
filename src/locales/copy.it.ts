@@ -1,7 +1,6 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import type { CopyShape } from './types'
 import en from './copy.en'
-
 const it = {
   ...en,
   nav: {
@@ -72,7 +71,7 @@ const it = {
   },
   aurora: {
     ...en.aurora,
-    heroIntro: "In quattro posti si guarda il cielo dall'interno o dall'esterno. Negli altri due il bar è fatto di ghiaccio. L'aurora boreale non si può promettere, perché il cielo deve essere sereno.", v1Where: 'Saariselkä', v1Body: "Bar con tetto di vetro nel villaggio ovest di Kakslauttanen, accanto al ristorante Aurora.", v1Type: 'Bar a tetto di vetro', v2Where: 'Luosto', v2Body: "Hotel al margine del bosco a Luosto. Dalle finestre del ristorante si vede un bosco di abeti, e all'esterno ci sono igloo di vetro. Da lì può raggiungere una zona buia per guardare il cielo.", v2Type: "Bar d'hotel", v3Where: 'Kemi', v3Body: 'Un bar fatto di ghiaccio dentro un mondo di neve. Ci sono circa −5 °C, quindi si copra bene. È aperto di giorno.', v3Type: 'Bar di ghiaccio', v4Where: 'Sinettä (Rovaniemi)', v4Body: "Il bar è fatto di ghiaccio e neve, e le bevande si servono in bicchieri di ghiaccio. Aperto dal 15 dicembre al 31 marzo, dalle 11:00 alle 22:00. Serve il biglietto d'ingresso dell'hotel di neve. Da Rovaniemi ci vuole circa mezz'ora.", v4Type: 'Bar di ghiaccio', v5Where: 'Rovaniemi', v5Body: "Ristorante e bar dell'hotel, a 300 metri dal Villaggio di Babbo Natale. Offre cocktail e cucina. Controlli gli orari sul sito del ristorante.", v5Type: "Bar d'hotel", v6Where: 'Saariselkä', v6Body: "Bar nella hall dell'hotel, con un grande camino. Al margine del villaggio trova un posto buio per vedere l'aurora boreale.", v6Type: "Bar d'hotel",
+    heroIntro: "In quattro posti si guarda il cielo dall'interno o dall'esterno. Negli altri due il bar è fatto di ghiaccio. L'aurora boreale non si può promettere, perché il cielo deve essere sereno.", v1Where: 'Saariselkä', v1Body: "Bar con tetto di vetro nel villaggio ovest di Kakslauttanen, accanto al ristorante Aurora.", v1Type: 'Bar a tetto di vetro', v2Where: 'Luosto', v2Body: "Hotel al margine del bosco a Luosto. Dalle finestre del ristorante si vede un bosco di abeti, e all'esterno ci sono igloo di vetro. Da lì può raggiungere una zona buia per guardare il cielo.", v2Type: "Bar d'hotel", v3Where: 'Kemi', v3Body: 'Bar di ghiaccio e tavoli di ghiaccio in SnowExperience, una sala al coperto con neve e ghiaccio. Ci sono sempre −5 °C, quindi si copra bene. La bevanda si compra al caffè e si porta dentro. Aperto tutto l\'anno.', v3Type: 'Bar di ghiaccio', v4Where: 'Sinettä (Rovaniemi)', v4Body: "Il bar è fatto di ghiaccio e neve, e le bevande si servono in bicchieri di ghiaccio. Aperto dal 15 dicembre al 31 marzo, dalle 11:00 alle 22:00. Serve il biglietto d'ingresso dell'hotel di neve. Da Rovaniemi ci vuole circa mezz'ora.", v4Type: 'Bar di ghiaccio', v5Where: 'Rovaniemi', v5Body: "Ristorante e bar dell'hotel, a 300 metri dal Villaggio di Babbo Natale. Offre cocktail e cucina. Controlli gli orari sul sito del ristorante.", v5Type: "Bar d'hotel", v6Where: 'Saariselkä', v6Body: "Bar nella hall dell'hotel, con un grande camino. Al margine del villaggio trova un posto buio per vedere l'aurora boreale.", v6Type: "Bar d'hotel",
     plan1L: 'Stagione dell\'aurora:', plan1: 'Da fine agosto a inizio aprile. Serve un cielo sereno e buio.',
     plan2L: 'Stagione dei bar di ghiaccio:', plan2: "Il bar di ghiaccio dell'Arctic SnowHotel è aperto dal 15 dicembre al 31 marzo. A Kemi c'è un bar di ghiaccio al coperto tutto l'anno.",
     plan3L: 'Regole di prenotazione:', plan3: "Chiami Kakslauttanen prima di andare, se non dorme lì. Il sito non dice se all'Igloo Bar può entrare anche chi non è ospite.",
@@ -98,7 +97,6 @@ const it = {
     pastLabel: 'Concluso',
     lastEdition: 'Ultima edizione',
     pendingBody: "La prossima data non è ancora stata annunciata. Può vedere quando l'evento si è tenuto l'ultima volta.",
-    pendingH: 'Data non ancora annunciata',
   },
   photo: {
     ...en.photo,
@@ -109,7 +107,7 @@ const it = {
     s4H: 'Sole di mezzanotte', s4Body: "Di notte c'è così tanta luce che può fotografare come di giorno. Il sole è basso e la luce è calda per molte ore.",
     pv1H: 'Igloo Bar di Kakslauttanen', pv1City: 'Saariselkä', pv1Shot: "Il tetto di vetro e l'aurora boreale, se il cielo è sereno",
     pv2H: 'Midnight Sun Film Festival, 03:00', pv2City: 'Sodankylä', pv2Shot: "Il pubblico davanti al tendone in una chiara notte d'estate",
-    pv3H: 'Bar di ghiaccio SnowCastle', pv3City: 'Kemi', pv3Shot: 'Bicchieri di ghiaccio nella luce blu',
+    pv3H: 'Bar di ghiaccio SnowCastle', pv3City: 'Kemi', pv3Shot: 'Sculture e tavoli di ghiaccio',
     pv4H: 'Koskikatu, Rovaniemi', pv4City: 'Rovaniemi', pv4Shot: 'Le luci dei bar sulla via pedonale innevata',
     pv5H: 'Hullu Poro Areena', pv5City: 'Levi', pv5Shot: 'Il palco e il pubblico visti dal piano di sopra',
     pv6H: 'Rotuaari di sera, Oulu', pv6City: 'Oulu', pv6Shot: 'Le luci della via pedonale con una lunga esposizione',
@@ -284,21 +282,16 @@ const it = {
     depart: 'Andata',
     return: 'Ritorno',
     pickup: 'Aeroporto di ritiro',
-    drivers: 'Conducenti',
     pickupDate: 'Ritiro',
     dropoff: 'Riconsegna',
     g1: '1 ospite', g2: '2 ospiti', g3: '3 ospiti', g4: '4 ospiti',
-    d1: '1 conducente', d2: '2 conducenti',
     searchHotels: 'Cerchi hotel e baite', searchHotelsShort: 'Cerchi soggiorni',
     searchFlights: 'Cerchi voli',
     searchCars: 'Cerchi auto',
     poweredExpedia: 'Si prenota sul sito del nostro partner.',
     poweredTrip: 'Si prenota sul sito di Trip.com.',
     placeholderDest: 'Rovaniemi, Levi, Saariselkä…',
-    placeholderTo: 'Rovaniemi, Ivalo, Kittilä…',
-    placeholderPickup: 'RVN, IVL, KTT',
   },
 } as unknown as CopyShape
-
 const _default: CopyShape = it
 export default _default

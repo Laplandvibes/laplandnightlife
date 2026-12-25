@@ -1,7 +1,6 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import type { CopyShape } from './types'
 import en from './copy.en'
-
 const ko = {
   ...en,
   nav: {
@@ -72,7 +71,7 @@ const ko = {
   },
   aurora: {
     ...en.aurora,
-    heroIntro: '네 곳에서는 실내나 마당에서 하늘을 봅니다. 두 곳은 바가 얼음으로 되어 있습니다. 하늘이 맑아야 하므로 오로라는 약속할 수 없습니다.', v1Where: '사리셀카', v1Body: 'Kakslauttanen 웨스트 빌리지의 Aurora 레스토랑 옆에 있는 유리 천장 바입니다.', v1Type: '유리 천장 바', v2Where: '루오스토', v2Body: '루오스토의 숲 가장자리에 있는 호텔입니다. 레스토랑 창으로 가문비나무 숲이 보이고, 마당에는 유리 이글루가 있습니다. 마당으로 나가면 어둠 속에서 하늘을 볼 수 있습니다.', v2Type: '호텔 바', v3Where: '케미', v3Body: '실내 스노우 월드 안에 있는 얼음 바입니다. 온도가 약 영하 5도이니 따뜻하게 입으세요. 낮에 문을 엽니다.', v3Type: '아이스 바', v4Where: '시네태(로바니에미)', v4Body: '바는 얼음과 눈으로 만들었고, 음료는 얼음 잔에 나옵니다. 12월 15일부터 3월 31일까지 11:00~22:00에 문을 엽니다. 스노우 호텔 입장권이 필요합니다. 로바니에미에서 약 30분 걸립니다.', v4Type: '아이스 바', v5Where: '로바니에미', v5Body: '산타클로스 마을에서 300미터 떨어진 호텔의 레스토랑 겸 바입니다. 칵테일과 음식을 냅니다. 영업시간은 레스토랑 사이트에서 확인하세요.', v5Type: '호텔 바', v6Where: '사리셀카', v6Body: '큰 벽난로가 있는 호텔 로비 바입니다. 마을 가장자리로 가면 오로라를 볼 수 있는 어두운 곳이 있습니다.', v6Type: '호텔 바',
+    heroIntro: '네 곳에서는 실내나 마당에서 하늘을 봅니다. 두 곳은 바가 얼음으로 되어 있습니다. 하늘이 맑아야 하므로 오로라는 약속할 수 없습니다.', v1Where: '사리셀카', v1Body: 'Kakslauttanen 웨스트 빌리지의 Aurora 레스토랑 옆에 있는 유리 천장 바입니다.', v1Type: '유리 천장 바', v2Where: '루오스토', v2Body: '루오스토의 숲 가장자리에 있는 호텔입니다. 레스토랑 창으로 가문비나무 숲이 보이고, 마당에는 유리 이글루가 있습니다. 마당으로 나가면 어둠 속에서 하늘을 볼 수 있습니다.', v2Type: '호텔 바', v3Where: '케미', v3Body: '눈과 얼음으로 꾸민 실내 홀 SnowExperience 안에 있는 아이스 바로, 얼음 테이블도 있습니다. 항상 영하 5도이니 따뜻하게 입으세요. 음료는 카페에서 사서 들고 들어갑니다. 일 년 내내 엽니다.', v3Type: '아이스 바', v4Where: '시네태(로바니에미)', v4Body: '바는 얼음과 눈으로 만들었고, 음료는 얼음 잔에 나옵니다. 12월 15일부터 3월 31일까지 11:00~22:00에 문을 엽니다. 스노우 호텔 입장권이 필요합니다. 로바니에미에서 약 30분 걸립니다.', v4Type: '아이스 바', v5Where: '로바니에미', v5Body: '산타클로스 마을에서 300미터 떨어진 호텔의 레스토랑 겸 바입니다. 칵테일과 음식을 냅니다. 영업시간은 레스토랑 사이트에서 확인하세요.', v5Type: '호텔 바', v6Where: '사리셀카', v6Body: '큰 벽난로가 있는 호텔 로비 바입니다. 마을 가장자리로 가면 오로라를 볼 수 있는 어두운 곳이 있습니다.', v6Type: '호텔 바',
     plan1L: '오로라 시즌:', plan1: '8월 말부터 4월 초까지입니다. 맑고 어두운 하늘이 필요합니다.',
     plan2L: '아이스 바 시즌:', plan2: 'Arctic SnowHotel의 아이스 바는 12월 15일부터 3월 31일까지 엽니다. 케미에는 일 년 내내 여는 실내 아이스 바가 있습니다.',
     plan3L: '예약 규칙:', plan3: 'Kakslauttanen에 묵지 않는다면 가기 전에 전화하세요. 외부 손님도 Igloo Bar에 들어갈 수 있는지는 사이트에 나와 있지 않습니다.',
@@ -98,7 +97,6 @@ const ko = {
     pastLabel: '종료',
     lastEdition: '마지막 개최',
     pendingBody: '다음 날짜는 아직 발표되지 않았습니다. 마지막으로 언제 열렸는지 볼 수 있습니다.',
-    pendingH: '일정 미발표',
   },
   photo: {
     ...en.photo,
@@ -109,7 +107,7 @@ const ko = {
     s4H: '백야', s4Body: '밤에도 낮처럼 찍을 수 있을 만큼 환합니다. 해가 낮게 떠 있고, 따뜻한 빛이 몇 시간 동안 이어집니다.',
     pv1H: 'Kakslauttanen 이글루 바', pv1City: '사리셀카', pv1Shot: '하늘이 맑을 때의 유리 천장과 오로라',
     pv2H: '백야 영화제, 새벽 3시', pv2City: '소단퀼래', pv2Shot: '환한 여름밤, 텐트 앞의 관객',
-    pv3H: 'SnowCastle 아이스 바', pv3City: '케미', pv3Shot: '푸른 조명 속 얼음 잔',
+    pv3H: 'SnowCastle 아이스 바', pv3City: '케미', pv3Shot: '얼음 조각과 얼음 테이블',
     pv4H: 'Koskikatu, 로바니에미', pv4City: '로바니에미', pv4Shot: '눈 덮인 보행자 거리의 바 불빛',
     pv5H: 'Hullu Poro Areena', pv5City: '레비', pv5Shot: '위층에서 찍은 무대와 관객',
     pv6H: '저녁의 Rotuaari, 오울루', pv6City: '오울루', pv6Shot: '장노출로 찍은 보행자 거리의 불빛',
@@ -284,21 +282,16 @@ const ko = {
     depart: '출발',
     return: '귀국',
     pickup: '픽업 공항',
-    drivers: '운전자',
     pickupDate: '픽업',
     dropoff: '반납',
     g1: '1명', g2: '2명', g3: '3명', g4: '4명',
-    d1: '운전자 1명', d2: '운전자 2명',
     searchHotels: '호텔 & 오두막 검색', searchHotelsShort: '숙박 검색',
     searchFlights: '항공편 검색',
     searchCars: '렌터카 검색',
     poweredExpedia: '예약은 파트너 사이트에서 합니다.',
     poweredTrip: '예약은 Trip.com 사이트에서 합니다.',
     placeholderDest: '로바니에미, 레비, 사리셀카…',
-    placeholderTo: '로바니에미, 이발로, 키틸래…',
-    placeholderPickup: 'RVN, IVL, KTT',
   },
 } as unknown as CopyShape
-
 const _default: CopyShape = ko
 export default _default

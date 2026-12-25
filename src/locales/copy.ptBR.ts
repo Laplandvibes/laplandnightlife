@@ -1,6 +1,5 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import type { CopyShape } from './types'
-
 const ptBR = {
   nav: {
     cities: 'Cidades',
@@ -64,7 +63,7 @@ const ptBR = {
     ctaBtn: 'Ver hotéis →',
   },
   aurora: {
-    heroIntro: 'Em quatro lugares, você olha o céu de dentro ou do pátio. Em dois, o bar é feito de gelo. Não dá para prometer a aurora boreal, porque o céu precisa estar limpo.', v1Where: 'Saariselkä', v1Body: 'Bar com teto de vidro na vila oeste de Kakslauttanen, junto ao restaurante Aurora.', v1Type: 'Bar de teto de vidro', v2Where: 'Luosto', v2Body: 'Hotel à beira da floresta, em Luosto. Das janelas do restaurante se vê a mata de abetos, e no pátio há iglus de vidro. Saia para o pátio e olhe o céu no escuro.', v2Type: 'Bar de hotel', v3Where: 'Kemi', v3Body: 'Bar feito de gelo no mundo de neve, que fica em área coberta. Lá faz cerca de −5 °C, então vista roupas quentes. Abre durante o dia.', v3Type: 'Bar de gelo', v4Where: 'Sinettä (Rovaniemi)', v4Body: 'O bar é feito de gelo e neve, e as bebidas vêm em copos de gelo. Aberto de 15 de dezembro a 31 de março, das 11:00 às 22:00. Você precisa do ingresso do hotel de neve. De Rovaniemi até lá é cerca de meia hora.', v4Type: 'Bar de gelo', v5Where: 'Rovaniemi', v5Body: 'Restaurante e bar do hotel, a 300 metros da Vila do Papai Noel. Serve coquetéis e comida. Confira o horário no site do restaurante.', v5Type: 'Bar de hotel', v6Where: 'Saariselkä', v6Body: 'Bar no lobby do hotel, com uma lareira grande. Na beira do vilarejo você encontra um ponto escuro para ver a aurora boreal.', v6Type: 'Bar de hotel',
+    heroIntro: 'Em quatro lugares, você olha o céu de dentro ou do pátio. Em dois, o bar é feito de gelo. Não dá para prometer a aurora boreal, porque o céu precisa estar limpo.', v1Where: 'Saariselkä', v1Body: 'Bar com teto de vidro na vila oeste de Kakslauttanen, junto ao restaurante Aurora.', v1Type: 'Bar de teto de vidro', v2Where: 'Luosto', v2Body: 'Hotel à beira da floresta, em Luosto. Das janelas do restaurante se vê a mata de abetos, e no pátio há iglus de vidro. Saia para o pátio e olhe o céu no escuro.', v2Type: 'Bar de hotel', v3Where: 'Kemi', v3Body: 'Bar de gelo e mesas de gelo no SnowExperience, um salão coberto de neve e gelo. Lá faz sempre −5 °C, então vista roupas quentes. Você compra a bebida no café e leva para dentro. Aberto o ano todo.', v3Type: 'Bar de gelo', v4Where: 'Sinettä (Rovaniemi)', v4Body: 'O bar é feito de gelo e neve, e as bebidas vêm em copos de gelo. Aberto de 15 de dezembro a 31 de março, das 11:00 às 22:00. Você precisa do ingresso do hotel de neve. De Rovaniemi até lá é cerca de meia hora.', v4Type: 'Bar de gelo', v5Where: 'Rovaniemi', v5Body: 'Restaurante e bar do hotel, a 300 metros da Vila do Papai Noel. Serve coquetéis e comida. Confira o horário no site do restaurante.', v5Type: 'Bar de hotel', v6Where: 'Saariselkä', v6Body: 'Bar no lobby do hotel, com uma lareira grande. Na beira do vilarejo você encontra um ponto escuro para ver a aurora boreal.', v6Type: 'Bar de hotel',
     plan1L: 'Temporada de aurora:', plan1: 'Do fim de agosto ao começo de abril. Você precisa de um céu limpo e escuro.',
     plan2L: 'Temporada do bar de gelo:', plan2: 'O bar de gelo do Arctic SnowHotel abre de 15 de dezembro a 31 de março. Em Kemi há um bar de gelo em área coberta, aberto o ano todo.',
     plan3L: 'Regras de reserva:', plan3: 'Ligue para Kakslauttanen antes de ir, se você não estiver hospedado lá. O site não informa se quem vem de fora pode entrar no Igloo Bar.',
@@ -89,7 +88,6 @@ const ptBR = {
     pastLabel: 'Encerrado',
     lastEdition: 'Última edição',
     pendingBody: 'A próxima data ainda não foi anunciada. Você vê quando o evento aconteceu pela última vez.',
-    pendingH: 'Data ainda não anunciada',
   },
   photo: {
     heroIntro: 'A aurora boreal, uma balada escura e o sol da meia-noite pedem ajustes diferentes. Aqui você vê por onde começar e quando é preciso pedir permissão.',
@@ -99,7 +97,7 @@ const ptBR = {
     s4H: 'Sol da meia-noite', s4Body: 'À noite é tão claro que você pode fotografar como se fosse de dia. O sol fica baixo, e a luz é quente por várias horas.',
     pv1H: 'Bar iglu de Kakslauttanen', pv1City: 'Saariselkä', pv1Shot: 'O teto de vidro e a aurora boreal, se o céu estiver limpo',
     pv2H: 'Midnight Sun Film Festival, 03:00', pv2City: 'Sodankylä', pv2Shot: 'Público em frente à tenda em uma noite clara de verão',
-    pv3H: 'Bar de gelo do SnowCastle', pv3City: 'Kemi', pv3Shot: 'Copos de gelo sob luz azul',
+    pv3H: 'Bar de gelo do SnowCastle', pv3City: 'Kemi', pv3Shot: 'Esculturas e mesas de gelo',
     pv4H: 'Koskikatu, Rovaniemi', pv4City: 'Rovaniemi', pv4Shot: 'As luzes dos bares na rua de pedestres com neve',
     pv5H: 'Hullu Poro Areena', pv5City: 'Levi', pv5Shot: 'O palco e o público vistos do andar de cima',
     pv6H: 'Rotuaari à noite, Oulu', pv6City: 'Oulu', pv6Shot: 'As luzes da rua de pedestres em longa exposição',
@@ -259,19 +257,15 @@ const ptBR = {
     depart: 'Ida',
     return: 'Volta',
     pickup: 'Aeroporto de retirada',
-    drivers: 'Motoristas',
     pickupDate: 'Retirada',
     dropoff: 'Devolução',
     g1: '1 hóspede', g2: '2 hóspedes', g3: '3 hóspedes', g4: '4 hóspedes',
-    d1: '1 motorista', d2: '2 motoristas',
     searchHotels: 'Buscar hotéis e cabanas', searchHotelsShort: 'Buscar hospedagem',
     searchFlights: 'Buscar voos',
     searchCars: 'Buscar carros',
     poweredExpedia: 'Você reserva no site do nosso parceiro.',
     poweredTrip: 'Você reserva no site da Trip.com.',
     placeholderDest: 'Rovaniemi, Levi, Saariselkä…',
-    placeholderTo: 'Rovaniemi, Ivalo, Kittilä…',
-    placeholderPickup: 'RVN, IVL, KTT',
   },
   cityPage: {
     gygBody: 'Veja os horários livres e o preço. Você reserva no GetYourGuide.',
@@ -286,6 +280,5 @@ const ptBR = {
     notFoundLink: 'Voltar às localidades →',
   },
 } as unknown as CopyShape
-
 const _default: CopyShape = ptBR
 export default _default

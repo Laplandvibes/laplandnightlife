@@ -61,7 +61,7 @@ const en = {
       ctaBtn: 'See hotels →',
     },
     aurora: {
-      heroIntro: 'In four places you watch the sky from inside or from the yard. In two the bar is made of ice. Nobody can promise the northern lights, because the sky has to be clear.', v1Where: 'Saariselkä', v1Body: "A glass-roofed bar in Kakslauttanen's West Village, next to the Aurora Restaurant.", v1Type: 'Glass-roof bar', v2Where: 'Luosto', v2Body: 'A hotel by the forest in Luosto. The restaurant windows look out on spruce trees, and there are glass igloos in the yard. Step outside to watch the sky in the dark.', v2Type: 'Hotel bar', v3Where: 'Kemi', v3Body: 'A bar made of ice inside a snow world. It is about −5 °C, so dress warmly. It is open in the daytime.', v3Type: 'Ice bar', v4Where: 'Sinettä (Rovaniemi)', v4Body: 'The bar is made of ice and snow, and drinks come in ice glasses. Open 15 December to 31 March, 11:00⁠–⁠22:00. You need a ticket to the snow hotel. It is about half an hour from Rovaniemi.', v4Type: 'Ice bar', v5Where: 'Rovaniemi', v5Body: "The hotel's restaurant and bar, 300 metres from Santa Claus Village. It serves cocktails and food. Check the hours on its website.", v5Type: 'Hotel bar', v6Where: 'Saariselkä', v6Body: 'A lobby bar with a big fireplace. You find a dark spot for the northern lights at the edge of the village.', v6Type: 'Hotel bar',
+      heroIntro: 'In four places you watch the sky from inside or from the yard. In two the bar is made of ice. Nobody can promise the northern lights, because the sky has to be clear.', v1Where: 'Saariselkä', v1Body: "A glass-roofed bar in Kakslauttanen's West Village, next to the Aurora Restaurant.", v1Type: 'Glass-roof bar', v2Where: 'Luosto', v2Body: 'A hotel by the forest in Luosto. The restaurant windows look out on spruce trees, and there are glass igloos in the yard. Step outside to watch the sky in the dark.', v2Type: 'Hotel bar', v3Where: 'Kemi', v3Body: 'An ice bar and ice tables inside SnowExperience, an indoor hall of snow and ice. It is always −5 °C, so dress warmly. You buy the drink in the café and take it in. Open all year.', v3Type: 'Ice bar', v4Where: 'Sinettä (Rovaniemi)', v4Body: 'The bar is made of ice and snow, and drinks come in ice glasses. Open 15 December to 31 March, 11:00⁠–⁠22:00. You need a ticket to the snow hotel. It is about half an hour from Rovaniemi.', v4Type: 'Ice bar', v5Where: 'Rovaniemi', v5Body: "The hotel's restaurant and bar, 300 metres from Santa Claus Village. It serves cocktails and food. Check the hours on its website.", v5Type: 'Hotel bar', v6Where: 'Saariselkä', v6Body: 'A lobby bar with a big fireplace. You find a dark spot for the northern lights at the edge of the village.', v6Type: 'Hotel bar',
       plan1L: 'Aurora season:', plan1: 'Late August to early April. You need a clear, dark sky.',
       plan2L: 'Ice-bar season:', plan2: 'The ice bar at Arctic SnowHotel is open 15 December to 31 March. Kemi has an indoor ice bar all year.',
       plan3L: 'Reservation rules:', plan3: "Call Kakslauttanen before you go if you are not staying there. Its website does not say whether others can visit the Igloo Bar.",
@@ -86,7 +86,6 @@ const en = {
       pastLabel: 'Past',
       lastEdition: 'Last held',
       pendingBody: 'The next date has not been announced. You see when the event was last held.',
-      pendingH: 'Date not announced yet',
     },
     photo: {
       heroIntro: "The northern lights, a dark club and the midnight sun need different settings. Here you see where to start and when to ask permission.",
@@ -96,7 +95,7 @@ const en = {
       s4H: 'Midnight sun', s4Body: 'It is so light at night that you can shoot as in the daytime. The sun is low and the light is warm for hours.',
       pv1H: 'Igloo Bar', pv1City: 'Saariselkä', pv1Shot: 'The glass roof and the northern lights, if the sky is clear',
       pv2H: 'Midnight Sun Film Festival, 03:00', pv2City: 'Sodankylä', pv2Shot: 'People outside the tent on a light summer night',
-      pv3H: 'SnowCastle Ice Bar', pv3City: 'Kemi', pv3Shot: 'Ice glasses in blue light',
+      pv3H: 'SnowCastle Ice Bar', pv3City: 'Kemi', pv3Shot: 'Ice sculptures and ice tables',
       pv4H: 'Koskikatu, Rovaniemi', pv4City: 'Rovaniemi', pv4Shot: 'Bar lights on a snowy pedestrian street',
       pv5H: 'Hullu Poro Areena', pv5City: 'Levi', pv5Shot: 'The stage and the crowd from upstairs',
       pv6H: 'Rotuaari in the evening, Oulu', pv6City: 'Oulu', pv6Shot: 'The lights of the pedestrian street with a long exposure',
@@ -256,19 +255,15 @@ const en = {
       depart: 'Depart',
       return: 'Return',
       pickup: 'Pickup airport',
-      drivers: 'Drivers',
       pickupDate: 'Pickup',
       dropoff: 'Drop off',
       g1: '1 Guest', g2: '2 Guests', g3: '3 Guests', g4: '4 Guests',
-      d1: '1 Driver', d2: '2 Drivers',
       searchHotels: 'Search Hotels & Cabins', searchHotelsShort: 'Search stays',
       searchFlights: 'Search flights',
       searchCars: 'Search cars',
       poweredExpedia: "You book on our partner's website.",
       poweredTrip: 'You book on Trip.com.',
       placeholderDest: 'Rovaniemi, Levi, Saariselkä…',
-      placeholderTo: 'Rovaniemi, Ivalo, Kittilä…',
-      placeholderPickup: 'RVN, IVL, KTT',
     },
     cityPage: {
       gygBody: "See free times and prices. You book on GetYourGuide.",
@@ -283,5 +278,4 @@ const en = {
       notFoundLink: 'Back to all towns →',
     },
 } as const
-
 export default en

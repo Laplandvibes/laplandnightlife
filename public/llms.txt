@@ -1,25 +1,49 @@
 # LaplandNightlife
 
-> The honest guide to Finnish Lapland nightlife. 14 cities, 50+ verified nightclubs, aurora bars, live music and 2026 Oulu European Capital of Culture events.
+> Where to go in the evening in Finnish Lapland and Oulu. 14 towns and ski resorts, 47 bars, pubs and nightclubs. Opening hours come from Google and from the venues' own websites, and each page shows the date they were read. When the hours are not known, the page says "check with the venue".
 
 ## Main pages
 
-- [Home](https://laplandnightlife.com/): Bars and nightclubs in Finnish Lapland
-- [Cities](https://laplandnightlife.com/cities): Nightlife by city
-- [Nightclubs](https://laplandnightlife.com/nightclubs): Nightclubs in Lapland
-- [Aurora Bars](https://laplandnightlife.com/aurora-bars): Northern lights with a drink
-- [Events](https://laplandnightlife.com/events): Nightlife events and festivals
-- [New Year's Eve](https://laplandnightlife.com/new-year): Fireworks by town, serving hours, rules and what is open on 1 January
-- [Photography](https://laplandnightlife.com/photography): Night photography in Lapland
-- [Summer Nights](https://laplandnightlife.com/summer-nights): Midnight sun summer nights
-- [Tips](https://laplandnightlife.com/tips): Going out in Lapland — tips and etiquette
+- [Home](https://laplandnightlife.com/): Choose a town and see which bars are open tonight and until when. Upcoming events, evening tours and lodging search
+- [Towns](https://laplandnightlife.com/cities/): 14 towns side by side with the latest bar, best season and nearest airport
+- [Nightclubs](https://laplandnightlife.com/nightclubs/): Nightclubs and live music in Levi, Rovaniemi, Oulu, Saariselkä, Ruka, Ylläs and Luosto with opening hours
+- [Aurora bars](https://laplandnightlife.com/aurora-bars/): Four places to watch the sky from inside or from the yard, and two ice bars
+- [Events](https://laplandnightlife.com/events/): Festivals, concerts and races month by month. Dates come from the organisers
+- [New Year's Eve](https://laplandnightlife.com/new-year/): Fireworks by town, serving hours, rules and what is open on 1 January
+- [Photography](https://laplandnightlife.com/photography/): Camera settings for northern lights, clubs and the midnight sun
+- [Summer nights](https://laplandnightlife.com/summer-nights/): Midnight sun and summer festivals
+- [Tips](https://laplandnightlife.com/tips/): Closing times, taxis, dressing for the cold and Finnish law in short
+
+## Towns
+
+- [Oulu](https://laplandnightlife.com/city/oulu/): The most bars and nightclubs, open all year
+- [Rovaniemi](https://laplandnightlife.com/city/rovaniemi/): Bars in the centre and Roy Club, a nightclub open every night 22:00–04:30
+- [Levi](https://laplandnightlife.com/city/levi/): Hullu Poro Areena holds 1,700 people and is open on gig nights. Karaoke at Ihku, après-ski at V'inkkari
+- [Saariselkä](https://laplandnightlife.com/city/saariselka/): Igloo Bar, Local Pub Panimo and the Teerenpesä nightclub
+- [Inari](https://laplandnightlife.com/city/inari/): Sámi culture, festivals and hotel bars
+- [Kemi](https://laplandnightlife.com/city/kemi/): An indoor ice bar in SnowExperience, open all year, and icebreaker Sampo in winter. The snow castle is no longer built
+- [Ylläs](https://laplandnightlife.com/city/yllas/): Two villages on either side of the fell and a nightclub in Äkäslompolo
+- [Ruka](https://laplandnightlife.com/city/ruka/): A ski resort in Kuusamo, near the Lapland border
+- [Pyhä and Luosto](https://laplandnightlife.com/city/pyha-luosto/): Nightclub Karhu in Luosto and SportBar Pyhä
+- [Sodankylä](https://laplandnightlife.com/city/sodankyla/): The Midnight Sun Film Festival in June, a couple of pubs at other times
+- [Kittilä](https://laplandnightlife.com/city/kittila/): A quiet village near Levi
+- [Ivalo](https://laplandnightlife.com/city/ivalo/): The pub at Hotel Kultahippu and the lobby bar at Hotel Ivalo
+- [Muonio](https://laplandnightlife.com/city/muonio/): Hotel bars near the national park
+- [Salla](https://laplandnightlife.com/city/salla/): A small ski resort and a pub with karaoke
+
+## Good to know
+
+- Alcohol serving usually ends at 01:30. With an extended licence it can go on until 04:00 at the latest
+- The drink-drive limit is 0.5 per mille and it also applies to snowmobiles
+- Taxi Rovaniemi: 0600 14000. Uber works in Rovaniemi, Kittilä and Kuusamo
 
 ## Languages
 
-English (default, no prefix), Finnish (/fi/), Swedish (/sv/), German (/de/), French (/fr/), Spanish (/es/), Italian (/it/), Dutch (/nl/), Brazilian Portuguese (/br/), Japanese (/ja/), Korean (/kr/), Simplified Chinese (/cn/)
+English (default, no prefix), Finnish (/fi), German (/de), Japanese (/ja), Spanish (/es), Brazilian Portuguese (/br), Simplified Chinese (/cn), Korean (/kr), French (/fr), Italian (/it), Dutch (/nl), Swedish (/sv)
 
 ## Network
 
-- [LaplandVibes hub](https://laplandvibes.com/): This site is part of the LaplandVibes network
-- [Sitemap](https://laplandnightlife.com/sitemap.xml)
+- Hub: https://laplandvibes.com/
+- Bars and pubs: https://laplandbars.com/
+- Sitemap: https://laplandnightlife.com/sitemap.xml
 - Contact: info@laplandvibes.com
