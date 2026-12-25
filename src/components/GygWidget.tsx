@@ -14,18 +14,18 @@ const GYG_LOCALE: Record<string, string> = {
 };
 
 const SEE_ALL: Record<string, string> = {
-  en: 'See all experiences on GetYourGuide',
-  fi: 'Katso kaikki elämykset GetYourGuidessa',
-  de: 'Alle Erlebnisse auf GetYourGuide ansehen',
-  ja: 'GetYourGuideですべての体験を見る',
-  es: 'Ver todas las experiencias en GetYourGuide',
-  'pt-BR': 'Veja todas as experiências no GetYourGuide',
-  'zh-CN': '在 GetYourGuide 查看所有体验',
-  ko: 'GetYourGuide에서 모든 체험 보기',
-  fr: 'Voir toutes les expériences sur GetYourGuide',
-  it: 'Vedi tutte le esperienze su GetYourGuide',
-  nl: 'Bekijk alle ervaringen op GetYourGuide',
-  sv: 'Se alla upplevelser på GetYourGuide',
+  en: 'See all tours on GetYourGuide',
+  fi: 'Katso kaikki retket GetYourGuidessa',
+  de: 'Alle Touren bei GetYourGuide ansehen',
+  ja: 'GetYourGuideですべてのツアーを見る',
+  es: 'Ver todas las excursiones en GetYourGuide',
+  'pt-BR': 'Ver todos os passeios no GetYourGuide',
+  'zh-CN': '在 GetYourGuide 查看全部行程',
+  ko: 'GetYourGuide에서 모든 투어 보기',
+  fr: 'Voir toutes les excursions sur GetYourGuide',
+  it: 'Veda tutte le escursioni su GetYourGuide',
+  nl: 'Bekijk alle tours op GetYourGuide',
+  sv: 'Se alla turer på GetYourGuide',
 };
 
 /** Näkymätön lähdemaininta ruudunlukijalle sivun kielellä (gate:a11y-nimet 24.10.2026). */

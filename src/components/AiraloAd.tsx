@@ -129,8 +129,8 @@ export default function AiraloAd({
   });
 
   const sub = pick({
-    en: 'No SIM swap, no roaming bill, no shop queue at the airport. Pick a Finland or Europe plan, install it in a couple of minutes, and your maps, ride apps and stories work the second you switch your phone off airplane mode.',
-    fi: 'Ei SIM-kortin vaihtoa, ei roaming-laskua, ei jonoa lentokentän liikkeessä. Valitse Suomi- tai Eurooppa-paketti, asenna se parissa minuutissa, ja kartat, kyytisovellukset ja tarinat toimivat heti kun otat lentokonetilan pois.',
+    en: 'Choose a plan for Finland or Europe and install it on your phone. You do not need to change your SIM card. Data works when you land.',
+    fi: 'Valitse Suomen tai Euroopan paketti ja asenna se puhelimeen. SIM-korttia ei tarvitse vaihtaa. Netti toimii, kun laskeudut.',
     de: 'Kein SIM-Wechsel, keine Roaming-Rechnung, keine Schlange im Flughafen-Shop. Wählen Sie einen Finnland- oder Europa-Tarif, richten Sie ihn in zwei Minuten ein, und Karten, Fahrdienste und Storys laufen, sobald Sie den Flugmodus ausschalten.',
     ja: 'SIM の差し替えも、ローミング料金も、空港ショップの行列もなし。フィンランドまたはヨーロッパのプランを選んで数分で設定すれば、機内モードを解除した瞬間から地図も配車アプリもストーリーも使えます。',
     es: 'Sin cambiar de SIM, sin factura de roaming, sin colas en la tienda del aeropuerto. Elija un plan de Finlandia o de Europa, instálelo en un par de minutos y sus mapas, apps de transporte e historias funcionan en cuanto quita el modo avión.',

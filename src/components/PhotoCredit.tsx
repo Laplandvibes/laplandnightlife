@@ -38,18 +38,18 @@ const LIST_TITLE: Record<Lang, string> = {
 };
 
 const LIST_LEAD: Record<Lang, string> = {
-  en: 'The photographs on this page come from Wikimedia Commons under the licence shown; each link opens the original file and its licence.',
-  fi: 'Tämän sivun valokuvat ovat Wikimedia Commonsista mainitulla lisenssillä; linkit avaavat alkuperäisen tiedoston ja lisenssin.',
-  de: 'Die Fotos auf dieser Seite stammen von Wikimedia Commons unter der angegebenen Lizenz; jeder Link öffnet die Originaldatei und ihre Lizenz.',
-  sv: 'Bilderna på den här sidan kommer från Wikimedia Commons under angiven licens; länkarna öppnar originalfilen och licensen.',
-  ja: 'このページの写真はWikimedia Commonsから記載のライセンスで使用しており、リンク先で元ファイルとライセンスを確認できます。',
-  es: 'Las fotos de esta página proceden de Wikimedia Commons con la licencia indicada; cada enlace abre el archivo original y su licencia.',
-  'pt-BR': 'As fotos desta página vêm do Wikimedia Commons com a licença indicada; cada link abre o arquivo original e sua licença.',
-  'zh-CN': '本页照片来自维基共享资源，采用所示许可协议；链接指向原始文件及其许可。',
-  ko: '이 페이지의 사진은 위키미디어 공용에서 표시된 라이선스로 사용하며, 링크는 원본 파일과 라이선스로 연결됩니다.',
-  fr: 'Les photos de cette page proviennent de Wikimedia Commons sous la licence indiquée ; chaque lien ouvre le fichier original et sa licence.',
-  it: 'Le foto di questa pagina provengono da Wikimedia Commons con la licenza indicata; ogni link apre il file originale e la sua licenza.',
-  nl: "De foto's op deze pagina komen van Wikimedia Commons onder de vermelde licentie; elke link opent het originele bestand en de licentie.",
+  en: 'The photos on this page come from Wikimedia Commons. The link shows the original photo and its licence.',
+  fi: 'Tämän sivun kuvat ovat Wikimedia Commonsista. Linkistä näet alkuperäisen kuvan ja lisenssin.',
+  de: 'Die Bilder auf dieser Seite stammen von Wikimedia Commons. Über den Link sehen Sie das Originalbild und die Lizenz.',
+  sv: 'Bilderna på den här sidan kommer från Wikimedia Commons. Via länken ser du originalbilden och licensen.',
+  ja: 'このページの写真はWikimedia Commonsのものです。リンクから元の写真とライセンスを確認できます。',
+  es: 'Las fotos de esta página son de Wikimedia Commons. En el enlace puede ver la foto original y su licencia.',
+  'pt-BR': 'As fotos desta página são do Wikimedia Commons. No link você vê a foto original e a licença.',
+  'zh-CN': '本页图片来自 Wikimedia Commons。点开链接可以看到原图和许可协议。',
+  ko: '이 페이지의 사진은 Wikimedia Commons에서 가져왔습니다. 링크에서 원본 사진과 라이선스를 볼 수 있습니다.',
+  fr: 'Les photos de cette page viennent de Wikimedia Commons. Le lien mène à la photo d’origine et à sa licence.',
+  it: 'Le foto di questa pagina vengono da Wikimedia Commons. Dal link può vedere la foto originale e la licenza.',
+  nl: "De foto’s op deze pagina komen van Wikimedia Commons. Via de link ziet u de oorspronkelijke foto en de licentie.",
 };
 
 /* ── Sivun kuvaluettelo: jokainen renderöity krediitti ilmoittautuu, luettelo listaa ne ── */

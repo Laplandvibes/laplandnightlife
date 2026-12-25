@@ -42,10 +42,10 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       lastCall: 'Latest legal serving time',
     },
     cityStats: {
-      cities: 'Cities, ranked honestly',
+      cities: 'Towns',
       venues: 'Venues listed',
-      scenes: 'Year-round club scenes',
-      ski: 'Ski-resort party scenes',
+      scenes: 'Cities with nightclubs all year',
+      ski: 'Ski resorts',
     },
   },
   fi: {
@@ -65,10 +65,10 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       lastCall: 'Myöhäisin sallittu anniskeluaika',
     },
     cityStats: {
-      cities: 'Kaupunkia, rehellisesti arvioituna',
+      cities: 'Paikkakuntaa',
       venues: 'Listattua paikkaa',
-      scenes: 'Ympärivuotista klubiskeneä',
-      ski: 'Hiihtokeskusskeneä',
+      scenes: 'Kaupunkia, joissa on yökerhoja ympäri vuoden',
+      ski: 'Hiihtokeskusta',
     },
   },
   de: {
@@ -88,10 +88,10 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       lastCall: 'Späteste erlaubte Ausschankzeit',
     },
     cityStats: {
-      cities: 'Städte, ehrlich bewertet',
+      cities: 'Orte',
       venues: 'Gelistete Locations',
-      scenes: 'Ganzjährige Clubszenen',
-      ski: 'Skigebiets-Partyszenen',
+      scenes: 'Städte mit Nachtclubs das ganze Jahr über',
+      ski: 'Skiorte',
     },
   },
   ja: {
@@ -111,10 +111,10 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       lastCall: '法律上の提供終了の上限',
     },
     cityStats: {
-      cities: '都市を正直にランク付け',
+      cities: '掲載している町',
       venues: '掲載ベニュー',
-      scenes: '通年のクラブシーン',
-      ski: 'スキーリゾートのパーティーシーン',
+      scenes: '一年中ナイトクラブがある都市',
+      ski: 'スキーリゾート',
     },
   },
   es: {
@@ -134,10 +134,10 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       lastCall: 'Hora límite legal de servicio',
     },
     cityStats: {
-      cities: 'Ciudades, valoradas con honestidad',
+      cities: 'Localidades',
       venues: 'Locales listados',
-      scenes: 'Escenas de club todo el año',
-      ski: 'Escenas de fiesta en estaciones de esquí',
+      scenes: 'Ciudades con discotecas todo el año',
+      ski: 'Estaciones de esquí',
     },
   },
   'pt-BR': {
@@ -157,10 +157,10 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       lastCall: 'Horário-limite legal de serviço',
     },
     cityStats: {
-      cities: 'Cidades, avaliadas com honestidade',
+      cities: 'Localidades',
       venues: 'Locais listados',
-      scenes: 'Cenas de clube o ano todo',
-      ski: 'Cenas de festa em estações de esqui',
+      scenes: 'Cidades com baladas o ano todo',
+      ski: 'Estações de esqui',
     },
   },
   'zh-CN': {
@@ -180,10 +180,10 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       lastCall: '法定最晚供酒时间',
     },
     cityStats: {
-      cities: '城市，诚实排序',
+      cities: '收录城镇',
       venues: '收录场所',
-      scenes: '全年夜店场景',
-      ski: '滑雪度假村派对场景',
+      scenes: '全年有夜店的城市',
+      ski: '滑雪场',
     },
   },
   ko: {
@@ -203,10 +203,10 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       lastCall: '법정 주류 판매 마감 시각',
     },
     cityStats: {
-      cities: '도시, 솔직하게 평가',
+      cities: '지역',
       venues: '등재된 베뉴',
-      scenes: '연중 클럽 신',
-      ski: '스키 리조트 파티 신',
+      scenes: '일 년 내내 나이트클럽이 있는 도시',
+      ski: '스키 리조트',
     },
   },
   fr: {
@@ -226,10 +226,10 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       lastCall: 'Heure légale maximale de service',
     },
     cityStats: {
-      cities: 'Villes, classées honnêtement',
+      cities: 'Localités',
       venues: 'Lieux répertoriés',
-      scenes: "Scènes club toute l'année",
-      ski: 'Scènes de fête en station de ski',
+      scenes: "Villes avec des boîtes de nuit toute l’année",
+      ski: 'Stations de ski',
     },
   },
   it: {
@@ -249,10 +249,10 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       lastCall: 'Orario massimo di mescita per legge',
     },
     cityStats: {
-      cities: 'Città, valutate con onestà',
+      cities: 'Località',
       venues: 'Locali elencati',
-      scenes: "Scene club tutto l'anno",
-      ski: 'Scene di festa nelle stazioni sciistiche',
+      scenes: "Città con discoteche tutto l'anno",
+      ski: 'Stazioni sciistiche',
     },
   },
   nl: {
@@ -272,10 +272,10 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       lastCall: 'Uiterste wettelijke schenktijd',
     },
     cityStats: {
-      cities: 'Steden, eerlijk beoordeeld',
+      cities: 'Plaatsen',
       venues: 'Vermelde locaties',
-      scenes: 'Clubscenes het hele jaar',
-      ski: 'Feestscenes in skiresorts',
+      scenes: 'Steden met nachtclubs, het hele jaar door',
+      ski: 'Skigebieden',
     },
   },
   sv: {
@@ -295,10 +295,10 @@ export const UPLIFT: Record<Lang, UpliftDict> = {
       lastCall: 'Senaste tillåtna serveringstid',
     },
     cityStats: {
-      cities: 'Städer, ärligt rankade',
+      cities: 'Orter',
       venues: 'Listade ställen',
-      scenes: 'Klubbscener året runt',
-      ski: 'Festscener i skidorter',
+      scenes: 'Städer med nattklubbar året runt',
+      ski: 'Skidorter',
     },
   },
 };

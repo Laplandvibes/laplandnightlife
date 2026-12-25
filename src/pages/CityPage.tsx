@@ -84,18 +84,18 @@ const GYG_CITY_Q: Record<string, string> = {
  *  *"täällä mainostetaan GetYourGuidea eikä jotain palvelua jota asiakas saa"*.
  *  Kirjoitettu kunkin kielen omasta rakenteesta, ei suomen käännöksenä. */
 const TONIGHT_CTA: Record<Lang, (n: string) => string> = {
-  en: (n) => `See what is bookable in ${n} tonight`,
-  fi: (n) => `Katso mitä ${n} tarjoaa tänä iltana`,
-  de: (n) => `Sehen Sie, was heute Abend in ${n} buchbar ist`,
-  ja: (n) => `${n}の今夜予約できる体験を見る`,
-  es: (n) => `Vea qué se puede reservar esta noche en ${n}`,
-  'pt-BR': (n) => `Veja o que dá para reservar hoje à noite em ${n}`,
-  'zh-CN': (n) => `看看${n}今晚可预订的体验`,
-  ko: (n) => `오늘 밤 ${n}에서 예약 가능한 체험 보기`,
-  fr: (n) => `Voyez ce qui est réservable ce soir à ${n}`,
-  it: (n) => `Scopra cosa si può prenotare stasera a ${n}`,
-  nl: (n) => `Bekijk wat vanavond te boeken is in ${n}`,
-  sv: (n) => `Se vad som går att boka i ${n} i kväll`,
+  en: (n) => `See evening tours in ${n}`,
+  fi: (n) => `Katso illan retket (${n})`,
+  de: (n) => `Abendtouren in ${n} ansehen`,
+  ja: (n) => `${n}の夜のツアーを見る`,
+  es: (n) => `Ver las excursiones de esta noche (${n})`,
+  'pt-BR': (n) => `Ver passeios noturnos em ${n}`,
+  'zh-CN': (n) => `查看晚间行程（${n}）`,
+  ko: (n) => `${n} 저녁 투어 보기`,
+  fr: (n) => `Voir les sorties du soir à ${n}`,
+  it: (n) => `Veda le escursioni di stasera (${n})`,
+  nl: (n) => `Bekijk de tours van vanavond in ${n}`,
+  sv: (n) => `Se kvällens turer i ${n}`,
 };
 
 export default function CityPage() {
