@@ -18,6 +18,7 @@ import { useSeo } from '../locales/seo';
 import { paivays, useUudet } from '../locales/uusi';
 import { illanTila, myohaisinBaari, paikanRivi } from '../lib/aukiolot';
 import { myohaisinTekstina } from '../lib/aukiolotekstit';
+import { majoituskohde } from '../lib/majoitushaku';
 import { ilmanNuolta, pilkuin } from '../lib/teksti';
 import { useAukiolot } from '../lib/useAukiolot';
 
@@ -235,7 +236,7 @@ export default function CityPage() {
               <h2>{h2.majoitus}</h2>
               <p className="text-[17px] leading-relaxed">{c.stayBody}</p>
             </div>
-            <AffiliateCTA partner="hotels" sid={`city_${city.slug}_cta`} destination={city.name} className="ev-nappi ev-nappi--teko shrink-0">
+            <AffiliateCTA partner="hotels" sid={`city_${city.slug}_cta`} destination={majoituskohde(city.slug)} className="ev-nappi ev-nappi--teko shrink-0">
               {MAJOITUS[lang](lang === 'fi' ? taivuta(city.slug, 'mista') : nimiLauseessa(city.slug, lang))}<Nuoli suunta="ulos" />
             </AffiliateCTA>
           </div>

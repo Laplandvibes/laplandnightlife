@@ -26,8 +26,11 @@ function parse(iso: string): Ymd {
   return { y, m, d };
 }
 
-/** Päivä tai jakso lukijan kielellä. `endIso` puuttuu = yksi päivä. */
-export function formatDays(lang: Lang, startIso: string, endIso?: string): string {
+/** Päivä tai jakso lukijan kielellä. `endIso` puuttuu = yksi päivä. Jakso (28.–30.1.) ei katkea riville. */
+export const formatDays = (lang: Lang, startIso: string, endIso?: string): string =>
+  jakso(lang, startIso, endIso).replace(/(\d\.?)–(?=\d)/g, '$1\u2060–\u2060');
+
+function jakso(lang: Lang, startIso: string, endIso?: string): string {
   const a = parse(startIso);
   const b = parse(endIso ?? startIso);
   const one = a.y === b.y && a.m === b.m && a.d === b.d;

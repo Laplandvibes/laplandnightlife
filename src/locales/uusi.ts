@@ -48,7 +48,7 @@ const UUSI: Record<Lang, UudetTekstit> = {
     pyha: 'Juhlapyhä, tarkista aukiolo', tarkista: 'Tarkista aukiolo paikasta',
     lahde: 'Aukioloajat Googlesta ja paikkojen omilta sivuilta, päivitetty {d}', lahdeArviot: 'Arviot Googlesta. Aukioloajat Googlesta ja paikkojen omilta sivuilta, päivitetty {d}',
     aukiTanaan: 'Auki tänään', osoite: 'Osoite', reitti: 'Reittiohjeet',
-    kartalta: 'Etsi kartalta', myohaisin: 'Myöhäisin baari auki', tarkistaPaikasta: 'Tarkista paikasta', jokaPaiva: 'Joka päivä', keikkailtoina: 'Keikkailtoina, ovet klo 21.00',
+    kartalta: 'Etsi kartalta', myohaisin: 'Myöhäisin baari auki', tarkistaPaikasta: 'Tarkista paikasta', jokaPaiva: 'Joka päivä', keikkailtoina: 'Keikkailtoina, ovet klo 21.00',
   },
   de: {
     avaaValikko: 'Menü öffnen', suljeValikko: 'Menü schließen',
@@ -57,7 +57,7 @@ const UUSI: Record<Lang, UudetTekstit> = {
     pyha: 'Feiertag, bitte Öffnungszeiten prüfen', tarkista: 'Öffnungszeiten bitte im Lokal erfragen',
     lahde: 'Öffnungszeiten laut Google und den Lokalen, Stand {d}', lahdeArviot: 'Bewertungen laut Google. Öffnungszeiten laut Google und den Lokalen, Stand {d}',
     aukiTanaan: 'Heute geöffnet', osoite: 'Adresse', reitti: 'Route',
-    kartalta: 'Auf der Karte suchen', myohaisin: 'Am längsten geöffnet', tarkistaPaikasta: 'Im Lokal nachfragen', jokaPaiva: 'Täglich', keikkailtoina: 'An Konzertabenden, Einlass ab 21:00 Uhr',
+    kartalta: 'Auf der Karte suchen', myohaisin: 'Am längsten geöffnet', tarkistaPaikasta: 'Im Lokal nachfragen', jokaPaiva: 'Täglich', keikkailtoina: 'An Konzertabenden, Einlass ab 21:00 Uhr',
   },
   ja: {
     avaaValikko: 'メニューを開く', suljeValikko: 'メニューを閉じる',
@@ -111,7 +111,7 @@ const UUSI: Record<Lang, UudetTekstit> = {
     pyha: 'Jour férié, vérifiez les horaires', tarkista: 'Vérifiez les horaires auprès de l’établissement',
     lahde: 'Horaires d’après Google et les établissements, mis à jour le {d}', lahdeArviot: 'Notes d’après Google. Horaires d’après Google et les établissements, mis à jour le {d}',
     aukiTanaan: 'Ouvert aujourd’hui', osoite: 'Adresse', reitti: 'Itinéraire',
-    kartalta: 'Chercher sur la carte', myohaisin: 'Ferme le plus tard', tarkistaPaikasta: 'À vérifier sur place', jokaPaiva: 'Tous les jours', keikkailtoina: 'Soirs de concert, ouverture des portes à 21 h',
+    kartalta: 'Chercher sur la carte', myohaisin: 'Ferme le plus tard', tarkistaPaikasta: 'À vérifier sur place', jokaPaiva: 'Tous les jours', keikkailtoina: 'Soirs de concert, ouverture des portes à 21 h',
   },
   it: {
     avaaValikko: 'Apri menu', suljeValikko: 'Chiudi menu',

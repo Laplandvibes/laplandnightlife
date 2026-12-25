@@ -71,7 +71,7 @@ const CALENDAR: CalendarEvent[] = [
   // "Saariselän tori", järjestäjä "Inarin kunta", "Ailu Valle will perform at the anniversary year's closing event" (16.10.2026).
   { id: 'saariselka-christmas', start: '2026-11-21', t: {
     en: { name: 'Saariselkä Christmas Festival', city: 'Saariselkä', body: "Inari municipality closes its 150th anniversary year on the Saariselkä square, from 10:00 to 23:00, with Ailu Valle performing." },
-    fi: { name: 'Saariselän joulufestivaali', city: 'Saariselkä', body: 'Inarin kunta päättää 150-vuotisjuhlavuotensa Saariselän torilla klo 10–23, ja esiintymässä on Ailu Valle.' },
+    fi: { name: 'Saariselän joulufestivaali', city: 'Saariselkä', body: 'Inarin kunta päättää 150-vuotisjuhlavuotensa Saariselän torilla klo 10⁠–⁠23, ja esiintymässä on Ailu Valle.' },
     de: { name: 'Weihnachtsfestival Saariselkä', city: 'Saariselkä', body: 'Die Gemeinde Inari beschließt ihr 150-jähriges Jubiläumsjahr auf dem Marktplatz von Saariselkä, von 10:00 bis 23:00 Uhr, mit einem Auftritt von Ailu Valle.' },
     ja: { name: 'サーリセルカ・クリスマスフェスティバル', city: 'サーリセルカ', body: 'イナリ自治体の150周年の締めくくりとして、サーリセルカの広場で10:00〜23:00に開催。Ailu Valleが出演します。' },
     es: { name: 'Festival de Navidad de Saariselkä', city: 'Saariselkä', body: 'El municipio de Inari cierra su año del 150.º aniversario en la plaza de Saariselkä, de 10:00 a 23:00, con actuación de Ailu Valle.' },

@@ -32,9 +32,9 @@ export default function Tips() {
                 { h: c.t2H, p: c.t2Body, to: to('/aurora-bars') },
                 { h: c.t3H, p: c.t3Body, to: to('/city/rovaniemi') },
                 { h: c.t4H, p: c.t4Body, to: to('/city/rovaniemi') },
-                { h: c.t5H, p: c.t5Body, to: to('/city/rovaniemi') },
-                { h: c.t6H, p: c.t6Body, to: to('/cities') },
-                { h: c.t7H, p: c.t7Body, to: to('/summer-nights') },
+                { h: c.t5H, p: c.t5Body },
+                { h: c.t6H, p: c.t6Body },
+                { h: c.t7H, p: c.t7Body, to: to('/events') },
               ]}
             />
           </div>

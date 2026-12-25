@@ -1,9 +1,12 @@
 import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { buildAffiliateHref } from './AffiliateCTA';
 import { buildTripFlightUrl, buildTripFlightHome } from '../lib/tripcom';
+import { CITIES } from '../data/cities';
+import { localizedCityName } from '../data/cityI18n';
 import { useLang } from '../i18n/useLang';
-import { Nuoli } from './evOsat';
+import { kentat, kohdeHakuun, LAHTOKENTTA } from '../lib/majoitushaku';
 import { COPY } from '../locales/copy';
+import { Nuoli } from './evOsat';
 
 /**
  * [LV-FUNNEL 2026-08-21] Lomakesuppilon eventit Umamiin — paikallinen apuri,
@@ -18,12 +21,14 @@ function track(event: string, data?: Record<string, unknown>) {
 
 type Tab = 'hotels' | 'flights' | 'cars';
 
-const TODAY = new Date();
-const PLUS = (d: number) => {
-  const x = new Date(TODAY);
-  x.setDate(x.getDate() + d);
-  return x.toISOString().slice(0, 10);
+/** Päivä kävijän omassa kalenterissa muodossa 2027-01-31. */
+const pvm = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const PLUS = (n: number, alku = pvm(new Date())) => {
+  const d = new Date(`${alku}T12:00:00`);
+  d.setDate(d.getDate() + n);
+  return pvm(d);
 };
+const OITA = 4;
 
 export default function BookingWidget() {
   const lang = useLang();
@@ -33,8 +38,9 @@ export default function BookingWidget() {
   const [destination, setDestination] = useState<string>(c.destinationDefault);
   const [guests, setGuests] = useState('2');
   const [checkin, setCheckin] = useState(PLUS(14));
-  const [checkout, setCheckout] = useState(PLUS(18));
-  const [origin, setOrigin] = useState('LON');
+  const [checkout, setCheckout] = useState(PLUS(14 + OITA));
+  const [origin, setOrigin] = useState(LAHTOKENTTA[lang]);
+  const [minne, setMinne] = useState('RVN');
   const [pickup, setPickup] = useState('RVN');
   // [LV-FUNNEL] view = widget vieritetty näkyviin (kerran), start = 1. fokus,
   // blocked kerran per submit-yritys. 🔴 "Submit" on uloslähtö kumppanille
@@ -64,6 +70,15 @@ export default function BookingWidget() {
     track('booking_start', funnelData);
   };
 
+  /** Uusi alkupäivä siirtää loppupäivää yhtä monella yöllä, joten haku ei koskaan lähde väärin päin olevilla päivillä. */
+  const asetaAlku = (v: string) => {
+    if (v && checkout <= v) {
+      const oita = Math.round((Date.parse(checkout) - Date.parse(checkin)) / 864e5);
+      setCheckout(PLUS(oita > 0 ? oita : OITA, v));
+    }
+    setCheckin(v);
+  };
+
   function submit(e: FormEvent) {
     e.preventDefault();
     let href = '';
@@ -74,7 +89,7 @@ export default function BookingWidget() {
       href = buildAffiliateHref({
         partner: 'hotels',
         sid: 'hero_hotels_search',
-        destination,
+        destination: kohdeHakuun(destination, lang, c.destinationDefault),
         query: { checkin, checkout, adults: guests },
         lang,
       });
@@ -87,21 +102,10 @@ export default function BookingWidget() {
         lang,
       });
     } else {
-      const dest = destination.trim().toLowerCase();
-      const iataMap: Record<string, string> = {
-        rovaniemi: 'rvn',
-        ivalo: 'ivl',
-        kittilä: 'ktt', kittila: 'ktt', levi: 'ktt',
-        kemi: 'kem',
-        kuusamo: 'kao', ruka: 'kao',
-        oulu: 'oul',
-        helsinki: 'hel',
-      };
-      const toIata = iataMap[dest];
-      if (origin && toIata) {
+      if (origin.trim()) {
         href = buildTripFlightUrl({
-          from: origin,
-          to: toIata,
+          from: origin.trim(),
+          to: minne,
           depart: checkin,
           returnDate: checkout,
           sid: 'hero_flight_search',
@@ -118,14 +122,24 @@ export default function BookingWidget() {
 
   const id = useId();
   /** Kenttä nimineen: label osoittaa kenttään, joten ruudunlukija ja napautus toimivat. */
-  const kentta = (avain: string, nimi: string, sisus: (k: string) => ReactNode) => (
-    <div>
+  const kentta = (avain: string, nimi: string, sisus: (k: string) => ReactNode, leve = false) => (
+    <div className={leve ? 'yo-haku-leve' : undefined}>
       <label htmlFor={`${id}-${avain}`}>{nimi}</label>
       {sisus(`${id}-${avain}`)}
     </div>
   );
-  const paiva = (avain: string, nimi: string, arvo: string, aseta: (v: string) => void) =>
-    kentta(avain, nimi, (k) => <input id={k} type="date" value={arvo} onFocus={trackStart} onChange={(e) => aseta(e.target.value)} />);
+  const paiva = (avain: string, nimi: string, arvo: string, aseta: (v: string) => void, aikaisin: string) =>
+    kentta(avain, nimi, (k) => <input id={k} type="date" min={aikaisin} value={arvo} onFocus={trackStart} onChange={(e) => aseta(e.target.value)} />);
+  const tanaan = PLUS(0);
+  const alku = (avain: string, nimi: string) => paiva(avain, nimi, checkin, asetaAlku, tanaan);
+  const loppu = (avain: string, nimi: string) => paiva(avain, nimi, checkout, setCheckout, PLUS(1, checkin || tanaan));
+  /** Lapin kentät nimillään. Kävijän ei tarvitse tietää koodia. */
+  const lentokentta = (avain: string, nimi: string, arvo: string, aseta: (v: string) => void, leve = false) =>
+    kentta(avain, nimi, (k) => (
+      <select id={k} value={arvo} onFocus={trackStart} onChange={(e) => aseta(e.target.value)}>
+        {kentat(lang).map((x) => <option key={x.koodi} value={x.koodi}>{x.nimi}</option>)}
+      </select>
+    ), leve);
 
   return (
     <form
@@ -155,8 +169,9 @@ export default function BookingWidget() {
       <div className="yo-haku-kentat">
         {tab === 'hotels' && (
           <>
+            {/* Sivuston paikkakunnat ehdotuksina, oma teksti kelpaa myös. Napautus valitsee vanhan tekstin, joten sen päälle voi kirjoittaa. */}
             {kentta('kohde', c.destination, (k) => (
-              <input id={k} value={destination} onFocus={trackStart} onChange={(e) => setDestination(e.target.value)} placeholder={c.placeholderDest} />
+              <input id={k} list={`${id}-paikat`} autoComplete="off" value={destination} onFocus={(e) => { trackStart(); e.target.select(); }} onChange={(e) => setDestination(e.target.value)} placeholder={c.placeholderDest} />
             ))}
             {kentta('vieraat', c.guests, (k) => (
               <select id={k} value={guests} onFocus={trackStart} onChange={(e) => setGuests(e.target.value)}>
@@ -166,8 +181,8 @@ export default function BookingWidget() {
                 <option value="4">{c.g4}</option>
               </select>
             ))}
-            {paiva('tulo', c.checkin, checkin, setCheckin)}
-            {paiva('lahto', c.checkout, checkout, setCheckout)}
+            {alku('tulo', c.checkin)}
+            {loppu('lahto', c.checkout)}
           </>
         )}
         {tab === 'flights' && (
@@ -175,29 +190,23 @@ export default function BookingWidget() {
             {kentta('mista', c.from, (k) => (
               <input id={k} value={origin} onFocus={trackStart} onChange={(e) => setOrigin(e.target.value.toUpperCase())} maxLength={3} />
             ))}
-            {kentta('minne', c.to, (k) => (
-              <input id={k} value={destination} onFocus={trackStart} onChange={(e) => setDestination(e.target.value)} placeholder={c.placeholderTo} />
-            ))}
-            {paiva('meno', c.depart, checkin, setCheckin)}
-            {paiva('paluu', c.return, checkout, setCheckout)}
+            {lentokentta('minne', c.to, minne, setMinne)}
+            {alku('meno', c.depart)}
+            {loppu('paluu', c.return)}
           </>
         )}
         {tab === 'cars' && (
           <>
-            {kentta('nouto', c.pickup, (k) => (
-              <input id={k} value={pickup} onFocus={trackStart} onChange={(e) => setPickup(e.target.value.toUpperCase())} maxLength={3} placeholder={c.placeholderPickup} />
-            ))}
-            {kentta('kuljettajat', c.drivers, (k) => (
-              <select id={k} value={guests} onFocus={trackStart} onChange={(e) => setGuests(e.target.value)}>
-                <option value="1">{c.d1}</option>
-                <option value="2">{c.d2}</option>
-              </select>
-            ))}
-            {paiva('noutopaiva', c.pickupDate, checkin, setCheckin)}
-            {paiva('palautus', c.dropoff, checkout, setCheckout)}
+            {lentokentta('nouto', c.pickup, pickup, setPickup, true)}
+            {alku('noutopaiva', c.pickupDate)}
+            {loppu('palautus', c.dropoff)}
           </>
         )}
       </div>
+
+      <datalist id={`${id}-paikat`}>
+        {CITIES.map((x) => <option key={x.slug} value={localizedCityName(x, lang)} />)}
+      </datalist>
 
       <button type="submit" className="ev-nappi ev-nappi--teko mt-5 w-full">
         {tab === 'hotels' ? <><span className="sm:hidden">{c.searchHotelsShort}</span><span className="hidden sm:inline">{c.searchHotels}</span></> : tab === 'flights' ? c.searchFlights : c.searchCars}

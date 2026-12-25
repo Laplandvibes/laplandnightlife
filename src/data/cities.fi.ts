@@ -205,7 +205,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Beds in two villages': { label: 'Vuodepaikkoja kahdessa kylässä', value: '5 000' },
-      'Closest airport': { label: 'Lähin lentoasema', value: 'RVN · 1 h 30 · tai KTT · 2 h 30' },
+      'Closest airport': { label: 'Lähin lentoasema', value: 'RVN · 1 h 30 · tai KTT · 2 h 30' },
       'Best season': { label: 'Paras kausi', value: 'Joulukuusta huhtikuuhun' },
     },
   },
@@ -227,7 +227,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Population': { label: 'Asukasluku', value: '8 095' },
-      'Closest airport': { label: 'Lähin lentoasema', value: 'RVN · 1 h 45' },
+      'Closest airport': { label: 'Lähin lentoasema', value: 'RVN · 1 h 45' },
       'Best season': { label: 'Paras kausi', value: 'Kesäkuu, jolloin on elokuvajuhlat' },
     },
   },
@@ -290,7 +290,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Population': { label: 'Asukasluku', value: '2 323' },
-      'Closest airport': { label: 'Lähin lentoasema', value: 'KTT · 1 h 15' },
+      'Closest airport': { label: 'Lähin lentoasema', value: 'KTT · 1 h 15' },
       'Best season': { label: 'Paras kausi', value: 'Syyskuusta maaliskuuhun' },
     },
   },
@@ -311,7 +311,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Population': { label: 'Asukasluku', value: 'noin 3 200' },
-      'Closest airport': { label: 'Lähin lentoasema', value: 'KAO · 1 h 30' },
+      'Closest airport': { label: 'Lähin lentoasema', value: 'KAO · 1 h 30' },
       'Best season': { label: 'Paras kausi', value: 'Joulukuusta huhtikuuhun' },
     },
   },

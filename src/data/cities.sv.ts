@@ -206,7 +206,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Beds in two villages': { label: 'Bäddar i två byar', value: '5 000' },
-      'Closest airport': { label: 'Närmaste flygplats', value: 'RVN · 1 h 30 · eller KTT · 2 h 30' },
+      'Closest airport': { label: 'Närmaste flygplats', value: 'RVN · 1 h 30 · eller KTT · 2 h 30' },
       'Best season': { label: 'Bästa säsong', value: 'December till april' },
     },
   },
@@ -228,7 +228,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Population': { label: 'Invånare', value: '8 095' },
-      'Closest airport': { label: 'Närmaste flygplats', value: 'RVN · 1 h 45' },
+      'Closest airport': { label: 'Närmaste flygplats', value: 'RVN · 1 h 45' },
       'Best season': { label: 'Bästa säsong', value: 'Juni, då filmfestivalen hålls' },
     },
   },
@@ -291,7 +291,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Population': { label: 'Invånare', value: '2 323' },
-      'Closest airport': { label: 'Närmaste flygplats', value: 'KTT · 1 h 15' },
+      'Closest airport': { label: 'Närmaste flygplats', value: 'KTT · 1 h 15' },
       'Best season': { label: 'Bästa säsong', value: 'September till mars' },
     },
   },
@@ -312,7 +312,7 @@ const overlay: Record<string, CityOverlay> = {
     ],
     quickFacts: {
       'Population': { label: 'Invånare', value: 'cirka 3 200' },
-      'Closest airport': { label: 'Närmaste flygplats', value: 'KAO · 1 h 30' },
+      'Closest airport': { label: 'Närmaste flygplats', value: 'KAO · 1 h 30' },
       'Best season': { label: 'Bästa säsong', value: 'December till april' },
     },
   },

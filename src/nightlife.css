@@ -382,10 +382,11 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
   .yo-linkit--4 > :nth-last-child(2):nth-child(4n + 1), .yo-linkit--4 > :last-child:nth-child(4n + 2) { grid-column: span 6; }
   .yo-linkit--4 > :last-child:nth-child(4n + 1) { grid-column: 1 / -1; }
 }
-.yo-linkki { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; padding: 16px 18px; border: 1px solid var(--ev-reunaviiva); border-radius: 18px; background: #fff; box-shadow: var(--ev-varjo); text-align: left; transition: transform .18s ease, border-color .18s ease; }
-.yo-linkki:hover { transform: translateY(-2px); border-color: #7F9CBF; }
+.yo-linkki { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 14px; align-content: start; padding: 16px 18px; border: 1px solid var(--ev-reunaviiva); border-radius: 18px; background: #fff; box-shadow: var(--ev-varjo); text-align: left; transition: transform .18s ease, border-color .18s ease; }
+a.yo-linkki:hover { transform: translateY(-2px); border-color: #7F9CBF; }
 .yo-linkki h3 { font-size: 17.5px; font-weight: 720; line-height: 1.28; letter-spacing: -.012em; }
-.yo-linkki p { margin-top: 5px; font-size: 15.5px; line-height: 1.5; color: #0F172A; }
+/* Teksti kulkee koko kortin leveydellä, nuoli on vain otsikon rivillä. */
+.yo-linkki p { grid-column: 1 / -1; margin-top: 5px; font-size: 15.5px; line-height: 1.5; color: #0F172A; }
 .yo-linkki .ev-nuoli { margin-top: 3px; color: #002F6C; }
 
 /* ── Tapahtumakortti ── */
@@ -405,7 +406,7 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
   .yo-taulu tbody tr:first-child { padding-top: 0; border-top: 0; }
   .yo-taulu th, .yo-taulu td { padding: 0; border: 0; }
   .yo-taulu tbody th { margin-bottom: 4px; font-size: 18px; }
-  .yo-taulu td { display: grid; grid-template-columns: minmax(0, 142px) minmax(0, 1fr); gap: 10px; padding: 3px 0; font-size: 15px; }
+  .yo-taulu td { display: grid; grid-template-columns: minmax(0, 150px) minmax(0, 1fr); gap: 10px; padding: 3px 0; font-size: 15px; }
   .yo-taulu td::before { content: attr(data-nimi); color: #334155; }
 }
 
@@ -422,7 +423,7 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 .yo-haku-valilehdet button { min-height: 48px; padding: 8px 6px; border-radius: 11px; font: 700 15.5px/1.2 var(--font-body); color: #14325C; cursor: pointer; }
 .yo-haku-valilehdet button[aria-pressed="true"] { background: #fff; color: #002F6C; box-shadow: 0 1px 2px rgb(15 23 42 / .08), 0 8px 16px -10px rgb(0 47 108 / .6); }
 .yo-haku-kentat { display: grid; gap: 14px; margin-top: 18px; }
-@media (min-width: 640px) { .yo-haku-kentat { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 640px) { .yo-haku-kentat { grid-template-columns: repeat(2, minmax(0, 1fr)); } .yo-haku-leve { grid-column: 1 / -1; } }
 .yo-haku-kentat label { display: block; margin-bottom: 6px; font-size: 15px; font-weight: 650; color: #334155; }
 .yo-haku-kentat :is(input, select) { width: 100%; min-height: 52px; padding: 10px 14px; border: 1.5px solid #7C93B2; border-radius: 13px; background: #fff; font: 550 16.5px/1.3 var(--font-body); color: #0F172A; }
 .yo-haku-kentat :is(input, select):focus-visible { border-color: #002F6C; outline: 3px solid rgb(0 47 108 / .25); outline-offset: 0; }
@@ -490,7 +491,7 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 .yo-404 a { min-height: 50px; font-weight: 700; }
 
 /* Pitkä napin teksti rivittyy puhelimella eikä leviä yli kortin. */
-@media (max-width: 639.98px) { .ev-nappi { white-space: normal; text-align: center; } }
+@media (max-width: 639.98px) { .ev-nappi { white-space: normal; text-align: center; text-wrap-style: balance; } }
 /* Taulukon ylin rivi ja otsikon väli paneelissa. */
 .sk-paneeli h2 + .yo-taulu { margin-top: 20px; }
 .sk-paneeli h2 + .sk-pallot { margin-top: 18px; }

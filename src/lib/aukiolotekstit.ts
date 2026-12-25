@@ -20,7 +20,9 @@ export function myohaisinTekstina(b: { nimi: string; min: number; paivat: number
   const paivat = b.paivat.length && b.paivat.length < 7
     ? new Intl.ListFormat(kielikoodi(lang), { type: 'conjunction' }).format(MAANANTAISTA.filter((d) => b.paivat.includes(d)).map((d) => paivanNimi(d, lang)))
     : '';
-  const nimi = lang === 'ja' || lang === 'zh-CN' ? `（${b.nimi}）` : ` (${b.nimi})`;
+  // Lyhyt nimi pysyy yhdellä rivillä: "(45 Special)".
+  const oma = b.nimi.length > 13 ? b.nimi : b.nimi.replace(/ /g, '\u00a0');
+  const nimi = lang === 'ja' || lang === 'zh-CN' ? `（${oma}）` : ` (${oma})`;
   return `${kloAika(b.min, lang, true)}${paivat ? ` ${paivat}` : ''}${nimi}`;
 }
 
@@ -39,7 +41,7 @@ export function viikkoTekstina(w: number[][], lang: Lang): string {
     .map((r) => {
       const a = paivanNimi(MAANANTAISTA[r.alku], lang);
       const b = paivanNimi(MAANANTAISTA[r.loppu], lang);
-      return `${r.alku === r.loppu ? a : `${a}–${b}`} ${r.aika}`;
+      return `${r.alku === r.loppu ? a : `${a}\u2060–\u2060${b}`}\u00a0${r.aika}`; // päivä ja aika samalla rivillä
     })
     .join(lang === 'ja' || lang === 'zh-CN' ? '、' : ', ');
 }
