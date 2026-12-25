@@ -53,7 +53,7 @@ export default function Home() {
   const s = c.scenes;
   const skenet = [
     { h: s.c1H, rivit: [s.c1Body, s.c1Desc], kuva: IMG.pubScene, to: to('/city/oulu') },
-    { h: s.c2H, rivit: [s.c2Body, s.c2Desc], kuva: IMG.sceneLevi, to: to('/city/levi') },
+    { h: s.c2H, rivit: [s.c2Body, s.c2Desc], kuva: IMG.hulluPoro, to: to('/city/levi') },
     { h: s.c3H, rivit: [s.c3Body, s.c3Desc], kuva: IMG.pillarAuroraBars, to: to('/aurora-bars') },
     { h: s.c4H, rivit: [s.c4Body, s.c4Desc], kuva: IMG.primeFilm, to: to('/city/sodankyla') },
   ];

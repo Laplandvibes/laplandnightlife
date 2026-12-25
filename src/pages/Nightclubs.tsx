@@ -35,9 +35,9 @@ export default function Nightclubs() {
   const path = to('/nightclubs');
 
   const tasot = [
-    { h: h2.t1 ?? c.tier1H, missa: c.tier1Where, p: c.tier1Body, kuva: '/images/ilta/hullu-poro-areena.webp' },
+    { h: h2.t1 ?? c.tier1H, missa: c.tier1Where, p: c.tier1Body, kuva: IMG.hulluPoro },
     { h: h2.t2 ?? c.tier2H, missa: c.tier2Where, p: c.tier2Body, kuva: IMG.pubScene },
-    { h: h2.t3 ?? c.tier3H, missa: c.tier3Where, p: c.tier3Body, kuva: '/images/ilta/riekonlinna.webp' },
+    { h: h2.t3 ?? c.tier3H, missa: c.tier3Where, p: c.tier3Body, kuva: IMG.riekonlinna },
     { h: h2.t4 ?? c.tier4H, missa: c.tier4Where, p: c.tier4Body, kuva: '/images/card/city-saariselka.webp' },
   ];
 

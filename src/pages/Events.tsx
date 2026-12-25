@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom';
 import AffiliateCTA from '../components/AffiliateCTA';
 import EventCard from '../components/EventCard';
 import GygWidget from '../components/GygWidget';
