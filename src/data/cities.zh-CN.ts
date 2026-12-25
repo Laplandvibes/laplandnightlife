@@ -336,8 +336,8 @@ const overlay: Record<string, CityOverlay> = {
     region: '东拉普兰',
     blurb: '位于天涯海角。芬兰最安静的滑雪度假区。',
     pageTagline: '位于天涯海角。',
-    intro: '3,300 名居民，一条雪道。镇子的口号就是字面意义上的“In the Middle of Nowhere”（在无人之境），而且他们是把它当作夸奖来说的。营业最晚的是 Ravintola Sallan Maja 的 Majan Pubi：周五 22 点至 04 点，周六 22 点至 02 点，有时到 04 点。冬季之外：一片寂静。半开玩笑的“Salla 2032”冬季运动会宣传活动让小镇出了名，但实际场景没有变。别为夜店而来。',
-    metaDescription: '3,300 名居民，一条雪道。芬兰最安静的滑雪度假区。镇子的口号就是字面意义上的“In the Middle of Nowhere”（在无人之境），而且他们是把它当作夸奖来说的。',
+    intro: '3,300 名居民，一座有 15 条雪道的滑雪场。镇子的口号就是字面意义上的“In the Middle of Nowhere”（在无人之境），而且他们是把它当作夸奖来说的。营业最晚的是 Ravintola Sallan Maja 的 Majan Pubi：周五 22 点至 04 点，周六 22 点至 02 点，有时到 04 点。冬季之外：一片寂静。半开玩笑的“Salla 2032”冬季运动会宣传活动让小镇出了名，但实际场景没有变。别为夜店而来。',
+    metaDescription: '在萨拉，晚上的去处是Sallan Maja餐厅，周末有卡拉OK和桌游。全市有3,300名居民和一座滑雪场。',
     venues: {
       'Ravintola Sallan Maja': { type: '餐厅 + 酒馆', note: 'Majan Pubi 有卡拉 OK 和桌游：周五 22–04 点、周六 22–02 点营业（有时到 04 点），22:00 起仅限 18 岁以上。' },
       'Salla Wilderness Park': { type: '日间场所', note: '为公园访客提供午餐 + 日间咖啡馆。' },

@@ -337,8 +337,8 @@ const overlay: Record<string, CityOverlay> = {
     blurb: 'Keskellä ei-mitään. Suomen hiljaisin hiihtokeskus.',
     pageTagline: 'Keskellä ei-mitään.',
     seoTitle: 'Sallan baarit: Sallan Maja keskellä ei-mitään',
-    intro: '3 300 asukasta ja yksi laskettelurinne. Kunnan tunnuslause on kirjaimellisesti ”Keskellä ei mitään” (In the Middle of Nowhere), ja se on tarkoitettu kehuksi. Myöhäisimmät aukioloajat ovat Majan Pubilla (Ravintola Sallan Maja): perjantaisin 22–04, lauantaisin 22–02 ja joskus 04 asti. Talven ulkopuolella: hiljaisuutta. Pilke silmäkulmassa tehty "Salla 2032" -talvikisakampanja nosti kylän kartalle, mutta itse skene ei muuttunut. Älä tule klubien takia.',
-    metaDescription: 'Sallassa on 3 300 asukasta ja yksi laskettelurinne, ja illan paikka on ravintola Sallan Maja: karaokea ja lautapelejä viikonloppuisin.',
+    intro: '3 300 asukasta ja hiihtokeskus, jossa on 15 rinnettä. Kunnan tunnuslause on kirjaimellisesti ”Keskellä ei mitään” (In the Middle of Nowhere), ja se on tarkoitettu kehuksi. Myöhäisimmät aukioloajat ovat Majan Pubilla (Ravintola Sallan Maja): perjantaisin 22–04, lauantaisin 22–02 ja joskus 04 asti. Talven ulkopuolella: hiljaisuutta. Pilke silmäkulmassa tehty "Salla 2032" -talvikisakampanja nosti kylän kartalle, mutta itse skene ei muuttunut. Älä tule klubien takia.',
+    metaDescription: 'Sallassa illan paikka on ravintola Sallan Maja, jossa on karaokea ja lautapelejä viikonloppuisin. Kunnassa on 3 300 asukasta ja hiihtokeskus.',
     venues: {
       'Ravintola Sallan Maja': { type: 'Ravintola + pubi', note: 'Majan Pubissa laulataan karaokea ja pelataan lautapelejä: auki pe 22–04 ja la 22–02 (joskus 04 asti), K-18 klo 22:00 alkaen.' },
       'Salla Wilderness Park': { type: 'Päiväpaikka', note: 'Lounas + päiväkahvila puiston vierailijoille.' },

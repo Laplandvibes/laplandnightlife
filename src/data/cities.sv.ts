@@ -323,8 +323,8 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Östra Lappland',
     blurb: 'Mitt ute i ingenstans. Finlands lugnaste skidort.',
     pageTagline: 'Mitt ute i ingenstans.',
-    intro: '3 300 invånare och en enda skidbacke. Byns slogan är bokstavligen "In the Middle of Nowhere", och det är menat som en komplimang. Senast öppet har Majan Pubi på Ravintola Sallan Maja: fredagar 22–04, lördagar 22–02 och ibland till 04. Utanför vintern: tystnad. Den skämtsamma kampanjen "Salla 2032" för vinter-OS satte byn på kartan, men själva scenen förändrades inte. Kom inte för klubbarna.',
-    metaDescription: 'Mitt ute i ingenstans. 3 300 invånare och en enda skidbacke. Finlands lugnaste skidort.',
+    intro: '3 300 invånare och en skidort med 15 backar. Byns slogan är bokstavligen "In the Middle of Nowhere", och det är menat som en komplimang. Senast öppet har Majan Pubi på Ravintola Sallan Maja: fredagar 22–04, lördagar 22–02 och ibland till 04. Utanför vintern: tystnad. Den skämtsamma kampanjen "Salla 2032" för vinter-OS satte byn på kartan, men själva scenen förändrades inte. Kom inte för klubbarna.',
+    metaDescription: 'I Salla går man ut på restaurangen Sallan Maja, med karaoke och brädspel på helgerna. Kommunen har 3 300 invånare och en skidort.',
     venues: {
       'Ravintola Sallan Maja': { type: 'Restaurang + pub', note: 'Majan Pubi har karaoke och brädspel: öppet fre 22–04 och lör 22–02 (ibland till 04), 18-årsgräns från 22:00.' },
       'Salla Wilderness Park': { type: 'Dagställe', note: 'Lunch + dagcafé för besökare till parken.' },

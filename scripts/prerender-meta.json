@@ -802,51 +802,51 @@
   "/city/salla": {
     "en": {
       "title": "Salla bars & nightlife: In the middle of nowhere",
-      "description": "In the middle of nowhere. 3 300 residents and one ski slope. Finland's quietest ski resort."
+      "description": "In Salla the place for the evening is the restaurant Sallan Maja, with karaoke and board games at weekends. The municipality has 3,300 residents."
     },
     "fi": {
       "title": "Sallan baarit: Sallan Maja keskellä ei-mitään",
-      "description": "Sallassa on 3 300 asukasta ja yksi laskettelurinne, ja illan paikka on ravintola Sallan Maja: karaokea ja lautapelejä viikonloppuisin."
+      "description": "Sallassa illan paikka on ravintola Sallan Maja, jossa on karaokea ja lautapelejä viikonloppuisin. Kunnassa on 3 300 asukasta ja hiihtokeskus."
     },
     "de": {
       "title": "Bars und Nachtleben in Salla: mitten im Nirgendwo",
-      "description": "Mitten im Nirgendwo. 3 300 Einwohner und eine Skipiste. Finnlands ruhigstes Skigebiet."
+      "description": "In Salla trifft man sich abends im Restaurant Sallan Maja, am Wochenende mit Karaoke und Brettspielen. Die Gemeinde hat 3.300 Einwohner."
     },
     "ja": {
       "title": "サッラのナイトライフ：何もないど真ん中",
-      "description": "人口3,300人、スキー場はひとつ。フィンランドで最も静かなスキーリゾート。町のスローガンは文字どおり「In the Middle of Nowhere」（何もない場所のど真ん中）、しかも褒め言葉のつもりです。"
+      "description": "サッラの夜はレストランSallan Majaへ。週末はカラオケやボードゲームを楽しめます。人口3,300人のスキーリゾートの町です。"
     },
     "es": {
       "title": "Bares y vida nocturna en Salla: en medio de la nada",
-      "description": "3.300 habitantes y una pista de esquí. La estación de esquí más tranquila de Finlandia."
+      "description": "En Salla la noche está en el restaurante Sallan Maja, con karaoke y juegos de mesa los fines de semana. El municipio tiene 3300 habitantes."
     },
     "pt-BR": {
       "title": "Bares e vida noturna em Salla: no meio do nada",
-      "description": "3.300 habitantes e uma pista de esqui. A estação de esqui mais silenciosa da Finlândia."
+      "description": "Em Salla, a noite acontece no restaurante Sallan Maja, com karaokê e jogos de tabuleiro nos fins de semana. O município tem 3.300 habitantes."
     },
     "zh-CN": {
       "title": "萨拉夜生活与酒吧：位于天涯海角",
-      "description": "3,300 名居民，一条雪道。芬兰最安静的滑雪度假区。镇子的口号就是字面意义上的“In the Middle of Nowhere”（在无人之境），而且他们是把它当作夸奖来说的。"
+      "description": "在萨拉，晚上的去处是Sallan Maja餐厅，周末有卡拉OK和桌游。全市有3,300名居民和一座滑雪场。"
     },
     "ko": {
       "title": "Salla 나이트라이프: 한복판의 아무것도 없는 곳",
-      "description": "인구 3,300명, 스키 슬로프 하나. 핀란드에서 가장 조용한 스키 리조트. 마을 슬로건은 말 그대로 \"In the Middle of Nowhere\"."
+      "description": "살라의 저녁은 레스토랑 Sallan Maja에서 보냅니다. 주말에는 노래방과 보드게임을 즐길 수 있습니다. 인구는 3,300명입니다."
     },
     "fr": {
       "title": "Bars et vie nocturne à Salla : au milieu de nulle part",
-      "description": "3 300 habitants et une piste de ski. La station de ski la plus tranquille de Finlande."
+      "description": "À Salla, la soirée se passe au restaurant Sallan Maja, avec karaoké et jeux de société le week-end. La commune compte 3 300 habitants."
     },
     "it": {
       "title": "Bar e vita notturna a Salla: in mezzo al nulla",
-      "description": "3.300 abitanti e una pista da sci. La stazione sciistica più tranquilla della Finlandia."
+      "description": "A Salla la serata si passa al ristorante Sallan Maja, con karaoke e giochi da tavolo nel fine settimana. Il comune ha 3300 abitanti."
     },
     "nl": {
       "title": "Uitgaan in Salla: middenin het niets",
-      "description": "Middenin het niets. 3.300 inwoners en één skipiste. Het rustigste skiresort van Finland."
+      "description": "In Salla gaat u ’s avonds naar restaurant Sallan Maja, met karaoke en bordspellen in het weekend. De gemeente telt 3300 inwoners."
     },
     "sv": {
       "title": "Barer och nattliv i Salla: mitt ute i ingenstans",
-      "description": "Mitt ute i ingenstans. 3 300 invånare och en enda skidbacke. Finlands lugnaste skidort."
+      "description": "I Salla går man ut på restaurangen Sallan Maja, med karaoke och brädspel på helgerna. Kommunen har 3 300 invånare och en skidort."
     }
   }
 }

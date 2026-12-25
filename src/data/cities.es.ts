@@ -322,8 +322,8 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Laponia Oriental',
     blurb: 'En medio de la nada. La estación de esquí más tranquila de Finlandia.',
     pageTagline: 'En medio de la nada.',
-    intro: '3.300 habitantes y una pista de esquí. El lema del pueblo es literalmente "In the Middle of Nowhere", y lo dicen como un cumplido. El horario más tardío es el del Majan Pubi del Ravintola Sallan Maja: viernes de 22 a 04, sábados de 22 a 02 y a veces hasta las 04. Fuera del invierno: silencio. La irónica campaña "Salla 2032" de los Juegos de Invierno puso el pueblo en el mapa, pero la escena real no cambió. No venga por los clubes.',
-    metaDescription: '3.300 habitantes y una pista de esquí. La estación de esquí más tranquila de Finlandia.',
+    intro: '3.300 habitantes y una estación de esquí con 15 pistas. El lema del pueblo es literalmente "In the Middle of Nowhere", y lo dicen como un cumplido. El horario más tardío es el del Majan Pubi del Ravintola Sallan Maja: viernes de 22 a 04, sábados de 22 a 02 y a veces hasta las 04. Fuera del invierno: silencio. La irónica campaña "Salla 2032" de los Juegos de Invierno puso el pueblo en el mapa, pero la escena real no cambió. No venga por los clubes.',
+    metaDescription: 'En Salla la noche está en el restaurante Sallan Maja, con karaoke y juegos de mesa los fines de semana. El municipio tiene 3300 habitantes.',
     venues: {
       'Ravintola Sallan Maja': { type: 'Restaurante + pub', note: 'Su Majan Pubi tiene karaoke y juegos de mesa: abre viernes 22–04 y sábados 22–02 (a veces hasta las 04), solo mayores de 18 desde las 22:00.' },
       'Salla Wilderness Park': { type: 'Local de día', note: 'Almuerzo y café diurno para los visitantes del parque.' },

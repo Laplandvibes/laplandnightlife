@@ -323,8 +323,8 @@ const overlay: Record<string, CityOverlay> = {
     region: 'Oost-Lapland',
     blurb: 'Middenin het niets. Het rustigste skiresort van Finland.',
     pageTagline: 'Middenin het niets.',
-    intro: '3.300 inwoners en één skipiste. De slogan van het dorp is letterlijk "In the Middle of Nowhere", en dat is als compliment bedoeld. Het langst open is Majan Pubi van Ravintola Sallan Maja: op vrijdag 22–04, op zaterdag 22–02 en soms tot 04. Buiten de winter: stilte. De knipogende "Salla 2032"-campagne voor de Winterspelen zette het dorp op de kaart, maar de scene zelf veranderde niet. Kom niet voor de clubs.',
-    metaDescription: 'Middenin het niets. 3.300 inwoners en één skipiste. Het rustigste skiresort van Finland.',
+    intro: '3.300 inwoners en een skigebied met 15 pistes. De slogan van het dorp is letterlijk "In the Middle of Nowhere", en dat is als compliment bedoeld. Het langst open is Majan Pubi van Ravintola Sallan Maja: op vrijdag 22–04, op zaterdag 22–02 en soms tot 04. Buiten de winter: stilte. De knipogende "Salla 2032"-campagne voor de Winterspelen zette het dorp op de kaart, maar de scene zelf veranderde niet. Kom niet voor de clubs.',
+    metaDescription: 'In Salla gaat u ’s avonds naar restaurant Sallan Maja, met karaoke en bordspellen in het weekend. De gemeente telt 3300 inwoners.',
     venues: {
       'Ravintola Sallan Maja': { type: 'Restaurant + pub', note: 'Majan Pubi heeft karaoke en bordspellen: open vr 22–04 en za 22–02 (soms tot 04), vanaf 22:00 alleen 18+.' },
       'Salla Wilderness Park': { type: 'Daglocatie', note: 'Lunch + dagcafé voor bezoekers van het park.' },

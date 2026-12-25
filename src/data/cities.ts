@@ -432,8 +432,8 @@ export const CITIES: City[] = [
     blurb: 'In the middle of nowhere. Finland\'s quietest ski resort.',
     img: '/images/card/city-salla.webp',
     pageTagline: 'In the middle of nowhere.',
-    intro: '3 300 residents and one ski slope. The town\'s tagline is literally "In the Middle of Nowhere" and they mean it as a compliment. The latest hours belong to Majan Pubi at Ravintola Sallan Maja: Fridays 22–04, Saturdays 22–02 and sometimes until 04. Outside winter: silence. The tongue-in-cheek "Salla 2032" Winter Games campaign put the town on the map, but the actual scene didn\'t change. Don\'t come for clubs.',
-    metaDescription: 'In the middle of nowhere. 3 300 residents and one ski slope. Finland\'s quietest ski resort.',
+    intro: '3 300 residents and a ski resort with 15 slopes. The town\'s tagline is literally "In the Middle of Nowhere" and they mean it as a compliment. The latest hours belong to Majan Pubi at Ravintola Sallan Maja: Fridays 22–04, Saturdays 22–02 and sometimes until 04. Outside winter: silence. The tongue-in-cheek "Salla 2032" Winter Games campaign put the town on the map, but the actual scene didn\'t change. Don\'t come for clubs.',
+    metaDescription: 'In Salla the place for the evening is the restaurant Sallan Maja, with karaoke and board games at weekends. The municipality has 3,300 residents.',
     venues: [
       { name: 'Ravintola Sallan Maja', type: 'Restaurant + pub', note: 'Its Majan Pubi does karaoke and board games: open Fri 22–04 and Sat 22–02 (sometimes until 04), K-18 from 22:00.' },
       { name: 'Salla Wilderness Park', type: 'Day venue', note: 'Lunch + day-time café for park visitors.' },
