@@ -418,7 +418,10 @@ a.yo-linkki:hover { transform: translateY(-2px); border-color: #7F9CBF; }
   .yo-taulu tbody th { font-size: 17px; }
   .yo-ajat { gap: 2px 12px; }
   /* Baarin nimi pysyy yhdellä rivillä ja saa jatkua tyhjän päälle. Aika on alemmalla rivillä paikkakunnan kohdalla (malli-hinnat). */
-  .yo-taulu--nimi tbody th { width: 34%; max-width: 0; overflow: visible; white-space: nowrap; }
+  .yo-taulu--nimi { table-layout: fixed; }
+  .yo-taulu--nimi thead th:first-child { width: 31%; }
+  .yo-taulu--nimi tbody th { overflow: visible; white-space: nowrap; }
+  .yo-taulu--nimi .yo-ajat { gap: 2px 10px; }
   .yo-taulu--nimi tbody td { vertical-align: bottom; }
   .yo-taulu .yo-tyhja { white-space: normal; text-wrap: balance; }
 }
