@@ -147,7 +147,7 @@ const overlay: Record<string, CityOverlay> = {
     intro: 'Ylläs tiene dos pueblos, Ylläsjärvi y Äkäslompolo. De uno a otro se tarda unos 20 minutos en coche. En Äkäslompolo está la discoteca Pirtukellari, en el Äkäshotelli. En Ylläsjärvi puede ir por la noche a Taiga. Hay menos ambiente que en Levi, así que Ylläs le conviene si también quiere dormir.',
     venues: {
       'Pirtukellari Night Club': { type: 'Discoteca', note: 'Discoteca en el Äkäshotelli, en Äkäslompolo. Pregunte el horario en el hotel.' },
-      'Taiga Pub': { type: 'Pub', note: 'Cerveza y, algunas noches, música en vivo en Ylläsjärvi.' },
+      'Taiga Ylläs': { type: 'Pub', note: 'Cerveza y, algunas noches, música en vivo en Ylläsjärvi.' },
       'Ravintola Otso': { type: 'Restaurante y bar', note: 'Hay un restaurante en cada pueblo.' },
     },
     knowList: [

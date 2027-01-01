@@ -405,8 +405,8 @@
       "reason": "\"Ylläs Ski Resort, North\" name mismatch (dice 0.62)"
     },
     {
-      "key": "yllas/Taiga Pub & Kitchen",
-      "name": "Taiga Pub & Kitchen",
+      "key": "yllas/Taiga Ylläs",
+      "name": "Taiga Ylläs",
       "slug": "yllas",
       "type": "Pub + kitchen",
       "candidates": [

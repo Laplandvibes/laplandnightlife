@@ -1,36 +1,8 @@
-import { useLang, type Lang } from '../i18n/useLang';
+import { useLang } from '../i18n/useLang';
+import { MAINOSMERKINTA } from '../shared/mainosmerkinta';
 
-/**
- * FTC/GDPR affiliate disclosure line, localised to all 11 site languages.
- *
- * Mirrors the canonical ecosystem disclosure copy (the same wording the shared
- * Footer renders). `compact` is for an inline line next to a single ad/CTA card;
- * `full` is for footer / page-top blocks.
- *
- * Every affiliate <a> on the site already carries rel="sponsored nofollow
- * noopener"; this component is the visible companion disclosure required on
- * every page that renders a monetised link (premium_design_standard §6).
- */
-
-const DISCLOSURE: Record<Lang, string> = {
-  en: 'This page contains affiliate links. If you book or buy through them, LaplandVibes may earn a commission at no extra cost to you.',
-  fi: 'Tämä sivu sisältää kumppanilinkkejä. Jos varaat tai ostat niiden kautta, LaplandVibes voi saada provision. Sinulle se ei maksa mitään ylimääräistä.',
-  de: 'Diese Seite enthält Partner-Links. Wenn Sie darüber buchen oder kaufen, kann LaplandVibes eine Provision ohne Mehrkosten für Sie erhalten.',
-  ja: 'このページにはアフィリエイトリンクが含まれます。リンク経由で予約・購入された場合、追加費用なしでLaplandVibesに手数料が支払われることがあります。',
-  es: 'Esta página contiene enlaces de afiliación. Si reserva o compra a través de ellos, LaplandVibes puede recibir una comisión sin coste adicional para usted.',
-  'pt-BR':
-    'Esta página contém links de afiliados. Se você reservar ou comprar por meio deles, o LaplandVibes pode receber comissão sem custo adicional para você.',
-  'zh-CN':
-    '本页面包含联盟链接。如果您通过这些链接预订或购买，LaplandVibes 可能会获得佣金，您无需支付额外费用。',
-  ko: '이 페이지에는 제휴 링크가 포함되어 있습니다. 이 링크를 통해 예약하거나 구매하시면 귀하에게 추가 비용이 발생하지 않으며, LaplandVibes가 수수료를 받습니다.',
-  fr: "Cette page contient des liens d'affiliation. Si vous réservez ou achetez via ces liens, LaplandVibes peut percevoir une commission sans coût supplémentaire pour vous.",
-  it: 'Questa pagina contiene link di affiliazione. Se prenota o acquista tramite essi, LaplandVibes può ricevere una commissione senza costi aggiuntivi per Lei.',
-  nl: 'Deze pagina bevat affiliate-links. Als u hierdoor boekt of koopt, kan LaplandVibes een commissie ontvangen zonder extra kosten voor u.',
-  sv: 'Den här sidan innehåller affiliate-länkar. Om du bokar eller köper via dem kan LaplandVibes få en provision utan extra kostnad för dig.',
-};
-
-/** Kumppanilinkeistä kertova lause sivun lopussa (SAANNOT 63) tai mainoksen alla. */
+/** Lyhyt merkintä mainoslinkeistä sivun lopussa (SAANNOT 63 ja 144). Palkkio selitetään käyttöehdoissa. */
 export default function AffiliateDisclosure({ className = '' }: { className?: string }) {
   const lang = useLang();
-  return <p role="note" className={`text-[14px] leading-relaxed text-[#334155] ${className}`}>{DISCLOSURE[lang]}</p>;
+  return <p role="note" className={`text-[14px] leading-relaxed text-[#334155] ${className}`}>{MAINOSMERKINTA[lang].sivulla}</p>;
 }

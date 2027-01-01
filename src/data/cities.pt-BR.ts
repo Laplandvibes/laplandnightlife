@@ -148,7 +148,7 @@ const overlay: Record<string, CityOverlay> = {
     intro: 'Ylläs tem dois vilarejos, Äkäslompolo e Ylläsjärvi. De carro, são cerca de 20 minutos entre eles. Em Äkäslompolo fica a balada Pirtukellari, no Äkäshotelli. Em Ylläsjärvi, à noite, você pode ir ao Taiga. Há menos movimento que em Levi, então Ylläs é uma boa escolha se você também quer dormir.',
     venues: {
       'Pirtukellari Night Club': { type: 'Balada', note: 'Balada no Äkäshotelli, em Äkäslompolo. Pergunte o horário no hotel.' },
-      'Taiga Pub': { type: 'Pub', note: 'Cerveja e, em algumas noites, música ao vivo em Ylläsjärvi.' },
+      'Taiga Ylläs': { type: 'Pub', note: 'Cerveja e, em algumas noites, música ao vivo em Ylläsjärvi.' },
       'Ravintola Otso': { type: 'Restaurante e bar', note: 'Há um restaurante em cada um dos dois vilarejos.' },
     },
     knowList: [

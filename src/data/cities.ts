@@ -254,7 +254,7 @@ export const CITIES: City[] = [
     intro: 'Ylläs has two villages, Äkäslompolo and Ylläsjärvi. The drive between them takes about 20 minutes. Äkäslompolo has the Pirtukellari nightclub in Äkäshotelli. In Ylläsjärvi you can spend the evening at Taiga. There is less going on than in Levi, so Ylläs suits you if you also want to sleep.',
     venues: [
       { name: 'Pirtukellari Night Club', type: 'Nightclub', note: 'A nightclub in Äkäshotelli in Äkäslompolo. Ask the hotel about opening hours.' },
-      { name: 'Taiga Pub', type: 'Pub', note: 'Beer and live music on some nights in Ylläsjärvi.' },
+      { name: 'Taiga Ylläs', type: 'Pub', note: 'Beer and live music on some nights in Ylläsjärvi.' },
       { name: 'Ravintola Otso', type: 'Restaurant and bar', note: 'There is one in both villages.' },
     ],
     knowList: [

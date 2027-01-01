@@ -155,7 +155,7 @@ const overlay: Record<string, CityOverlay> = {
     intro: 'ユッラスには、アカスロンポロとユッラスヤルヴィという2つの村があります。村の間は車で約20分です。アカスロンポロのÄkäshotelliには、ナイトクラブのPirtukellariがあります。ユッラスヤルヴィでは、Taigaで夜を過ごせます。レヴィほどにぎやかではないので、睡眠もとりたい方にはユッラスが合います。',
     venues: {
       'Pirtukellari Night Club': { type: 'ナイトクラブ', note: 'アカスロンポロのÄkäshotelliにあるナイトクラブです。営業時間はホテルに聞いてください。' },
-      'Taiga Pub': { type: 'パブ', note: 'ユッラスヤルヴィでビールを出しています。生演奏のある夜もあります。' },
+      'Taiga Ylläs': { type: 'パブ', note: 'ユッラスヤルヴィでビールを出しています。生演奏のある夜もあります。' },
       'Ravintola Otso': { type: 'レストラン&バー', note: 'どちらの村にもあるレストランです。' },
     },
     knowList: [

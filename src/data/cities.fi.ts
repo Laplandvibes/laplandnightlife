@@ -148,7 +148,7 @@ const overlay: Record<string, CityOverlay> = {
     intro: 'Ylläksellä on kaksi kylää, Äkäslompolo ja Ylläsjärvi. Niiden välillä ajaa noin 20 minuuttia. Äkäslompolossa on yökerho Pirtukellari Äkäshotellissa. Ylläsjärvellä illan voi viettää Taigassa. Menoa on vähemmän kuin Levillä, joten Ylläs sopii sinulle, jos haluat myös nukkua.',
     venues: {
       'Pirtukellari Night Club': { type: 'Yökerho', note: 'Yökerho Äkäshotellissa Äkäslompolossa. Kysy aukiolo hotellista.' },
-      'Taiga Pub': { type: 'Pubi', note: 'Olutta ja joinain iltoina livemusiikkia Ylläsjärvellä.' },
+      'Taiga Ylläs': { type: 'Pubi', note: 'Olutta ja joinain iltoina livemusiikkia Ylläsjärvellä.' },
       'Ravintola Otso': { type: 'Ravintola ja baari', note: 'Ravintola on kummassakin kylässä.' },
     },
     knowList: [

@@ -155,7 +155,7 @@ const overlay: Record<string, CityOverlay> = {
     intro: '于拉斯有两个村子，阿卡斯隆波洛和于拉斯耶尔维。两村之间开车约 20 分钟。阿卡斯隆波洛的 Äkäshotelli 里有 Pirtukellari 夜店。在于拉斯耶尔维，晚上可以去 Taiga。这里不如莱维热闹，如果您也想好好睡觉，于拉斯很合适。',
     venues: {
       'Pirtukellari Night Club': { type: '夜店', note: '阿卡斯隆波洛 Äkäshotelli 里的夜店。营业时间请询问酒店。' },
-      'Taiga Pub': { type: '酒馆', note: '在于拉斯耶尔维，供应啤酒，有些晚上有现场音乐。' },
+      'Taiga Ylläs': { type: '酒馆', note: '在于拉斯耶尔维，供应啤酒，有些晚上有现场音乐。' },
       'Ravintola Otso': { type: '餐厅兼酒吧', note: '两个村子都有这家餐厅。' },
     },
     knowList: [

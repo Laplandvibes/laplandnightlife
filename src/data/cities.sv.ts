@@ -149,7 +149,7 @@ const overlay: Record<string, CityOverlay> = {
     intro: 'Ylläs har två byar, Äkäslompolo och Ylläsjärvi. Det tar ungefär 20 minuter att köra mellan dem. I Äkäslompolo ligger nattklubben Pirtukellari i Äkäshotelli. I Ylläsjärvi kan du tillbringa kvällen på Taiga. Det händer mindre än i Levi, så Ylläs passar dig som också vill sova.',
     venues: {
       'Pirtukellari Night Club': { type: 'Nattklubb', note: 'Nattklubb i Äkäshotelli i Äkäslompolo. Fråga hotellet om öppettiderna.' },
-      'Taiga Pub': { type: 'Pub', note: 'Öl och vissa kvällar livemusik i Ylläsjärvi.' },
+      'Taiga Ylläs': { type: 'Pub', note: 'Öl och vissa kvällar livemusik i Ylläsjärvi.' },
       'Ravintola Otso': { type: 'Restaurang och bar', note: 'Restaurangen finns i båda byarna.' },
     },
     knowList: [

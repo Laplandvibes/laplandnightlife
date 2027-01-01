@@ -155,7 +155,7 @@ const overlay: Record<string, CityOverlay> = {
     intro: '윌래스에는 애캐슬롬폴로와 윌래스야르비, 두 마을이 있습니다. 두 마을 사이는 차로 약 20분입니다. 애캐슬롬폴로의 Äkäshotelli에는 나이트클럽 Pirtukellari가 있습니다. 윌래스야르비에서는 Taiga에서 저녁을 보낼 수 있습니다. 레비보다 덜 북적이니 잠도 자고 싶다면 윌래스가 잘 맞습니다.',
     venues: {
       'Pirtukellari Night Club': { type: '나이트클럽', note: '애캐슬롬폴로의 Äkäshotelli에 있는 나이트클럽입니다. 영업시간은 호텔에 물어보세요.' },
-      'Taiga Pub': { type: '펍', note: '윌래스야르비에서 맥주를 팔며, 저녁에 라이브 음악이 있는 날도 있습니다.' },
+      'Taiga Ylläs': { type: '펍', note: '윌래스야르비에서 맥주를 팔며, 저녁에 라이브 음악이 있는 날도 있습니다.' },
       'Ravintola Otso': { type: '레스토랑 겸 바', note: '이 레스토랑은 두 마을에 모두 있습니다.' },
     },
     knowList: [
