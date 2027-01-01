@@ -1,12 +1,12 @@
 import { Star } from 'lucide-react';
 import type { Lang } from '../i18n/useLang';
-import ratings from '../data/generated/venue-ratings.json';
+import { useArviot, type ArvioRivi } from '../lib/arviot';
 
 /**
  * Googlen arvio paikkakortilla.
  *
  * Vesa 8.9.2026: *"google arvioita paikoista ei ole tuotu tänne"*. Data tulee
- * `scripts/sync_venue_ratings.mjs`:stä (Places API New, searchText), ei käsin.
+ * sovelluksen viikkotiedoista (src/lib/arviot.ts), ei käsin.
  *
  * 🔴 **Ei chippiä ilman osumaa.** 12 paikkaa 44:stä jäi ilman arviota, koska
  * Google palautti eri yrityksen (Kaarlenholvi → "Jumpru Pub") tai koko
@@ -18,18 +18,6 @@ import ratings from '../data/generated/venue-ratings.json';
  * 7.9.: pilleri sisempään spaniin ja `<a>`:lle läpinäkyvä `p-2.5`, jolloin
  * ankkuri yltää iOS:n HIG-minimiin ilman että kortin ilme muuttuu.
  */
-
-type Row = {
-  name: string;
-  citySlug?: string;
-  matched: boolean;
-  rating?: number;
-  reviewCount?: number;
-  mapsUri?: string | null;
-  businessStatus?: string | null;
-};
-
-const ROWS = ratings as Row[];
 
 /** Lang → BCP-47, jotta luvut muotoutuvat lukijan tavalla (2 394 / 2.394 / 2,394). */
 const TAG: Record<Lang, string> = {
@@ -53,8 +41,8 @@ const LABEL: Record<Lang, (r: string, n: string) => string> = {
   sv: (r, n) => `${r} stjärnor från ${n} Google-recensioner`,
 };
 
-export function findRating(name: string, citySlug?: string) {
-  const row = ROWS.find(
+function findRating(rivit: ArvioRivi[], name: string, citySlug?: string) {
+  const row = rivit.find(
     (r) => r.name === name && (!citySlug || !r.citySlug || r.citySlug === citySlug)
   );
   return row?.matched && typeof row.rating === 'number' ? row : null;
@@ -69,7 +57,7 @@ export default function VenueRating({
   citySlug?: string;
   lang: Lang;
 }) {
-  const row = findRating(name, citySlug);
+  const row = findRating(useArviot(), name, citySlug);
   if (!row) return null;
 
   const tag = TAG[lang];
