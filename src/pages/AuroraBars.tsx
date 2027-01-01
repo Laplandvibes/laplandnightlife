@@ -4,7 +4,7 @@ import GygWidget from '../components/GygWidget';
 import Kuva from '../components/Kuva';
 import PageHero from '../components/PageHero';
 import PageSeo, { articleSchema, pillarBreadcrumb } from '../components/PageSeo';
-import { Kehotus, Tietokortit } from '../components/Tietokortit';
+import { Kehotus, KuvaJaTiedot } from '../components/Tietokortit';
 import { Nuoli, OsionOtsikko, taustat } from '../components/evOsat';
 import { IMG } from '../data/images';
 import { useLang, useLocalePath } from '../i18n/useLang';
@@ -64,7 +64,7 @@ export default function AuroraBars() {
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
           <OsionOtsikko otsikko={h2.ilta} />
-          <Tietokortit rivit={ilta} palstat={4} />
+          <KuvaJaTiedot rivit={ilta} kuva={IMG.mannyt} />
         </div>
       </section>
 

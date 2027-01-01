@@ -321,9 +321,7 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 .yo-tila--auki { color: #04633F; }
 .yo-tiedot .yo-tila--pyha { display: block; font-size: 15px; font-weight: 650; color: #7A4B00; }
 .yo-kortti h3 { padding: 6px 18px 0; font-size: 22px; font-weight: 750; line-height: 1.18; letter-spacing: -.02em; }
-.yo-arvio { display: flex; align-items: center; gap: 7px; padding: 6px 18px 0; font-size: 15.5px; color: #334155; }
-.yo-arvio b { font-weight: 750; color: #0F172A; }
-.yo-arvio svg { width: 17px; height: 17px; flex: none; color: #C2410C; }
+.yo-kortti .ev-arvosana-rivi { padding: 5px 18px 0; }
 .yo-kortti > p { padding: 9px 18px 0; font-size: 16px; line-height: 1.52; color: #0F172A; text-wrap: pretty; }
 .yo-tiedot { display: grid; gap: 0; margin: 14px 18px 0; border-top: 1px solid #DBE6F2; }
 .yo-tiedot > div { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 12px; padding: 9px 0; border-bottom: 1px solid #DBE6F2; font-size: 15.5px; line-height: 1.4; }
@@ -407,7 +405,7 @@ a.yo-linkki:hover { transform: translateY(-2px); border-color: #7F9CBF; }
 .yo-taulu .yo-nimirivi { white-space: nowrap; }
 .yo-ala { display: block; margin-top: 1px; font-size: 15px; font-weight: 500; color: #334155; }
 .yo-taulu .yo-puhelin { display: none; }
-.yo-taulu tbody .yo-klo { font-weight: 740; font-variant-numeric: tabular-nums; color: #002F6C; }
+.yo-taulu tbody .yo-klo { font-weight: 740; color: #002F6C; }
 /* Jokainen päivä tai päiväväli on omalla rivillään (sääntö 114): päivät vasemmalla, aika oikealla. */
 .yo-ajat { display: inline-grid; grid-template-columns: auto auto; gap: 2px 18px; text-align: right; }
 .yo-ajat > span { font-weight: 500; text-align: left; color: #334155; }
@@ -419,6 +417,23 @@ a.yo-linkki:hover { transform: translateY(-2px); border-color: #7F9CBF; }
   .yo-taulu .yo-puhelin { display: block; }
   .yo-taulu tbody th { font-size: 17px; }
   .yo-ajat { gap: 2px 12px; }
+  /* Baarin nimi pysyy yhdellä rivillä ja saa jatkua tyhjän päälle. Aika on alemmalla rivillä paikkakunnan kohdalla (malli-hinnat). */
+  .yo-taulu--nimi tbody th { width: 34%; max-width: 0; overflow: visible; white-space: nowrap; }
+  .yo-taulu--nimi tbody td { vertical-align: bottom; }
+}
+
+/* ── Kuva ja tiedot samassa kortissa ── */
+.yo-kuvatiedot { display: grid; overflow: hidden; border: 1px solid var(--ev-reunaviiva); border-radius: 22px; background: #fff; box-shadow: var(--ev-varjo); }
+.yo-kuvatiedot-kuva { position: relative; min-height: 190px; background: #C9D8E8; }
+.yo-kuvatiedot-kuva img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.yo-kuvatiedot dl { padding: 6px 20px; margin: 0; }
+.yo-kuvatiedot dl > div { padding: 15px 0; }
+.yo-kuvatiedot dl > div + div { border-top: 1px solid #DBE6F2; }
+.yo-kuvatiedot dt { font-size: 18.5px; font-weight: 730; line-height: 1.28; letter-spacing: -.014em; color: #0F172A; }
+.yo-kuvatiedot dd { margin: 4px 0 0; font-size: 16.5px; line-height: 1.52; color: #0F172A; text-wrap: pretty; }
+@media (min-width: 1024px) {
+  .yo-kuvatiedot { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+  .yo-kuvatiedot dl { padding: 14px 36px; }
 }
 
 /* ── Leipäteksti paneelissa ── */

@@ -432,6 +432,10 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     author: "Francesco Ungaro", license: "Pexels", licenseUrl: "https://www.pexels.com/license/", sourceUrl: "https://www.pexels.com/photo/6939342/", title: "Pexels 6939342",
     alt: "A reindeer in a snowy forest", taken: "", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
   },
+  "/images/retki/salmiakki.webp": {
+    author: "Marcin Floryan", license: "CC BY-SA 2.5", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.5/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Swedish_salty_liquorice.jpg", title: "Swedish salty liquorice.jpg",
+    alt: "Black salty liquorice candies dusted with white ammonium chloride", taken: "", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
+  },
 };
 
 /** Polku ilman `?v=`-versiota ja origin-etuliitettä (version-images.mjs lisää version distissä). */

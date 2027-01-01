@@ -2,6 +2,7 @@ import { illanTila, karttalinkki, onAukiNyt, paikanOsoite, paikanRivi, vali, typ
 import { useLang, type Lang } from '../i18n/useLang';
 import { kielikoodi, useUudet } from '../locales/uusi';
 import { PAIKKAKUVAT } from '../data/images';
+import Arvosana from './Arvosana';
 import Kuva from './Kuva';
 import { Nuoli } from './evOsat';
 
@@ -19,6 +20,22 @@ const LABEL: Record<Lang, (r: string, n: string) => string> = {
   it: (r, n) => `${r} stelle su ${n} recensioni Google`,
   nl: (r, n) => `${r} sterren uit ${n} Google-reviews`,
   sv: (r, n) => `${r} stjärnor från ${n} Google-recensioner`,
+};
+
+/** Kortissa näkyvä määrä ja lähde, samat sanat kuin laplandbars.comissa. */
+const MAARA: Record<Lang, (n: string) => string> = {
+  en: (n) => `${n} reviews on Google`,
+  fi: (n) => `${n} arvostelua Googlessa`,
+  de: (n) => `${n} Google-Bewertungen`,
+  ja: (n) => `Googleのクチコミ${n}件`,
+  es: (n) => `${n} reseñas en Google`,
+  'pt-BR': (n) => `${n} avaliações no Google`,
+  'zh-CN': (n) => `${n} 条 Google 评价`,
+  ko: (n) => `Google 리뷰 ${n}개`,
+  fr: (n) => `${n} avis sur Google`,
+  it: (n) => `${n} recensioni su Google`,
+  nl: (n) => `${n} Google-reviews`,
+  sv: (n) => `${n} Google-recensioner`,
 };
 
 /**
@@ -56,10 +73,7 @@ export default function Paikkakortti({ slug, paikka, kuva, nyt }: {
       </div>
       <h3>{paikka.name}</h3>
       {rivi?.r && rivi.rc ? (
-        <p className="yo-arvio" aria-label={LABEL[lang](luku(rivi.r, 1), luku(rivi.rc))}>
-          <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z" /></svg>
-          <b aria-hidden="true">{luku(rivi.r, 1)}</b><span aria-hidden="true">({luku(rivi.rc)})</span>
-        </p>
+        <Arvosana arvo={luku(rivi.r, 1)} maara={MAARA[lang](luku(rivi.rc))} href={kartta.haku ? null : kartta.href} nimi={LABEL[lang](luku(rivi.r, 1), luku(rivi.rc))} />
       ) : null}
       <p>{paikka.note}</p>
       {(aika || osoite) && (

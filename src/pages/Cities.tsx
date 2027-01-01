@@ -55,7 +55,7 @@ export default function Cities() {
                   <th scope="col">{COPY[lang].nightclubs.tCity}</th>
                   <th scope="col" className="yo-levea">{nimikkeet[KAUSI]}</th>
                   <th scope="col" className="yo-levea">{nimikkeet[LENTOASEMA]}</th>
-                  <th scope="col" className="text-right">{COPY[lang].nightclubs.tOpen}</th>
+                  <th scope="col" className="yo-oikea">{COPY[lang].nightclubs.tOpen}</th>
                 </tr>
               </thead>
               <tbody>
@@ -70,8 +70,8 @@ export default function Cities() {
                       <td className="yo-levea">{kausi}</td>
                       <td className="yo-levea">{pilkuin(tiedot[LENTOASEMA].value, lang)}</td>
                       {baari
-                        ? <td className="text-right"><b className="yo-klo whitespace-nowrap">{paivat && <span className="font-medium text-[#334155]">{paivat} </span>}{kello(baari.min, lang, true)}</b><span className="yo-ala">{baari.nimi}</span></td>
-                        : <td className="yo-tyhja text-right">{uudet.tarkistaPaikasta}</td>}
+                        ? <td className="yo-oikea"><b className="yo-klo">{paivat && <span className="font-medium text-[#334155]">{paivat} </span>}{kello(baari.min, lang, true)}</b><span className="yo-ala">{baari.nimi}</span></td>
+                        : <td className="yo-oikea yo-tyhja">{uudet.tarkistaPaikasta}</td>}
                     </tr>
                   );
                 })}

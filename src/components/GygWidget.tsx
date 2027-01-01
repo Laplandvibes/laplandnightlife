@@ -143,7 +143,7 @@ export default function GygWidget({
       ) : (
         <>
           {lista}
-          <div className={lista ? 'mt-5' : ''}>{kaikki(`${sidBase}_fallback`)}</div>
+          <div className={lista ? 'mt-5' : ''}>{kaikki(`${sidBase}_${lista ? 'see_all' : 'fallback'}`)}</div>
         </>
       )}
     </div>

@@ -3,7 +3,7 @@ import { IMG } from '../data/images';
 import LinkkiRivit from '../components/LinkkiRivit';
 import PageHero from '../components/PageHero';
 import PageSeo from '../components/PageSeo';
-import { Tietokortit } from '../components/Tietokortit';
+import { KuvaJaTiedot } from '../components/Tietokortit';
 import { OsionOtsikko, taustat } from '../components/evOsat';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { ilmanNuolta } from '../lib/teksti';
@@ -34,7 +34,7 @@ export default function Tips() {
                 { h: c.t3H, p: c.t3Body, to: to('/city/rovaniemi'), kuva: IMG.baarikyltit },
                 { h: c.t4H, p: c.t4Body, to: to('/city/rovaniemi'), kuva: IMG.koskikatu },
                 { h: c.t5H, p: c.t5Body, kuva: IMG.leviIlta },
-                { h: c.t6H, p: c.t6Body },
+                { h: c.t6H, p: c.t6Body, kuva: IMG.salmiakki },
                 { h: c.t7H, p: c.t7Body, to: to('/events'), kuva: IMG.eventRukaFis },
               ]}
             />
@@ -45,8 +45,8 @@ export default function Tips() {
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
           <OsionOtsikko otsikko={h2.lait} />
-          <Tietokortit
-            palstat={4}
+          <KuvaJaTiedot
+            kuva={IMG.pubScene}
             rivit={[
               { h: c.r1H, p: c.r1Body },
               { h: c.r2H, p: c.r2Body },

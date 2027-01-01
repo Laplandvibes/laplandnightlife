@@ -23,6 +23,16 @@ export function Tietokortit({ rivit, palstat = 2, otsikko: Otsikko = 'h3' }: { r
   );
 }
 
+/** Lyhyet tiedot yhdessä kortissa: valokuva vasemmalla, otsikot ja lauseet riveinä oikealla. Puhelimella kuva on ylhäällä. */
+export function KuvaJaTiedot({ rivit, kuva }: { rivit: { h: string; p: string }[]; kuva: string }) {
+  return (
+    <div className="yo-kuvatiedot">
+      <div className="yo-kuvatiedot-kuva"><Kuva src={kuva} sizes="(min-width: 1024px) 620px, 100vw" /></div>
+      <dl>{rivit.map((r) => <div key={r.h}><dt>{r.h}</dt><dd>{r.p}</dd></div>)}</dl>
+    </div>
+  );
+}
+
 /** Sivun viimeinen kehotus: otsikko, lause ja nappi samalla rivillä. */
 export function Kehotus({ otsikko, teksti, children }: { otsikko?: string; teksti: ReactNode; children: ReactNode }) {
   return (

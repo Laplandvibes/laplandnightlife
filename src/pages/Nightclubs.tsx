@@ -78,16 +78,16 @@ export default function Nightclubs() {
         <div className="ev-sisus">
           <OsionOtsikko otsikko={h2.luettelo} />
           <div className="yo-taulukortti">
-            <table className="yo-taulu">
+            <table className="yo-taulu yo-taulu--nimi">
               <thead><tr><th scope="col">{c.tVenue}</th><th scope="col" className="yo-levea">{c.tCity}</th><th scope="col" className="yo-oikea">{c.tOpen}</th></tr></thead>
               <tbody>
                 {rivit.map((v) => (
                   <tr key={v.nimi}>
-                    <th scope="row">{v.nimi}<Link to={to(`/city/${v.slug}`)} className="yo-ala yo-puhelin">{v.kaupunki}</Link></th>
+                    <th scope="row"><span>{v.nimi}</span><Link to={to(`/city/${v.slug}`)} className="yo-ala yo-puhelin">{v.kaupunki}</Link></th>
                     <td className="yo-levea"><Link to={to(`/city/${v.slug}`)}>{v.kaupunki}</Link></td>
                     {v.ajat.length > 0
                       ? <td className="yo-oikea"><span className="yo-ajat">{v.ajat.map((r) => <Fragment key={r.paivat}><span>{r.paivat}</span><b className="yo-klo">{r.aika}</b></Fragment>)}</span></td>
-                      : <td className="yo-tyhja text-right">{v.nimi === 'Hullu Poro Areena' ? uudet.keikkailtoina : uudet.tarkistaPaikasta}</td>}
+                      : <td className="yo-oikea yo-tyhja">{v.nimi === 'Hullu Poro Areena' ? uudet.keikkailtoina : uudet.tarkistaPaikasta}</td>}
                   </tr>
                 ))}
               </tbody>

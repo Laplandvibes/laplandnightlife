@@ -48,6 +48,7 @@ export const IMG = {
   husky: '/images/retki/husky.webp',
   illallinen: '/images/retki/illallinen.webp',
   lohi: '/images/retki/lohi.webp',
+  salmiakki: '/images/retki/salmiakki.webp',
   iglukyla: '/images/retki/iglukyla.webp',
   luosto: '/images/retki/luosto.webp',
   lumihotelli: '/images/retki/lumihotelli.webp',
