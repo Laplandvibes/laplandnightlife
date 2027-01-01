@@ -352,6 +352,16 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
   .yo-kortit--7 > :nth-child(n + 5) { grid-column: span 4; }
 }
 
+/* Vierekkäisissä korteissa tiedot ovat kortin alareunassa, joten osoite on jokaisessa samalla korkeudella. */
+@media (min-width: 700px) {
+  .yo-kortti > p:has(+ .yo-tiedot) { padding-bottom: 14px; }
+  .yo-kortti > .yo-tiedot { margin-top: auto; }
+  .yo-tiedot + .yo-kortti-nappi { margin-top: 0; }
+}
+/* Kapeassa kortissa nimi on arvon yläpuolella, joten talon numero ja kellonaika eivät putoa omalle rivilleen. */
+.yo-kortti { container-type: inline-size; }
+@container (max-width: 320px) { .yo-tiedot > div { grid-template-columns: minmax(0, 1fr); gap: 1px; } }
+
 /* ── Tieto ja retket rinnakkain ── */
 .yo-jako { display: grid; gap: 20px; align-items: stretch; }
 @media (min-width: 1024px) { .yo-jako { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
