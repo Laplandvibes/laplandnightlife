@@ -45,7 +45,7 @@ export default function Photography() {
             rivit={[
               { h: c.pv1H, yla: pilkuin(c.pv1City, lang), p: c.pv1Shot, kuva: IMG.iglukyla },
               { h: c.pv2H, yla: pilkuin(c.pv2City, lang), p: c.pv2Shot, kuva: IMG.primeFilm },
-              { h: c.pv3H, yla: pilkuin(c.pv3City, lang), p: c.pv3Shot, kuva: IMG.kemiSampo },
+              { h: c.pv3H, yla: pilkuin(c.pv3City, lang), p: c.pv3Shot, kuva: IMG.kemiMerijaa },
               { h: c.pv4H, yla: pilkuin(c.pv4City, lang), p: c.pv4Shot, kuva: IMG.koskikatu },
               { h: c.pv5H, yla: pilkuin(c.pv5City, lang), p: c.pv5Shot, kuva: PAIKKAKUVAT['levi|Hullu Poro Areena'] },
               { h: c.pv6H, yla: pilkuin(c.pv6City, lang), p: c.pv6Shot, kuva: '/images/card/city-oulu.webp' },

@@ -36,7 +36,7 @@ export const IMG = {
   taksi: '/images/ilta/rovaniemi-taksi.webp',
   leviIlta: '/images/ilta/levi-ilta.webp',
   koskikatu: '/images/hero/koskikatu-night.webp',
-  kemiSampo: '/images/ilta/kemi-sampo.webp',
+  kemiMerijaa: '/images/ilta/kemi-merijaa.webp',
   auroraLevi: '/images/retki/aurora-levi.webp',
   auroraJarvi: '/images/retki/aurora-jarvi.webp',
   auroraKuuset: '/images/retki/aurora-kuuset.webp',
@@ -89,9 +89,17 @@ export const IMG = {
   summerTunturi: '/images/ilta/tunturi-ilta.webp',
 };
 
-/** Baarien omat kuvat paikkakuntasivun korteissa (samat kuin laplandbars.comissa, tekijät data/photoCredits.ts). */
+/**
+ * Baarien kuvat paikkakuntasivun korteissa (kolme ensimmäistä samat kuin laplandbars.comissa, tekijät data/photoCredits.ts).
+ * Kuvat näkyvät vain, kun paikkakunnan jokaisella baarilla on kuva (CityPage), joten yksi kortti ei jää kuvattomaksi.
+ * Panorama Sky Barin kuva on näkymä Levin tunturista kylään, ei baarista.
+ */
 export const PAIKKAKUVAT: Record<string, string> = {
   'levi|Hullu Poro Areena': '/images/venues/hullu-poro-areena.webp',
   'levi|Ihku': '/images/venues/bar-ihku.webp',
   "levi|V'inkkari": '/images/venues/v-inkkari.webp',
+  'levi|Panorama Sky Bar': '/images/ilta/levi-kyla-ylhaalta.webp',
 };
+
+/** object-position, kun keskirajaus leikkaisi aiheen. */
+export const PAIKKAKUVAN_KOHTA: Record<string, string> = { 'levi|Panorama Sky Bar': '50% 88%' };

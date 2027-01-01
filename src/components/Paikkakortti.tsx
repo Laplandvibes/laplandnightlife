@@ -1,7 +1,7 @@
 import { illanTila, karttalinkki, onAukiNyt, paikanOsoite, paikanRivi, vali, type Tilannekuva } from '../lib/aukiolot';
 import { useLang, type Lang } from '../i18n/useLang';
 import { kielikoodi, useUudet } from '../locales/uusi';
-import { PAIKKAKUVAT } from '../data/images';
+import { PAIKKAKUVAN_KOHTA, PAIKKAKUVAT } from '../data/images';
 import Arvosana from './Arvosana';
 import Kuva from './Kuva';
 import { Nuoli } from './evOsat';
@@ -43,11 +43,13 @@ const MAARA: Record<Lang, (n: string) => string> = {
  * Aukiolo ja arvio näkyvät vain, kun paikka on tunnistettu varmasti tai aika on sen omalta sivulta. Muista ei väitetä mitään.
  * Juhlapyhänä auki-merkkiä ei näytetä, ellei paikka ole ilmoittanut aikaa juuri sille päivälle.
  */
-export default function Paikkakortti({ slug, paikka, kuva, nyt }: {
+export default function Paikkakortti({ slug, paikka, kuva, nyt, kuvat }: {
   slug: string;
   paikka: { name: string; type: string; note: string };
   kuva: Tilannekuva;
   nyt: Date;
+  /** Näytetäänkö valokuva: vain, kun jokaisella saman paikkakunnan baarilla on kuva. */
+  kuvat: boolean;
 }) {
   const lang = useLang();
   const t = useUudet();
@@ -55,7 +57,8 @@ export default function Paikkakortti({ slug, paikka, kuva, nyt }: {
   const tila = illanTila(slug, paikka.name, kuva, nyt);
   const osoite = paikanOsoite(slug, paikka.name);
   const kartta = karttalinkki(slug, paikka.name);
-  const valokuva = PAIKKAKUVAT[`${slug}|${paikka.name}`];
+  const avain = `${slug}|${paikka.name}`;
+  const valokuva = kuvat ? PAIKKAKUVAT[avain] : undefined;
   const luku = (n: number, desimaalit = 0) => n.toLocaleString(kielikoodi(lang), { minimumFractionDigits: desimaalit, maximumFractionDigits: desimaalit });
   const ajat = tila?.jaksot.map((j) => vali(j, lang)).join(', ');
 
@@ -66,7 +69,7 @@ export default function Paikkakortti({ slug, paikka, kuva, nyt }: {
 
   return (
     <article className={valokuva ? 'yo-kortti yo-kortti--kuva' : 'yo-kortti'}>
-      {valokuva && <div className="yo-kortti-kuva"><Kuva src={valokuva} sizes="(min-width: 1200px) 470px, (min-width: 700px) 50vw, 100vw" /></div>}
+      {valokuva && <div className="yo-kortti-kuva"><Kuva src={valokuva} kohta={PAIKKAKUVAN_KOHTA[avain]} sizes="(min-width: 1200px) 470px, (min-width: 700px) 50vw, 100vw" /></div>}
       <div className="yo-kortti-yla">
         <span>{paikka.type}</span>
         {onAukiNyt(tila, nyt) && <span className="yo-tila yo-tila--auki">{t.aukiNyt}</span>}

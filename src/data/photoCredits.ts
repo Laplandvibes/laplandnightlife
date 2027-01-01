@@ -333,6 +333,20 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     taken: "2005-03-12 13:45", changes: "Rajattu jakokortin muotoon (1704×599). sha1 3245de5f98f1483f22f0c6db96c2a624c8d00270.", fetched: '2026-12-25', cost: '0 €',
     pictured: { en: 'Share image, cropped', fi: 'Jakokuva, rajattu', sv: 'Delningsbild, beskuren', de: 'Vorschaubild, zugeschnitten', es: 'Imagen para compartir, recortada', fr: 'Image de partage, recadrée', it: 'Immagine di condivisione, ritagliata', nl: 'Deelafbeelding, bijgesneden', 'pt-BR': 'Imagem de compartilhamento, recortada', ja: '共有用画像、トリミング済み', ko: '공유용 이미지, 잘라냄', 'zh-CN': '分享图，已裁剪' },
   },
+  // Panorama Sky Barin kortti: näkymä samalta tunturilta, ei baarin sisältä. Sama kuvaaja kuvasi Hotel Levi Panoraman neljä minuuttia aiemmin.
+  "/images/ilta/levi-kyla-ylhaalta.webp": {
+    author: "DanielMichaelPerry", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Sirkka_from_Levi,_Finland.jpg", title: "Sirkka from Levi, Finland.jpg",
+    alt: "Levi village from the fell at dusk in January, lights in the houses and a lit ski slope",
+    taken: "2023-01-13 15:08:23", changes: "Pienennetty 4032×3024 → 1600×1200; ei rajausta, ei muita muutoksia. sha1 703dca8adafbbeba2f9e0687f7094d105fd85842.", fetched: '2027-01-01', cost: '0 €',
+  },
+  // Kemin jääbaarin kortit: yleinen talvikuva Kemin edustalta, koska jääbaarista ei ole vapaata kuvaa.
+  "/images/ilta/kemi-merijaa.webp": {
+    author: "Eduard47", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:2017-03-23_Touristen_im_Eis_warten_auf_Eisbrecher_SAMPO.jpg", title: "2017-03-23 Touristen im Eis warten auf Eisbrecher SAMPO.jpg",
+    alt: "Snowmobiles and three people on the sea ice off Kemi in March",
+    taken: "2017-03-23 17:17:02", changes: "Pienennetty 4752×3168 → 1600×1067; ei rajausta, ei muita muutoksia. sha1 38b0481244ee29810978bb3948fe5fe045cbbf93.", fetched: '2027-01-01', cost: '0 €',
+  },
   "/images/ilta/salla-keselmajarvi.webp": {
     author: "MKFI", license: "Public domain", licenseUrl: "",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Keselm%C3%A4j%C3%A4rvi.JPG", title: "Keselmäjärvi.JPG",

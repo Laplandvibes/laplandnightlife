@@ -150,10 +150,17 @@ export default function CityPage() {
   const verkosto = getCrossLinks(city.slug, lang);
   const ajatTiedossa = city.venues.some((v) => illanTila(city.slug, v.name, kuva, nyt));
   const arviot = city.venues.some((v) => paikanRivi(city.slug, v.name, kuva)?.r);
-  // Kuvalliset kortit ensin, jotta rivi on tasainen.
-  const kuvallinen = (v: { name: string }) => Boolean(PAIKKAKUVAT[`${city.slug}|${v.name}`]);
-  const kuvallisia = city.venues.some(kuvallinen);
-  const paikat = kuvallisia ? [...city.venues.filter(kuvallinen), ...city.venues.filter((v) => !kuvallinen(v))] : city.venues;
+  // Kuvat joko kaikissa korteissa tai ei missään, jotta yksi kortti ei jää vajaaksi.
+  const kuvat = city.venues.every((v) => PAIKKAKUVAT[`${city.slug}|${v.name}`]);
+  const baarit = city.venues.map((v) => <Paikkakortti key={v.name} slug={city.slug} paikka={v} kuva={kuva} nyt={nyt} kuvat={kuvat} />);
+  // Ainoa baari on samalla rivillä Hyvä tietää -paneelin kanssa, joten rivi on täysi.
+  const yksiBaari = baarit.length === 1;
+  const hyvaTietaa = (
+    <div className="sk-paneeli">
+      <h2>{h2.tieto}</h2>
+      <ul className={yksiBaari ? 'sk-pallot' : 'sk-pallot sk-pallot--2'}>{city.knowList.map((k) => <li key={k}>{k}</li>)}</ul>
+    </div>
+  );
   const gygPolku = GYG_CITY_PATH[city.slug] ?? 'lapland-finland-l2652';
 
   return (
@@ -184,21 +191,16 @@ export default function CityPage() {
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
           <OsionOtsikko otsikko={h2.baarit} />
-          <div className={`yo-kortit${kuvallisia ? '' : [4, 7].includes(city.venues.length) ? ' yo-kortit--4' : city.venues.length === 2 ? ' yo-kortit--2' : ''}`}>
-            {paikat.map((v) => <Paikkakortti key={v.name} slug={city.slug} paikka={v} kuva={kuva} nyt={nyt} />)}
-          </div>
+          {yksiBaari ? <div className="yo-jako">{baarit}{hyvaTietaa}</div> : <div className={`yo-kortit yo-kortit--${baarit.length}`}>{baarit}</div>}
           {(ajatTiedossa || arviot) && <p className="yo-lahde">{(arviot ? uudet.lahdeArviot : uudet.lahde).replace('{d}', paivays(lang, kuva.generatedAt))}</p>}
         </div>
       </section>
 
-      <section className="ev-osio" style={taustat('jaa', 'jaa')}>
-        <div className="ev-sisus">
-          <div className="sk-paneeli">
-            <h2>{h2.tieto}</h2>
-            <ul className="sk-pallot sk-pallot--2">{city.knowList.map((k) => <li key={k}>{k}</li>)}</ul>
-          </div>
-        </div>
-      </section>
+      {!yksiBaari && (
+        <section className="ev-osio" style={taustat('jaa', 'jaa')}>
+          <div className="ev-sisus">{hyvaTietaa}</div>
+        </section>
+      )}
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
