@@ -323,14 +323,14 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     author: "Lionster", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Sampo_lapland.jpg", title: "Sampo lapland.jpg",
     alt: "Icebreaker Sampo in the ice at night, the deck lights are on",
-    taken: "2017-02-16 20:46:49", changes: "Pienennetty 3264×2448 → 1600×1200; ei rajausta, ei muita muutoksia. SHA1", fetched: '2026-12-25', cost: '0 €',
+    taken: "2017-02-16 20:46:49", changes: "Pienennetty 3264×2448 → 1600×1200; ei rajausta, ei muita muutoksia. sha1 dbae524a3b8cd733b8e9f5139c1d2b15f5f2e04c.", fetched: '2026-12-25', cost: '0 €',
   },
   // Kemin jakokortin kuva. Ei näy sivulla, mutta CC BY vaatii tekijän: rivi tulee Kemin sivun luetteloon (PhotoCredit.tsx JAKOKUVA).
   "/images/jako/city-kemi.webp": {
     author: "arcticroute.com", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:A_Finnish_icebreaker.jpg", title: "A Finnish icebreaker.jpg",
     alt: "The bow of icebreaker Sampo on the sea ice",
-    taken: "2005-03-12 13:45", changes: "Rajattu jakokortin muotoon.", fetched: '2026-12-25', cost: '0 €',
+    taken: "2005-03-12 13:45", changes: "Rajattu jakokortin muotoon (1704×599). sha1 3245de5f98f1483f22f0c6db96c2a624c8d00270.", fetched: '2026-12-25', cost: '0 €',
     pictured: { en: 'Share image, cropped', fi: 'Jakokuva, rajattu', sv: 'Delningsbild, beskuren', de: 'Vorschaubild, zugeschnitten', es: 'Imagen para compartir, recortada', fr: 'Image de partage, recadrée', it: 'Immagine di condivisione, ritagliata', nl: 'Deelafbeelding, bijgesneden', 'pt-BR': 'Imagem de compartilhamento, recortada', ja: '共有用画像、トリミング済み', ko: '공유용 이미지, 잘라냄', 'zh-CN': '分享图，已裁剪' },
   },
   "/images/ilta/salla-keselmajarvi.webp": {
