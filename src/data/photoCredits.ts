@@ -376,6 +376,62 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     author: "levi.fi", license: "", licenseUrl: "", sourceUrl: "https://www.levi.fi/en/services/restaurant-vinkkari/", title: "V'inkkari",
     alt: "A crowd outside V'inkkari at the foot of the slope in Levi in spring", taken: "", changes: "Pienennetty 800×500.", fetched: '2026-12-25', cost: '0 €',
   },
+  "/images/retki/aurora-levi.webp": {
+    author: "Daniel Shipilov", license: "Pexels", licenseUrl: "https://www.pexels.com/license/", sourceUrl: "https://www.pexels.com/photo/36099392/", title: "Pexels 36099392",
+    alt: "Green northern lights above a village and a snowy forest", taken: "2026-02-09", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
+  },
+  "/images/retki/aurora-jarvi.webp": {
+    author: "Peter Meyer", license: "Pexels", licenseUrl: "https://www.pexels.com/license/", sourceUrl: "https://www.pexels.com/photo/aurora-borealis-over-plains-in-snow-at-night-20519070/", title: "Pexels 20519070",
+    alt: "Northern lights above a snowy open field at night", taken: "2024-01-23", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
+  },
+  "/images/retki/aurora-kuuset.webp": {
+    author: "Kristian Bechthold", license: "Pexels", licenseUrl: "https://www.pexels.com/license/", sourceUrl: "https://www.pexels.com/photo/27894816/", title: "Pexels 27894816",
+    alt: "Northern lights behind snowy spruce trees", taken: "2023-11-03", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
+  },
+  "/images/retki/aurora-inarijarvi.webp": {
+    author: "Ximonic (Simo Räsänen)", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Northern_lights_as_striated_and_diffuse_band_above_Juutuanvuono,_Inari,_Lapland,_Finland,_2018_March.jpg", title: "Northern lights as striated and diffuse band above Juutuanvuono, Inari, Lapland, Finland, 2018 March.jpg",
+    alt: "Northern lights above the frozen Lake Inari in March", taken: "2018-03-25", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
+  },
+  "/images/retki/pororeki.webp": {
+    author: "Manfred Werner - Tsui", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Reindeer_farm,_Inari,_Suomi_-_Finland_2013-03-10_g.jpg", title: "Reindeer farm, Inari, Suomi - Finland 2013-03-10 g.jpg",
+    alt: "A harnessed reindeer and sleds on the snow in Inari", taken: "2013-03-10", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
+  },
+  "/images/retki/kelkka.webp": {
+    author: "Heather Sunderland", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Snowmobiling_to_Russian_border_02.jpg", title: "Snowmobiling to Russian border 02.jpg",
+    alt: "A snowmobile on a forest trail between snowy trees", taken: "", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
+  },
+  "/images/retki/husky.webp": {
+    author: "Timo Newton-Syms", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Husky_Ride_(5517379867).jpg", title: "Husky Ride (5517379867).jpg",
+    alt: "A husky team pulling a sled across a snowy field near Ruka", taken: "2011-03-11", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
+  },
+  "/images/retki/iglukyla.webp": {
+    author: "Tarja Mitrovic", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Kakslauttanen_Igloo_village.jpg", title: "Kakslauttanen Igloo village.jpg",
+    alt: "Lit glass igloos in the snow at Kakslauttanen in the evening", taken: "2012", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
+  },
+  "/images/retki/luosto.webp": {
+    author: "Lentokuva Vallas Oy / Museovirasto, RHO", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0/", sourceUrl: "https://www.finna.fi/Record/museovirasto.75d842ac-bed5-47fc-85e3-9b839528fd9f", title: "Luosto",
+    alt: "Luosto village and ski slopes from the air in winter", taken: "", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
+  },
+  "/images/retki/lumihotelli.webp": {
+    author: "arcticsnowhotel.fi", license: "", licenseUrl: "", sourceUrl: "https://arcticsnowhotel.fi/", title: "Arctic SnowHotel",
+    alt: "Northern lights above the snow roof of Arctic SnowHotel in Sinettä", taken: "", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
+  },
+  "/images/retki/pajakyla.webp": {
+    author: "Moskenes", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Santa_Claus_Village_04.jpg", title: "Santa Claus Village 04.jpg",
+    alt: "A snowy log building and spruces in Santa Claus Village in Rovaniemi", taken: "2025-02-10", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
+  },
+  "/images/retki/mokit.webp": {
+    author: "Timo Newton-Syms", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Ruka_Cottage_(8328888743).jpg", title: "Ruka Cottage (8328888743).jpg",
+    alt: "Log cabins deep in snow in Ruka in the evening", taken: "", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
+  },
+  "/images/retki/yojuna.webp": {
+    author: "Kabelleger / David Gubler", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:VR-Yhtym%C3%A4_Dr16_night_train_near_Kolari.jpg", title: "VR-Yhtymä Dr16 night train near Kolari.jpg",
+    alt: "The night train from Helsinki in a snowy forest near Kolari", taken: "", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
+  },
+  "/images/retki/poro-metsassa.webp": {
+    author: "Francesco Ungaro", license: "Pexels", licenseUrl: "https://www.pexels.com/license/", sourceUrl: "https://www.pexels.com/photo/6939342/", title: "Pexels 6939342",
+    alt: "A reindeer in a snowy forest", taken: "", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
+  },
 };
 
 /** Polku ilman `?v=`-versiota ja origin-etuliitettä (version-images.mjs lisää version distissä). */

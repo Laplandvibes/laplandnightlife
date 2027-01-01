@@ -72,7 +72,7 @@ export default function Events() {
               <h2>{h2.liput}</h2>
               <p className="max-w-[80ch] text-[16.5px] leading-relaxed">{c.ticketsBody}</p>
             </div>
-            <a href="https://go.laplandvibes.com/go/ticketmaster?sid=events_tickets_fi" target="_blank" rel="sponsored nofollow noopener" className="ev-nappi shrink-0">
+            <a href="https://go.laplandvibes.com/go/ticketmaster?sid=events_tickets_fi" target="_blank" rel="sponsored nofollow noopener" className="ev-linkki shrink-0">
               {ilmanNuolta(c.ticketsCta)}<Nuoli suunta="ulos" />
             </a>
           </div>

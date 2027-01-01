@@ -6,11 +6,13 @@ import PageHero from '../components/PageHero';
 import PageSeo, { articleSchema, pillarBreadcrumb } from '../components/PageSeo';
 import { Kehotus } from '../components/Tietokortit';
 import { Kysymykset, Nuoli, OsionOtsikko, taustat } from '../components/evOsat';
+import { todayLocalIso } from '../data/events';
 import { IMG } from '../data/images';
 import { LANG_PREFIX, useLang, useLocalePath } from '../i18n/useLang';
 import { ilmanNuolta } from '../lib/teksti';
 import { COPY } from '../locales/copy';
 import { seoKohde, useSeo } from '../locales/seo';
+import { useUudet } from '../locales/uusi';
 
 /* Uudenvuodenaatto Lapissa. Tiedot järjestäjien omista ohjelmista 23.12.2026 (12 paikkakuntaa, 12 kieltä).
    Joka vuosi 17.–23.12.: lue ohjelmat, pelastuslaitoksen kiellot (pelastustoimi.fi/lappi) ja Alkon 1.1. ajat uudelleen,
@@ -32,6 +34,9 @@ const PAIKAT: { id: string; slug: string | null }[] = [
   { id: 'oulu', slug: 'oulu' },
 ];
 
+/** Tästä päivästä alkaen juhlat ovat ohi: johdanto kertoo sen, kunnes seuraavan vuodenvaihteen ohjelmat on päivitetty (silloin uusi päivä). */
+const OHI_ALKAEN = '2027-01-02';
+
 type Paikka = { name: string; when: string; body: string; note: string };
 
 export default function NewYear() {
@@ -40,6 +45,8 @@ export default function NewYear() {
   const c = COPY[lang].newYear;
   const seo = useSeo();
   const h2 = seo.h2 ?? {};
+  const uudet = useUudet();
+  const ohi = todayLocalIso(new Date()) >= OHI_ALKAEN;
   const path = to('/new-year');
   // Hubin uudenvuoden juttu lukijan omalla kielellä.
   const juttu = `https://laplandvibes.com/${LANG_PREFIX[lang] ? `${LANG_PREFIX[lang]}/` : ''}blog/new-year-in-lapland/`;
@@ -55,8 +62,8 @@ export default function NewYear() {
   return (
     <div className="sk-sivu">
       <PageSeo title={seo.title} description={seo.description} path={path} jsonLd={jsonLd} />
-      <PageHero kuva={IMG.eventNewYear} johdanto={c.heroIntro}>
-        <p className="sk-pieni">{c.checked}</p>
+      <PageHero kuva={IMG.eventNewYear} johdanto={ohi ? uudet.uusivuosiOhi : c.heroIntro}>
+        {!ohi && <p className="sk-pieni">{c.checked}</p>}
         <p className="text-[16.5px] leading-relaxed">
           {c.articleLead}{' '}
           <a href={juttu} target="_blank" rel="noopener" className="sk-linkki">{ilmanNuolta(c.articleLink)}</a>
@@ -92,11 +99,13 @@ export default function NewYear() {
             <p className="max-w-[76ch] text-[17px] leading-relaxed">{c.darkBody}</p>
             <div className="yo-jako mt-7">
               <div>
-                <table className="yo-taulu yo-taulu--2">
-                  <caption className="sr-only">{c.sunCaption}</caption>
-                  <thead><tr><th scope="col">{c.sunPlace}</th><th scope="col">{c.sunTimes}</th></tr></thead>
-                  <tbody>{c.sun.map((s) => <tr key={s.place}><th scope="row">{s.place}</th><td data-nimi={c.sunTimes}>{s.times}</td></tr>)}</tbody>
-                </table>
+                <div className="yo-taulukortti">
+                  <table className="yo-taulu">
+                    <caption className="sr-only">{c.sunCaption}</caption>
+                    <thead><tr><th scope="col">{c.sunPlace}</th><th scope="col">{c.sunTimes}</th></tr></thead>
+                    <tbody>{c.sun.map((s) => <tr key={s.place}><th scope="row">{s.place}</th><td>{s.times}</td></tr>)}</tbody>
+                  </table>
+                </div>
                 <p className="yo-lahde">{c.sunSource}</p>
               </div>
               <div className="grid content-start gap-6">

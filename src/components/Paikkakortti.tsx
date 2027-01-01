@@ -52,7 +52,7 @@ export default function Paikkakortti({ slug, paikka, kuva, nyt }: {
       {valokuva && <div className="yo-kortti-kuva"><Kuva src={valokuva} sizes="(min-width: 1200px) 470px, (min-width: 700px) 50vw, 100vw" /></div>}
       <div className="yo-kortti-yla">
         <span>{paikka.type}</span>
-        {tila?.laji === 'pyha' ? <span className="yo-tila yo-tila--pyha">{t.pyha}</span> : onAukiNyt(tila, nyt) && <span className="yo-tila yo-tila--auki">{t.aukiNyt}</span>}
+        {onAukiNyt(tila, nyt) && <span className="yo-tila yo-tila--auki">{t.aukiNyt}</span>}
       </div>
       <h3>{paikka.name}</h3>
       {rivi?.r && rivi.rc ? (
@@ -64,7 +64,7 @@ export default function Paikkakortti({ slug, paikka, kuva, nyt }: {
       <p>{paikka.note}</p>
       {(aika || osoite) && (
         <dl className="yo-tiedot">
-          {aika && <div><dt>{t.aukiTanaan}</dt><dd>{aika}</dd></div>}
+          {aika && <div><dt>{t.aukiTanaan}</dt><dd>{aika}{tila?.laji === 'pyha' && ajat && <span className="yo-tila--pyha">{t.pyha}</span>}</dd></div>}
           {osoite && <div><dt>{t.osoite}</dt><dd translate="no">{osoite}</dd></div>}
         </dl>
       )}

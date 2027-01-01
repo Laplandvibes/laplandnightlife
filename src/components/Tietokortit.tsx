@@ -1,18 +1,22 @@
 import type { ReactNode } from 'react';
+import Kuva from './Kuva';
 import { taustat } from './evOsat';
 
-export type Tieto = { h: string; p: ReactNode; yla?: ReactNode; ala?: ReactNode };
+export type Tieto = { h: string; p: ReactNode; yla?: ReactNode; ala?: ReactNode; kuva?: string };
 
-/** Lyhyet tiedot kortteina: otsikko ja teksti, ei kuvakkeita. `yla` on pieni rivi otsikon päällä, `ala` linkki kortin alareunassa. */
+/** Lyhyet tiedot kortteina: kuva, otsikko ja teksti, ei kuvakkeita. `yla` on pieni rivi otsikon päällä, `ala` linkki kortin alareunassa. */
 export function Tietokortit({ rivit, palstat = 2, otsikko: Otsikko = 'h3' }: { rivit: Tieto[]; palstat?: 2 | 3 | 4; otsikko?: 'h2' | 'h3' }) {
   return (
     <div className={`yo-linkit yo-linkit--${palstat}`}>
       {rivit.map((r) => (
-        <article key={r.h} className="yo-tieto">
-          {r.yla && <p className="yo-pvm">{r.yla}</p>}
-          <Otsikko>{r.h}</Otsikko>
-          <div>{typeof r.p === 'string' ? <p>{r.p}</p> : r.p}</div>
-          {r.ala && <p className="yo-tieto-ala">{r.ala}</p>}
+        <article key={r.h} className={`yo-tieto${r.kuva ? ' yo-tieto--kuva' : ''}`}>
+          {r.kuva && <div className="yo-linkki-kuva"><Kuva src={r.kuva} sizes="(min-width: 1200px) 470px, (min-width: 700px) 50vw, 120px" /></div>}
+          <div className="yo-tieto-sisus">
+            {r.yla && <p className="yo-pvm">{r.yla}</p>}
+            <Otsikko>{r.h}</Otsikko>
+            <div>{typeof r.p === 'string' ? <p>{r.p}</p> : r.p}</div>
+            {r.ala && <p className="yo-tieto-ala">{r.ala}</p>}
+          </div>
         </article>
       ))}
     </div>

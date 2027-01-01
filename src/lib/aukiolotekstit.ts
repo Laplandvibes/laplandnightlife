@@ -14,20 +14,24 @@ export const kloAika = (min: number, lang: Lang, sulkee = false): string => {
   return lang === 'fi' ? `klo\u00a0${k}` : lang === 'de' ? `${k}\u00a0Uhr` : lang === 'sv' ? `kl.\u00a0${k}` : k;
 };
 
+/** Päivät lauseessa, kun baari ei ole auki myöhään joka ilta: "pe ja la". Joka ilta = tyhjä. */
+export const paivatTekstina = (paivat: number[], lang: Lang): string =>
+  paivat.length && paivat.length < 7
+    ? new Intl.ListFormat(kielikoodi(lang), { type: 'conjunction' }).format(MAANANTAISTA.filter((d) => paivat.includes(d)).map((d) => paivanNimi(d, lang)))
+    : '';
+
 /** Baarin nimi, sulkemisaika ja tarvittaessa päivät: "klo 3.00 pe ja la (Local Pub Panimo)". */
 export function myohaisinTekstina(b: { nimi: string; min: number; paivat: number[] } | null, lang: Lang): string {
   if (!b) return uudetTekstit(lang).tarkistaPaikasta;
-  const paivat = b.paivat.length && b.paivat.length < 7
-    ? new Intl.ListFormat(kielikoodi(lang), { type: 'conjunction' }).format(MAANANTAISTA.filter((d) => b.paivat.includes(d)).map((d) => paivanNimi(d, lang)))
-    : '';
+  const paivat = paivatTekstina(b.paivat, lang);
   // Lyhyt nimi pysyy yhdellä rivillä: "(45 Special)".
   const oma = b.nimi.length > 13 ? b.nimi : b.nimi.replace(/ /g, '\u00a0');
   const nimi = lang === 'ja' || lang === 'zh-CN' ? `（${oma}）` : ` (${oma})`;
   return `${kloAika(b.min, lang, true)}${paivat ? ` ${paivat}` : ''}${nimi}`;
 }
 
-/** Viikon ajat yhtenä rivinä: "Joka päivä 22.00–4.30" tai "ti–to 16.00–22.30, pe 11.00–4.30, la 16.00–4.30". Tyhjä = ei tietoa. */
-export function viikkoTekstina(w: number[][], lang: Lang): string {
+/** Viikon ajat riveinä, samat ajat yhdistettynä: [["Joka päivä", "22.00–4.30"]] tai [["ti–to", "16.00–22.30"], ["pe", …]]. Tyhjä = ei tietoa. */
+export function viikkoRiveina(w: number[][], lang: Lang): { paivat: string; aika: string }[] {
   const ryhmat: { alku: number; loppu: number; aika: string }[] = [];
   MAANANTAISTA.forEach((d, i) => {
     const aika = w.filter(([p]) => p === d).sort((a, b) => a[1] - b[1]).map(([, a, b]) => vali([a, b], lang)).join(' + ');
@@ -36,12 +40,10 @@ export function viikkoTekstina(w: number[][], lang: Lang): string {
     if (edellinen && edellinen.aika === aika && edellinen.loppu === i - 1) edellinen.loppu = i;
     else ryhmat.push({ alku: i, loppu: i, aika });
   });
-  if (ryhmat.length === 1 && ryhmat[0].alku === 0 && ryhmat[0].loppu === 6) return `${uudetTekstit(lang).jokaPaiva} ${ryhmat[0].aika}`;
-  return ryhmat
-    .map((r) => {
-      const a = paivanNimi(MAANANTAISTA[r.alku], lang);
-      const b = paivanNimi(MAANANTAISTA[r.loppu], lang);
-      return `${r.alku === r.loppu ? a : `${a}\u2060–\u2060${b}`}\u00a0${r.aika}`; // päivä ja aika samalla rivillä
-    })
-    .join(lang === 'ja' || lang === 'zh-CN' ? '、' : ', ');
+  if (ryhmat.length === 1 && ryhmat[0].alku === 0 && ryhmat[0].loppu === 6) return [{ paivat: uudetTekstit(lang).jokaPaiva, aika: ryhmat[0].aika }];
+  return ryhmat.map((r) => {
+    const a = paivanNimi(MAANANTAISTA[r.alku], lang);
+    const b = paivanNimi(MAANANTAISTA[r.loppu], lang);
+    return { paivat: r.alku === r.loppu ? a : `${a}\u2060–\u2060${b}`, aika: r.aika };
+  });
 }

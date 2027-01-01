@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import { Link } from 'react-router-dom';
 import AffiliateCTA from '../components/AffiliateCTA';
 import GygWidget from '../components/GygWidget';
@@ -15,7 +16,7 @@ import { COPY } from '../locales/copy';
 import { useSeo } from '../locales/seo';
 import { paivays, useUudet } from '../locales/uusi';
 import { viikkorytmi } from '../lib/aukiolot';
-import { viikkoTekstina } from '../lib/aukiolotekstit';
+import { viikkoRiveina } from '../lib/aukiolotekstit';
 import { useAukiolot } from '../lib/useAukiolot';
 
 /** Yökerhot ja paikat, joissa tanssitaan. Ajat lasketaan aukiolotiedoista, ei kirjoiteta tähän. */
@@ -40,8 +41,8 @@ export default function Nightclubs() {
   const uudet = useUudet();
   const { kuva, nyt } = useAukiolot();
   // Areena on auki vain keikkailtoina (hulluporo.fi, luettu 25.12.2026).
-  const auki = (v: { nimi: string; slug: string }) =>
-    v.nimi === 'Hullu Poro Areena' ? uudet.keikkailtoina : viikkoTekstina(viikkorytmi(v.slug, v.nimi, kuva, nyt), lang) || uudet.tarkistaPaikasta;
+  const ajat = (v: { nimi: string; slug: string }) => (v.nimi === 'Hullu Poro Areena' ? [] : viikkoRiveina(viikkorytmi(v.slug, v.nimi, kuva, nyt), lang));
+  const rivit = LISTA.map((v) => ({ ...v, ajat: ajat(v), kaupunki: localizedCityName(CITY_BY_SLUG[v.slug], lang) }));
   const path = to('/nightclubs');
 
   const tasot = [
@@ -75,22 +76,24 @@ export default function Nightclubs() {
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
-          <div className="sk-paneeli">
-            <h2>{h2.luettelo}</h2>
-            <table className="yo-taulu yo-taulu--3">
-              <thead><tr><th scope="col">{c.tVenue}</th><th scope="col">{c.tCity}</th><th scope="col">{c.tOpen}</th></tr></thead>
+          <OsionOtsikko otsikko={h2.luettelo} />
+          <div className="yo-taulukortti">
+            <table className="yo-taulu">
+              <thead><tr><th scope="col">{c.tVenue}</th><th scope="col" className="yo-levea">{c.tCity}</th><th scope="col" className="yo-oikea">{c.tOpen}</th></tr></thead>
               <tbody>
-                {LISTA.map((v) => (
+                {rivit.map((v) => (
                   <tr key={v.nimi}>
-                    <th scope="row">{v.nimi}</th>
-                    <td data-nimi={c.tCity}><Link to={to(`/city/${v.slug}`)} className="sk-linkki">{localizedCityName(CITY_BY_SLUG[v.slug], lang)}</Link></td>
-                    <td data-nimi={c.tOpen}>{auki(v)}</td>
+                    <th scope="row">{v.nimi}<Link to={to(`/city/${v.slug}`)} className="yo-ala yo-puhelin">{v.kaupunki}</Link></th>
+                    <td className="yo-levea"><Link to={to(`/city/${v.slug}`)}>{v.kaupunki}</Link></td>
+                    {v.ajat.length > 0
+                      ? <td className="yo-oikea"><span className="yo-ajat">{v.ajat.map((r) => <Fragment key={r.paivat}><span>{r.paivat}</span><b className="yo-klo">{r.aika}</b></Fragment>)}</span></td>
+                      : <td className="yo-tyhja text-right">{v.nimi === 'Hullu Poro Areena' ? uudet.keikkailtoina : uudet.tarkistaPaikasta}</td>}
                   </tr>
                 ))}
               </tbody>
             </table>
-            <p className="yo-lahde">{uudet.lahde.replace('{d}', paivays(lang, kuva.generatedAt))}</p>
           </div>
+          <p className="yo-lahde">{uudet.lahde.replace('{d}', paivays(lang, kuva.generatedAt))}</p>
         </div>
       </section>
 

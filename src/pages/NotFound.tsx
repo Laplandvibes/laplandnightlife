@@ -50,7 +50,6 @@ export default function NotFound() {
       links={[
         { href: to('/cities'), label: c.cities },
         { href: to('/nightclubs'), label: c.nightclubs },
-        { href: to('/aurora-bars'), label: c.auroraBars },
       ]}
     />
   );

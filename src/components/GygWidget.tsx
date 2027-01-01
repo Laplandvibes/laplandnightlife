@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { nightPicks, type RetkiAihe } from '../data/gygNightPicks';
+import { IMG } from '../data/images';
 import { useLang } from '../i18n/useLang';
 import { gygHref, gygIdOf } from '../shared/gyg/picks';
 import AffiliateCTA from './AffiliateCTA';
@@ -27,6 +28,18 @@ const SEE_ALL: Record<string, string> = {
   sv: 'Se alla turer på GetYourGuide',
 };
 
+/** Retkikortin linkki: GetYourGuiden sivulla valitaan päivä ja nähdään hinta. */
+const AJAT: Record<string, string> = {
+  en: 'See available times', fi: 'Katso vapaat ajat', sv: 'Se lediga tider', de: 'Freie Termine ansehen', es: 'Ver disponibilidad', fr: 'Voir les disponibilités',
+  it: 'Veda le disponibilità', nl: 'Bekijk beschikbare tijden', 'pt-BR': 'Ver horários disponíveis', ja: '空き状況を見る', ko: '예약 가능 시간 보기', 'zh-CN': '查看可订时间',
+};
+
+/** Retken kuva tuotteen tunnisteella. Kuva näyttää retken aiheen, ei järjestäjää. */
+const KUVAT: Record<string, string> = {
+  492901: IMG.koivut, 693623: IMG.auroraJarvi, 600186: IMG.auroraLevi, 762238: IMG.auroraInarijarvi, 192594: IMG.sauna, 675809: IMG.sauna, 540471: IMG.sauna2, 1167518: IMG.sauna2,
+  672688: IMG.auroraKuuset, 407158: IMG.kelkka, 805244: IMG.pororeki, 654057: IMG.husky, 834694: IMG.illallinen, 1205230: IMG.lohi,
+};
+
 /** Näkymätön lähdemaininta ruudunlukijalle sivun kielellä. */
 const POWERED_BY: Record<string, string> = {
   en: 'Powered by GetYourGuide', fi: 'Palvelun tarjoaa GetYourGuide', sv: 'Tillhandahålls av GetYourGuide',
@@ -52,8 +65,6 @@ interface GygWidgetProps {
   topic?: RetkiAihe;
   /** Vain oma retkilista, ei upotusta (tapahtumasivu, 18.12.2026). */
   picksOnly?: boolean;
-  /** Kuva retkilistan vieressä leveässä paneelissa. */
-  kuva?: string;
 }
 
 /**
@@ -62,7 +73,7 @@ interface GygWidgetProps {
  * sen kehys on saanut korkeuden. Jos upotus ei tule, lista ja linkit toimivat ennallaan saman seurannan kautta.
  */
 export default function GygWidget({
-  query, seeAllPath, count = 6, campaign = 'laplandnightlife', currency = 'EUR', place, topic = 'night', picksOnly = false, kuva,
+  query, seeAllPath, count = 6, campaign = 'laplandnightlife', currency = 'EUR', place, topic = 'night', picksOnly = false,
 }: GygWidgetProps) {
   const ref = useRef<HTMLDivElement>(null);
   const lang = useLang();
@@ -91,19 +102,21 @@ export default function GygWidget({
   );
 
   const lista = retket.length > 0 && (
-    <ul className={`yo-retket${kuva ? '' : ' yo-retket--leve'}`}>
-      {retket.map((p) => (
-        <li key={p.path}>
-          <a href={gygHref(p, lang, `${sidBase}_pick_${gygIdOf(p.path) ?? 'x'}`)} target="_blank" rel="sponsored nofollow noopener" className="yo-retki">
-            <div>
+    <div className="ev-kortit ev-kortit--rivit">
+      {retket.map((p) => {
+        const id = gygIdOf(p.path) ?? 'x';
+        return (
+          <a key={p.path} href={gygHref(p, lang, `${sidBase}_pick_${id}`)} target="_blank" rel="sponsored nofollow noopener" className="ev-kortti">
+            <div className="ev-kortti-kuva"><Kuva src={KUVAT[id] ?? IMG.mannyt} sizes="(min-width: 1024px) 350px, (min-width: 640px) 50vw, 120px" /></div>
+            <div className="ev-kortti-sisus">
               <h3>{p.title}</h3>
-              <p>{[p.place, p.duration].filter(Boolean).join(lang === 'ja' || lang === 'zh-CN' ? '、' : ', ')}</p>
+              <p className="yo-kaupunki">{[p.place, p.duration].filter(Boolean).join(lang === 'ja' || lang === 'zh-CN' ? '、' : ', ')}</p>
+              <span className="ev-linkki mt-auto">{AJAT[lang] ?? AJAT.en}<Nuoli suunta="ulos" /></span>
             </div>
-            <Nuoli suunta="ulos" />
           </a>
-        </li>
-      ))}
-    </ul>
+        );
+      })}
+    </div>
   );
 
   return (
@@ -127,14 +140,6 @@ export default function GygWidget({
       )}
       {upotusValmis ? (
         <div className="mt-5 flex justify-center">{kaikki(`${sidBase}_see_all`)}</div>
-      ) : kuva && lista ? (
-        <div className="ev-paneeli ev-jako">
-          <div className="ev-jako-kuva"><Kuva src={kuva} sizes="(min-width: 1024px) 760px, 100vw" /></div>
-          <div className="ev-jako-teksti ev-jako-teksti--vasen">
-            <div className="w-full">{lista}</div>
-            {kaikki(`${sidBase}_fallback`)}
-          </div>
-        </div>
       ) : (
         <>
           {lista}

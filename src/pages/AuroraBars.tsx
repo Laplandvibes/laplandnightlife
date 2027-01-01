@@ -1,6 +1,7 @@
 import AffiliateCTA from '../components/AffiliateCTA';
 import { AppPromoAurora } from '../components/AppPromo';
 import GygWidget from '../components/GygWidget';
+import Kuva from '../components/Kuva';
 import PageHero from '../components/PageHero';
 import PageSeo, { articleSchema, pillarBreadcrumb } from '../components/PageSeo';
 import { Kehotus, Tietokortit } from '../components/Tietokortit';
@@ -20,12 +21,12 @@ export default function AuroraBars() {
   const path = to('/aurora-bars');
 
   const paikat = [
-    { h: h2.v1, missa: c.v1Where, p: c.v1Body, tyyppi: c.v1Type },
-    { h: h2.v2, missa: c.v2Where, p: c.v2Body, tyyppi: c.v2Type },
-    { h: h2.v3, missa: c.v3Where, p: c.v3Body, tyyppi: c.v3Type },
-    { h: h2.v4, missa: c.v4Where, p: c.v4Body, tyyppi: c.v4Type },
-    { h: h2.v5, missa: c.v5Where, p: c.v5Body, tyyppi: c.v5Type },
-    { h: h2.v6, missa: c.v6Where, p: c.v6Body, tyyppi: c.v6Type },
+    { h: h2.v1, missa: c.v1Where, p: c.v1Body, tyyppi: c.v1Type, kuva: IMG.iglukyla },
+    { h: h2.v2, missa: c.v2Where, p: c.v2Body, tyyppi: c.v2Type, kuva: IMG.luosto },
+    { h: h2.v3, missa: c.v3Where, p: c.v3Body, tyyppi: c.v3Type, kuva: IMG.kemiSampo },
+    { h: h2.v4, missa: c.v4Where, p: c.v4Body, tyyppi: c.v4Type, kuva: IMG.lumihotelli },
+    { h: h2.v5, missa: c.v5Where, p: c.v5Body, tyyppi: c.v5Type, kuva: IMG.pajakyla },
+    { h: h2.v6, missa: c.v6Where, p: c.v6Body, tyyppi: c.v6Type, kuva: IMG.riekonlinna },
   ];
   const ilta = [
     { h: c.plan1L, p: c.plan1 },
@@ -48,7 +49,8 @@ export default function AuroraBars() {
         <div className="ev-sisus">
           <div className="yo-kortit">
             {paikat.map((v) => (
-              <article key={v.h} className="yo-kortti yo-kortti--teksti">
+              <article key={v.h} className="yo-kortti yo-kortti--teksti yo-kortti--kuva">
+                <div className="yo-kortti-kuva"><Kuva src={v.kuva} sizes="(min-width: 1200px) 470px, (min-width: 700px) 50vw, 100vw" /></div>
                 <div className="yo-kortti-yla"><span>{pilkuin(v.tyyppi, lang)}</span></div>
                 <h2>{v.h}</h2>
                 <p className="yo-missa">{pilkuin(v.missa, lang)}</p>

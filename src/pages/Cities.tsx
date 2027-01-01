@@ -2,12 +2,12 @@ import { Link } from 'react-router-dom';
 import CityCard from '../components/CityCard';
 import PageHero from '../components/PageHero';
 import PageSeo, { articleSchema, pillarBreadcrumb } from '../components/PageSeo';
-import { taustat } from '../components/evOsat';
+import { OsionOtsikko, taustat } from '../components/evOsat';
 import { CITIES } from '../data/cities';
 import { localizedCityName, localizeCity, localizeQuickFacts } from '../data/cityI18n';
 import { useLang, useLocalePath } from '../i18n/useLang';
-import { myohaisinBaari } from '../lib/aukiolot';
-import { myohaisinTekstina } from '../lib/aukiolotekstit';
+import { kello, myohaisinBaari } from '../lib/aukiolot';
+import { paivatTekstina } from '../lib/aukiolotekstit';
 import { pilkuin } from '../lib/teksti';
 import { useAukiolot } from '../lib/useAukiolot';
 import { COPY } from '../locales/copy';
@@ -47,38 +47,46 @@ export default function Cities() {
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
-          <div className="sk-paneeli">
-            <h2>{seo.h2?.lista}</h2>
-            <div className="yo-teksti">
-              <p>{c.leadP1}</p>
-              <p>{c.leadP2}</p>
-              <p>{c.leadP3}</p>
-              <p>{c.leadP4}</p>
-            </div>
-            <table className="yo-taulu mt-8">
+          <OsionOtsikko otsikko={uudet.myohaisin} />
+          <div className="yo-taulukortti">
+            <table className="yo-taulu">
               <thead>
                 <tr>
                   <th scope="col">{COPY[lang].nightclubs.tCity}</th>
-                  <th scope="col">{uudet.myohaisin}</th>
-                  <th scope="col">{nimikkeet[KAUSI]}</th>
-                  <th scope="col">{nimikkeet[LENTOASEMA]}</th>
+                  <th scope="col" className="yo-levea">{nimikkeet[KAUSI]}</th>
+                  <th scope="col" className="yo-levea">{nimikkeet[LENTOASEMA]}</th>
+                  <th scope="col" className="text-right">{COPY[lang].nightclubs.tOpen}</th>
                 </tr>
               </thead>
               <tbody>
                 {CITIES.map((city) => {
                   const tiedot = localizeQuickFacts(city.slug, lang);
+                  const baari = myohaisinBaari(city.slug, city.venues.map((v) => v.name), kuva, nyt);
+                  const kausi = pilkuin(tiedot[KAUSI].value, lang);
+                  const paivat = baari ? paivatTekstina(baari.paivat, lang) : '';
                   return (
                     <tr key={city.slug}>
-                      <th scope="row"><Link to={to(`/city/${city.slug}`)}>{localizedCityName(city, lang)}</Link></th>
-                      <td data-nimi={uudet.myohaisin}>{myohaisinTekstina(myohaisinBaari(city.slug, city.venues.map((v) => v.name), kuva, nyt), lang)}</td>
-                      <td data-nimi={nimikkeet[KAUSI]}>{pilkuin(tiedot[KAUSI].value, lang)}</td>
-                      <td data-nimi={nimikkeet[LENTOASEMA]}>{pilkuin(tiedot[LENTOASEMA].value, lang)}</td>
+                      <th scope="row"><Link to={to(`/city/${city.slug}`)}>{localizedCityName(city, lang)}</Link><span className="yo-ala yo-puhelin">{kausi}</span></th>
+                      <td className="yo-levea">{kausi}</td>
+                      <td className="yo-levea">{pilkuin(tiedot[LENTOASEMA].value, lang)}</td>
+                      {baari
+                        ? <td className="text-right"><b className="yo-klo whitespace-nowrap">{paivat && <span className="font-medium text-[#334155]">{paivat} </span>}{kello(baari.min, lang, true)}</b><span className="yo-ala">{baari.nimi}</span></td>
+                        : <td className="yo-tyhja text-right">{uudet.tarkistaPaikasta}</td>}
                     </tr>
                   );
                 })}
               </tbody>
             </table>
-            <p className="yo-lahde">{uudet.lahde.replace('{d}', paivays(lang, kuva.generatedAt))}</p>
+          </div>
+          <p className="yo-lahde">{uudet.lahde.replace('{d}', paivays(lang, kuva.generatedAt))}</p>
+          <div className="sk-paneeli mt-6">
+            <h2>{seo.h2?.lista}</h2>
+            <div className="yo-teksti yo-teksti--palstat">
+              <p>{c.leadP1}</p>
+              <p>{c.leadP2}</p>
+              <p>{c.leadP3}</p>
+              <p>{c.leadP4}</p>
+            </div>
           </div>
         </div>
       </section>

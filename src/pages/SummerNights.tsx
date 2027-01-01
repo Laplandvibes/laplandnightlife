@@ -123,7 +123,7 @@ export default function SummerNights() {
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
           <OsionOtsikko otsikko={h2.viisi} />
-          <div className="ev-kortit ev-kortit--3 ev-kortit--rivit">
+          <div className="ev-kortit ev-kortit--3 ev-kortit--viisi ev-kortit--rivit">
             {viisi.map((l) => (
               <article key={l.h} className="ev-kortti">
                 <div className="ev-kortti-kuva"><Kuva src={l.kuva} sizes="(min-width: 1024px) 470px, (min-width: 640px) 50vw, 120px" /></div>

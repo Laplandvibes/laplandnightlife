@@ -125,7 +125,7 @@ export default function Home() {
       <section className="ev-osio" style={taustat('lumi', 'jaa')}>
         <div className="ev-sisus">
           <OsionOtsikko otsikko={h2.retket} johdanto={c.tours.body} />
-          <GygWidget query="Rovaniemi nightlife aurora" seeAllPath="rovaniemi-l2653" campaign="home_tours_top" count={6} topic="etusivu" kuva={IMG.retket} />
+          <GygWidget query="Rovaniemi nightlife aurora" seeAllPath="rovaniemi-l2653" campaign="home_tours_top" count={6} topic="etusivu" />
         </div>
       </section>
 
@@ -139,10 +139,10 @@ export default function Home() {
           <LinkkiRivit
             palstat={4}
             rivit={[
-              { h: c.tips.t1H, p: c.tips.t1Body, to: to('/tips') },
-              { h: c.tips.t2H, p: c.tips.t2Body, to: to('/city/rovaniemi') },
-              { h: c.tips.t3H, p: c.tips.t3Body, to: to('/tips') },
-              { h: c.tips.t4H, p: c.tips.t4Body, to: to('/summer-nights') },
+              { h: c.tips.t1H, p: c.tips.t1Body, to: to('/tips'), kuva: IMG.pillarNightclubs },
+              { h: c.tips.t2H, p: c.tips.t2Body, to: to('/city/rovaniemi'), kuva: IMG.baarikyltit },
+              { h: c.tips.t3H, p: c.tips.t3Body, to: to('/tips'), kuva: IMG.taksi },
+              { h: c.tips.t4H, p: c.tips.t4Body, to: to('/summer-nights'), kuva: IMG.eventRukaFis },
             ]}
           />
         </div>

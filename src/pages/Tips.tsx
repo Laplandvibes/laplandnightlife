@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { IMG } from '../data/images';
 import LinkkiRivit from '../components/LinkkiRivit';
 import PageHero from '../components/PageHero';
 import PageSeo from '../components/PageSeo';
@@ -28,13 +29,13 @@ export default function Tips() {
             <LinkkiRivit
               palstat={4}
               rivit={[
-                { h: c.t1H, p: c.t1Body, to: to('/nightclubs') },
-                { h: c.t2H, p: c.t2Body, to: to('/aurora-bars') },
-                { h: c.t3H, p: c.t3Body, to: to('/city/rovaniemi') },
-                { h: c.t4H, p: c.t4Body, to: to('/city/rovaniemi') },
-                { h: c.t5H, p: c.t5Body },
+                { h: c.t1H, p: c.t1Body, to: to('/nightclubs'), kuva: IMG.pillarNightclubs },
+                { h: c.t2H, p: c.t2Body, to: to('/aurora-bars'), kuva: IMG.iglukyla },
+                { h: c.t3H, p: c.t3Body, to: to('/city/rovaniemi'), kuva: IMG.baarikyltit },
+                { h: c.t4H, p: c.t4Body, to: to('/city/rovaniemi'), kuva: IMG.koskikatu },
+                { h: c.t5H, p: c.t5Body, kuva: IMG.leviIlta },
                 { h: c.t6H, p: c.t6Body },
-                { h: c.t7H, p: c.t7Body, to: to('/events') },
+                { h: c.t7H, p: c.t7Body, to: to('/events'), kuva: IMG.eventRukaFis },
               ]}
             />
           </div>

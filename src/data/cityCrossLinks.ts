@@ -1,5 +1,6 @@
 import { type Lang } from '../i18n/useLang';
 import { sisterHref } from '../lib/sisterHref';
+import { IMG } from './images';
 import { nimiLauseessa, taivuta } from './paikannimet';
 
 /** Verkoston muut sivustot paikkakuntasivun lopussa. Linkki vie saman paikkakunnan sivulle, jos sivustolla on sellainen. */
@@ -7,6 +8,7 @@ export interface CrossLink {
   url: string;
   label: string;
   why: string;
+  kuva: string;
 }
 
 type Aihe = 'ski' | 'nature' | 'husky' | 'stays' | 'transport' | 'bars';
@@ -159,14 +161,19 @@ const AIHEET: Record<string, readonly (readonly [Aihe, string?])[]> = {
   salla: [['ski'], ['nature'], ['stays'], ['transport'], ['bars']],
 };
 
+/** Kortin kuva aiheittain. Pyhän ja Luoston sivulla on kaksi rinne- ja kaksi baarikorttia, joten Luostolla on oma kuva. */
+const KUVAT: Record<Aihe, string> = { ski: IMG.eventRukaFis, nature: IMG.poro, husky: IMG.husky, stays: IMG.mokit, transport: IMG.yojuna, bars: IMG.oluthuone };
+const LUOSTO: Partial<Record<Aihe, string>> = { ski: IMG.luosto, bars: IMG.pubScene };
+
 export function getCrossLinks(slug: string, lang: Lang): CrossLink[] {
   const t = T[lang] ?? T.en;
   return (AIHEET[slug] ?? []).map(([aihe, oma]) => {
     const s = oma ?? slug;
+    const kuva = (oma === 'luosto' && LUOSTO[aihe]) || KUVAT[aihe];
     const nimi = () => t[aihe].paikka(nimiLauseessa(s, lang), s);
-    if (aihe === 'bars') return { url: sisterHref(`https://laplandbars.com/city/${s}/`, lang), label: nimi(), why: t.bars.why };
+    if (aihe === 'bars') return { url: sisterHref(`https://laplandbars.com/city/${s}/`, lang), label: nimi(), why: t.bars.why, kuva };
     const { juuri, sivu } = SIVUT[aihe];
-    return { url: sisterHref(`${juuri}${sivu[s] ?? '/'}`, lang), label: sivu[s] ? nimi() : t[aihe].lappi, why: t[aihe].why };
+    return { url: sisterHref(`${juuri}${sivu[s] ?? '/'}`, lang), label: sivu[s] ? nimi() : t[aihe].lappi, why: t[aihe].why, kuva };
   });
 }
 

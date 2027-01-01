@@ -9,7 +9,7 @@ import Paikkakortti from '../components/Paikkakortti';
 import { Nuoli, OsionOtsikko, taustat } from '../components/evOsat';
 import { CITIES, CITY_BY_SLUG } from '../data/cities';
 import { localizeCity, localizeQuickFacts } from '../data/cityI18n';
-import { PAIKKAKUVAT } from '../data/images';
+import { IMG, PAIKKAKUVAT } from '../data/images';
 import { getCrossLinks, NEARBY } from '../data/cityCrossLinks';
 import { nimiLauseessa, taivuta } from '../data/paikannimet';
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang';
@@ -192,16 +192,18 @@ export default function CityPage() {
       </section>
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
-        <div className="ev-sisus grid gap-5">
+        <div className="ev-sisus">
           <div className="sk-paneeli">
             <h2>{h2.tieto}</h2>
             <ul className="sk-pallot sk-pallot--2">{city.knowList.map((k) => <li key={k}>{k}</li>)}</ul>
           </div>
-          <div className="sk-paneeli">
-            <h2>{h2.retket}</h2>
-            <p className="mb-5 text-[16.5px] leading-relaxed">{c.gygBody}</p>
-            <GygWidget query={GYG_CITY_Q[city.slug] ?? city.name} seeAllPath={gygPolku} campaign={`city_${city.slug}`} count={4} place={city.slug} />
-          </div>
+        </div>
+      </section>
+
+      <section className="ev-osio" style={taustat('jaa', 'jaa')}>
+        <div className="ev-sisus">
+          <OsionOtsikko otsikko={h2.retket} johdanto={c.gygBody} />
+          <GygWidget query={GYG_CITY_Q[city.slug] ?? city.name} seeAllPath={gygPolku} campaign={`city_${city.slug}`} count={4} place={city.slug} />
         </div>
       </section>
 
@@ -211,10 +213,10 @@ export default function CityPage() {
           <LinkkiRivit
             palstat={4}
             rivit={[
-              { h: c.pillar1, p: c.pillar1Why, to: to('/aurora-bars') },
-              { h: c.pillar2, p: c.pillar2Why, to: to('/nightclubs') },
-              { h: c.pillar3, p: c.pillar3Why, to: to('/summer-nights') },
-              { h: c.pillar4, p: c.pillar4Why, to: to('/photography') },
+              { h: c.pillar1, p: c.pillar1Why, to: to('/aurora-bars'), kuva: IMG.pillarAuroraBars },
+              { h: c.pillar2, p: c.pillar2Why, to: to('/nightclubs'), kuva: IMG.pillarNightclubs },
+              { h: c.pillar3, p: c.pillar3Why, to: to('/summer-nights'), kuva: IMG.primeWindow },
+              { h: c.pillar4, p: c.pillar4Why, to: to('/photography'), kuva: IMG.pillarPhotography },
             ]}
           />
         </div>
@@ -247,7 +249,7 @@ export default function CityPage() {
         <section className="ev-osio" style={taustat('jaa', 'jaa')}>
           <div className="ev-sisus">
             <OsionOtsikko otsikko={h2.verkosto} johdanto={c.sisterBody} />
-            <LinkkiRivit rivit={verkosto.map((l) => ({ h: l.label, p: l.why, href: l.url }))} />
+            <LinkkiRivit rivit={verkosto.map((l) => ({ h: l.label, p: l.why, href: l.url, kuva: l.kuva }))} />
           </div>
         </section>
       )}
