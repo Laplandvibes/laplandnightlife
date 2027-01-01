@@ -66,7 +66,7 @@ export default function Cities() {
                   const paivat = baari ? paivatTekstina(baari.paivat, lang) : '';
                   return (
                     <tr key={city.slug}>
-                      <th scope="row"><Link to={to(`/city/${city.slug}`)}>{localizedCityName(city, lang)}</Link><span className="yo-ala yo-puhelin">{kausi}</span></th>
+                      <th scope="row"><Link to={to(`/city/${city.slug}`)}>{localizedCityName(city, lang)}</Link></th>
                       <td className="yo-levea">{kausi}</td>
                       <td className="yo-levea">{pilkuin(tiedot[LENTOASEMA].value, lang)}</td>
                       {baari

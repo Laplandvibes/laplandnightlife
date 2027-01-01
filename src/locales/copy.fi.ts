@@ -193,7 +193,7 @@ const fi = {
       darkBody: 'Aurinko on 31.12. taivaalla Rovaniemellä alle kolme tuntia, eikä Ivalossa nouse ollenkaan. Ulkona näkee muutaman tunnin pidempään, joten keskiyön ilotulitukseen mennessä on ollut pimeää yli kahdeksan tuntia.',
       sunCaption: 'Auringonnousu ja -lasku 31.12.2026',
       sunPlace: 'Paikka',
-      sunTimes: 'Aurinko horisontin yläpuolella',
+      sunTimes: 'Aurinko ylhäällä',
       sun: [
         { place: 'Oulu', times: '10.26⁠–⁠14.16 (3 h 50 min)' },
         { place: 'Rovaniemi', times: '11.00⁠–⁠13.39 (2 h 39 min)' },
