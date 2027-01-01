@@ -61,7 +61,7 @@ body { background: #F1F6FC; color: #0F172A; font-family: var(--font-body); font-
   .sk-hero--iso .sk-levy { justify-content: flex-end; gap: 20px; min-height: 0; margin: 0; padding: 0; color: #fff; }
   .sk-hero--iso .sk-levy h1 { font-size: clamp(54px, 5.4vw, 82px); line-height: 1.02; color: #fff; }
   .sk-hero--iso .sk-levy-johdanto { max-width: 44ch; font-size: 19px; color: #F1F6FC; }
-  .yo-alku { grid-template: "teksti kortti" 1fr "teko kortti" 1fr / minmax(0, 1fr) minmax(0, 480px); gap: 24px 56px; align-items: center; padding-block: 44px 72px; }
+  .yo-alku { grid-template: "teksti kortti" 1fr "teko kortti" 1fr / minmax(0, 1fr) minmax(0, 480px); gap: 24px 56px; align-items: center; padding-block: 26px 32px; }
   .yo-alku > .sk-levy { grid-area: teksti; align-self: end; }
   .yo-alku > .sk-teko { grid-area: teko; align-self: start; }
   .yo-alku > .yo-ilta { grid-area: kortti; }
@@ -77,7 +77,7 @@ body { background: #F1F6FC; color: #0F172A; font-family: var(--font-body); font-
 .sk-alku-jatkuu > .sk-eka-osio { position: relative; }
 @media (min-width: 1680px) {
   .sk-alku-jatkuu { position: relative; overflow: hidden; background: linear-gradient(var(--ev-jaa) 0 1120px, var(--ev-lumi) 100%); }
-  .sk-hero--iso { position: static; min-height: 860px; background: transparent; overflow: visible; }
+  .sk-hero--iso { position: static; min-height: min(860px, calc(100svh + 10px)); background: transparent; overflow: visible; }
   .sk-hero--iso .sk-hero-kuva {
     position: absolute; inset: 0 0 auto 0; height: 1120px; z-index: 0;
     -webkit-mask-image: linear-gradient(#000 0%, #000 60%, rgb(0 0 0 / .5) 72%, rgb(0 0 0 / .18) 82%, transparent 93%);
@@ -267,9 +267,9 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 
 /* ── "Auki tänä iltana" (components/AukiIllalla.tsx) ── */
 .yo-ilta { --r: 16px; container-type: inline-size; overflow: hidden; border: 1px solid var(--ev-reunaviiva); border-radius: 22px; background: #fff; box-shadow: 0 2px 4px rgb(15 23 42 / .08), 0 30px 60px -26px rgb(2 14 38 / .7); color: #0F172A; }
-.yo-ilta-yla { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 14px; padding: 15px var(--r) 0; }
+.yo-ilta-yla { padding: 15px var(--r) 0; }
 .yo-ilta-yla h2 { font-size: 23px; font-weight: 760; line-height: 1.15; letter-spacing: -.024em; }
-.yo-ilta-yla p { font-size: 15px; font-weight: 600; color: #334155; }
+.yo-ilta-yla p { margin-top: 2px; font-size: 15px; font-weight: 600; color: #334155; }
 .yo-paikat { display: flex; flex-wrap: wrap; gap: 7px; padding: 12px var(--r) 0; }
 .yo-paikat button { min-height: 40px; padding: 7px 13px; border: 1.5px solid #9DB4D2; border-radius: 999px; background: #fff; font: 650 15px/1.2 var(--font-body); color: #002F6C; cursor: pointer; transition: background-color .15s ease, border-color .15s ease, color .15s ease; }
 .yo-paikat button:hover { background: #EAF2FB; }
@@ -308,7 +308,9 @@ html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki) { word-break: auto-phrase; 
 @container (min-width: 420px) {
   .yo-ilta-yla, .yo-paikat, .yo-kello, .yo-liuku, .yo-rivit, .yo-muut, .yo-ilta-ala { --r: 22px; }
   .yo-ilta-yla { padding-top: 20px; } .yo-ilta-yla h2 { font-size: 27px; }
-  .yo-rivit { gap: 11px; padding-block: 14px 18px; }
+  .yo-rivit { gap: 8px; padding-block: 10px 13px; }
+  .yo-jana { height: 8px; }
+  .yo-muut b { display: inline; }
 }
 
 /* ── Paikkakortti (hyväksytty malli: tyyppi ja auki-tila ylhäällä, nimi, arvio, kuvaus, rivit, nappi) ── */
