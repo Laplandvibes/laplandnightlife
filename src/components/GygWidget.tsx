@@ -65,6 +65,8 @@ interface GygWidgetProps {
   topic?: RetkiAihe;
   /** Vain oma retkilista, ei upotusta (tapahtumasivu, 18.12.2026). */
   picksOnly?: boolean;
+  /** Kertoo sivulle, kun upotus on tullut listan tilalle: sen retkiä emme valitse, joten otsikko ei saa luvata niistä mitään. */
+  onUpotus?: (nakyy: boolean) => void;
 }
 
 /**
@@ -73,7 +75,7 @@ interface GygWidgetProps {
  * sen kehys on saanut korkeuden. Jos upotus ei tule, lista ja linkit toimivat ennallaan saman seurannan kautta.
  */
 export default function GygWidget({
-  query, seeAllPath, count = 6, campaign = 'laplandnightlife', currency = 'EUR', place, topic = 'night', picksOnly = false,
+  query, seeAllPath, count = 6, campaign = 'laplandnightlife', currency = 'EUR', place, topic = 'night', picksOnly = false, onUpotus,
 }: GygWidgetProps) {
   const ref = useRef<HTMLDivElement>(null);
   const lang = useLang();
@@ -94,6 +96,8 @@ export default function GygWidget({
     mo.observe(laatikko, { childList: true, subtree: true, attributes: true, attributeFilter: ['style', 'height'] });
     return () => { mo.disconnect(); setUpotusValmis(false); };
   }, [query, lang, picksOnly]);
+
+  useEffect(() => { onUpotus?.(upotusValmis); }, [upotusValmis, onUpotus]);
 
   const kaikki = (sid: string) => (
     <AffiliateCTA partner="activities" sid={sid} destination={seeAllPath} className={retket.length || upotusValmis ? 'ev-nappi ev-nappi--toinen' : 'ev-nappi'}>

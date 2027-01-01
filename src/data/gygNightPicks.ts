@@ -73,6 +73,31 @@ const PAIKAT: Record<string, string[]> = {
   salla: ['1205230', '1167518', '492901', '192594'],
 };
 
+/** Lähtöpaikat ajomatkan mukaan, lähin ensin (OSRM, 1.1.2027). Paikkakunnan omat retket tulevat aina ennen muita. */
+const LAHIN_ENSIN: Record<string, string[]> = {
+  oulu: ['Rovaniemi', 'Ruka', 'Levi', 'Saariselkä'],
+  rovaniemi: ['Rovaniemi', 'Levi', 'Ruka', 'Saariselkä'],
+  levi: ['Levi', 'Rovaniemi', 'Saariselkä', 'Ruka'],
+  saariselka: ['Saariselkä', 'Levi', 'Rovaniemi', 'Ruka'],
+  inari: ['Saariselkä', 'Levi', 'Rovaniemi', 'Ruka'],
+  kemi: ['Rovaniemi', 'Ruka', 'Levi', 'Saariselkä'],
+  yllas: ['Levi', 'Rovaniemi', 'Saariselkä', 'Ruka'],
+  ruka: ['Ruka', 'Rovaniemi', 'Levi', 'Saariselkä'],
+  'pyha-luosto': ['Rovaniemi', 'Levi', 'Saariselkä', 'Ruka'],
+  sodankyla: ['Levi', 'Rovaniemi', 'Saariselkä', 'Ruka'],
+  kittila: ['Levi', 'Rovaniemi', 'Saariselkä', 'Ruka'],
+  ivalo: ['Saariselkä', 'Levi', 'Rovaniemi', 'Ruka'],
+  muonio: ['Levi', 'Rovaniemi', 'Saariselkä', 'Ruka'],
+  salla: ['Ruka', 'Rovaniemi', 'Levi', 'Saariselkä'],
+};
+/** Paikkakunnat, joilta listan retkiä lähtee. Muilta ei ole yhtään retkeä listassa. */
+const OMA_LAHTO: Record<string, string> = { rovaniemi: 'Rovaniemi', levi: 'Levi', saariselka: 'Saariselkä', ruka: 'Ruka' };
+
+/** Montako retkeä paikkakuntasivulla näkyy. */
+export const RETKIA_SIVULLA = 4;
+/** oma = kaikki lähtevät paikkakunnalta, seka = osa, muualta = ei yksikään, tyhja = ei kortteja (kesä). */
+export type RetkienLahto = 'oma' | 'seka' | 'muualta' | 'tyhja';
+
 const talvella = (): boolean => {
   const kk = new Date().getMonth() + 1;
   return kk === 12 || kk <= 4;
@@ -83,10 +108,20 @@ export function nightPicks(lang: string, city?: string, aihe: RetkiAihe = 'night
   if (aihe === 'summer' || isSummerSeason()) return [];
   const talvi = talvella();
   const jarjestys = [...new Set([...((city && PAIKAT[city]) || []), ...AIHEET[aihe], ...AIHEET.night])];
+  const lahin = (city && LAHIN_ENSIN[city]) || [];
+  const matka = (p: GygPick): number => { const i = lahin.indexOf(p.place); return i < 0 ? lahin.length : i; };
   const rivit = localizePicks(
-    jarjestys.filter((id) => talvi || !LUMI.has(id)).map((id) => HAKU.get(id)).filter((p): p is GygPick => !!p),
+    jarjestys.filter((id) => talvi || !LUMI.has(id)).map((id) => HAKU.get(id)).filter((p): p is GygPick => !!p).sort((a, b) => matka(a) - matka(b)),
     lang,
   );
   const oma = rivit.find((r) => SAMA_RETKI.some((id) => r.path.endsWith(`-t${id}`)));
   return rivit.filter((r) => r === oma || !SAMA_RETKI.some((id) => r.path.endsWith(`-t${id}`)));
+}
+
+/** Mistä paikkakuntasivun retket lähtevät. Otsikko saa luvata paikkakunnan retkiä vain, kun se pitää paikkansa koko listalle. */
+export function retkienLahto(lang: string, city: string): RetkienLahto {
+  const rivit = nightPicks(lang, city).slice(0, RETKIA_SIVULLA);
+  if (!rivit.length) return 'tyhja';
+  const omia = rivit.filter((r) => r.source.place === OMA_LAHTO[city]).length;
+  return omia === rivit.length ? 'oma' : omia ? 'seka' : 'muualta';
 }

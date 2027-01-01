@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import AffiliateCTA from '../components/AffiliateCTA';
 import CityCard from '../components/CityCard';
@@ -10,6 +11,7 @@ import { Nuoli, OsionOtsikko, taustat } from '../components/evOsat';
 import { CITIES, CITY_BY_SLUG } from '../data/cities';
 import { localizeCity, localizeQuickFacts } from '../data/cityI18n';
 import { IMG, PAIKKAKUVAT } from '../data/images';
+import { RETKIA_SIVULLA, retkienLahto } from '../data/gygNightPicks';
 import { getCrossLinks, NEARBY } from '../data/cityCrossLinks';
 import { nimiLauseessa, taivuta } from '../data/paikannimet';
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang';
@@ -55,7 +57,7 @@ const GYG_CITY_PATH: Record<string, string> = {
   kittila: 'levi-sirkka-l150197',
   ivalo: 'inari-municipality-l164594',
   muonio: 'lapland-finland-l2652',
-  salla: 'salla-l208811',
+  salla: 'ruka-l192178', // Sallan omalla sivulla GetYourGuidessa on vain muualta lähteviä iltaretkiä, lähimmät Rukalta
 };
 
 /** Query for the embedded GYG widget only (data-gyg-q), never a link path. */
@@ -67,11 +69,12 @@ const GYG_CITY_Q: Record<string, string> = {
   'pyha-luosto': 'Pyhä Luosto',
   kittila: 'Levi Kittilä',
   ruka: 'Ruka Kuusamo',
+  muonio: 'Levi Kittilä', // pelkkä "Muonio" toi Argentiinan kohteita (1.1.2027)
 };
 
 /**
  * Yläosan nappi nimeää, mitä lukija saa, ei kumppania (Vesa 9.9.2026), eikä siinä ole sulkuja (Hero 25.12.2026).
- * Nimi on sen paikan, jonka retkisivu GetYourGuidessa aukeaa: Kittilän nappi vie Levin retkiin ja Muonion nappi koko Lapin retkiin.
+ * Nimi on sen paikan, jonka retkisivu GetYourGuidessa aukeaa: Kittilän nappi vie Levin, Sallan nappi Rukan ja Muonion nappi koko Lapin retkiin.
  */
 const RETKET: Record<Lang, { paikka: (n: string) => string; lappi: string }> = {
   en: { paikka: (n) => `See evening tours in ${n}`, lappi: 'See evening tours in Lapland' },
@@ -87,7 +90,36 @@ const RETKET: Record<Lang, { paikka: (n: string) => string; lappi: string }> = {
   nl: { paikka: (n) => `Bekijk avondtours in ${n}`, lappi: 'Bekijk avondtours in Lapland' },
   sv: { paikka: (n) => `Se kvällsturer i ${n}`, lappi: 'Se kvällsturer i Lappland' },
 };
-const RETKIPAIKKA: Record<string, string> = { kittila: 'levi', muonio: 'lappi' };
+const RETKIPAIKKA: Record<string, string> = { kittila: 'levi', salla: 'ruka', muonio: 'lappi' };
+
+/**
+ * Retkiosion otsikko (Hero 1.1.2027). "Tämän illan retket Levillä" (seo.ts) on totta vain, kun jokainen retki lähtee Leviltä.
+ * Muuten otsikko kertoo, että retket lähtevät muualta. Oulu ei ole Lapissa, joten siellä ei sanota "muualla".
+ * GetYourGuiden oman upotuksen retkiä emme valitse, joten sen otsikko kertoo vain, mistä retket varataan.
+ */
+const RETKIOTSIKKO: Record<Lang, { seka: (n: string) => string; muualta: string; lapissa: string; upotus: string }> = {
+  en: { seka: (n) => `Evening tours in ${n} and elsewhere in Lapland`, muualta: 'Evening tours elsewhere in Lapland', lapissa: 'Evening tours in Lapland', upotus: 'Tours on GetYourGuide' },
+  fi: { seka: (n) => `Iltaretkiä ${n} ja muualla Lapissa`, muualta: 'Iltaretkiä muualla Lapissa', lapissa: 'Iltaretkiä Lapissa', upotus: 'Retkiä GetYourGuidessa' },
+  de: { seka: (n) => `Abendtouren in ${n} und anderswo in Lappland`, muualta: 'Abendtouren anderswo in Lappland', lapissa: 'Abendtouren in Lappland', upotus: 'Touren bei GetYourGuide' },
+  ja: { seka: (n) => `${n}とラップランド各地の夜のツアー`, muualta: 'ラップランドの他の地域の夜のツアー', lapissa: 'ラップランドの夜のツアー', upotus: 'GetYourGuideのツアー' },
+  es: { seka: (n) => `Excursiones nocturnas en ${n} y otros lugares de Laponia`, muualta: 'Excursiones nocturnas en otros lugares de Laponia', lapissa: 'Excursiones nocturnas en Laponia', upotus: 'Excursiones en GetYourGuide' },
+  'pt-BR': { seka: (n) => `Passeios noturnos em ${n} e em outros lugares da Lapônia`, muualta: 'Passeios noturnos em outros lugares da Lapônia', lapissa: 'Passeios noturnos na Lapônia', upotus: 'Passeios no GetYourGuide' },
+  'zh-CN': { seka: (n) => `${n}及拉普兰其他地区的晚间行程`, muualta: '拉普兰其他地区的晚间行程', lapissa: '拉普兰的晚间行程', upotus: 'GetYourGuide 上的行程' },
+  ko: { seka: (n) => `${n} 및 라플란드 다른 지역의 저녁 투어`, muualta: '라플란드 다른 지역의 저녁 투어', lapissa: '라플란드 저녁 투어', upotus: 'GetYourGuide 투어' },
+  fr: { seka: (n) => `Sorties du soir à ${n} et ailleurs en Laponie`, muualta: 'Sorties du soir ailleurs en Laponie', lapissa: 'Sorties du soir en Laponie', upotus: 'Excursions sur GetYourGuide' },
+  it: { seka: (n) => `Escursioni serali a ${n} e in altre località della Lapponia`, muualta: 'Escursioni serali in altre località della Lapponia', lapissa: 'Escursioni serali in Lapponia', upotus: 'Escursioni su GetYourGuide' },
+  nl: { seka: (n) => `Avondtours in ${n} en elders in Lapland`, muualta: 'Avondtours elders in Lapland', lapissa: 'Avondtours in Lapland', upotus: 'Tours op GetYourGuide' },
+  sv: { seka: (n) => `Kvällsturer i ${n} och på andra orter i Lappland`, muualta: 'Kvällsturer på andra orter i Lappland', lapissa: 'Kvällsturer i Lappland', upotus: 'Turer på GetYourGuide' },
+};
+
+function retkiotsikko(slug: string, lang: Lang, oma: string | undefined, upotus: boolean): string | undefined {
+  const o = RETKIOTSIKKO[lang];
+  const lahto = retkienLahto(lang, slug);
+  if (upotus || lahto === 'tyhja') return o.upotus;
+  if (lahto === 'oma') return oma;
+  if (lahto === 'seka') return o.seka(lang === 'fi' ? taivuta(slug, 'missa') : nimiLauseessa(slug, lang));
+  return slug === 'oulu' ? o.lapissa : o.muualta;
+}
 
 function retkinappi(slug: string, lang: Lang): string {
   const kohde = RETKIPAIKKA[slug] ?? slug;
@@ -117,6 +149,7 @@ export default function CityPage() {
   const seo = useSeo();
   const uudet = useUudet();
   const { kuva, nyt } = useAukiolot();
+  const [upotus, setUpotus] = useState(false);
   const { slug } = useParams<{ slug: string }>();
   const baseCity = slug ? CITY_BY_SLUG[slug] : undefined;
 
@@ -204,8 +237,8 @@ export default function CityPage() {
 
       <section className="ev-osio" style={taustat('jaa', 'jaa')}>
         <div className="ev-sisus">
-          <OsionOtsikko otsikko={h2.retket} johdanto={c.gygBody} />
-          <GygWidget query={GYG_CITY_Q[city.slug] ?? city.name} seeAllPath={gygPolku} campaign={`city_${city.slug}`} count={4} place={city.slug} />
+          <OsionOtsikko otsikko={retkiotsikko(city.slug, lang, h2.retket, upotus)} johdanto={c.gygBody} />
+          <GygWidget query={GYG_CITY_Q[city.slug] ?? city.name} seeAllPath={gygPolku} campaign={`city_${city.slug}`} count={RETKIA_SIVULLA} place={city.slug} onUpotus={setUpotus} />
         </div>
       </section>
 
