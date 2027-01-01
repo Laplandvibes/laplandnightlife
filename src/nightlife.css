@@ -420,6 +420,7 @@ a.yo-linkki:hover { transform: translateY(-2px); border-color: #7F9CBF; }
   /* Baarin nimi pysyy yhdellä rivillä ja saa jatkua tyhjän päälle. Aika on alemmalla rivillä paikkakunnan kohdalla (malli-hinnat). */
   .yo-taulu--nimi tbody th { width: 34%; max-width: 0; overflow: visible; white-space: nowrap; }
   .yo-taulu--nimi tbody td { vertical-align: bottom; }
+  .yo-taulu .yo-tyhja { white-space: normal; text-wrap: balance; }
 }
 
 /* ── Kuva ja tiedot samassa kortissa ── */
@@ -467,9 +468,11 @@ a.yo-linkki:hover { transform: translateY(-2px); border-color: #7F9CBF; }
 .yo-tieto :is(h2, h3) { font-size: 18.5px; font-weight: 720; line-height: 1.26; letter-spacing: -.014em; }
 .yo-tieto-sisus { display: flex; flex: 1; flex-direction: column; min-width: 0; padding: 18px 20px 20px; }
 .yo-tieto-sisus > .yo-pvm { margin-bottom: 4px; }
-.yo-tieto-sisus > div, .yo-avattavat > .yo-tieto > div { margin-top: 8px; }
+.yo-tieto-sisus > div, .yo-avattavat .yo-tieto > div { margin-top: 8px; }
 @media (max-width: 699.98px) { .yo-tieto--kuva .yo-tieto-sisus { padding: 13px 15px 15px; } .yo-tieto--kuva .yo-tieto-sisus > div { margin-top: 5px; } }
-.yo-avattavat > .yo-tieto { padding: 18px 20px 20px; }
+.yo-avattava { display: flex; flex-direction: column; min-width: 0; overflow: hidden; border: 1px solid var(--ev-reunaviiva); border-radius: 18px; background: #fff; box-shadow: var(--ev-varjo); }
+.yo-avattava > .yo-tieto { flex: 1; border: 0; border-radius: 0; box-shadow: none; }
+.yo-avattavat .yo-tieto { padding: 18px 20px 20px; }
 .yo-tieto div p { font-size: 16.5px; line-height: 1.55; color: #0F172A; text-wrap: pretty; }
 .yo-tieto div .sk-pieni { font-size: 15px; line-height: 1.5; color: #334155; }
 .yo-tieto-ala { padding-top: 12px; margin-top: auto; }
@@ -573,14 +576,14 @@ a.yo-linkki:hover { transform: translateY(-2px); border-color: #7F9CBF; }
 .yo-avattavat details[open] summary i::after { transform: none; }
 @media (max-width: 767.98px) {
   .yo-avattavat { gap: 8px; }
-  .yo-avattavat > .yo-tieto { display: block; padding: 12px 14px 12px 18px; }
-  .yo-avattavat > .yo-tieto[open] { padding-bottom: 18px; }
+  .yo-avattavat .yo-tieto { display: block; padding: 12px 14px 12px 18px; }
+  .yo-avattavat .yo-tieto[open] { padding-bottom: 18px; }
   .yo-avattavat summary { min-height: 42px; }
 }
 @media (min-width: 768px) {
   .yo-avattavat summary { cursor: default; }
   .yo-avattavat summary i { display: none; }
-  .yo-avattavat > details::details-content { display: flex; flex: 1; flex-direction: column; }
+  .yo-avattavat details::details-content { display: flex; flex: 1; flex-direction: column; }
 }
 
 /* ── Luettelot palstoina: palstojen väli on selvästi leveämpi kuin rivien väli ── */
@@ -609,4 +612,10 @@ a.yo-linkki:hover { transform: translateY(-2px); border-color: #7F9CBF; }
   .ev-kortit--viisi > .ev-kortti:nth-last-child(-n + 2), .ev-kortit--viisi > .ev-kortti:last-child:nth-child(3n + 2) { grid-column: span 3; display: flex; }
   .ev-kortit--viisi > .ev-kortti:last-child:nth-child(3n + 2) .ev-kortti-kuva { min-height: 0; aspect-ratio: 16 / 8 !important; }
   .ev-kortit--viisi > .ev-kortti:nth-last-child(2) .ev-kortti-kuva { aspect-ratio: 16 / 8; }
+}
+
+/* Lähipaikat: kolme tai kaksi korttia täyttävät rivin, eikä oikeaan reunaan jää tyhjää palstaa. */
+@media (min-width: 1024px) {
+  .ev-ruudukko:not(.ev-laatat):has(> :last-child:nth-child(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ev-ruudukko:not(.ev-laatat):has(> :last-child:nth-child(2)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

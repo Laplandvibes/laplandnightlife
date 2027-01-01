@@ -6,6 +6,7 @@ import PageHero from '../components/PageHero';
 import PageSeo, { articleSchema, pillarBreadcrumb } from '../components/PageSeo';
 import { Kehotus } from '../components/Tietokortit';
 import { Kysymykset, Nuoli, OsionOtsikko, taustat } from '../components/evOsat';
+import { CITY_BY_SLUG } from '../data/cities';
 import { todayLocalIso } from '../data/events';
 import { IMG } from '../data/images';
 import { LANG_PREFIX, useLang, useLocalePath } from '../i18n/useLang';
@@ -77,6 +78,7 @@ export default function NewYear() {
             palstat={3}
             rivit={paikat.map((p) => ({
               h: p.name,
+              kuva: (p.slug && CITY_BY_SLUG[p.slug]?.img) || (p.id === 'tornio' ? IMG.haaparanta : IMG.posio),
               yla: lang === 'fi' && /^\d/.test(p.when) ? `Klo ${p.when}` : p.when,
               p: <><p>{p.body}</p><p className="sk-pieni mt-2">{p.note}</p></>,
               ala: p.slug ? <Link to={to(`/city/${p.slug}`)} className="ev-linkki">{seoKohde(lang, `/city/${p.slug}`).h1}<Nuoli /></Link> : undefined,

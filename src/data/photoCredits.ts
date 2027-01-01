@@ -436,6 +436,10 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     author: "Marcin Floryan", license: "CC BY-SA 2.5", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.5/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Swedish_salty_liquorice.jpg", title: "Swedish salty liquorice.jpg",
     alt: "Black salty liquorice candies dusted with white ammonium chloride", taken: "", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
   },
+  "/images/retki/posio.webp": {
+    author: "Matkailuneuvonta", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Skiing_at_Riisitunturi_National_Park.JPG", title: "Skiing at Riisitunturi National Park.JPG",
+    alt: "Skiers among snow-laden trees on Riisitunturi in Posio", taken: "2008-03-07", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
+  },
 };
 
 /** Polku ilman `?v=`-versiota ja origin-etuliitettä (version-images.mjs lisää version distissä). */

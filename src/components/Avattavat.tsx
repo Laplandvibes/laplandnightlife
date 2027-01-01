@@ -1,8 +1,9 @@
 import { useEffect, useState, type ReactNode } from 'react';
+import Kuva from './Kuva';
 
 const LEVEA = '(min-width: 768px)';
 
-export type Avattava = { h: string; yla?: string; p: ReactNode; ala?: ReactNode };
+export type Avattava = { h: string; yla?: string; p: ReactNode; ala?: ReactNode; kuva?: string };
 
 /**
  * Pitkien tietojen kortit. Puhelimella rivillä näkyy aika ja nimi, ja loput avautuvat napauttamalla, joten kahdentoista paikan
@@ -19,7 +20,10 @@ export default function Avattavat({ rivit, palstat = 3 }: { rivit: Avattava[]; p
   return (
     <div className={`yo-linkit yo-linkit--${palstat} yo-avattavat`}>
       {rivit.map((r) => (
-        <details key={r.h} className="yo-tieto" open={levea}>
+        <div key={r.h} className="yo-avattava">
+        {/* Kuva vain tabletilla ja tietokoneella: puhelimella kortit ovat rivejä, jotka avataan. */}
+        {r.kuva && levea && <div className="yo-linkki-kuva"><Kuva src={r.kuva} sizes="(min-width: 1200px) 470px, 50vw" /></div>}
+        <details className="yo-tieto" open={levea}>
           <summary tabIndex={levea ? -1 : undefined} onClick={levea ? (e) => e.preventDefault() : undefined}>
             <span>
               {r.yla && <span className="yo-pvm">{r.yla}</span>}
@@ -30,6 +34,7 @@ export default function Avattavat({ rivit, palstat = 3 }: { rivit: Avattava[]; p
           <div>{typeof r.p === 'string' ? <p>{r.p}</p> : r.p}</div>
           {r.ala && <p className="yo-tieto-ala">{r.ala}</p>}
         </details>
+        </div>
       ))}
     </div>
   );

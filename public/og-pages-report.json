@@ -820,22 +820,22 @@
   },
   "nightclubs-ja": {
     "route": "/nightclubs",
-    "line": "ラップランドのナイトクラブとライブ音楽\nレヴィとロヴァニエミ",
+    "line": "ラップランドのクラブ\nレヴィとロヴァニエミ",
     "kieli": "ja",
     "kaudet": {
       "winter": {
         "hero": "/images/jako/nightclubs.webp",
-        "bytes": 123480,
-        "sha256": "a7bd8f35523a37eb27d5953b1059408bec988871f133418c5940a0d329fd048f",
+        "bytes": 120591,
+        "sha256": "5d8156f227454c428f31e4fd61ab9093ea46775b98984f76c75c1a20883bcf0d",
         "heroSha": "a3fcf919a339ace0",
         "vari": "vaalea",
         "photoPct": 60.8,
-        "ink": 18057,
+        "ink": 19701,
         "inkBox": [
           385,
-          16,
-          813,
-          185
+          21,
+          818,
+          179
         ],
         "sanamerkki": "virallinen",
         "safe": true,
@@ -843,26 +843,24 @@
         "xVapaa": true,
         "accentP10": 3.27,
         "accentMed": 3.28,
-        "whiteP10": 11.67,
+        "whiteP10": 11.69,
         "whiteMed": 11.81,
-        "mean": 155.2,
-        "centerSq": 146.8,
+        "mean": 154.7,
+        "centerSq": 145.9,
         "photoRegion": 106.5,
         "photoRegionRef": 106.5,
         "overlayPixels": 0,
         "maxDiff": 0,
         "fit": {
           "logoH": 44,
-          "ts": 32,
-          "tagW": 320,
-          "riveja": 3,
-          "fits": false
+          "ts": 44,
+          "tagW": 440,
+          "riveja": 2,
+          "fits": true
         },
         "contrastOk": true,
         "zeroOverlay": true,
-        "errors": [
-          "tagline does not fit (320px at 32px, 3 rows)"
-        ]
+        "errors": []
       }
     }
   },
@@ -11132,22 +11130,22 @@
   },
   "nightclubs-pt-br": {
     "route": "/nightclubs",
-    "line": "Casas noturnas e música ao vivo na Lapônia\nLevi e Rovaniemi",
+    "line": "Baladas e shows na Lapônia\nLevi e Rovaniemi",
     "kieli": "pt-BR",
     "kaudet": {
       "winter": {
         "hero": "/images/jako/nightclubs.webp",
-        "bytes": 124052,
-        "sha256": "f6cf21128d0be53f9a239862fd96e994fbbc8a7b3f5380365b318afe76021b01",
+        "bytes": 128970,
+        "sha256": "687d9d80e6f5447cf2609abb95d15221399b4bf35608bb47ddbf701e3f4e4ffe",
         "heroSha": "a3fcf919a339ace0",
         "vari": "vaalea",
         "photoPct": 60.8,
-        "ink": 19848,
+        "ink": 24834,
         "inkBox": [
-          385,
-          22,
-          813,
-          177
+          306,
+          25,
+          896,
+          173
         ],
         "sanamerkki": "virallinen",
         "safe": true,
@@ -11157,24 +11155,22 @@
         "accentMed": 3.28,
         "whiteP10": 11.69,
         "whiteMed": 11.81,
-        "mean": 154.7,
-        "centerSq": 146,
+        "mean": 153.5,
+        "centerSq": 143.6,
         "photoRegion": 106.5,
         "photoRegionRef": 106.5,
         "overlayPixels": 0,
         "maxDiff": 0,
         "fit": {
           "logoH": 44,
-          "ts": 32,
-          "tagW": 375,
-          "riveja": 3,
-          "fits": false
+          "ts": 45,
+          "tagW": 593,
+          "riveja": 2,
+          "fits": true
         },
         "contrastOk": true,
         "zeroOverlay": true,
-        "errors": [
-          "tagline does not fit (375px at 32px, 3 rows)"
-        ]
+        "errors": []
       }
     }
   },
