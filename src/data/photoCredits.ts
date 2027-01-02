@@ -426,9 +426,9 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     author: "Lentokuva Vallas Oy / Museovirasto, RHO", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0/", sourceUrl: "https://www.finna.fi/Record/museovirasto.75d842ac-bed5-47fc-85e3-9b839528fd9f", title: "Luosto",
     alt: "Luosto village and ski slopes from the air in winter", taken: "", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
   },
-  "/images/retki/lumihotelli.webp": {
-    author: "arcticsnowhotel.fi", license: "", licenseUrl: "", sourceUrl: "https://arcticsnowhotel.fi/", title: "Arctic SnowHotel",
-    alt: "Northern lights above the snow roof of Arctic SnowHotel in Sinettä", taken: "", changes: "Pienennetty, ei rajausta.", fetched: '2027-01-01', cost: '0 €',
+  "/images/retki/lumikyla.webp": {
+    author: "Estormiz", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Lainio_Snow_Village_Kittil%C3%A4_20190417_01.jpg", title: "Lainio Snow Village Kittilä 20190417 01.jpg",
+    alt: "Snow walls and the arched entrance of SnowVillage in Lainio", taken: "2019-04-17", changes: "Rajattu ja pienennetty.", fetched: '2027-01-02', cost: '0 €',
   },
   "/images/retki/pajakyla.webp": {
     author: "Moskenes", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Santa_Claus_Village_04.jpg", title: "Santa Claus Village 04.jpg",

@@ -24,7 +24,7 @@ export default function AuroraBars() {
     { h: h2.v1, missa: c.v1Where, p: c.v1Body, tyyppi: c.v1Type, kuva: IMG.iglukyla },
     { h: h2.v2, missa: c.v2Where, p: c.v2Body, tyyppi: c.v2Type, kuva: IMG.luosto },
     { h: h2.v3, missa: c.v3Where, p: c.v3Body, tyyppi: c.v3Type, kuva: IMG.kemiMerijaa },
-    { h: h2.v4, missa: c.v4Where, p: c.v4Body, tyyppi: c.v4Type, kuva: IMG.lumihotelli },
+    { h: h2.v4, missa: c.v4Where, p: c.v4Body, tyyppi: c.v4Type, kuva: IMG.lumikyla },
     { h: h2.v5, missa: c.v5Where, p: c.v5Body, tyyppi: c.v5Type, kuva: IMG.pajakyla },
     { h: h2.v6, missa: c.v6Where, p: c.v6Body, tyyppi: c.v6Type, kuva: IMG.riekonlinna },
   ];

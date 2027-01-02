@@ -53,7 +53,7 @@ export const IMG = {
   salmiakki: '/images/retki/salmiakki.webp',
   iglukyla: '/images/retki/iglukyla.webp',
   luosto: '/images/retki/luosto.webp',
-  lumihotelli: '/images/retki/lumihotelli.webp',
+  lumikyla: '/images/retki/lumikyla.webp',
   pajakyla: '/images/retki/pajakyla.webp',
   mokit: '/images/retki/mokit.webp',
   yojuna: '/images/retki/yojuna.webp',
